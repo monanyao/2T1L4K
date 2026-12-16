@@ -24,7 +24,7 @@ index.html works from file:// via offline/bundle.js (generated, do not edit). Af
 
 ## Logo and Minecraft mode
 - The logo (js/logo.js, top-left) returns to the start page; during a game it must show the leave-game confirmation dialog (specs §3.7.2). Never navigate away from a running game without it.
-- The "Minecraft mode" button is visible only on the setup screen.
+- The "Minecraft mode" button is visible only on the setup screen. In a mode the logo asks "Leave {mode}?" before going to the normal start page (onLogoClick).
 - Minecraft is a mode (state.mode, toggle button), not a normal topic: normal mode never serves topic `minecraft` and Minecraft mode serves only it (filterByMode in js/game.js). Theme is `body.mc` in css/styles.css. Keep every text pair at >= 4.5:1 contrast when changing colors.
 
 ## Pokémon mode

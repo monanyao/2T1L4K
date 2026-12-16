@@ -55,5 +55,9 @@
   "leaveBody": "Hvis du går tilbake til startsiden, avsluttes spillet du holder på med.",
   "leaveStay": "Fortsett å spille",
   "leaveConfirm": "Gå til startsiden",
+  "leaveModeTitle": "Forlate {mode}?",
+  "leaveModeBody": "Å gå tilbake til startsiden slår av {mode}.",
+  "leaveModeBodyGame": "Å gå tilbake til startsiden slår av {mode} og avslutter spillet ditt.",
+  "leaveModeStay": "Bli i {mode}",
   "changeAge": "Endre"
 }

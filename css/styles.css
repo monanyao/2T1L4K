@@ -447,3 +447,5 @@ body.pk .logo-btn { border-radius: 50%; }
 .credits-info a { color: var(--primary-dark); font-weight: 700; text-underline-offset: .15em; }
 body.mc .credits-info a { color: #9be564; }
 body.pk .credits-info a { color: #1b2a6b; }
+.app.tighter { gap: .2em; }
+.app.tighter .round-no { font-size: .8em; }

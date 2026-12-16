@@ -30,7 +30,7 @@ Every statement needs a picture (`images`: emoji, `flag:xx` and/or `cube:name`).
 ## Minecraft mode and trademarks
 On the start screen, tap **Minecraft mode** (next to the logo) to switch to Minecraft-only questions with a stone/dirt/grass theme. Tap it again to go back. The button is only shown before a game starts.
 
-The **logo** in the top-left corner always returns to the start page; during a game it asks you to confirm first.
+The **logo** in the top-left corner returns to the start page; during a game, or while Minecraft or Pokémon mode is on, it asks you to confirm first (leaving a mode switches it off).
 
 
 The Minecraft mode is an **unofficial fan quiz**, not affiliated with, made, approved or sponsored by Mojang Studios or Microsoft. Minecraft is their trademark. The project contains no Minecraft artwork, textures, logos, sounds or characters: pictures are standard emoji and original generic cube drawings (`js/blocks.js`). See specs §4.5 before changing this topic.

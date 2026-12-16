@@ -55,5 +55,9 @@
   "leaveBody": "Going back to the start page ends your current game.",
   "leaveStay": "Keep playing",
   "leaveConfirm": "Go to start page",
+  "leaveModeTitle": "Leave {mode}?",
+  "leaveModeBody": "Going back to the start page switches off {mode}.",
+  "leaveModeBodyGame": "Going back to the start page switches off {mode} and ends your current game.",
+  "leaveModeStay": "Stay in {mode}",
   "changeAge": "Change"
 }

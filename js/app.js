@@ -192,6 +192,20 @@ function goHome() {
 }
 
 function onLogoClick() {
+  // In Minecraft or Pokémon mode the logo goes back to the normal start page, which leaves the mode: ask first.
+  if (MODES[state.mode] && (inGame() || state.screen === 'setup')) {
+    const mode = t(MODES[state.mode].label);
+    const dlg = el('dialog', { class: 'confirm', 'aria-labelledby': 'leave-h' },
+      el('h2', { id: 'leave-h', text: t('leaveModeTitle', { mode }) }),
+      el('p', { text: t(inGame() ? 'leaveModeBodyGame' : 'leaveModeBody', { mode }) }),
+      el('div', { class: 'actions' },
+        el('button', { type: 'button', class: 'primary', autofocus: true, onclick: () => dlg.close() }, t('leaveModeStay', { mode })),
+        el('button', { type: 'button', class: 'secondary', onclick: () => { dlg.close(); toggleMode(state.mode); } }, t('leaveConfirm'))));
+    dlg.addEventListener('close', () => dlg.remove());
+    document.body.append(dlg);
+    dlg.showModal();
+    return;
+  }
   if (!inGame()) {
     if (state.screen !== 'setup') goHome();
     return;

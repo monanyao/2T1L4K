@@ -55,5 +55,9 @@
   "leaveBody": "回到起始页会结束当前的游戏。",
   "leaveStay": "继续游戏",
   "leaveConfirm": "回到起始页",
+  "leaveModeTitle": "离开{mode}？",
+  "leaveModeBody": "回到开始页面会关闭{mode}。",
+  "leaveModeBodyGame": "回到开始页面会关闭{mode}，并结束当前的游戏。",
+  "leaveModeStay": "留在{mode}",
   "changeAge": "更改"
 }
