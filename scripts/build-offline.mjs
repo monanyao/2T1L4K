@@ -21,7 +21,7 @@ const code = order.map((m) => {
 
 const data = {};
 const add = (p) => { data[p] = JSON.parse(read(p)); };
-['age-groups', 'topics', 'categories', 'pokemon-cards'].forEach((n) => add(`data/${n}.json`));
+['age-groups', 'topics', 'categories', 'pokemon-cards', 'version'].forEach((n) => add(`data/${n}.json`));
 readdirSync(join(root, 'data', 'i18n')).forEach((f) => add(`data/i18n/${f}`));
 readdirSync(join(root, 'data', 'questions')).forEach((f) => add(`data/questions/${f}`));
 

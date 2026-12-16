@@ -100,6 +100,9 @@ Positive and curious. Wrong answers get encouragement ("Good guess! The sneaky o
 - Validate content: `node scripts/validate-content.mjs`
 - Unit tests: `node --test`
 
+## Releases
+- The version is the release date: run `node scripts/set-version.mjs [YYYY-MM-DD]` and `node scripts/build-offline.mjs` before pushing a release. Contact details in the credits (js/app.js renderCredits) were given by the owner; do not change or add personal details without being asked.
+
 ## Definition of Done (per task)
 1. Behavior matches specs.md and the relevant plan.md phase.
 2. `node scripts/validate-content.mjs` and `node --test` pass (once they exist).

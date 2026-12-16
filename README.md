@@ -38,5 +38,8 @@ The Minecraft mode is an **unofficial fan quiz**, not affiliated with, made, app
 ## Pokémon mode
 Next to the Minecraft button, **Pokémon mode** switches to Pokémon-only questions (100 of them) with a blue and yellow theme. The two modes are isolated: neither shows up in normal play or Surprise me, and while one mode is on the other mode's button is hidden (turn the mode off first). Questions live in `scripts/content-src/pokemon.json`. Statements that name a Pokémon show its picture, from local copies of sprites taken from pokemondb.net (`img/pokemon/`, owner's decision; the artwork belongs to its rights holders; a fallback icon shows if a file is missing). In Pokémon mode a **card icon** next to the logo opens a pop-up with Pokémon cards (picture, name in the current language, types and base stats); swipe or use the arrows to browse, and "Back to game" returns to your round. Card data is in `data/pokemon-cards.json`. Other pictures are emoji and our own generic icons (`js/orbs.js`). Like Minecraft mode it is an **unofficial fan quiz**, not affiliated with Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company.
 
+## Version and contact
+The version is the release date (`YYYY.MM.DD`, in `data/version.json`) and is shown on the About & credits page together with the contact details. Before a release run `node scripts/set-version.mjs` (optionally with a date), then `node scripts/build-offline.mjs`.
+
 ## Deploy
 Pushing to `main` runs `.github/workflows/pages.yml`, which validates content, runs tests, and publishes to GitHub Pages. In the repo settings, set Pages source to **GitHub Actions**. All paths are relative so it works under `/2T1L4K/`.

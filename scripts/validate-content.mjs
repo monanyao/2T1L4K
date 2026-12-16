@@ -125,6 +125,11 @@ console.log('Category coverage: ' + Object.entries(categoryCount).map(([c, n]) =
   for (const group of [cd.statLabels, cd.typeNames]) for (const [k, v] of Object.entries(group)) for (const l of langList) if (!v[l]) err(`pokemon-cards: ${k} lacks ${l}`);
 }
 
+{
+  const v = read('data/version.json');
+  if (!/^\d{4}\.\d{2}\.\d{2}$/.test(v.version || '') || v.version.replace(/\./g, '-') !== v.released) err('data/version.json: version must be YYYY.MM.DD and match "released" (run node scripts/set-version.mjs)');
+}
+
 if (!existsSync(join(root, 'index.html'))) err('index.html missing');
 warnings.forEach((m) => console.warn('WARN ', m));
 if (errors.length) {

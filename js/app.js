@@ -26,6 +26,7 @@ const state = {
   played: 0,
   current: null, // { q, order, lieDisplayIndex, chosen }
   notice: '',
+  version: null, // { version: 'YYYY.MM.DD', released: 'YYYY-MM-DD' } from data/version.json
 };
 
 /* ---------- DOM helpers ---------- */
@@ -495,10 +496,25 @@ function renderEnd() {
   );
 }
 
+// "Version 2026.12.16" plus the release date written in the player's language.
+function versionBlock() {
+  const v = state.version;
+  if (!v) return null;
+  let when = v.released;
+  try { when = new Date(v.released + 'T00:00:00').toLocaleDateString(state.lang === 'zh-Hans' ? 'zh-CN' : state.lang, { year: 'numeric', month: 'long', day: 'numeric' }); } catch { /* keep ISO date */ }
+  return el('p', { class: 'version' }, el('strong', { text: t('versionLabel') + ' ' + v.version }), ' · ' + t('releasedOn') + ' ' + when);
+}
+
 function renderCredits() {
   show(
     el('h1', { 'data-focus': true, text: t('creditsTitle') }),
     el('p', { class: 'lead', text: t('creditsBody') }),
+    versionBlock(),
+    el('section', { class: 'credits-info', 'aria-labelledby': 'contact-h' },
+      el('h2', { id: 'contact-h', text: t('contactTitle') }),
+      el('p', { text: 'Monan Yao' }),
+      el('p', {}, el('a', { href: 'mailto:monan.yao@gmail.com', text: 'monan.yao@gmail.com' })),
+      el('p', {}, el('a', { href: 'https://www.monanyao.com/', target: '_blank', rel: 'noopener noreferrer', text: 'www.monanyao.com' }))),
     el('button', { type: 'button', class: 'primary', onclick: goSetup }, t('back')),
   );
 }
@@ -508,6 +524,7 @@ async function load() {
   const [ageGroups, topics] = await Promise.all([loadJson('data/age-groups.json'), loadJson('data/topics.json')]);
   state.ageGroups = ageGroups;
   state.topics = topics;
+  try { state.version = await loadJson('data/version.json'); } catch { state.version = null; }
 }
 
 // Question files are loaded per mode, so normal play never downloads the Minecraft or Pokémon questions and each mode downloads only its own.
