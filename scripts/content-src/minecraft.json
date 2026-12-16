@@ -1,0 +1,2466 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Trees give you wood.",
+   "Fish live on dry sand.",
+   "Torches make light."
+  ],
+  "lie": 1,
+  "x": "Fish live in water. On dry sand they cannot swim.",
+  "zh": [
+   "树可以给你木头。",
+   "鱼生活在干沙子上。",
+   "火把会发光。"
+  ],
+  "zx": "鱼生活在水里。在干沙子上它们没法游泳。",
+  "nb": [
+   "Trær gir deg tre.",
+   "Fisk bor på tørr sand.",
+   "Fakler gir lys."
+  ],
+  "nx": "Fisk bor i vann. På tørr sand kan de ikke svømme.",
+  "img": [
+   "🌳",
+   "🐟",
+   "🔦"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A basket is a bed for sleeping.",
+   "A boat floats on water.",
+   "A bed is for sleeping."
+  ],
+  "lie": 0,
+  "x": "You sleep in a bed, not in a basket.",
+  "zh": [
+   "篮子是用来睡觉的床。",
+   "小船浮在水面上。",
+   "床是用来睡觉的。"
+  ],
+  "zx": "你睡在床上，而不是篮子里。",
+  "nb": [
+   "En kurv er en seng å sove i.",
+   "En båt flyter på vann.",
+   "En seng er til å sove i."
+  ],
+  "nx": "Du sover i en seng, ikke i en kurv.",
+  "img": [
+   "🧺",
+   "⛵",
+   "🛏️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Pandas like to eat bamboo.",
+   "Parrots can copy sounds.",
+   "Diamonds grow on trees."
+  ],
+  "lie": 2,
+  "x": "Diamonds are found deep underground, not on trees.",
+  "zh": [
+   "熊猫喜欢吃竹子。",
+   "鹦鹉会模仿声音。",
+   "钻石长在树上。"
+  ],
+  "zx": "钻石藏在很深的地下，不是长在树上。",
+  "nb": [
+   "Pandaer liker å spise bambus.",
+   "Papegøyer kan etterligne lyder.",
+   "Diamanter vokser på trær."
+  ],
+  "nx": "Diamanter finnes dypt under bakken, ikke på trær.",
+  "img": [
+   "🐼",
+   "🦜",
+   "cube:diamond"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Spiders can climb walls.",
+   "Skeletons ride brooms.",
+   "Creepers are green."
+  ],
+  "lie": 1,
+  "x": "Skeletons use bows and arrows. They do not ride brooms.",
+  "zh": [
+   "蜘蛛可以爬墙。",
+   "骷髅骑着扫帚。",
+   "苦力怕是绿色的。"
+  ],
+  "zx": "骷髅用弓和箭，它们不骑扫帚。",
+  "nb": [
+   "Edderkopper kan klatre på vegger.",
+   "Skjeletter flyr på kosteskaft.",
+   "Creepere er grønne."
+  ],
+  "nx": "Skjeletter bruker pil og bue. De flyr ikke på kosteskaft.",
+  "img": [
+   "🕷️",
+   "🦴",
+   "🟩"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Snow golems are made of lava.",
+   "Ice is slippery and cold.",
+   "Lava is hot, so stay away!"
+  ],
+  "lie": 0,
+  "x": "Snow golems are built from snow blocks and a pumpkin head.",
+  "zh": [
+   "雪傀儡是用岩浆做的。",
+   "冰又滑又冷。",
+   "岩浆很烫，要离远点！"
+  ],
+  "zx": "雪傀儡是用雪块和南瓜头做成的。",
+  "nb": [
+   "Snøgolemer er laget av lava.",
+   "Is er glatt og kald.",
+   "Lava er varm, så hold deg unna!"
+  ],
+  "nx": "Snøgolemer lages av snøblokker og et gresskarhode.",
+  "img": [
+   "⛄",
+   "cube:ice",
+   "cube:lava"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "You can plant wheat seeds.",
+   "Bread is made from wheat.",
+   "Bread grows on trees like apples."
+  ],
+  "lie": 2,
+  "x": "Bread is made from wheat. It does not grow on trees.",
+  "zh": [
+   "你可以种小麦种子。",
+   "面包是用小麦做的。",
+   "面包像苹果一样长在树上。"
+  ],
+  "zx": "面包是用小麦做的，不会长在树上。",
+  "nb": [
+   "Du kan plante hvetefrø.",
+   "Brød lages av hvete.",
+   "Brød vokser på trær som epler."
+  ],
+  "nx": "Brød lages av hvete. Det vokser ikke på trær.",
+  "img": [
+   "🌾",
+   "🍞",
+   "🌳"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A pickaxe helps you dig stone.",
+   "A shovel is used to chop trees.",
+   "An axe chops wood."
+  ],
+  "lie": 1,
+  "x": "A shovel digs soft things like dirt and sand. An axe chops trees.",
+  "zh": [
+   "镐子可以帮你挖石头。",
+   "铲子是用来砍树的。",
+   "斧头可以砍木头。"
+  ],
+  "zx": "铲子用来挖泥土和沙子这些软东西，砍树要用斧头。",
+  "nb": [
+   "En hakke hjelper deg å grave i stein.",
+   "En spade brukes til å felle trær.",
+   "En øks hugger tre."
+  ],
+  "nx": "En spade graver i myke ting som jord og sand. Øksa feller trær.",
+  "img": [
+   "⛏️",
+   "🏖️",
+   "🪓"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Horses lay eggs.",
+   "You can ride a horse with a saddle.",
+   "Pigs like to eat carrots."
+  ],
+  "lie": 0,
+  "x": "Horses do not lay eggs. Chickens do!",
+  "zh": [
+   "马会下蛋。",
+   "有了马鞍，你就能骑马。",
+   "猪喜欢吃胡萝卜。"
+  ],
+  "zx": "马不会下蛋，鸡才会下蛋！",
+  "nb": [
+   "Hester legger egg.",
+   "Du kan ri på en hest med sal.",
+   "Griser liker å spise gulrøtter."
+  ],
+  "nx": "Hester legger ikke egg. Det gjør høner!",
+  "img": [
+   "🐴",
+   "🏇",
+   "🐷"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Bees fly to flowers.",
+   "Cows say moo.",
+   "Bees give us wool."
+  ],
+  "lie": 2,
+  "x": "Sheep give wool. Bees make honey.",
+  "zh": [
+   "蜜蜂会飞向花朵。",
+   "奶牛会哞哞叫。",
+   "蜜蜂给我们羊毛。"
+  ],
+  "zx": "绵羊提供羊毛，蜜蜂酿蜂蜜。",
+  "nb": [
+   "Bier flyr til blomster.",
+   "Kuer sier muh.",
+   "Bier gir oss ull."
+  ],
+  "nx": "Sauer gir ull. Bier lager honning.",
+  "img": [
+   "🌸",
+   "🐮",
+   "🐝"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Villagers have big noses.",
+   "A creeper can go boom.",
+   "Villagers have wings."
+  ],
+  "lie": 2,
+  "x": "Villagers walk on the ground. They have big noses but no wings.",
+  "zh": [
+   "村民有大鼻子。",
+   "苦力怕会“嘭”地爆炸。",
+   "村民有翅膀。"
+  ],
+  "zx": "村民在地上走路。他们有大鼻子，但没有翅膀。",
+  "nb": [
+   "Landsbyboere har store never.",
+   "En creeper kan eksplodere med et smell.",
+   "Landsbyboere har vinger."
+  ],
+  "nx": "Landsbyboere går på bakken. De har store never, men ingen vinger.",
+  "img": [
+   "👃",
+   "💥",
+   "🕊️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A fishing rod digs tunnels.",
+   "Potatoes grow in the ground.",
+   "A crafting table helps you make things."
+  ],
+  "lie": 0,
+  "x": "A fishing rod catches fish. A pickaxe digs tunnels.",
+  "zh": [
+   "鱼竿可以挖隧道。",
+   "土豆长在土里。",
+   "工作台帮你制作东西。"
+  ],
+  "zx": "鱼竿是用来钓鱼的，挖隧道要用镐子。",
+  "nb": [
+   "En fiskestang graver tunneler.",
+   "Poteter vokser i jorda.",
+   "Et arbeidsbord hjelper deg å lage ting."
+  ],
+  "nx": "Fiskestangen fanger fisk. Hakka graver tunneler.",
+  "img": [
+   "🎣",
+   "🥔",
+   "🔨"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Gold is shiny and yellow.",
+   "Emeralds are bright pink.",
+   "Coal is black."
+  ],
+  "lie": 1,
+  "x": "Emeralds are green. Villagers love to trade for them.",
+  "zh": [
+   "黄金又亮又黄。",
+   "绿宝石是亮粉色的。",
+   "煤是黑色的。"
+  ],
+  "zx": "绿宝石是绿色的，村民很喜欢用它交易。",
+  "nb": [
+   "Gull er skinnende og gult.",
+   "Smaragder er knallrosa.",
+   "Kull er svart."
+  ],
+  "nx": "Smaragder er grønne. Landsbyboere elsker å handle med dem.",
+  "img": [
+   "cube:gold",
+   "🏪",
+   "cube:coal"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "You can bake a yummy cake.",
+   "Cookies are made with cocoa beans.",
+   "Cake is made out of diamonds."
+  ],
+  "lie": 2,
+  "x": "Cake is made with milk, sugar, an egg and wheat.",
+  "zh": [
+   "你可以烤一个好吃的蛋糕。",
+   "曲奇是用可可豆做的。",
+   "蛋糕是用钻石做的。"
+  ],
+  "zx": "蛋糕是用牛奶、糖、鸡蛋和小麦做的。",
+  "nb": [
+   "Du kan bake en deilig kake.",
+   "Kjeks lages med kakaobønner.",
+   "Kaken er laget av diamanter."
+  ],
+  "nx": "Kaken lages av melk, sukker, egg og hvete.",
+  "img": [
+   "🍰",
+   "🍪",
+   "💎"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Cats can fly like birds.",
+   "Pigs can wear a saddle.",
+   "Cows like wheat."
+  ],
+  "lie": 0,
+  "x": "Cats cannot fly. They walk, sit and purr.",
+  "zh": [
+   "猫可以像小鸟一样飞。",
+   "猪可以戴马鞍。",
+   "奶牛喜欢小麦。"
+  ],
+  "zx": "猫不会飞，它们会走路、坐着和打呼噜。",
+  "nb": [
+   "Katter kan fly som fugler.",
+   "Griser kan ha på seg sal.",
+   "Kuer liker hvete."
+  ],
+  "nx": "Katter kan ikke fly. De går, sitter og spinner.",
+  "img": [
+   "🐱",
+   "🐷",
+   "🐮"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Grass is green on top.",
+   "Dirt is bright purple.",
+   "Sand is a light yellow."
+  ],
+  "lie": 1,
+  "x": "Dirt is brown, like real soil.",
+  "zh": [
+   "草方块上面是绿色的。",
+   "泥土是亮紫色的。",
+   "沙子是浅黄色的。"
+  ],
+  "zx": "泥土是棕色的，就像真正的土。",
+  "nb": [
+   "Gress er grønt på toppen.",
+   "Jord er knallfiolett.",
+   "Sand er lysegul."
+  ],
+  "nx": "Jord er brun, som ekte jord.",
+  "img": [
+   "🌍",
+   "🌱",
+   "🏜️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Dolphins swim in the ocean.",
+   "Polar bears live in snowy places.",
+   "Squids live in the desert."
+  ],
+  "lie": 2,
+  "x": "Squids swim in water. There is no water to swim in a desert.",
+  "zh": [
+   "海豚在海洋里游泳。",
+   "北极熊住在下雪的地方。",
+   "鱿鱼住在沙漠里。"
+  ],
+  "zx": "鱿鱼在水里游。沙漠里没有水可以游。",
+  "nb": [
+   "Delfiner svømmer i havet.",
+   "Isbjørner bor på snødekte steder.",
+   "Blekksprut bor i ørkenen."
+  ],
+  "nx": "Blekkspruter svømmer i vann. I ørkenen er det ikke vann å svømme i.",
+  "img": [
+   "🐬",
+   "❄️",
+   "🦑"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The sky is always dark.",
+   "Stars come out at night.",
+   "The sun comes up each morning."
+  ],
+  "lie": 0,
+  "x": "The game has day and night. The sun comes up and the sky gets light.",
+  "zh": [
+   "天空总是黑的。",
+   "星星在晚上出来。",
+   "太阳每天早上升起。"
+  ],
+  "zx": "游戏里有白天和黑夜。太阳升起来，天空就亮了。",
+  "nb": [
+   "Himmelen er alltid mørk.",
+   "Stjerner kommer fram om natten.",
+   "Sola står opp hver morgen."
+  ],
+  "nx": "Spillet har dag og natt. Sola står opp, og himmelen blir lys.",
+  "img": [
+   "🌑",
+   "⭐",
+   "🌅"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "You can build a house from wood.",
+   "Blocks cannot be picked up.",
+   "You can build a bridge."
+  ],
+  "lie": 1,
+  "x": "You can pick up blocks and put them down again to build things.",
+  "zh": [
+   "你可以用木头盖房子。",
+   "方块不能被捡起来。",
+   "你可以建一座桥。"
+  ],
+  "zx": "你可以捡起方块，再放下来，用它们建造东西。",
+  "nb": [
+   "Du kan bygge et hus av tre.",
+   "Blokker kan ikke plukkes opp.",
+   "Du kan bygge en bro."
+  ],
+  "nx": "Du kan plukke opp blokker og sette dem ned igjen for å bygge.",
+  "img": [
+   "🏠",
+   "🧱",
+   "🌉"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A chest holds your things.",
+   "Ladders help you climb.",
+   "A ladder is a kind of food."
+  ],
+  "lie": 2,
+  "x": "A ladder is for climbing up and down. You cannot eat it.",
+  "zh": [
+   "箱子可以装你的东西。",
+   "梯子帮你往上爬。",
+   "梯子是一种食物。"
+  ],
+  "zx": "梯子是用来爬上爬下的，不能吃。",
+  "nb": [
+   "En kiste rommer tingene dine.",
+   "Stiger hjelper deg å klatre.",
+   "En stige er en slags mat."
+  ],
+  "nx": "En stige er til å klatre opp og ned. Du kan ikke spise den.",
+  "img": [
+   "📦",
+   "🧗",
+   "🍽️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Pumpkins are bright blue.",
+   "You can grow pumpkins from seeds.",
+   "Watermelons are red inside."
+  ],
+  "lie": 0,
+  "x": "Pumpkins are orange, like at Halloween.",
+  "zh": [
+   "南瓜是亮蓝色的。",
+   "你可以用种子种南瓜。",
+   "西瓜里面是红色的。"
+  ],
+  "zx": "南瓜是橙色的，就像万圣节那样。",
+  "nb": [
+   "Gresskar er knallblå.",
+   "Du kan dyrke gresskar fra frø.",
+   "Vannmeloner er røde inni."
+  ],
+  "nx": "Gresskar er oransje, som til halloween.",
+  "img": [
+   "🎃",
+   "🌱",
+   "🍉"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Rabbits hop.",
+   "Rabbits are bigger than houses.",
+   "Chickens flap their wings."
+  ],
+  "lie": 1,
+  "x": "Rabbits are small animals. They are much smaller than a house.",
+  "zh": [
+   "兔子会蹦蹦跳跳。",
+   "兔子比房子还大。",
+   "鸡会拍动翅膀。"
+  ],
+  "zx": "兔子是小动物，比房子小得多。",
+  "nb": [
+   "Kaniner hopper.",
+   "Kaniner er større enn hus.",
+   "Høner flakser med vingene."
+  ],
+  "nx": "Kaniner er små dyr. De er mye mindre enn et hus.",
+  "img": [
+   "🐰",
+   "🏠",
+   "🐔"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Bats live in dark caves.",
+   "Spiders have many legs.",
+   "Bats walk on the ground and bark."
+  ],
+  "lie": 2,
+  "x": "Bats fly. They do not bark like dogs.",
+  "zh": [
+   "蝙蝠住在黑暗的山洞里。",
+   "蜘蛛有很多条腿。",
+   "蝙蝠在地上走路还会汪汪叫。"
+  ],
+  "zx": "蝙蝠会飞，不会像小狗那样汪汪叫。",
+  "nb": [
+   "Flaggermus bor i mørke huler.",
+   "Edderkopper har mange bein.",
+   "Flaggermus går på bakken og bjeffer."
+  ],
+  "nx": "Flaggermus flyr. De bjeffer ikke som hunder.",
+  "img": [
+   "🦇",
+   "🕷️",
+   "🐕"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Minecarts fly like planes.",
+   "Minecarts roll along rails.",
+   "Buckets can carry water."
+  ],
+  "lie": 0,
+  "x": "Minecarts roll on rails. They do not fly.",
+  "zh": [
+   "矿车像飞机一样飞。",
+   "矿车沿着铁轨滚动。",
+   "桶可以装水。"
+  ],
+  "zx": "矿车在铁轨上滚动，不会飞。",
+  "nb": [
+   "Gruvevogner flyr som fly.",
+   "Gruvevogner ruller på skinner.",
+   "Bøtter kan bære vann."
+  ],
+  "nx": "Gruvevogner ruller på skinner. De flyr ikke.",
+  "img": [
+   "🛩️",
+   "🚃",
+   "🌊"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A crafting table is made from stone blocks.",
+   "A furnace can smelt iron ore into iron ingots.",
+   "Glass is made by smelting sand."
+  ],
+  "lie": 0,
+  "x": "A crafting table is made from four wooden planks, not stone.",
+  "zh": [
+   "工作台是用石头方块做的。",
+   "熔炉可以把铁矿石烧成铁锭。",
+   "玻璃是用沙子烧制出来的。"
+  ],
+  "zx": "工作台是用四块木板做的，不是石头。",
+  "nb": [
+   "Et arbeidsbord er laget av steinblokker.",
+   "En smelteovn kan smelte jernmalm til jernbarrer.",
+   "Glass lages ved å smelte sand."
+  ],
+  "nx": "Et arbeidsbord lages av fire planker, ikke stein.",
+  "img": [
+   "🔨",
+   "🔥",
+   "cube:sand"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Feeding two cows wheat can make a baby calf.",
+   "Feeding two sheep wheat turns them into cows.",
+   "Shears can collect wool from a sheep."
+  ],
+  "lie": 1,
+  "x": "Feeding two sheep wheat makes a baby sheep, not a cow.",
+  "zh": [
+   "给两头奶牛喂小麦，可以生出小牛。",
+   "给两只绵羊喂小麦，它们会变成奶牛。",
+   "剪刀可以从绵羊身上剪下羊毛。"
+  ],
+  "zx": "给两只绵羊喂小麦会生出小羊，而不是变成奶牛。",
+  "nb": [
+   "Hvis du gir to kuer hvete, kan de få en kalv.",
+   "Hvis du gir to sauer hvete, blir de til kuer.",
+   "Saks kan klippe ull av en sau."
+  ],
+  "nx": "Når to sauer får hvete, får de et lam, ikke en ku.",
+  "img": [
+   "🐮",
+   "🐑",
+   "✂️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A Nether portal frame is made from obsidian.",
+   "You can light a Nether portal with flint and steel.",
+   "A Nether portal frame is built from wooden planks."
+  ],
+  "lie": 2,
+  "x": "A Nether portal frame needs obsidian, not wooden planks.",
+  "zh": [
+   "下界传送门的框架是用黑曜石做的。",
+   "你可以用打火石点燃下界传送门。",
+   "下界传送门的框架是用木板搭的。"
+  ],
+  "zx": "下界传送门的框架要用黑曜石，不是木板。",
+  "nb": [
+   "En Nether-portalramme lages av obsidian.",
+   "Du kan tenne en Nether-portal med flint og stål.",
+   "En Nether-portalramme bygges av planker."
+  ],
+  "nx": "En Nether-portalramme må være av obsidian, ikke planker.",
+  "img": [
+   "cube:obsidian",
+   "🔥",
+   "cube:wood"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "In Creative mode you have to eat to avoid hunger.",
+   "In Creative mode you can fly.",
+   "In Survival mode you gather things to make tools."
+  ],
+  "lie": 0,
+  "x": "In Creative mode you do not get hungry. You can fly and build freely.",
+  "zh": [
+   "在创造模式里，你必须吃东西才不会饿。",
+   "在创造模式里你可以飞行。",
+   "在生存模式里你要收集材料来制作工具。"
+  ],
+  "zx": "创造模式里你不会饿，还可以飞行、随意建造。",
+  "nb": [
+   "I kreativ modus må du spise for ikke å bli sulten.",
+   "I kreativ modus kan du fly.",
+   "I overlevelsesmodus samler du ting for å lage verktøy."
+  ],
+  "nx": "I kreativ modus blir du ikke sulten. Du kan fly og bygge fritt.",
+  "img": [
+   "🍗",
+   "🕊️",
+   "⛏️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Sleeping in a bed can skip the night.",
+   "Sleeping in a bed makes zombies turn friendly.",
+   "A bed sets the place where you reappear."
+  ],
+  "lie": 1,
+  "x": "Zombies stay the same. Sleeping only skips the night and sets your spawn point.",
+  "zh": [
+   "睡在床上可以跳过夜晚。",
+   "睡在床上会让僵尸变友好。",
+   "床可以设置你重新出现的地点。"
+  ],
+  "zx": "僵尸不会变。睡觉只是跳过夜晚并设置出生点。",
+  "nb": [
+   "Å sove i en seng kan hoppe over natta.",
+   "Å sove i en seng gjør zombier snille.",
+   "En seng bestemmer hvor du dukker opp igjen."
+  ],
+  "nx": "Zombiene blir ikke snille. Søvn hopper bare over natta og setter spawn-punktet ditt.",
+  "img": [
+   "🛏️",
+   "🧟",
+   "📍"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Ghasts float in the Nether and shoot fireballs.",
+   "Creepers explode when they get close to you.",
+   "Skeletons spit fireballs."
+  ],
+  "lie": 2,
+  "x": "Skeletons shoot arrows from a bow. Ghasts are the fireball shooters.",
+  "zh": [
+   "恶魂漂浮在下界里，会发射火球。",
+   "苦力怕靠近你时会爆炸。",
+   "骷髅会喷火球。"
+  ],
+  "zx": "骷髅用弓射箭，发射火球的是恶魂。",
+  "nb": [
+   "Ghaster svever i Nether og skyter ildkuler.",
+   "Creepere eksploderer når de kommer nær deg.",
+   "Skjeletter spytter ildkuler."
+  ],
+  "nx": "Skjeletter skyter piler med bue. Det er ghastene som skyter ildkuler.",
+  "img": [
+   "☁️",
+   "💥",
+   "💀"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Diamonds are most often found deep underground.",
+   "Coal is common and easy to find.",
+   "Diamond ore is found floating in the clouds."
+  ],
+  "lie": 2,
+  "x": "Diamond ore is hidden deep underground, not in the clouds.",
+  "zh": [
+   "钻石大多藏在很深的地下。",
+   "煤很常见，很容易找到。",
+   "钻石矿漂浮在云朵里。"
+  ],
+  "zx": "钻石矿藏在很深的地下，不在云里。",
+  "nb": [
+   "Diamanter finnes oftest dypt under bakken.",
+   "Kull er vanlig og lett å finne.",
+   "Diamantmalm svever i skyene."
+  ],
+  "nx": "Diamantmalm gjemmer seg dypt under bakken, ikke i skyene.",
+  "img": [
+   "cube:diamond",
+   "cube:coal",
+   "☁️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A hoe turns dirt into farmland.",
+   "You make farmland with a fishing rod.",
+   "Bone meal helps plants grow faster."
+  ],
+  "lie": 1,
+  "x": "Farmland is made by using a hoe on dirt. A fishing rod is for fishing.",
+  "zh": [
+   "锄头可以把泥土变成耕地。",
+   "你用鱼竿来制造耕地。",
+   "骨粉能让植物长得更快。"
+  ],
+  "zx": "耕地是用锄头锄泥土做成的，鱼竿是用来钓鱼的。",
+  "nb": [
+   "En jordhakke gjør jord om til åkerjord.",
+   "Du lager åkerjord med en fiskestang.",
+   "Beinmel får planter til å vokse raskere."
+  ],
+  "nx": "Åkerjord lages ved å bruke en jordhakke på jord. Fiskestangen er til fiske.",
+  "img": [
+   "🌱",
+   "🎣",
+   "🦴"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A tamed wolf wears a collar.",
+   "Pigs can be steered with a carrot on a stick.",
+   "A tamed wolf grows wings."
+  ],
+  "lie": 2,
+  "x": "Tamed wolves get a collar, but they never grow wings.",
+  "zh": [
+   "被驯服的狼会戴上项圈。",
+   "用胡萝卜钓竿可以操控猪。",
+   "被驯服的狼会长出翅膀。"
+  ],
+  "zx": "被驯服的狼会戴项圈，但不会长翅膀。",
+  "nb": [
+   "En temmet ulv har halsbånd.",
+   "Griser kan styres med en gulrot på en pinne.",
+   "En temmet ulv får vinger."
+  ],
+  "nx": "Temmede ulver får halsbånd, men de får aldri vinger.",
+  "img": [
+   "🐕",
+   "🥕",
+   "🐺"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Endermen love to splash in water.",
+   "Endermen can pick up and carry some blocks.",
+   "Endermen get upset if you look at their eyes."
+  ],
+  "lie": 0,
+  "x": "Water hurts Endermen, so they try to stay away from it.",
+  "zh": [
+   "末影人喜欢在水里玩耍。",
+   "末影人可以拿起并搬运一些方块。",
+   "如果你盯着末影人的眼睛，它会生气。"
+  ],
+  "zx": "水会伤害末影人，所以它们会躲开水。",
+  "nb": [
+   "Endermen elsker å plaske i vann.",
+   "Endermen kan plukke opp og bære noen blokker.",
+   "Endermen blir sinte hvis du ser dem i øynene."
+  ],
+  "nx": "Vann skader Endermen, så de prøver å holde seg unna.",
+  "img": [
+   "💦",
+   "🟣",
+   "👀"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A lever can switch redstone power on and off.",
+   "Redstone ore is found underground.",
+   "Redstone dust grows on oak trees."
+  ],
+  "lie": 2,
+  "x": "Redstone ore is mined underground. It does not grow on trees.",
+  "zh": [
+   "拉杆可以打开和关闭红石电力。",
+   "红石矿藏在地下。",
+   "红石粉长在橡树上。"
+  ],
+  "zx": "红石矿要在地下挖，不会长在树上。",
+  "nb": [
+   "En spak kan slå redstone-strøm av og på.",
+   "Redstone-malm finnes under bakken.",
+   "Redstone-støv vokser på eiketrær."
+  ],
+  "nx": "Redstone-malm hakkes under bakken. Det vokser ikke på trær.",
+  "img": [
+   "🕹️",
+   "⛏️",
+   "🌳"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Enchanting can give tools special powers.",
+   "An enchanting table is crafted from wool, carrots and sand.",
+   "An enchanting table needs a book, diamonds and obsidian."
+  ],
+  "lie": 1,
+  "x": "An enchanting table is crafted from a book, diamonds and obsidian.",
+  "zh": [
+   "附魔可以让工具拥有特殊能力。",
+   "附魔台是用羊毛、胡萝卜和沙子合成的。",
+   "附魔台需要书、钻石和黑曜石。"
+  ],
+  "zx": "附魔台是用书、钻石和黑曜石合成的。",
+  "nb": [
+   "Fortryllelse kan gi verktøy spesielle krefter.",
+   "Et fortryllelsesbord lages av ull, gulrøtter og sand.",
+   "Et fortryllelsesbord trenger en bok, diamanter og obsidian."
+  ],
+  "nx": "Et fortryllelsesbord lages av en bok, diamanter og obsidian.",
+  "img": [
+   "✨",
+   "🥕",
+   "📖"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Iron armor is weaker than leather armor.",
+   "Diamond armor protects better than iron armor.",
+   "You can wear armor to take less damage."
+  ],
+  "lie": 0,
+  "x": "Iron armor protects better than leather armor.",
+  "zh": [
+   "铁盔甲比皮革盔甲弱。",
+   "钻石盔甲比铁盔甲的保护更好。",
+   "穿上盔甲可以少受伤害。"
+  ],
+  "zx": "铁盔甲比皮革盔甲的保护更好。",
+  "nb": [
+   "Jernrustning er svakere enn lærrustning.",
+   "Diamantrustning beskytter bedre enn jernrustning.",
+   "Du kan ha på deg rustning for å ta mindre skade."
+  ],
+  "nx": "Jernrustning beskytter bedre enn lærrustning.",
+  "img": [
+   "🛡️",
+   "cube:diamond",
+   "cube:iron"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Gravel and sand fall when nothing holds them up.",
+   "Water can never be moved in a bucket.",
+   "Cobblestone is what you get by mining stone."
+  ],
+  "lie": 1,
+  "x": "You can scoop water into a bucket and pour it somewhere else.",
+  "zh": [
+   "沙砾和沙子在没有东西支撑时会掉落。",
+   "水永远不能用桶搬运。",
+   "挖石头会得到圆石。"
+  ],
+  "zx": "你可以用桶舀起水，再倒到别的地方。",
+  "nb": [
+   "Grus og sand faller når ingenting holder dem oppe.",
+   "Vann kan aldri flyttes med en bøtte.",
+   "Brostein får du ved å hakke stein."
+  ],
+  "nx": "Du kan øse vann opp i en bøtte og helle det et annet sted.",
+  "img": [
+   "cube:sand",
+   "cube:water",
+   "cube:stone"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Torches can be placed to light up dark caves.",
+   "A jack o'lantern is made from a pumpkin and a torch.",
+   "A torch is crafted from a stick and a snowball."
+  ],
+  "lie": 2,
+  "x": "A torch is crafted from a stick and coal or charcoal.",
+  "zh": [
+   "火把可以放置在黑暗的洞穴里照明。",
+   "南瓜灯是用南瓜和火把做的。",
+   "火把是用木棍和雪球合成的。"
+  ],
+  "zx": "火把是用木棍加煤或木炭合成的。",
+  "nb": [
+   "Fakler kan settes opp for å lyse opp mørke huler.",
+   "En gresskarlykt lages av et gresskar og en fakkel.",
+   "En fakkel lages av en pinne og en snøball."
+  ],
+  "nx": "En fakkel lages av en pinne og kull eller trekull.",
+  "img": [
+   "🔦",
+   "🎃",
+   "cube:snow"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Cactus grows in sandy deserts.",
+   "Touching a cactus can hurt you.",
+   "Cactus grows best in icy snow."
+  ],
+  "lie": 2,
+  "x": "Cactus needs sand and warmth. It grows in deserts, not in snow.",
+  "zh": [
+   "仙人掌长在沙漠的沙地上。",
+   "碰到仙人掌会受伤。",
+   "仙人掌最适合长在冰天雪地里。"
+  ],
+  "zx": "仙人掌需要沙子和温暖，长在沙漠里，不长在雪地里。",
+  "nb": [
+   "Kaktus vokser i sandørkener.",
+   "Det kan gjøre vondt å ta på en kaktus.",
+   "Kaktus vokser best i is og snø."
+  ],
+  "nx": "Kaktus trenger sand og varme. Den vokser i ørkener, ikke i snø.",
+  "img": [
+   "🏜️",
+   "🌵",
+   "cube:ice"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Sugar cane grows next to water.",
+   "Wheat needs seeds to be planted.",
+   "Carrots grow best on the top of a mountain of ice."
+  ],
+  "lie": 2,
+  "x": "Carrots are planted in farmland made from dirt, not on ice.",
+  "zh": [
+   "甘蔗长在水边。",
+   "种小麦需要种子。",
+   "胡萝卜最适合种在冰山顶上。"
+  ],
+  "zx": "胡萝卜种在用泥土做成的耕地上，不是冰上。",
+  "nb": [
+   "Sukkerrør vokser ved siden av vann.",
+   "Hvete må plantes med frø.",
+   "Gulrøtter vokser best på toppen av et isfjell."
+  ],
+  "nx": "Gulrøtter plantes i åkerjord laget av jord, ikke på is.",
+  "img": [
+   "cube:water",
+   "🌾",
+   "🥕"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A map helps you see where you have been.",
+   "A compass points to where your world begins.",
+   "A clock only works if you carry coal."
+  ],
+  "lie": 2,
+  "x": "A clock shows the time of day. It does not need coal.",
+  "zh": [
+   "地图帮你看到自己去过哪里。",
+   "指南针指向你世界开始的地方。",
+   "时钟只有带着煤才能用。"
+  ],
+  "zx": "时钟显示一天中的时间，不需要煤。",
+  "nb": [
+   "Et kart hjelper deg å se hvor du har vært.",
+   "Et kompass peker mot der verdenen din starter.",
+   "En klokke virker bare hvis du har kull med deg."
+  ],
+  "nx": "En klokke viser tiden på dagen. Den trenger ikke kull.",
+  "img": [
+   "🗺️",
+   "🧭",
+   "🕐"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Iron golems are made of gold blocks.",
+   "Iron golems are big and strong.",
+   "Snow golems throw snowballs."
+  ],
+  "lie": 0,
+  "x": "Iron golems are built from iron blocks and a pumpkin head.",
+  "zh": [
+   "铁傀儡是用金块做的。",
+   "铁傀儡又高大又强壮。",
+   "雪傀儡会扔雪球。"
+  ],
+  "zx": "铁傀儡是用铁块和南瓜头做的。",
+  "nb": [
+   "Jerngolemer er laget av gullblokker.",
+   "Jerngolemer er store og sterke.",
+   "Snøgolemer kaster snøballer."
+  ],
+  "nx": "Jerngolemer bygges av jernblokker og et gresskarhode.",
+  "img": [
+   "cube:gold",
+   "🤖",
+   "⛄"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "TNT is made with gunpowder and sand.",
+   "Gunpowder comes from sheep.",
+   "Creepers can drop gunpowder."
+  ],
+  "lie": 1,
+  "x": "Gunpowder comes from creepers and some other mobs, not sheep.",
+  "zh": [
+   "TNT是用火药和沙子做的。",
+   "火药来自绵羊。",
+   "苦力怕可以掉落火药。"
+  ],
+  "zx": "火药来自苦力怕等怪物，不是绵羊。",
+  "nb": [
+   "TNT lages av krutt og sand.",
+   "Krutt kommer fra sauer.",
+   "Creepere kan gi fra seg krutt."
+  ],
+  "nx": "Krutt kommer fra creepere og noen andre monstre, ikke fra sauer.",
+  "img": [
+   "💥",
+   "🐑",
+   "🟩"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Mushrooms can grow in dark places.",
+   "Stew can be made in a bowl.",
+   "Lava is cold to touch."
+  ],
+  "lie": 2,
+  "x": "Lava is very hot and can set you on fire.",
+  "zh": [
+   "蘑菇可以长在黑暗的地方。",
+   "炖菜可以放在碗里做。",
+   "岩浆摸起来是冰凉的。"
+  ],
+  "zx": "岩浆非常烫，会让你着火。",
+  "nb": [
+   "Sopp kan vokse på mørke steder.",
+   "Lapskaus kan lages i en bolle.",
+   "Lava er kald å ta på."
+  ],
+  "nx": "Lava er veldig varm og kan sette deg i brann.",
+  "img": [
+   "🍄",
+   "🥣",
+   "cube:lava"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Silk Touch lets you mine a block of glass and keep it.",
+   "Sponges can soak up water.",
+   "Bedrock can be mined easily with an iron pickaxe."
+  ],
+  "lie": 2,
+  "x": "Bedrock cannot be broken in normal Survival play, even with the best pickaxe.",
+  "zh": [
+   "精准采集可以让你挖下玻璃并保留它。",
+   "海绵可以吸水。",
+   "用铁镐就能轻松挖掉基岩。"
+  ],
+  "zx": "在普通生存模式里，基岩连最好的镐也挖不动。",
+  "nb": [
+   "Silk Touch lar deg hakke glass og beholde det.",
+   "Svamper kan suge opp vann.",
+   "Grunnfjell kan hakkes lett med en jernhakke."
+  ],
+  "nx": "Grunnfjell kan ikke brytes i vanlig overlevelsesmodus, selv med den beste hakka.",
+  "img": [
+   "🔍",
+   "🧽",
+   "cube:stone"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Eyes of Ender help you find a stronghold.",
+   "A stronghold is a floating castle in the sky.",
+   "The End portal is hidden inside a stronghold."
+  ],
+  "lie": 1,
+  "x": "Strongholds are hidden underground, not in the sky.",
+  "zh": [
+   "末影之眼可以帮你找到要塞。",
+   "要塞是漂浮在天空中的城堡。",
+   "末地传送门藏在要塞里面。"
+  ],
+  "zx": "要塞藏在地下，不在天空中。",
+  "nb": [
+   "Enderøyne hjelper deg å finne en festning.",
+   "En festning er et flytende slott i himmelen.",
+   "End-portalen er skjult inne i en festning."
+  ],
+  "nx": "Festninger ligger skjult under bakken, ikke i himmelen.",
+  "img": [
+   "👁️",
+   "🏰",
+   "🌌"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Blazes live in Nether fortresses.",
+   "Blaze rods can be made into blaze powder.",
+   "Blazes are found swimming in ocean monuments."
+  ],
+  "lie": 2,
+  "x": "Blazes live in Nether fortresses. Guardians guard ocean monuments.",
+  "zh": [
+   "烈焰人住在下界要塞里。",
+   "烈焰棒可以做成烈焰粉。",
+   "烈焰人生活在海底神殿里游泳。"
+  ],
+  "zx": "烈焰人住在下界要塞里，守卫海底神殿的是守卫者。",
+  "nb": [
+   "Blaze lever i Nether-festninger.",
+   "Blazestaver kan lages om til blazepulver.",
+   "Blaze svømmer rundt i havmonumenter."
+  ],
+  "nx": "Blaze bor i Nether-festninger. Det er guardianer som vokter havmonumenter.",
+  "img": [
+   "🔥",
+   "⚗️",
+   "🌊"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A zombie villager can never be turned back into a villager.",
+   "Villagers trade with players for emeralds.",
+   "Villagers have jobs such as farmer or librarian."
+  ],
+  "lie": 0,
+  "x": "A zombie villager can be cured with a splash potion of weakness and a golden apple.",
+  "zh": [
+   "僵尸村民永远不能变回村民。",
+   "村民会和玩家用绿宝石交易。",
+   "村民有农民、图书管理员等职业。"
+  ],
+  "zx": "僵尸村民可以用虚弱喷溅药水和金苹果治好。",
+  "nb": [
+   "En zombielandsbyboer kan aldri bli en vanlig landsbyboer igjen.",
+   "Landsbyboere handler med spillere mot smaragder.",
+   "Landsbyboere har yrker som bonde eller bibliotekar."
+  ],
+  "nx": "En zombielandsbyboer kan kureres med en svakhetsdrikk og et gulleple.",
+  "img": [
+   "🧟",
+   "💚",
+   "📚"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "One block in the Nether is like eight blocks in the Overworld.",
+   "Water works the same in the Nether as in the Overworld.",
+   "Piglins trade items for gold ingots."
+  ],
+  "lie": 1,
+  "x": "Water evaporates in the Nether, so you cannot place it there.",
+  "zh": [
+   "下界里的一格距离相当于主世界里的八格。",
+   "水在下界和在主世界里的作用一样。",
+   "猪灵会用物品交换金锭。"
+  ],
+  "zx": "水在下界会蒸发，所以不能放在那里。",
+  "nb": [
+   "Én blokk i Nether er som åtte blokker i Overworld.",
+   "Vann fungerer likt i Nether som i Overworld.",
+   "Piglins bytter til seg gullbarrer mot gjenstander."
+  ],
+  "nx": "Vann fordamper i Nether, så du kan ikke plassere det der.",
+  "img": [
+   "🧭",
+   "cube:water",
+   "cube:gold"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Guardians protect ocean monuments.",
+   "Sponges are found in ocean monuments.",
+   "Ocean monuments are found high on snowy mountains."
+  ],
+  "lie": 2,
+  "x": "Ocean monuments are found in deep ocean water, not on mountains.",
+  "zh": [
+   "守卫者保护着海底神殿。",
+   "海绵可以在海底神殿里找到。",
+   "海底神殿位于积雪的高山上。"
+  ],
+  "zx": "海底神殿在深海里，不在高山上。",
+  "nb": [
+   "Guardianer vokter havmonumenter.",
+   "Svamper finnes i havmonumenter.",
+   "Havmonumenter ligger høyt oppe på snødekte fjell."
+  ],
+  "nx": "Havmonumenter ligger i dypt havvann, ikke på fjell.",
+  "img": [
+   "🐡",
+   "🧽",
+   "🏔️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Gold tools last longer than diamond tools.",
+   "Diamond tools last longer than iron tools.",
+   "Stone tools last longer than wooden tools."
+  ],
+  "lie": 0,
+  "x": "Gold tools wear out very fast. Diamond tools last much longer.",
+  "zh": [
+   "金工具比钻石工具更耐用。",
+   "钻石工具比铁工具更耐用。",
+   "石工具比木工具更耐用。"
+  ],
+  "zx": "金工具损坏得很快，钻石工具耐用得多。",
+  "nb": [
+   "Gullverktøy varer lenger enn diamantverktøy.",
+   "Diamantverktøy varer lenger enn jernverktøy.",
+   "Steinverktøy varer lenger enn treverktøy."
+  ],
+  "nx": "Gullverktøy slites raskt. Diamantverktøy varer mye lenger.",
+  "img": [
+   "cube:gold",
+   "cube:diamond",
+   "cube:stone"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Mushroom fields are a rare biome.",
+   "Hostile monsters spawn all the time on mushroom fields.",
+   "Mooshrooms are red cows found in mushroom fields."
+  ],
+  "lie": 1,
+  "x": "Hostile monsters do not spawn naturally on mushroom fields.",
+  "zh": [
+   "蘑菇岛是一种稀有的生物群系。",
+   "敌对怪物总是会在蘑菇岛上生成。",
+   "哞菇是长在蘑菇岛上的红色奶牛。"
+  ],
+  "zx": "敌对怪物不会在蘑菇岛上自然生成。",
+  "nb": [
+   "Soppøyer er et sjeldent biom.",
+   "Fiendtlige monstre dukker hele tiden opp på soppøyer.",
+   "Mooshroomer er røde kuer som finnes på soppøyer."
+  ],
+  "nx": "Fiendtlige monstre dukker ikke opp av seg selv på soppøyer.",
+  "img": [
+   "🍄",
+   "🧟",
+   "🐮"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Falling into water can save you from fall damage.",
+   "A boat can carry you across a lake.",
+   "A boat only works on land."
+  ],
+  "lie": 2,
+  "x": "Boats are made for water. They float on it, so they do not work on land.",
+  "zh": [
+   "掉进水里可以避免摔落伤害。",
+   "船可以载你渡过湖泊。",
+   "船只能在陆地上使用。"
+  ],
+  "zx": "船是为水而造的，它漂浮在水面上，所以在陆地上不好用。",
+  "nb": [
+   "Å lande i vann kan redde deg fra fallskade.",
+   "En båt kan frakte deg over en innsjø.",
+   "En båt virker bare på land."
+  ],
+  "nx": "Båter er laget for vann. De flyter, så de fungerer ikke på land.",
+  "img": [
+   "💧",
+   "⛵",
+   "🏜️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Beacons are made using a Nether star.",
+   "Nether stars come from defeating the Wither.",
+   "Nether stars are dug up in the Overworld like coal."
+  ],
+  "lie": 2,
+  "x": "Nether stars drop from the Wither boss, not from digging.",
+  "zh": [
+   "信标是用下界之星合成的。",
+   "下界之星来自击败凋灵。",
+   "下界之星像煤一样在主世界挖出来。"
+  ],
+  "zx": "下界之星来自凋灵首领，不是挖出来的。",
+  "nb": [
+   "Beacons lages med en Nether-stjerne.",
+   "Nether-stjerner kommer fra å beseire Wither.",
+   "Nether-stjerner graves opp i Overworld som kull."
+  ],
+  "nx": "Nether-stjerner kommer fra Wither-sjefen, ikke fra graving.",
+  "img": [
+   "🌟",
+   "🌑",
+   "cube:coal"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Notch is the nickname of Minecraft's first creator.",
+   "Minecraft was first called Cave Game.",
+   "Mojang is based in Brazil."
+  ],
+  "lie": 2,
+  "x": "Mojang started in Sweden, so it is not based in Brazil.",
+  "zh": [
+   "Notch 是 Minecraft 第一位创作者的昵称。",
+   "Minecraft 最初叫“洞穴游戏”。",
+   "Mojang 的总部在巴西。"
+  ],
+  "zx": "Mojang 起源于瑞典，不在巴西。",
+  "nb": [
+   "Notch er kallenavnet til Minecrafts første skaper.",
+   "Minecraft het først Cave Game.",
+   "Mojang holder til i Brasil."
+  ],
+  "nx": "Mojang startet i Sverige, så de holder ikke til i Brasil.",
+  "img": [
+   "👨‍💻",
+   "⛰️",
+   "🌎"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Tamed cats can be told to sit.",
+   "Phantoms can appear if you go many nights without sleep.",
+   "Cats can be tamed with a golden apple."
+  ],
+  "lie": 2,
+  "x": "Cats are tamed with raw cod or raw salmon, not a golden apple.",
+  "zh": [
+   "被驯服的猫可以让它坐下。",
+   "如果你连续好几个晚上不睡觉，幻翼可能会出现。",
+   "猫可以用金苹果驯服。"
+  ],
+  "zx": "猫要用生鳕鱼或生鲑鱼驯服，不是金苹果。",
+  "nb": [
+   "Temmede katter kan få beskjed om å sitte.",
+   "Fantomer kan dukke opp hvis du er våken mange netter på rad.",
+   "Katter kan temmes med et gulleple."
+  ],
+  "nx": "Katter temmes med rå torsk eller rå laks, ikke et gulleple.",
+  "img": [
+   "🐱",
+   "🦇",
+   "🍎"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Redstone repeaters make a signal move faster than a wire.",
+   "Pistons can push blocks.",
+   "A button can send a short redstone signal."
+  ],
+  "lie": 0,
+  "x": "Repeaters add a small delay and boost the signal. They do not speed it up.",
+  "zh": [
+   "红石中继器能让信号比导线传得更快。",
+   "活塞可以推动方块。",
+   "按钮可以发出短暂的红石信号。"
+  ],
+  "zx": "中继器会增加一点延迟并增强信号，不会让它变快。",
+  "nb": [
+   "Redstone-repeatere får signalet til å gå raskere enn en ledning.",
+   "Stempler kan skyve blokker.",
+   "En knapp kan sende et kort redstone-signal."
+  ],
+  "nx": "Repeatere gir en liten forsinkelse og forsterker signalet. De gjør det ikke raskere.",
+  "img": [
+   "⏩",
+   "🔧",
+   "🔘"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Fire can spread to wooden blocks.",
+   "Fire spreads across stone blocks.",
+   "Water can put out a fire."
+  ],
+  "lie": 1,
+  "x": "Stone cannot burn, so fire does not spread across it.",
+  "zh": [
+   "火可以蔓延到木头方块上。",
+   "火会在石头方块上蔓延。",
+   "水可以扑灭火。"
+  ],
+  "zx": "石头不会燃烧，所以火不会在上面蔓延。",
+  "nb": [
+   "Ild kan spre seg til trebokker.",
+   "Ild sprer seg over steinblokker.",
+   "Vann kan slukke en brann."
+  ],
+  "nx": "Stein brenner ikke, så ilden sprer seg ikke over den.",
+  "img": [
+   "🔥",
+   "cube:stone",
+   "cube:water"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Potions are brewed in a brewing stand.",
+   "Nether wart is a key ingredient for many potions.",
+   "Brewing stands are powered by redstone dust."
+  ],
+  "lie": 2,
+  "x": "Brewing stands are fueled by blaze powder, not redstone dust.",
+  "zh": [
+   "药水在酿造台里酿造。",
+   "下界疣是很多药水的关键原料。",
+   "酿造台由红石粉提供动力。"
+  ],
+  "zx": "酿造台的燃料是烈焰粉，不是红石粉。",
+  "nb": [
+   "Eliksirer brygges i et bryggestativ.",
+   "Nether-vorte er en viktig ingrediens i mange eliksirer.",
+   "Bryggestativer drives av redstone-støv."
+  ],
+  "nx": "Bryggestativ får brensel fra blazepulver, ikke redstone-støv.",
+  "img": [
+   "⚗️",
+   "🍄",
+   "🔴"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Diamond tools can be crafted from iron ingots.",
+   "Iron pickaxes can mine diamond ore.",
+   "Stone pickaxes can mine iron ore."
+  ],
+  "lie": 0,
+  "x": "Diamond tools are crafted from diamonds, not iron ingots.",
+  "zh": [
+   "钻石工具可以用铁锭合成。",
+   "铁镐可以挖钻石矿。",
+   "石镐可以挖铁矿。"
+  ],
+  "zx": "钻石工具要用钻石合成，不是铁锭。",
+  "nb": [
+   "Diamantverktøy kan lages av jernbarrer.",
+   "Jernhakker kan hakke diamantmalm.",
+   "Steinhakker kan hakke jernmalm."
+  ],
+  "nx": "Diamantverktøy lages av diamanter, ikke jernbarrer.",
+  "img": [
+   "cube:iron",
+   "cube:diamond",
+   "cube:stone"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The Ender Dragon is a boss.",
+   "The Ender Dragon lives in the Nether.",
+   "Ender crystals help heal the Ender Dragon."
+  ],
+  "lie": 1,
+  "x": "The Ender Dragon lives in the End, not the Nether.",
+  "zh": [
+   "末影龙是一个首领怪物。",
+   "末影龙住在下界。",
+   "末影水晶可以帮末影龙恢复。"
+  ],
+  "zx": "末影龙住在末地，不是下界。",
+  "nb": [
+   "Enderdragen er en sjef.",
+   "Enderdragen bor i Nether.",
+   "Ender-krystaller hjelper Enderdragen å lege seg."
+  ],
+  "nx": "Enderdragen bor i End, ikke i Nether.",
+  "img": [
+   "🐉",
+   "cube:lava",
+   "💎"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Pigs can be bred with carrots.",
+   "Wolves can be bred with meat.",
+   "Chickens can be bred with sand."
+  ],
+  "lie": 2,
+  "x": "Chickens are bred with seeds, not sand.",
+  "zh": [
+   "可以用胡萝卜让猪繁殖。",
+   "可以用肉让狼繁殖。",
+   "可以用沙子让鸡繁殖。"
+  ],
+  "zx": "鸡用种子繁殖，不是沙子。",
+  "nb": [
+   "Griser kan avles med gulrøtter.",
+   "Ulver kan avles med kjøtt.",
+   "Høner kan avles med sand."
+  ],
+  "nx": "Høner avles med frø, ikke sand.",
+  "img": [
+   "🥕",
+   "🐺",
+   "cube:sand"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Snow golems are made from stone bricks.",
+   "Snow golems throw snowballs at monsters.",
+   "Iron golems help guard villages."
+  ],
+  "lie": 0,
+  "x": "Snow golems are built from two snow blocks and a pumpkin head.",
+  "zh": [
+   "雪傀儡是用石砖做的。",
+   "雪傀儡会向怪物扔雪球。",
+   "铁傀儡会帮忙守卫村庄。"
+  ],
+  "zx": "雪傀儡是用两个雪块和一个南瓜头做成的。",
+  "nb": [
+   "Snøgolemer er laget av steinmurstein.",
+   "Snøgolemer kaster snøballer på monstre.",
+   "Jerngolemer hjelper til med å vokte landsbyer."
+  ],
+  "nx": "Snøgolemer bygges av to snøblokker og et gresskarhode.",
+  "img": [
+   "🧱",
+   "⛄",
+   "🤖"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Minecraft has a Java Edition and a Bedrock Edition.",
+   "Minecraft was first made in the 1980s.",
+   "Minecraft is sold on many devices."
+  ],
+  "lie": 1,
+  "x": "Minecraft was first released in 2009, not the 1980s.",
+  "zh": [
+   "Minecraft 有 Java 版和基岩版。",
+   "Minecraft 最早是在20世纪80年代开发的。",
+   "Minecraft 可以在很多设备上买到。"
+  ],
+  "zx": "Minecraft 首次发布于2009年，不是80年代。",
+  "nb": [
+   "Minecraft har en Java Edition og en Bedrock Edition.",
+   "Minecraft ble først laget på 1980-tallet.",
+   "Minecraft selges på mange enheter."
+  ],
+  "nx": "Minecraft kom først ut i 2009, ikke på 1980-tallet.",
+  "img": [
+   "💻",
+   "📅",
+   "📱"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Fishing can bring up fish and sometimes treasure.",
+   "Gravel can drop flint when mined.",
+   "Flint and steel is crafted from two sticks."
+  ],
+  "lie": 2,
+  "x": "Flint and steel is crafted from an iron ingot and a piece of flint.",
+  "zh": [
+   "钓鱼可以钓到鱼，有时还能钓到宝物。",
+   "挖砂砾有时会掉落燧石。",
+   "打火石是用两根木棍合成的。"
+  ],
+  "zx": "打火石是用一个铁锭和一块燧石合成的。",
+  "nb": [
+   "Fiske kan gi fisk og noen ganger skatter.",
+   "Grus kan gi flint når du hakker det.",
+   "Flint og stål lages av to pinner."
+  ],
+  "nx": "Flint og stål lages av en jernbarre og en flintbit.",
+  "img": [
+   "🎣",
+   "cube:stone",
+   "🔥"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Microsoft announced its purchase of Mojang in 2014.",
+   "Mojang was founded in Brazil by a team of ten programmers.",
+   "Markus Persson is also known by the nickname Notch."
+  ],
+  "lie": 1,
+  "x": "Mojang is a Swedish studio, started in Stockholm, not in Brazil.",
+  "zh": [
+   "微软在2014年宣布收购 Mojang。",
+   "Mojang 是十位程序员在巴西创立的。",
+   "马库斯·佩尔松也被称为“Notch”。"
+  ],
+  "zx": "Mojang 是一家瑞典工作室，起源于斯德哥尔摩，不是在巴西。",
+  "nb": [
+   "Microsoft kunngjorde kjøpet av Mojang i 2014.",
+   "Mojang ble grunnlagt i Brasil av ti programmerere.",
+   "Markus Persson er også kjent under kallenavnet Notch."
+  ],
+  "nx": "Mojang er et svensk studio som startet i Stockholm, ikke i Brasil.",
+  "img": [
+   "🏢",
+   "🌎",
+   "👨‍💻"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The full 1.0 release of Minecraft came out in 2008.",
+   "The first public version, Minecraft Classic, ran in a web browser.",
+   "Jens Bergensten, known as Jeb, became the lead developer after Notch."
+  ],
+  "lie": 0,
+  "x": "The full 1.0 release came in November 2011. The game was first shown publicly in 2009.",
+  "zh": [
+   "Minecraft 的 1.0 正式版在2008年发布。",
+   "第一个公开版本 Minecraft Classic 是在网页浏览器里运行的。",
+   "詹斯·贝尔格斯滕（Jeb）在 Notch 之后成为首席开发者。"
+  ],
+  "zx": "1.0 正式版发布于2011年11月，游戏最早在2009年公开。",
+  "nb": [
+   "Den fullstendige 1.0-utgaven av Minecraft kom ut i 2008.",
+   "Den første offentlige versjonen, Minecraft Classic, kjørte i en nettleser.",
+   "Jens Bergensten, kalt Jeb, ble hovedutvikler etter Notch."
+  ],
+  "nx": "Den fullstendige 1.0-utgaven kom i november 2011. Spillet ble først vist offentlig i 2009.",
+  "img": [
+   "📅",
+   "🌐",
+   "👨‍💻"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The Nether is scaled so one block there equals eight blocks in the Overworld.",
+   "A Nether portal links to the Nether at a matching spot.",
+   "Beds work normally in the Nether, letting you skip the night there."
+  ],
+  "lie": 2,
+  "x": "Beds explode in the Nether and the End, so you cannot sleep there.",
+  "zh": [
+   "下界是按比例缩小的，那里的一格相当于主世界的八格。",
+   "下界传送门会连接到下界里对应的位置。",
+   "床在下界里能正常使用，让你跳过夜晚。"
+  ],
+  "zx": "床在下界和末地会爆炸，所以不能在那里睡觉。",
+  "nb": [
+   "Nether er skalert slik at én blokk tilsvarer åtte blokker i Overworld.",
+   "En Nether-portal kobler til Nether på et tilsvarende sted.",
+   "Senger virker normalt i Nether, så du kan hoppe over natta der."
+  ],
+  "nx": "Senger eksploderer i Nether og End, så du kan ikke sove der.",
+  "img": [
+   "🧭",
+   "cube:obsidian",
+   "🛏️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "A Wither is summoned with soul sand and three Wither skeleton skulls.",
+   "The Ender Dragon must be summoned by building a statue of gold blocks.",
+   "Ender crystals on top of obsidian pillars heal the dragon."
+  ],
+  "lie": 1,
+  "x": "The Ender Dragon is already in the End when you arrive. You do not summon it with gold.",
+  "zh": [
+   "凋灵是用灵魂沙和三个凋灵骷髅头召唤的。",
+   "要召唤末影龙，必须用金块搭一座雕像。",
+   "黑曜石柱顶上的末影水晶可以让龙恢复。"
+  ],
+  "zx": "你到达末地时，末影龙已经在那里了，不用金块召唤。",
+  "nb": [
+   "En Wither kalles fram med sjelesand og tre Wither-skjelettskaller.",
+   "Enderdragen må kalles fram ved å bygge en statue av gullblokker.",
+   "Ender-krystaller oppå obsidiansøyler får dragen til å lege seg."
+  ],
+  "nx": "Enderdragen er allerede i End når du kommer dit. Den kalles ikke fram med gull.",
+  "img": [
+   "🌑",
+   "cube:gold",
+   "💎"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "A redstone signal travels only 3 blocks before it fades away.",
+   "A repeater can refresh a redstone signal.",
+   "A sticky piston can pull a block back."
+  ],
+  "lie": 0,
+  "x": "A redstone signal can travel about 15 blocks along dust before it needs a repeater.",
+  "zh": [
+   "红石信号只能传播3格就会消失。",
+   "中继器可以刷新红石信号。",
+   "黏性活塞可以把方块拉回来。"
+  ],
+  "zx": "红石信号沿着红石粉大约能传15格，之后就需要中继器。",
+  "nb": [
+   "Et redstone-signal går bare 3 blokker før det forsvinner.",
+   "En repeater kan friske opp et redstone-signal.",
+   "Et klissete stempel kan trekke en blokk tilbake."
+  ],
+  "nx": "Et redstone-signal kan gå omtrent 15 blokker langs støv før det trenger en repeater.",
+  "img": [
+   "🔴",
+   "🔁",
+   "🔧"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "A piston can push up to twelve blocks at once.",
+   "Obsidian cannot be pushed by a piston.",
+   "A hopper moves items only into the air."
+  ],
+  "lie": 2,
+  "x": "A hopper pulls items into itself and passes them into a container below or beside it.",
+  "zh": [
+   "一个活塞一次最多能推动十二个方块。",
+   "活塞推不动黑曜石。",
+   "漏斗只能把物品送进空气里。"
+  ],
+  "zx": "漏斗会吸入物品，再把它们送进下方或旁边的容器。",
+  "nb": [
+   "Et stempel kan skyve opptil tolv blokker på én gang.",
+   "Obsidian kan ikke skyves av et stempel.",
+   "En trakt flytter bare gjenstander ut i lufta."
+  ],
+  "nx": "En trakt trekker inn gjenstander og sender dem til en beholder under eller ved siden av.",
+  "img": [
+   "🔧",
+   "cube:obsidian",
+   "📦"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Mending makes a tool break faster.",
+   "Silk Touch lets you collect blocks like glass or ice.",
+   "Unbreaking helps tools last longer."
+  ],
+  "lie": 0,
+  "x": "Mending uses experience to repair an item, so it keeps tools from wearing out.",
+  "zh": [
+   "经验修补会让工具损坏得更快。",
+   "精准采集可以让你收集玻璃或冰这样的方块。",
+   "耐久附魔能让工具更耐用。"
+  ],
+  "zx": "经验修补会用经验值修复物品，让工具不容易用坏。",
+  "nb": [
+   "Mending får et verktøy til å gå raskere i stykker.",
+   "Silk Touch lar deg samle blokker som glass eller is.",
+   "Unbreaking hjelper verktøy å vare lenger."
+  ],
+  "nx": "Mending bruker erfaring til å reparere en gjenstand, så verktøyet slites ikke ut.",
+  "img": [
+   "✨",
+   "🔍",
+   "⛏️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "A potion of night vision can be brewed using a golden carrot.",
+   "A potion of swiftness can be brewed using sugar.",
+   "A potion of fire resistance is brewed with a snowball."
+  ],
+  "lie": 2,
+  "x": "Fire resistance is brewed with magma cream, not a snowball.",
+  "zh": [
+   "夜视药水可以用金胡萝卜酿造。",
+   "迅捷药水可以用糖酿造。",
+   "抗火药水是用雪球酿造的。"
+  ],
+  "zx": "抗火药水是用岩浆膏酿造的，不是雪球。",
+  "nb": [
+   "En nattsynseliksir kan brygges med en gullgulrot.",
+   "En fartseliksir kan brygges med sukker.",
+   "En eliksir for brannmotstand brygges med en snøball."
+  ],
+  "nx": "Brannmotstand brygges med magmakrem, ikke en snøball.",
+  "img": [
+   "🥕",
+   "🍬",
+   "cube:snow"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Piglins become interested when a player holds gold.",
+   "Piglins attack you more if you wear gold armor.",
+   "Gold ingots can be traded to piglins for other items."
+  ],
+  "lie": 1,
+  "x": "Wearing even one piece of gold armor makes piglins leave you alone, unless you upset them.",
+  "zh": [
+   "玩家拿着金子时，猪灵会感兴趣。",
+   "穿金盔甲会让猪灵更爱攻击你。",
+   "金锭可以和猪灵交换其他物品。"
+  ],
+  "zx": "哪怕只穿一件金盔甲，猪灵也不会主动攻击你，除非你惹恼它们。",
+  "nb": [
+   "Piglins blir interesserte når en spiller holder gull.",
+   "Piglins angriper deg mer hvis du har på gullrustning.",
+   "Gullbarrer kan byttes mot andre gjenstander hos piglins."
+  ],
+  "nx": "Selv én del gullrustning gjør at piglins lar deg være i fred, med mindre du plager dem.",
+  "img": [
+   "cube:gold",
+   "🛡️",
+   "🐷"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Fire on netherrack can keep burning forever.",
+   "Nether fortresses contain Nether wart.",
+   "Ghasts are found in the End."
+  ],
+  "lie": 2,
+  "x": "Ghasts live in the Nether, not the End.",
+  "zh": [
+   "下界岩上的火可以一直烧下去。",
+   "下界要塞里有下界疣。",
+   "恶魂生活在末地。"
+  ],
+  "zx": "恶魂住在下界，不是末地。",
+  "nb": [
+   "Ild på netherrack kan brenne for alltid.",
+   "Nether-festninger inneholder Nether-vorter.",
+   "Ghaster finnes i End."
+  ],
+  "nx": "Ghaster bor i Nether, ikke i End.",
+  "img": [
+   "🔥",
+   "🍄",
+   "☁️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The best enchantment option at a table needs player level 30.",
+   "Enchanting at a table uses lapis lazuli.",
+   "Enchanting at an enchanting table is completely free."
+  ],
+  "lie": 2,
+  "x": "Using an enchanting table costs lapis lazuli and experience levels.",
+  "zh": [
+   "附魔台上最高的附魔选项需要玩家达到30级。",
+   "在附魔台附魔需要青金石。",
+   "在附魔台附魔是完全免费的。"
+  ],
+  "zx": "使用附魔台要花青金石和经验等级。",
+  "nb": [
+   "Det beste fortryllelsesalternativet ved bordet krever at spilleren har nivå 30.",
+   "Fortrylling ved et bord bruker lapis lazuli.",
+   "Fortrylling ved et fortryllelsesbord er helt gratis."
+  ],
+  "nx": "Fortryllelsesbordet koster lapis lazuli og erfaringsnivåer.",
+  "img": [
+   "✨",
+   "🔷",
+   "🆓"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Netherite items do not burn in lava.",
+   "A netherite ingot is crafted from netherite scraps and gold ingots.",
+   "Netherite armor is weaker than leather armor."
+  ],
+  "lie": 2,
+  "x": "Netherite is the strongest armor tier, stronger than diamond and far stronger than leather.",
+  "zh": [
+   "下界合金物品不会被岩浆烧毁。",
+   "下界合金锭是用下界合金碎片和金锭合成的。",
+   "下界合金盔甲比皮革盔甲更弱。"
+  ],
+  "zx": "下界合金是最强的盔甲等级，比钻石强，比皮革强得多。",
+  "nb": [
+   "Netherite-gjenstander brenner ikke i lava.",
+   "En netherite-barre lages av netherite-skrap og gullbarrer.",
+   "Netherite-rustning er svakere enn lærrustning."
+  ],
+  "nx": "Netherite er det sterkeste rustningsnivået, sterkere enn diamant og mye sterkere enn lær.",
+  "img": [
+   "cube:lava",
+   "⛏️",
+   "🛡️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "You arrive in the End on a small obsidian platform.",
+   "The End has a bright blue sky with a sun.",
+   "Endermen are common in the End."
+  ],
+  "lie": 1,
+  "x": "The End has a dark, purple-toned sky and no sun.",
+  "zh": [
+   "你会落在末地里一个小小的黑曜石平台上。",
+   "末地有蓝色的明亮天空和太阳。",
+   "末影人在末地很常见。"
+  ],
+  "zx": "末地的天空是暗沉的紫黑色，没有太阳。",
+  "nb": [
+   "Du kommer til End på en liten obsidianplattform.",
+   "End har en klar blå himmel med en sol.",
+   "Endermen er vanlige i End."
+  ],
+  "nx": "End har en mørk, lilla himmel og ingen sol.",
+  "img": [
+   "cube:obsidian",
+   "🌌",
+   "🟣"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Clicking the dragon egg makes it teleport to another spot.",
+   "The dragon egg appears after the dragon is first defeated.",
+   "The dragon egg can be cooked and eaten."
+  ],
+  "lie": 2,
+  "x": "The dragon egg is a rare trophy block. You cannot cook or eat it.",
+  "zh": [
+   "点击龙蛋，它会瞬移到另一个位置。",
+   "龙蛋会在龙第一次被击败后出现。",
+   "龙蛋可以烹饪后食用。"
+  ],
+  "zx": "龙蛋是稀有的纪念方块，不能烹饪也不能吃。",
+  "nb": [
+   "Når du klikker på drageegget, teleporterer det seg til et annet sted.",
+   "Drageegget dukker opp etter at dragen er beseiret for første gang.",
+   "Drageegget kan stekes og spises."
+  ],
+  "nx": "Drageegget er en sjelden trofé-blokk. Du kan ikke steke eller spise det.",
+  "img": [
+   "🥚",
+   "🐉",
+   "🍳"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Slime blocks are crafted from nine slimeballs.",
+   "Honey blocks are sticky and slow you down when you walk on them.",
+   "Honey blocks are crafted from gravel."
+  ],
+  "lie": 2,
+  "x": "Honey blocks are crafted from honey bottles, not gravel.",
+  "zh": [
+   "黏液块是用九个黏液球合成的。",
+   "蜂蜜块很黏，踩在上面会让你变慢。",
+   "蜂蜜块是用沙砾合成的。"
+  ],
+  "zx": "蜂蜜块是用蜂蜜瓶合成的，不是沙砾。",
+  "nb": [
+   "Slimblokker lages av ni slimballer.",
+   "Honningblokker er klebrige og gjør deg tregere når du går på dem.",
+   "Honningblokker lages av grus."
+  ],
+  "nx": "Honningblokker lages av honningflasker, ikke grus.",
+  "img": [
+   "🟢",
+   "🍯",
+   "cube:stone"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The calm music of the early game was composed by C418.",
+   "Minecraft's original music was composed by Hans Zimmer.",
+   "Music discs can be played in a jukebox."
+  ],
+  "lie": 1,
+  "x": "Early Minecraft music was written by C418, the artist name of Daniel Rosenfeld.",
+  "zh": [
+   "游戏早期舒缓的音乐是由 C418 创作的。",
+   "Minecraft 的原创音乐是由汉斯·季默创作的。",
+   "唱片可以放在唱片机里播放。"
+  ],
+  "zx": "早期的 Minecraft 音乐是 C418（丹尼尔·罗森菲尔德的艺名）创作的。",
+  "nb": [
+   "Den rolige musikken i det tidlige spillet ble komponert av C418.",
+   "Minecrafts originale musikk ble komponert av Hans Zimmer.",
+   "Musikkplater kan spilles av i en jukeboks."
+  ],
+  "nx": "Musikken i det tidlige Minecraft ble skrevet av C418, artistnavnet til Daniel Rosenfeld.",
+  "img": [
+   "🎵",
+   "🎬",
+   "📀"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "A villager can claim a composter and become a farmer.",
+   "A villager can claim a lectern and become a librarian.",
+   "A villager becomes a farmer by touching a diamond."
+  ],
+  "lie": 2,
+  "x": "Villagers get jobs by claiming a nearby job site block, not by touching diamonds.",
+  "zh": [
+   "村民可以认领堆肥桶成为农民。",
+   "村民可以认领讲台成为图书管理员。",
+   "村民碰一下钻石就会成为农民。"
+  ],
+  "zx": "村民是通过认领附近的工作方块来获得职业的，不是碰钻石。",
+  "nb": [
+   "En landsbyboer kan ta en komposter i bruk og bli bonde.",
+   "En landsbyboer kan ta et lesepult i bruk og bli bibliotekar.",
+   "En landsbyboer blir bonde ved å ta på en diamant."
+  ],
+  "nx": "Landsbyboere får yrke ved å ta i bruk en jobbblokk i nærheten, ikke ved å ta på diamanter.",
+  "img": [
+   "🌾",
+   "📚",
+   "cube:diamond"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Prismarine is mined from jungle temples.",
+   "Sea lanterns glow underwater.",
+   "Prismarine is found in ocean monuments."
+  ],
+  "lie": 0,
+  "x": "Prismarine comes from ocean monuments, not jungle temples.",
+  "zh": [
+   "海晶石是从丛林神庙里挖来的。",
+   "海晶灯在水下也会发光。",
+   "海晶石可以在海底神殿里找到。"
+  ],
+  "zx": "海晶石来自海底神殿，不是丛林神庙。",
+  "nb": [
+   "Prismarin hakkes fra jungeltempler.",
+   "Sjølykter lyser under vann.",
+   "Prismarin finnes i havmonumenter."
+  ],
+  "nx": "Prismarin kommer fra havmonumenter, ikke jungeltempler.",
+  "img": [
+   "🌿",
+   "💡",
+   "🌊"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Elytra let you glide through the air.",
+   "Elytra can be found in End ships.",
+   "Elytra are crafted from feathers and string."
+  ],
+  "lie": 2,
+  "x": "Elytra cannot be crafted. You find them on ships in the End cities.",
+  "zh": [
+   "鞘翅可以让你在空中滑翔。",
+   "鞘翅可以在末地船上找到。",
+   "鞘翅是用羽毛和线合成的。"
+  ],
+  "zx": "鞘翅不能合成，要到末地城的末地船上去找。",
+  "nb": [
+   "Elytra lar deg gli gjennom lufta.",
+   "Elytra kan finnes i End-skip.",
+   "Elytra lages av fjær og tråd."
+  ],
+  "nx": "Elytra kan ikke lages. De finnes på skip i End-byene.",
+  "img": [
+   "🪂",
+   "🚢",
+   "🧵"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Fortune makes mobs stop spawning near you.",
+   "Fortune can increase the drops from some ores.",
+   "Looting can increase the drops from some mobs."
+  ],
+  "lie": 0,
+  "x": "Fortune is a tool enchantment that can give extra drops from some ores. It has nothing to do with spawning.",
+  "zh": [
+   "幸运附魔会让怪物不再在你附近生成。",
+   "幸运附魔可以增加某些矿石的掉落数量。",
+   "抢夺附魔可以增加某些生物的掉落物。"
+  ],
+  "zx": "幸运是工具的附魔，能让某些矿石多掉落物品，和怪物生成无关。",
+  "nb": [
+   "Fortune gjør at monstre ikke dukker opp i nærheten av deg.",
+   "Fortune kan gi flere gjenstander fra noen malmer.",
+   "Looting kan gi flere gjenstander fra noen vesener."
+  ],
+  "nx": "Fortune er en verktøy-fortryllelse som kan gi ekstra utbytte fra noen malmer. Den har ingenting med spawning å gjøre.",
+  "img": [
+   "🚫",
+   "⛏️",
+   "🎁"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Thunderstorms can bring lightning.",
+   "It rains in the Nether.",
+   "Rain can fill a cauldron with water."
+  ],
+  "lie": 1,
+  "x": "The Nether has no weather, so it never rains there.",
+  "zh": [
+   "雷暴天气会带来闪电。",
+   "下界里会下雨。",
+   "雨水可以把炼药锅灌满水。"
+  ],
+  "zx": "下界没有天气，所以那里不会下雨。",
+  "nb": [
+   "Tordenvær kan gi lyn.",
+   "Det regner i Nether.",
+   "Regn kan fylle en gryte med vann."
+  ],
+  "nx": "Nether har ikke noe vær, så det regner aldri der.",
+  "img": [
+   "⛈️",
+   "cube:lava",
+   "🌧️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Large slimes split into smaller slimes when defeated.",
+   "Slimes can appear in swamps.",
+   "Slimes drop honey."
+  ],
+  "lie": 2,
+  "x": "Slimes drop slimeballs, not honey. Bees are the honey makers.",
+  "zh": [
+   "大史莱姆被击败后会分裂成小史莱姆。",
+   "史莱姆可以出现在沼泽里。",
+   "史莱姆会掉落蜂蜜。"
+  ],
+  "zx": "史莱姆掉落黏液球，不是蜂蜜，酿蜂蜜的是蜜蜂。",
+  "nb": [
+   "Store slimer deler seg i mindre slimer når de beseires.",
+   "Slimer kan dukke opp i sumper.",
+   "Slimer gir fra seg honning."
+  ],
+  "nx": "Slimer gir slimballer, ikke honning. Det er biene som lager honning.",
+  "img": [
+   "🟢",
+   "🌿",
+   "🍯"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The Badlands biome has colorful layers of terracotta.",
+   "The ice spikes biome is found in the hot desert.",
+   "Jungles have tall trees and ocelots."
+  ],
+  "lie": 1,
+  "x": "Ice spikes are found in cold snowy plains, not the hot desert.",
+  "zh": [
+   "恶地生物群系有彩色的陶瓦层。",
+   "冰刺平原生物群系出现在炎热的沙漠里。",
+   "丛林里有高大的树木和豹猫。"
+  ],
+  "zx": "冰刺出现在寒冷的雪原上，不在炎热的沙漠里。",
+  "nb": [
+   "Badlands-biomet har fargerike lag av terrakotta.",
+   "Isspir-biomet finnes i den varme ørkenen.",
+   "Jungel har høye trær og ozeloter."
+  ],
+  "nx": "Isspir finnes på kalde snøsletter, ikke i den varme ørkenen.",
+  "img": [
+   "🏜️",
+   "❄️",
+   "🌴"
+  ]
+ }
+]

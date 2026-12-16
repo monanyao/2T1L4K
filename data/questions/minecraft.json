@@ -1,458 +1,102 @@
 [
-  {
-    "id": "minecraft-0001",
-    "topic": "minecraft",
-    "ageGroup": "4-6",
-    "statements": [
-      "Minecraft is made of blocks.",
-      "In Minecraft you can dig and build things.",
-      "Pigs can drive cars in Minecraft."
-    ],
-    "lieIndex": 2,
-    "explanation": "There are no cars in the basic game. Players can build, dig, and explore!",
-    "difficulty": 1,
-    "images": [
-      "cube:grass",
-      "⛏️",
-      "🐷"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "Minecraft（我的世界）是由方块组成的。",
-          "在 Minecraft 里你可以挖掘和建造东西。",
-          "在 Minecraft 里猪可以开汽车。"
-        ],
-        "explanation": "基础游戏里没有汽车。玩家可以建造、挖掘和探险！"
-      },
-      "nb": {
-        "statements": [
-          "Minecraft er laget av blokker.",
-          "I Minecraft kan du grave og bygge ting.",
-          "Griser kan kjøre bil i Minecraft."
-        ],
-        "explanation": "Det finnes ingen biler i grunnspillet. Spillere kan bygge, grave og utforske!"
-      }
-    }
-  },
-  {
-    "id": "minecraft-0002",
-    "topic": "minecraft",
-    "ageGroup": "4-6",
-    "statements": [
-      "Cows give milk in Minecraft.",
-      "Sheep give wool in Minecraft.",
-      "Chickens give pizza in Minecraft."
-    ],
-    "lieIndex": 2,
-    "explanation": "Chickens lay eggs, not pizza!",
-    "difficulty": 1,
-    "images": [
-      "🐮",
-      "🐑",
-      "🐔"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "在 Minecraft 里奶牛可以产奶。",
-          "在 Minecraft 里绵羊可以产羊毛。",
-          "在 Minecraft 里鸡会产披萨。"
-        ],
-        "explanation": "鸡会下蛋，不会产披萨！"
-      },
-      "nb": {
-        "statements": [
-          "Kuer gir melk i Minecraft.",
-          "Sauer gir ull i Minecraft.",
-          "Høner gir pizza i Minecraft."
-        ],
-        "explanation": "Høner legger egg, ikke pizza!"
-      }
-    }
-  },
-  {
-    "id": "minecraft-0003",
-    "topic": "minecraft",
-    "ageGroup": "7-9",
-    "statements": [
-      "A Minecraft day lasts about 20 minutes in real life.",
-      "Zombies catch fire in sunlight.",
-      "You need a diamond pickaxe to mine coal."
-    ],
-    "lieIndex": 2,
-    "explanation": "A wooden pickaxe is enough for coal. A diamond pickaxe is a strong tool, needed for things like obsidian.",
-    "difficulty": 1,
-    "images": [
-      "⏰",
-      "☀️",
-      "⛏️"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "Minecraft 里的一天大约等于现实中的20分钟。",
-          "僵尸在阳光下会着火。",
-          "挖煤需要钻石镐。"
-        ],
-        "explanation": "木镐就能挖煤。钻石镐是很强的工具，比如挖黑曜石就需要它。"
-      },
-      "nb": {
-        "statements": [
-          "En dag i Minecraft varer omtrent 20 minutter i virkeligheten.",
-          "Zombier tar fyr i sollys.",
-          "Du trenger en diamanthakke for å hakke kull."
-        ],
-        "explanation": "En trehakke holder for å hakke kull. Diamanthakken er et sterkt verktøy, som trengs til for eksempel obsidian."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0004",
-    "topic": "minecraft",
-    "ageGroup": "7-9",
-    "statements": [
-      "Lava can turn into obsidian or cobblestone when water touches it.",
-      "Chickens fall slowly when they flap their wings.",
-      "Sand stays floating in the air when nothing is under it."
-    ],
-    "lieIndex": 2,
-    "explanation": "Sand and gravel fall down when nothing is holding them up.",
-    "difficulty": 1,
-    "images": [
-      "cube:lava",
-      "🐔",
-      "cube:sand"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "岩浆遇到水可以变成黑曜石或圆石。",
-          "鸡拍动翅膀时会缓缓落下。",
-          "沙子方块下面没有东西时也会悬在空中。"
-        ],
-        "explanation": "沙子和砂砾下面没有支撑时会掉下来。"
-      },
-      "nb": {
-        "statements": [
-          "Lava kan bli til obsidian eller brostein når vann berører den.",
-          "Høner faller sakte når de flakser med vingene.",
-          "Sand blir hengende i lufta når det ikke er noe under."
-        ],
-        "explanation": "Sand og grus faller ned når ingenting holder dem oppe."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0005",
-    "topic": "minecraft",
-    "ageGroup": "7-9",
-    "statements": [
-      "Bees make honey in Minecraft.",
-      "Cats can scare away creepers.",
-      "Sheep can only be white."
-    ],
-    "lieIndex": 2,
-    "explanation": "Sheep come in different colors, and you can dye their wool.",
-    "difficulty": 1,
-    "images": [
-      "🐝",
-      "🐱",
-      "🐑"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "在 Minecraft 里蜜蜂会酿蜂蜜。",
-          "猫可以吓跑苦力怕。",
-          "绵羊只有白色的。"
-        ],
-        "explanation": "绵羊有不同的颜色，你还可以给羊毛染色。"
-      },
-      "nb": {
-        "statements": [
-          "Bier lager honning i Minecraft.",
-          "Katter kan skremme bort creepere.",
-          "Sauer kan bare være hvite."
-        ],
-        "explanation": "Sauer finnes i ulike farger, og du kan farge ullen."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0006",
-    "topic": "minecraft",
-    "ageGroup": "7-9",
-    "statements": [
-      "Villagers trade using emeralds.",
-      "Wolves can be tamed with bones.",
-      "Cats can be tamed with sticks."
-    ],
-    "lieIndex": 2,
-    "explanation": "Cats are tamed with raw cod or salmon.",
-    "difficulty": 1,
-    "images": [
-      "💚",
-      "🐺",
-      "🐱"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "村民用绿宝石交易。",
-          "狼可以用骨头驯服。",
-          "猫可以用木棍驯服。"
-        ],
-        "explanation": "猫要用生的鳕鱼或鲑鱼来驯服。"
-      },
-      "nb": {
-        "statements": [
-          "Landsbyboere handler med smaragder.",
-          "Ulver kan temmes med bein.",
-          "Katter kan temmes med pinner."
-        ],
-        "explanation": "Katter temmes med rå torsk eller laks."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0007",
-    "topic": "minecraft",
-    "ageGroup": "10-12",
-    "statements": [
-      "Minecraft was first released to the public in 2009.",
-      "Microsoft bought Mojang, the company behind Minecraft.",
-      "Minecraft was first made by a big team of 500 people."
-    ],
-    "lieIndex": 2,
-    "explanation": "It was first made by one person, Markus Persson.",
-    "difficulty": 2,
-    "images": [
-      "📅",
-      "🏢",
-      "👨‍💻"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "Minecraft 于2009年首次向公众发布。",
-          "微软收购了开发 Minecraft 的 Mojang 公司。",
-          "Minecraft 最初是由500人的大团队开发的。"
-        ],
-        "explanation": "它最初是由一个人——马库斯·佩尔松（Markus Persson）——开始制作的。"
-      },
-      "nb": {
-        "statements": [
-          "Minecraft ble først lansert for publikum i 2009.",
-          "Microsoft kjøpte Mojang, selskapet bak Minecraft.",
-          "Minecraft ble først laget av et stort team på 500 personer."
-        ],
-        "explanation": "Det ble først laget av én person, Markus Persson."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0008",
-    "topic": "minecraft",
-    "ageGroup": "10-12",
-    "statements": [
-      "The Nether is a hot dimension full of lava.",
-      "The Ender Dragon lives in the End.",
-      "You can reach the End by digging straight down to bedrock."
-    ],
-    "lieIndex": 2,
-    "explanation": "To reach the End you must find and activate an End portal in a stronghold. Digging down only takes you to bedrock.",
-    "difficulty": 2,
-    "images": [
-      "cube:lava",
-      "🐉",
-      "cube:stone"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "下界是一个炎热、遍布岩浆的维度。",
-          "末影龙住在末地。",
-          "一直向下挖到基岩就能到达末地。"
-        ],
-        "explanation": "要进入末地，必须在要塞里找到末地传送门并激活它。向下挖只会到达基岩。"
-      },
-      "nb": {
-        "statements": [
-          "Nether er en varm dimensjon full av lava.",
-          "Enderdragen bor i End.",
-          "Du kommer til End ved å grave rett ned til grunnfjellet."
-        ],
-        "explanation": "For å komme til End må du finne og aktivere en End-portal i en festning. Å grave rett ned tar deg bare til grunnfjellet."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0009",
-    "topic": "minecraft",
-    "ageGroup": "10-12",
-    "statements": [
-      "Creepers started out as a mistake while making a pig.",
-      "Hostile monsters spawn in the dark, so torches help.",
-      "Redstone dust is used to make armor."
-    ],
-    "lieIndex": 2,
-    "explanation": "Redstone dust is used to build circuits and machines, like automatic doors.",
-    "difficulty": 2,
-    "images": [
-      "🐷",
-      "🔦",
-      "🔴"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "苦力怕最初源于制作一只猪时出的一个错误。",
-          "敌对怪物会在黑暗处生成，所以火把能帮上忙。",
-          "红石粉是用来制作盔甲的。"
-        ],
-        "explanation": "红石粉用来制作电路和机器，比如自动门。"
-      },
-      "nb": {
-        "statements": [
-          "Creepere startet som en feil da en gris skulle lages.",
-          "Fiendtlige monstre dukker opp i mørket, så fakler hjelper.",
-          "Redstone-støv brukes til å lage rustning."
-        ],
-        "explanation": "Redstone-støv brukes til å bygge kretser og maskiner, som automatiske dører."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0010",
-    "topic": "minecraft",
-    "ageGroup": "10-12",
-    "statements": [
-      "One block in Minecraft is one cubic meter.",
-      "Minecraft is the best-selling video game of all time.",
-      "Minecraft Java Edition is written in the Python language."
-    ],
-    "lieIndex": 2,
-    "explanation": "Java Edition is written in Java, which is how it got its name.",
-    "difficulty": 2,
-    "images": [
-      "🧊",
-      "🏆",
-      "💻"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "Minecraft 里的一个方块是一立方米。",
-          "Minecraft 是史上销量最高的电子游戏。",
-          "Minecraft Java 版是用 Python 语言编写的。"
-        ],
-        "explanation": "Java 版是用 Java 语言编写的，名字就是这么来的。"
-      },
-      "nb": {
-        "statements": [
-          "En blokk i Minecraft er én kubikkmeter.",
-          "Minecraft er tidenes best selgende dataspill.",
-          "Minecraft Java Edition er skrevet i programmeringsspråket Python."
-        ],
-        "explanation": "Java Edition er skrevet i Java, og det er derfor den heter det."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0011",
-    "topic": "minecraft",
-    "ageGroup": "13+",
-    "statements": [
-      "Piglins in the Nether love gold.",
-      "Endermen can teleport.",
-      "Obsidian can be mined with an iron pickaxe."
-    ],
-    "lieIndex": 2,
-    "explanation": "Mining obsidian needs a diamond or netherite pickaxe.",
-    "difficulty": 3,
-    "images": [
-      "cube:gold",
-      "🟣",
-      "cube:obsidian"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "下界的猪灵喜欢黄金。",
-          "末影人可以瞬移。",
-          "用铁镐就能挖黑曜石。"
-        ],
-        "explanation": "挖黑曜石需要钻石镐或下界合金镐。"
-      },
-      "nb": {
-        "statements": [
-          "Piglins i Nether elsker gull.",
-          "Endermen kan teleportere.",
-          "Obsidian kan hakkes med en jernhakke."
-        ],
-        "explanation": "For å hakke obsidian trenger du en diamanthakke eller en netherite-hakke."
-      }
-    }
-  },
-  {
-    "id": "minecraft-0012",
-    "topic": "minecraft",
-    "ageGroup": "13+",
-    "statements": [
-      "Using the same seed in the same version gives the same world.",
-      "Iron golems protect villages.",
-      "The Wither is a friendly mob that guards villages."
-    ],
-    "lieIndex": 2,
-    "explanation": "The Wither is a dangerous boss that players can build. Iron golems are the ones that guard villages.",
-    "difficulty": 3,
-    "images": [
-      "🌱",
-      "🤖",
-      "🌑"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "在同一版本中使用同一个种子，会生成同一个世界。",
-          "铁傀儡会保护村庄。",
-          "凋灵是守卫村庄的友好生物。"
-        ],
-        "explanation": "凋灵是玩家可以召唤的危险首领怪物。守卫村庄的是铁傀儡。"
-      },
-      "nb": {
-        "statements": [
-          "Med samme seed i samme versjon får du samme verden.",
-          "Jerngolemer beskytter landsbyer.",
-          "Wither er et vennlig vesen som vokter landsbyer."
-        ],
-        "explanation": "Wither er en farlig sjef som spillere kan bygge. Det er jerngolemene som vokter landsbyene."
-      }
-    }
-  }
+{"id":"minecraft-0001","topic":"minecraft","ageGroup":"4-6","statements":["Minecraft is made of blocks.","In Minecraft you can dig and build things.","Pigs can drive cars in Minecraft."],"lieIndex":2,"explanation":"There are no cars in the basic game. Players can build, dig, and explore!","difficulty":1,"images":["cube:grass","⛏️","🐷"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["Minecraft（我的世界）是由方块组成的。","在 Minecraft 里你可以挖掘和建造东西。","在 Minecraft 里猪可以开汽车。"],"explanation":"基础游戏里没有汽车。玩家可以建造、挖掘和探险！"},"nb":{"statements":["Minecraft er laget av blokker.","I Minecraft kan du grave og bygge ting.","Griser kan kjøre bil i Minecraft."],"explanation":"Det finnes ingen biler i grunnspillet. Spillere kan bygge, grave og utforske!"}}},
+{"id":"minecraft-0002","topic":"minecraft","ageGroup":"4-6","statements":["Cows give milk in Minecraft.","Sheep give wool in Minecraft.","Chickens give pizza in Minecraft."],"lieIndex":2,"explanation":"Chickens lay eggs, not pizza!","difficulty":1,"images":["🐮","🐑","🐔"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["在 Minecraft 里奶牛可以产奶。","在 Minecraft 里绵羊可以产羊毛。","在 Minecraft 里鸡会产披萨。"],"explanation":"鸡会下蛋，不会产披萨！"},"nb":{"statements":["Kuer gir melk i Minecraft.","Sauer gir ull i Minecraft.","Høner gir pizza i Minecraft."],"explanation":"Høner legger egg, ikke pizza!"}}},
+{"id":"minecraft-0003","topic":"minecraft","ageGroup":"7-9","statements":["A Minecraft day lasts about 20 minutes in real life.","Zombies catch fire in sunlight.","You need a diamond pickaxe to mine coal."],"lieIndex":2,"explanation":"A wooden pickaxe is enough for coal. A diamond pickaxe is a strong tool, needed for things like obsidian.","difficulty":1,"images":["⏰","☀️","⛏️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["Minecraft 里的一天大约等于现实中的20分钟。","僵尸在阳光下会着火。","挖煤需要钻石镐。"],"explanation":"木镐就能挖煤。钻石镐是很强的工具，比如挖黑曜石就需要它。"},"nb":{"statements":["En dag i Minecraft varer omtrent 20 minutter i virkeligheten.","Zombier tar fyr i sollys.","Du trenger en diamanthakke for å hakke kull."],"explanation":"En trehakke holder for å hakke kull. Diamanthakken er et sterkt verktøy, som trengs til for eksempel obsidian."}}},
+{"id":"minecraft-0004","topic":"minecraft","ageGroup":"7-9","statements":["Lava can turn into obsidian or cobblestone when water touches it.","Chickens fall slowly when they flap their wings.","Sand stays floating in the air when nothing is under it."],"lieIndex":2,"explanation":"Sand and gravel fall down when nothing is holding them up.","difficulty":1,"images":["cube:lava","🐔","cube:sand"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["岩浆遇到水可以变成黑曜石或圆石。","鸡拍动翅膀时会缓缓落下。","沙子方块下面没有东西时也会悬在空中。"],"explanation":"沙子和砂砾下面没有支撑时会掉下来。"},"nb":{"statements":["Lava kan bli til obsidian eller brostein når vann berører den.","Høner faller sakte når de flakser med vingene.","Sand blir hengende i lufta når det ikke er noe under."],"explanation":"Sand og grus faller ned når ingenting holder dem oppe."}}},
+{"id":"minecraft-0005","topic":"minecraft","ageGroup":"7-9","statements":["Bees make honey in Minecraft.","Cats can scare away creepers.","Sheep can only be white."],"lieIndex":2,"explanation":"Sheep come in different colors, and you can dye their wool.","difficulty":1,"images":["🐝","🐱","🐑"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["在 Minecraft 里蜜蜂会酿蜂蜜。","猫可以吓跑苦力怕。","绵羊只有白色的。"],"explanation":"绵羊有不同的颜色，你还可以给羊毛染色。"},"nb":{"statements":["Bier lager honning i Minecraft.","Katter kan skremme bort creepere.","Sauer kan bare være hvite."],"explanation":"Sauer finnes i ulike farger, og du kan farge ullen."}}},
+{"id":"minecraft-0006","topic":"minecraft","ageGroup":"7-9","statements":["Villagers trade using emeralds.","Wolves can be tamed with bones.","Cats can be tamed with sticks."],"lieIndex":2,"explanation":"Cats are tamed with raw cod or salmon.","difficulty":1,"images":["💚","🐺","🐱"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["村民用绿宝石交易。","狼可以用骨头驯服。","猫可以用木棍驯服。"],"explanation":"猫要用生的鳕鱼或鲑鱼来驯服。"},"nb":{"statements":["Landsbyboere handler med smaragder.","Ulver kan temmes med bein.","Katter kan temmes med pinner."],"explanation":"Katter temmes med rå torsk eller laks."}}},
+{"id":"minecraft-0007","topic":"minecraft","ageGroup":"10-12","statements":["Minecraft was first released to the public in 2009.","Microsoft bought Mojang, the company behind Minecraft.","Minecraft was first made by a big team of 500 people."],"lieIndex":2,"explanation":"It was first made by one person, Markus Persson.","difficulty":2,"images":["📅","🏢","👨‍💻"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["Minecraft 于2009年首次向公众发布。","微软收购了开发 Minecraft 的 Mojang 公司。","Minecraft 最初是由500人的大团队开发的。"],"explanation":"它最初是由一个人——马库斯·佩尔松（Markus Persson）——开始制作的。"},"nb":{"statements":["Minecraft ble først lansert for publikum i 2009.","Microsoft kjøpte Mojang, selskapet bak Minecraft.","Minecraft ble først laget av et stort team på 500 personer."],"explanation":"Det ble først laget av én person, Markus Persson."}}},
+{"id":"minecraft-0008","topic":"minecraft","ageGroup":"10-12","statements":["The Nether is a hot dimension full of lava.","The Ender Dragon lives in the End.","You can reach the End by digging straight down to bedrock."],"lieIndex":2,"explanation":"To reach the End you must find and activate an End portal in a stronghold. Digging down only takes you to bedrock.","difficulty":2,"images":["cube:lava","🐉","cube:stone"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["下界是一个炎热、遍布岩浆的维度。","末影龙住在末地。","一直向下挖到基岩就能到达末地。"],"explanation":"要进入末地，必须在要塞里找到末地传送门并激活它。向下挖只会到达基岩。"},"nb":{"statements":["Nether er en varm dimensjon full av lava.","Enderdragen bor i End.","Du kommer til End ved å grave rett ned til grunnfjellet."],"explanation":"For å komme til End må du finne og aktivere en End-portal i en festning. Å grave rett ned tar deg bare til grunnfjellet."}}},
+{"id":"minecraft-0009","topic":"minecraft","ageGroup":"10-12","statements":["Creepers started out as a mistake while making a pig.","Hostile monsters spawn in the dark, so torches help.","Redstone dust is used to make armor."],"lieIndex":2,"explanation":"Redstone dust is used to build circuits and machines, like automatic doors.","difficulty":2,"images":["🐷","🔦","🔴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["苦力怕最初源于制作一只猪时出的一个错误。","敌对怪物会在黑暗处生成，所以火把能帮上忙。","红石粉是用来制作盔甲的。"],"explanation":"红石粉用来制作电路和机器，比如自动门。"},"nb":{"statements":["Creepere startet som en feil da en gris skulle lages.","Fiendtlige monstre dukker opp i mørket, så fakler hjelper.","Redstone-støv brukes til å lage rustning."],"explanation":"Redstone-støv brukes til å bygge kretser og maskiner, som automatiske dører."}}},
+{"id":"minecraft-0010","topic":"minecraft","ageGroup":"10-12","statements":["One block in Minecraft is one cubic meter.","Minecraft is the best-selling video game of all time.","Minecraft Java Edition is written in the Python language."],"lieIndex":2,"explanation":"Java Edition is written in Java, which is how it got its name.","difficulty":2,"images":["🧊","🏆","💻"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["Minecraft 里的一个方块是一立方米。","Minecraft 是史上销量最高的电子游戏。","Minecraft Java 版是用 Python 语言编写的。"],"explanation":"Java 版是用 Java 语言编写的，名字就是这么来的。"},"nb":{"statements":["En blokk i Minecraft er én kubikkmeter.","Minecraft er tidenes best selgende dataspill.","Minecraft Java Edition er skrevet i programmeringsspråket Python."],"explanation":"Java Edition er skrevet i Java, og det er derfor den heter det."}}},
+{"id":"minecraft-0011","topic":"minecraft","ageGroup":"13+","statements":["Piglins in the Nether love gold.","Endermen can teleport.","Obsidian can be mined with an iron pickaxe."],"lieIndex":2,"explanation":"Mining obsidian needs a diamond or netherite pickaxe.","difficulty":3,"images":["cube:gold","🟣","cube:obsidian"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["下界的猪灵喜欢黄金。","末影人可以瞬移。","用铁镐就能挖黑曜石。"],"explanation":"挖黑曜石需要钻石镐或下界合金镐。"},"nb":{"statements":["Piglins i Nether elsker gull.","Endermen kan teleportere.","Obsidian kan hakkes med en jernhakke."],"explanation":"For å hakke obsidian trenger du en diamanthakke eller en netherite-hakke."}}},
+{"id":"minecraft-0012","topic":"minecraft","ageGroup":"13+","statements":["Using the same seed in the same version gives the same world.","Iron golems protect villages.","The Wither is a friendly mob that guards villages."],"lieIndex":2,"explanation":"The Wither is a dangerous boss that players can build. Iron golems are the ones that guard villages.","difficulty":3,"images":["🌱","🤖","🌑"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["在同一版本中使用同一个种子，会生成同一个世界。","铁傀儡会保护村庄。","凋灵是守卫村庄的友好生物。"],"explanation":"凋灵是玩家可以召唤的危险首领怪物。守卫村庄的是铁傀儡。"},"nb":{"statements":["Med samme seed i samme versjon får du samme verden.","Jerngolemer beskytter landsbyer.","Wither er et vennlig vesen som vokter landsbyer."],"explanation":"Wither er en farlig sjef som spillere kan bygge. Det er jerngolemene som vokter landsbyene."}}},
+{"id":"minecraft-0013","topic":"minecraft","ageGroup":"4-6","statements":["Trees give you wood.","Fish live on dry sand.","Torches make light."],"lieIndex":1,"explanation":"Fish live in water. On dry sand they cannot swim.","difficulty":1,"images":["🌳","🐟","🔦"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["树可以给你木头。","鱼生活在干沙子上。","火把会发光。"],"explanation":"鱼生活在水里。在干沙子上它们没法游泳。"},"nb":{"statements":["Trær gir deg tre.","Fisk bor på tørr sand.","Fakler gir lys."],"explanation":"Fisk bor i vann. På tørr sand kan de ikke svømme."}}},
+{"id":"minecraft-0014","topic":"minecraft","ageGroup":"4-6","statements":["A basket is a bed for sleeping.","A boat floats on water.","A bed is for sleeping."],"lieIndex":0,"explanation":"You sleep in a bed, not in a basket.","difficulty":1,"images":["🧺","⛵","🛏️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["篮子是用来睡觉的床。","小船浮在水面上。","床是用来睡觉的。"],"explanation":"你睡在床上，而不是篮子里。"},"nb":{"statements":["En kurv er en seng å sove i.","En båt flyter på vann.","En seng er til å sove i."],"explanation":"Du sover i en seng, ikke i en kurv."}}},
+{"id":"minecraft-0015","topic":"minecraft","ageGroup":"4-6","statements":["Pandas like to eat bamboo.","Parrots can copy sounds.","Diamonds grow on trees."],"lieIndex":2,"explanation":"Diamonds are found deep underground, not on trees.","difficulty":1,"images":["🐼","🦜","cube:diamond"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["熊猫喜欢吃竹子。","鹦鹉会模仿声音。","钻石长在树上。"],"explanation":"钻石藏在很深的地下，不是长在树上。"},"nb":{"statements":["Pandaer liker å spise bambus.","Papegøyer kan etterligne lyder.","Diamanter vokser på trær."],"explanation":"Diamanter finnes dypt under bakken, ikke på trær."}}},
+{"id":"minecraft-0016","topic":"minecraft","ageGroup":"4-6","statements":["Spiders can climb walls.","Skeletons ride brooms.","Creepers are green."],"lieIndex":1,"explanation":"Skeletons use bows and arrows. They do not ride brooms.","difficulty":1,"images":["🕷️","🦴","🟩"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蜘蛛可以爬墙。","骷髅骑着扫帚。","苦力怕是绿色的。"],"explanation":"骷髅用弓和箭，它们不骑扫帚。"},"nb":{"statements":["Edderkopper kan klatre på vegger.","Skjeletter flyr på kosteskaft.","Creepere er grønne."],"explanation":"Skjeletter bruker pil og bue. De flyr ikke på kosteskaft."}}},
+{"id":"minecraft-0017","topic":"minecraft","ageGroup":"4-6","statements":["Snow golems are made of lava.","Ice is slippery and cold.","Lava is hot, so stay away!"],"lieIndex":0,"explanation":"Snow golems are built from snow blocks and a pumpkin head.","difficulty":1,"images":["⛄","cube:ice","cube:lava"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["雪傀儡是用岩浆做的。","冰又滑又冷。","岩浆很烫，要离远点！"],"explanation":"雪傀儡是用雪块和南瓜头做成的。"},"nb":{"statements":["Snøgolemer er laget av lava.","Is er glatt og kald.","Lava er varm, så hold deg unna!"],"explanation":"Snøgolemer lages av snøblokker og et gresskarhode."}}},
+{"id":"minecraft-0018","topic":"minecraft","ageGroup":"4-6","statements":["You can plant wheat seeds.","Bread is made from wheat.","Bread grows on trees like apples."],"lieIndex":2,"explanation":"Bread is made from wheat. It does not grow on trees.","difficulty":1,"images":["🌾","🍞","🌳"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["你可以种小麦种子。","面包是用小麦做的。","面包像苹果一样长在树上。"],"explanation":"面包是用小麦做的，不会长在树上。"},"nb":{"statements":["Du kan plante hvetefrø.","Brød lages av hvete.","Brød vokser på trær som epler."],"explanation":"Brød lages av hvete. Det vokser ikke på trær."}}},
+{"id":"minecraft-0019","topic":"minecraft","ageGroup":"4-6","statements":["A pickaxe helps you dig stone.","A shovel is used to chop trees.","An axe chops wood."],"lieIndex":1,"explanation":"A shovel digs soft things like dirt and sand. An axe chops trees.","difficulty":1,"images":["⛏️","🏖️","🪓"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["镐子可以帮你挖石头。","铲子是用来砍树的。","斧头可以砍木头。"],"explanation":"铲子用来挖泥土和沙子这些软东西，砍树要用斧头。"},"nb":{"statements":["En hakke hjelper deg å grave i stein.","En spade brukes til å felle trær.","En øks hugger tre."],"explanation":"En spade graver i myke ting som jord og sand. Øksa feller trær."}}},
+{"id":"minecraft-0020","topic":"minecraft","ageGroup":"4-6","statements":["Horses lay eggs.","You can ride a horse with a saddle.","Pigs like to eat carrots."],"lieIndex":0,"explanation":"Horses do not lay eggs. Chickens do!","difficulty":1,"images":["🐴","🏇","🐷"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["马会下蛋。","有了马鞍，你就能骑马。","猪喜欢吃胡萝卜。"],"explanation":"马不会下蛋，鸡才会下蛋！"},"nb":{"statements":["Hester legger egg.","Du kan ri på en hest med sal.","Griser liker å spise gulrøtter."],"explanation":"Hester legger ikke egg. Det gjør høner!"}}},
+{"id":"minecraft-0021","topic":"minecraft","ageGroup":"4-6","statements":["Bees fly to flowers.","Cows say moo.","Bees give us wool."],"lieIndex":2,"explanation":"Sheep give wool. Bees make honey.","difficulty":1,"images":["🌸","🐮","🐝"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蜜蜂会飞向花朵。","奶牛会哞哞叫。","蜜蜂给我们羊毛。"],"explanation":"绵羊提供羊毛，蜜蜂酿蜂蜜。"},"nb":{"statements":["Bier flyr til blomster.","Kuer sier muh.","Bier gir oss ull."],"explanation":"Sauer gir ull. Bier lager honning."}}},
+{"id":"minecraft-0022","topic":"minecraft","ageGroup":"4-6","statements":["Villagers have big noses.","A creeper can go boom.","Villagers have wings."],"lieIndex":2,"explanation":"Villagers walk on the ground. They have big noses but no wings.","difficulty":1,"images":["👃","💥","🕊️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["村民有大鼻子。","苦力怕会“嘭”地爆炸。","村民有翅膀。"],"explanation":"村民在地上走路。他们有大鼻子，但没有翅膀。"},"nb":{"statements":["Landsbyboere har store never.","En creeper kan eksplodere med et smell.","Landsbyboere har vinger."],"explanation":"Landsbyboere går på bakken. De har store never, men ingen vinger."}}},
+{"id":"minecraft-0023","topic":"minecraft","ageGroup":"4-6","statements":["A fishing rod digs tunnels.","Potatoes grow in the ground.","A crafting table helps you make things."],"lieIndex":0,"explanation":"A fishing rod catches fish. A pickaxe digs tunnels.","difficulty":1,"images":["🎣","🥔","🔨"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["鱼竿可以挖隧道。","土豆长在土里。","工作台帮你制作东西。"],"explanation":"鱼竿是用来钓鱼的，挖隧道要用镐子。"},"nb":{"statements":["En fiskestang graver tunneler.","Poteter vokser i jorda.","Et arbeidsbord hjelper deg å lage ting."],"explanation":"Fiskestangen fanger fisk. Hakka graver tunneler."}}},
+{"id":"minecraft-0024","topic":"minecraft","ageGroup":"4-6","statements":["Gold is shiny and yellow.","Emeralds are bright pink.","Coal is black."],"lieIndex":1,"explanation":"Emeralds are green. Villagers love to trade for them.","difficulty":1,"images":["cube:gold","🏪","cube:coal"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["黄金又亮又黄。","绿宝石是亮粉色的。","煤是黑色的。"],"explanation":"绿宝石是绿色的，村民很喜欢用它交易。"},"nb":{"statements":["Gull er skinnende og gult.","Smaragder er knallrosa.","Kull er svart."],"explanation":"Smaragder er grønne. Landsbyboere elsker å handle med dem."}}},
+{"id":"minecraft-0025","topic":"minecraft","ageGroup":"4-6","statements":["You can bake a yummy cake.","Cookies are made with cocoa beans.","Cake is made out of diamonds."],"lieIndex":2,"explanation":"Cake is made with milk, sugar, an egg and wheat.","difficulty":1,"images":["🍰","🍪","💎"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["你可以烤一个好吃的蛋糕。","曲奇是用可可豆做的。","蛋糕是用钻石做的。"],"explanation":"蛋糕是用牛奶、糖、鸡蛋和小麦做的。"},"nb":{"statements":["Du kan bake en deilig kake.","Kjeks lages med kakaobønner.","Kaken er laget av diamanter."],"explanation":"Kaken lages av melk, sukker, egg og hvete."}}},
+{"id":"minecraft-0026","topic":"minecraft","ageGroup":"4-6","statements":["Cats can fly like birds.","Pigs can wear a saddle.","Cows like wheat."],"lieIndex":0,"explanation":"Cats cannot fly. They walk, sit and purr.","difficulty":1,"images":["🐱","🐷","🐮"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["猫可以像小鸟一样飞。","猪可以戴马鞍。","奶牛喜欢小麦。"],"explanation":"猫不会飞，它们会走路、坐着和打呼噜。"},"nb":{"statements":["Katter kan fly som fugler.","Griser kan ha på seg sal.","Kuer liker hvete."],"explanation":"Katter kan ikke fly. De går, sitter og spinner."}}},
+{"id":"minecraft-0027","topic":"minecraft","ageGroup":"4-6","statements":["Grass is green on top.","Dirt is bright purple.","Sand is a light yellow."],"lieIndex":1,"explanation":"Dirt is brown, like real soil.","difficulty":1,"images":["🌍","🌱","🏜️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["草方块上面是绿色的。","泥土是亮紫色的。","沙子是浅黄色的。"],"explanation":"泥土是棕色的，就像真正的土。"},"nb":{"statements":["Gress er grønt på toppen.","Jord er knallfiolett.","Sand er lysegul."],"explanation":"Jord er brun, som ekte jord."}}},
+{"id":"minecraft-0028","topic":"minecraft","ageGroup":"4-6","statements":["Dolphins swim in the ocean.","Polar bears live in snowy places.","Squids live in the desert."],"lieIndex":2,"explanation":"Squids swim in water. There is no water to swim in a desert.","difficulty":1,"images":["🐬","❄️","🦑"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["海豚在海洋里游泳。","北极熊住在下雪的地方。","鱿鱼住在沙漠里。"],"explanation":"鱿鱼在水里游。沙漠里没有水可以游。"},"nb":{"statements":["Delfiner svømmer i havet.","Isbjørner bor på snødekte steder.","Blekksprut bor i ørkenen."],"explanation":"Blekkspruter svømmer i vann. I ørkenen er det ikke vann å svømme i."}}},
+{"id":"minecraft-0029","topic":"minecraft","ageGroup":"4-6","statements":["The sky is always dark.","Stars come out at night.","The sun comes up each morning."],"lieIndex":0,"explanation":"The game has day and night. The sun comes up and the sky gets light.","difficulty":1,"images":["🌑","⭐","🌅"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["天空总是黑的。","星星在晚上出来。","太阳每天早上升起。"],"explanation":"游戏里有白天和黑夜。太阳升起来，天空就亮了。"},"nb":{"statements":["Himmelen er alltid mørk.","Stjerner kommer fram om natten.","Sola står opp hver morgen."],"explanation":"Spillet har dag og natt. Sola står opp, og himmelen blir lys."}}},
+{"id":"minecraft-0030","topic":"minecraft","ageGroup":"4-6","statements":["You can build a house from wood.","Blocks cannot be picked up.","You can build a bridge."],"lieIndex":1,"explanation":"You can pick up blocks and put them down again to build things.","difficulty":1,"images":["🏠","🧱","🌉"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["你可以用木头盖房子。","方块不能被捡起来。","你可以建一座桥。"],"explanation":"你可以捡起方块，再放下来，用它们建造东西。"},"nb":{"statements":["Du kan bygge et hus av tre.","Blokker kan ikke plukkes opp.","Du kan bygge en bro."],"explanation":"Du kan plukke opp blokker og sette dem ned igjen for å bygge."}}},
+{"id":"minecraft-0031","topic":"minecraft","ageGroup":"4-6","statements":["A chest holds your things.","Ladders help you climb.","A ladder is a kind of food."],"lieIndex":2,"explanation":"A ladder is for climbing up and down. You cannot eat it.","difficulty":1,"images":["📦","🧗","🍽️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["箱子可以装你的东西。","梯子帮你往上爬。","梯子是一种食物。"],"explanation":"梯子是用来爬上爬下的，不能吃。"},"nb":{"statements":["En kiste rommer tingene dine.","Stiger hjelper deg å klatre.","En stige er en slags mat."],"explanation":"En stige er til å klatre opp og ned. Du kan ikke spise den."}}},
+{"id":"minecraft-0032","topic":"minecraft","ageGroup":"4-6","statements":["Pumpkins are bright blue.","You can grow pumpkins from seeds.","Watermelons are red inside."],"lieIndex":0,"explanation":"Pumpkins are orange, like at Halloween.","difficulty":1,"images":["🎃","🌱","🍉"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["南瓜是亮蓝色的。","你可以用种子种南瓜。","西瓜里面是红色的。"],"explanation":"南瓜是橙色的，就像万圣节那样。"},"nb":{"statements":["Gresskar er knallblå.","Du kan dyrke gresskar fra frø.","Vannmeloner er røde inni."],"explanation":"Gresskar er oransje, som til halloween."}}},
+{"id":"minecraft-0033","topic":"minecraft","ageGroup":"4-6","statements":["Rabbits hop.","Rabbits are bigger than houses.","Chickens flap their wings."],"lieIndex":1,"explanation":"Rabbits are small animals. They are much smaller than a house.","difficulty":1,"images":["🐰","🏠","🐔"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["兔子会蹦蹦跳跳。","兔子比房子还大。","鸡会拍动翅膀。"],"explanation":"兔子是小动物，比房子小得多。"},"nb":{"statements":["Kaniner hopper.","Kaniner er større enn hus.","Høner flakser med vingene."],"explanation":"Kaniner er små dyr. De er mye mindre enn et hus."}}},
+{"id":"minecraft-0034","topic":"minecraft","ageGroup":"4-6","statements":["Bats live in dark caves.","Spiders have many legs.","Bats walk on the ground and bark."],"lieIndex":2,"explanation":"Bats fly. They do not bark like dogs.","difficulty":1,"images":["🦇","🕷️","🐕"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蝙蝠住在黑暗的山洞里。","蜘蛛有很多条腿。","蝙蝠在地上走路还会汪汪叫。"],"explanation":"蝙蝠会飞，不会像小狗那样汪汪叫。"},"nb":{"statements":["Flaggermus bor i mørke huler.","Edderkopper har mange bein.","Flaggermus går på bakken og bjeffer."],"explanation":"Flaggermus flyr. De bjeffer ikke som hunder."}}},
+{"id":"minecraft-0035","topic":"minecraft","ageGroup":"4-6","statements":["Minecarts fly like planes.","Minecarts roll along rails.","Buckets can carry water."],"lieIndex":0,"explanation":"Minecarts roll on rails. They do not fly.","difficulty":1,"images":["🛩️","🚃","🌊"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["矿车像飞机一样飞。","矿车沿着铁轨滚动。","桶可以装水。"],"explanation":"矿车在铁轨上滚动，不会飞。"},"nb":{"statements":["Gruvevogner flyr som fly.","Gruvevogner ruller på skinner.","Bøtter kan bære vann."],"explanation":"Gruvevogner ruller på skinner. De flyr ikke."}}},
+{"id":"minecraft-0036","topic":"minecraft","ageGroup":"7-9","statements":["A crafting table is made from stone blocks.","A furnace can smelt iron ore into iron ingots.","Glass is made by smelting sand."],"lieIndex":0,"explanation":"A crafting table is made from four wooden planks, not stone.","difficulty":1,"images":["🔨","🔥","cube:sand"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["工作台是用石头方块做的。","熔炉可以把铁矿石烧成铁锭。","玻璃是用沙子烧制出来的。"],"explanation":"工作台是用四块木板做的，不是石头。"},"nb":{"statements":["Et arbeidsbord er laget av steinblokker.","En smelteovn kan smelte jernmalm til jernbarrer.","Glass lages ved å smelte sand."],"explanation":"Et arbeidsbord lages av fire planker, ikke stein."}}},
+{"id":"minecraft-0037","topic":"minecraft","ageGroup":"7-9","statements":["Feeding two cows wheat can make a baby calf.","Feeding two sheep wheat turns them into cows.","Shears can collect wool from a sheep."],"lieIndex":1,"explanation":"Feeding two sheep wheat makes a baby sheep, not a cow.","difficulty":1,"images":["🐮","🐑","✂️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["给两头奶牛喂小麦，可以生出小牛。","给两只绵羊喂小麦，它们会变成奶牛。","剪刀可以从绵羊身上剪下羊毛。"],"explanation":"给两只绵羊喂小麦会生出小羊，而不是变成奶牛。"},"nb":{"statements":["Hvis du gir to kuer hvete, kan de få en kalv.","Hvis du gir to sauer hvete, blir de til kuer.","Saks kan klippe ull av en sau."],"explanation":"Når to sauer får hvete, får de et lam, ikke en ku."}}},
+{"id":"minecraft-0038","topic":"minecraft","ageGroup":"7-9","statements":["A Nether portal frame is made from obsidian.","You can light a Nether portal with flint and steel.","A Nether portal frame is built from wooden planks."],"lieIndex":2,"explanation":"A Nether portal frame needs obsidian, not wooden planks.","difficulty":1,"images":["cube:obsidian","🔥","cube:wood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["下界传送门的框架是用黑曜石做的。","你可以用打火石点燃下界传送门。","下界传送门的框架是用木板搭的。"],"explanation":"下界传送门的框架要用黑曜石，不是木板。"},"nb":{"statements":["En Nether-portalramme lages av obsidian.","Du kan tenne en Nether-portal med flint og stål.","En Nether-portalramme bygges av planker."],"explanation":"En Nether-portalramme må være av obsidian, ikke planker."}}},
+{"id":"minecraft-0039","topic":"minecraft","ageGroup":"7-9","statements":["In Creative mode you have to eat to avoid hunger.","In Creative mode you can fly.","In Survival mode you gather things to make tools."],"lieIndex":0,"explanation":"In Creative mode you do not get hungry. You can fly and build freely.","difficulty":1,"images":["🍗","🕊️","⛏️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["在创造模式里，你必须吃东西才不会饿。","在创造模式里你可以飞行。","在生存模式里你要收集材料来制作工具。"],"explanation":"创造模式里你不会饿，还可以飞行、随意建造。"},"nb":{"statements":["I kreativ modus må du spise for ikke å bli sulten.","I kreativ modus kan du fly.","I overlevelsesmodus samler du ting for å lage verktøy."],"explanation":"I kreativ modus blir du ikke sulten. Du kan fly og bygge fritt."}}},
+{"id":"minecraft-0040","topic":"minecraft","ageGroup":"7-9","statements":["Sleeping in a bed can skip the night.","Sleeping in a bed makes zombies turn friendly.","A bed sets the place where you reappear."],"lieIndex":1,"explanation":"Zombies stay the same. Sleeping only skips the night and sets your spawn point.","difficulty":1,"images":["🛏️","🧟","📍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["睡在床上可以跳过夜晚。","睡在床上会让僵尸变友好。","床可以设置你重新出现的地点。"],"explanation":"僵尸不会变。睡觉只是跳过夜晚并设置出生点。"},"nb":{"statements":["Å sove i en seng kan hoppe over natta.","Å sove i en seng gjør zombier snille.","En seng bestemmer hvor du dukker opp igjen."],"explanation":"Zombiene blir ikke snille. Søvn hopper bare over natta og setter spawn-punktet ditt."}}},
+{"id":"minecraft-0041","topic":"minecraft","ageGroup":"7-9","statements":["Ghasts float in the Nether and shoot fireballs.","Creepers explode when they get close to you.","Skeletons spit fireballs."],"lieIndex":2,"explanation":"Skeletons shoot arrows from a bow. Ghasts are the fireball shooters.","difficulty":1,"images":["☁️","💥","💀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["恶魂漂浮在下界里，会发射火球。","苦力怕靠近你时会爆炸。","骷髅会喷火球。"],"explanation":"骷髅用弓射箭，发射火球的是恶魂。"},"nb":{"statements":["Ghaster svever i Nether og skyter ildkuler.","Creepere eksploderer når de kommer nær deg.","Skjeletter spytter ildkuler."],"explanation":"Skjeletter skyter piler med bue. Det er ghastene som skyter ildkuler."}}},
+{"id":"minecraft-0042","topic":"minecraft","ageGroup":"7-9","statements":["Diamonds are most often found deep underground.","Coal is common and easy to find.","Diamond ore is found floating in the clouds."],"lieIndex":2,"explanation":"Diamond ore is hidden deep underground, not in the clouds.","difficulty":1,"images":["cube:diamond","cube:coal","☁️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["钻石大多藏在很深的地下。","煤很常见，很容易找到。","钻石矿漂浮在云朵里。"],"explanation":"钻石矿藏在很深的地下，不在云里。"},"nb":{"statements":["Diamanter finnes oftest dypt under bakken.","Kull er vanlig og lett å finne.","Diamantmalm svever i skyene."],"explanation":"Diamantmalm gjemmer seg dypt under bakken, ikke i skyene."}}},
+{"id":"minecraft-0043","topic":"minecraft","ageGroup":"7-9","statements":["A hoe turns dirt into farmland.","You make farmland with a fishing rod.","Bone meal helps plants grow faster."],"lieIndex":1,"explanation":"Farmland is made by using a hoe on dirt. A fishing rod is for fishing.","difficulty":1,"images":["🌱","🎣","🦴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["锄头可以把泥土变成耕地。","你用鱼竿来制造耕地。","骨粉能让植物长得更快。"],"explanation":"耕地是用锄头锄泥土做成的，鱼竿是用来钓鱼的。"},"nb":{"statements":["En jordhakke gjør jord om til åkerjord.","Du lager åkerjord med en fiskestang.","Beinmel får planter til å vokse raskere."],"explanation":"Åkerjord lages ved å bruke en jordhakke på jord. Fiskestangen er til fiske."}}},
+{"id":"minecraft-0044","topic":"minecraft","ageGroup":"7-9","statements":["A tamed wolf wears a collar.","Pigs can be steered with a carrot on a stick.","A tamed wolf grows wings."],"lieIndex":2,"explanation":"Tamed wolves get a collar, but they never grow wings.","difficulty":1,"images":["🐕","🥕","🐺"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["被驯服的狼会戴上项圈。","用胡萝卜钓竿可以操控猪。","被驯服的狼会长出翅膀。"],"explanation":"被驯服的狼会戴项圈，但不会长翅膀。"},"nb":{"statements":["En temmet ulv har halsbånd.","Griser kan styres med en gulrot på en pinne.","En temmet ulv får vinger."],"explanation":"Temmede ulver får halsbånd, men de får aldri vinger."}}},
+{"id":"minecraft-0045","topic":"minecraft","ageGroup":"7-9","statements":["Endermen love to splash in water.","Endermen can pick up and carry some blocks.","Endermen get upset if you look at their eyes."],"lieIndex":0,"explanation":"Water hurts Endermen, so they try to stay away from it.","difficulty":1,"images":["💦","🟣","👀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["末影人喜欢在水里玩耍。","末影人可以拿起并搬运一些方块。","如果你盯着末影人的眼睛，它会生气。"],"explanation":"水会伤害末影人，所以它们会躲开水。"},"nb":{"statements":["Endermen elsker å plaske i vann.","Endermen kan plukke opp og bære noen blokker.","Endermen blir sinte hvis du ser dem i øynene."],"explanation":"Vann skader Endermen, så de prøver å holde seg unna."}}},
+{"id":"minecraft-0046","topic":"minecraft","ageGroup":"7-9","statements":["A lever can switch redstone power on and off.","Redstone ore is found underground.","Redstone dust grows on oak trees."],"lieIndex":2,"explanation":"Redstone ore is mined underground. It does not grow on trees.","difficulty":1,"images":["🕹️","⛏️","🌳"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["拉杆可以打开和关闭红石电力。","红石矿藏在地下。","红石粉长在橡树上。"],"explanation":"红石矿要在地下挖，不会长在树上。"},"nb":{"statements":["En spak kan slå redstone-strøm av og på.","Redstone-malm finnes under bakken.","Redstone-støv vokser på eiketrær."],"explanation":"Redstone-malm hakkes under bakken. Det vokser ikke på trær."}}},
+{"id":"minecraft-0047","topic":"minecraft","ageGroup":"7-9","statements":["Enchanting can give tools special powers.","An enchanting table is crafted from wool, carrots and sand.","An enchanting table needs a book, diamonds and obsidian."],"lieIndex":1,"explanation":"An enchanting table is crafted from a book, diamonds and obsidian.","difficulty":1,"images":["✨","🥕","📖"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["附魔可以让工具拥有特殊能力。","附魔台是用羊毛、胡萝卜和沙子合成的。","附魔台需要书、钻石和黑曜石。"],"explanation":"附魔台是用书、钻石和黑曜石合成的。"},"nb":{"statements":["Fortryllelse kan gi verktøy spesielle krefter.","Et fortryllelsesbord lages av ull, gulrøtter og sand.","Et fortryllelsesbord trenger en bok, diamanter og obsidian."],"explanation":"Et fortryllelsesbord lages av en bok, diamanter og obsidian."}}},
+{"id":"minecraft-0048","topic":"minecraft","ageGroup":"7-9","statements":["Iron armor is weaker than leather armor.","Diamond armor protects better than iron armor.","You can wear armor to take less damage."],"lieIndex":0,"explanation":"Iron armor protects better than leather armor.","difficulty":1,"images":["🛡️","cube:diamond","cube:iron"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["铁盔甲比皮革盔甲弱。","钻石盔甲比铁盔甲的保护更好。","穿上盔甲可以少受伤害。"],"explanation":"铁盔甲比皮革盔甲的保护更好。"},"nb":{"statements":["Jernrustning er svakere enn lærrustning.","Diamantrustning beskytter bedre enn jernrustning.","Du kan ha på deg rustning for å ta mindre skade."],"explanation":"Jernrustning beskytter bedre enn lærrustning."}}},
+{"id":"minecraft-0049","topic":"minecraft","ageGroup":"7-9","statements":["Gravel and sand fall when nothing holds them up.","Water can never be moved in a bucket.","Cobblestone is what you get by mining stone."],"lieIndex":1,"explanation":"You can scoop water into a bucket and pour it somewhere else.","difficulty":1,"images":["cube:sand","cube:water","cube:stone"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["沙砾和沙子在没有东西支撑时会掉落。","水永远不能用桶搬运。","挖石头会得到圆石。"],"explanation":"你可以用桶舀起水，再倒到别的地方。"},"nb":{"statements":["Grus og sand faller når ingenting holder dem oppe.","Vann kan aldri flyttes med en bøtte.","Brostein får du ved å hakke stein."],"explanation":"Du kan øse vann opp i en bøtte og helle det et annet sted."}}},
+{"id":"minecraft-0050","topic":"minecraft","ageGroup":"7-9","statements":["Torches can be placed to light up dark caves.","A jack o'lantern is made from a pumpkin and a torch.","A torch is crafted from a stick and a snowball."],"lieIndex":2,"explanation":"A torch is crafted from a stick and coal or charcoal.","difficulty":1,"images":["🔦","🎃","cube:snow"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火把可以放置在黑暗的洞穴里照明。","南瓜灯是用南瓜和火把做的。","火把是用木棍和雪球合成的。"],"explanation":"火把是用木棍加煤或木炭合成的。"},"nb":{"statements":["Fakler kan settes opp for å lyse opp mørke huler.","En gresskarlykt lages av et gresskar og en fakkel.","En fakkel lages av en pinne og en snøball."],"explanation":"En fakkel lages av en pinne og kull eller trekull."}}},
+{"id":"minecraft-0051","topic":"minecraft","ageGroup":"7-9","statements":["Cactus grows in sandy deserts.","Touching a cactus can hurt you.","Cactus grows best in icy snow."],"lieIndex":2,"explanation":"Cactus needs sand and warmth. It grows in deserts, not in snow.","difficulty":1,"images":["🏜️","🌵","cube:ice"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["仙人掌长在沙漠的沙地上。","碰到仙人掌会受伤。","仙人掌最适合长在冰天雪地里。"],"explanation":"仙人掌需要沙子和温暖，长在沙漠里，不长在雪地里。"},"nb":{"statements":["Kaktus vokser i sandørkener.","Det kan gjøre vondt å ta på en kaktus.","Kaktus vokser best i is og snø."],"explanation":"Kaktus trenger sand og varme. Den vokser i ørkener, ikke i snø."}}},
+{"id":"minecraft-0052","topic":"minecraft","ageGroup":"7-9","statements":["Sugar cane grows next to water.","Wheat needs seeds to be planted.","Carrots grow best on the top of a mountain of ice."],"lieIndex":2,"explanation":"Carrots are planted in farmland made from dirt, not on ice.","difficulty":1,"images":["cube:water","🌾","🥕"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["甘蔗长在水边。","种小麦需要种子。","胡萝卜最适合种在冰山顶上。"],"explanation":"胡萝卜种在用泥土做成的耕地上，不是冰上。"},"nb":{"statements":["Sukkerrør vokser ved siden av vann.","Hvete må plantes med frø.","Gulrøtter vokser best på toppen av et isfjell."],"explanation":"Gulrøtter plantes i åkerjord laget av jord, ikke på is."}}},
+{"id":"minecraft-0053","topic":"minecraft","ageGroup":"7-9","statements":["A map helps you see where you have been.","A compass points to where your world begins.","A clock only works if you carry coal."],"lieIndex":2,"explanation":"A clock shows the time of day. It does not need coal.","difficulty":1,"images":["🗺️","🧭","🕐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地图帮你看到自己去过哪里。","指南针指向你世界开始的地方。","时钟只有带着煤才能用。"],"explanation":"时钟显示一天中的时间，不需要煤。"},"nb":{"statements":["Et kart hjelper deg å se hvor du har vært.","Et kompass peker mot der verdenen din starter.","En klokke virker bare hvis du har kull med deg."],"explanation":"En klokke viser tiden på dagen. Den trenger ikke kull."}}},
+{"id":"minecraft-0054","topic":"minecraft","ageGroup":"7-9","statements":["Iron golems are made of gold blocks.","Iron golems are big and strong.","Snow golems throw snowballs."],"lieIndex":0,"explanation":"Iron golems are built from iron blocks and a pumpkin head.","difficulty":1,"images":["cube:gold","🤖","⛄"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["铁傀儡是用金块做的。","铁傀儡又高大又强壮。","雪傀儡会扔雪球。"],"explanation":"铁傀儡是用铁块和南瓜头做的。"},"nb":{"statements":["Jerngolemer er laget av gullblokker.","Jerngolemer er store og sterke.","Snøgolemer kaster snøballer."],"explanation":"Jerngolemer bygges av jernblokker og et gresskarhode."}}},
+{"id":"minecraft-0055","topic":"minecraft","ageGroup":"7-9","statements":["TNT is made with gunpowder and sand.","Gunpowder comes from sheep.","Creepers can drop gunpowder."],"lieIndex":1,"explanation":"Gunpowder comes from creepers and some other mobs, not sheep.","difficulty":1,"images":["💥","🐑","🟩"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["TNT是用火药和沙子做的。","火药来自绵羊。","苦力怕可以掉落火药。"],"explanation":"火药来自苦力怕等怪物，不是绵羊。"},"nb":{"statements":["TNT lages av krutt og sand.","Krutt kommer fra sauer.","Creepere kan gi fra seg krutt."],"explanation":"Krutt kommer fra creepere og noen andre monstre, ikke fra sauer."}}},
+{"id":"minecraft-0056","topic":"minecraft","ageGroup":"7-9","statements":["Mushrooms can grow in dark places.","Stew can be made in a bowl.","Lava is cold to touch."],"lieIndex":2,"explanation":"Lava is very hot and can set you on fire.","difficulty":1,"images":["🍄","🥣","cube:lava"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蘑菇可以长在黑暗的地方。","炖菜可以放在碗里做。","岩浆摸起来是冰凉的。"],"explanation":"岩浆非常烫，会让你着火。"},"nb":{"statements":["Sopp kan vokse på mørke steder.","Lapskaus kan lages i en bolle.","Lava er kald å ta på."],"explanation":"Lava er veldig varm og kan sette deg i brann."}}},
+{"id":"minecraft-0057","topic":"minecraft","ageGroup":"10-12","statements":["Silk Touch lets you mine a block of glass and keep it.","Sponges can soak up water.","Bedrock can be mined easily with an iron pickaxe."],"lieIndex":2,"explanation":"Bedrock cannot be broken in normal Survival play, even with the best pickaxe.","difficulty":2,"images":["🔍","🧽","cube:stone"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["精准采集可以让你挖下玻璃并保留它。","海绵可以吸水。","用铁镐就能轻松挖掉基岩。"],"explanation":"在普通生存模式里，基岩连最好的镐也挖不动。"},"nb":{"statements":["Silk Touch lar deg hakke glass og beholde det.","Svamper kan suge opp vann.","Grunnfjell kan hakkes lett med en jernhakke."],"explanation":"Grunnfjell kan ikke brytes i vanlig overlevelsesmodus, selv med den beste hakka."}}},
+{"id":"minecraft-0058","topic":"minecraft","ageGroup":"10-12","statements":["Eyes of Ender help you find a stronghold.","A stronghold is a floating castle in the sky.","The End portal is hidden inside a stronghold."],"lieIndex":1,"explanation":"Strongholds are hidden underground, not in the sky.","difficulty":2,"images":["👁️","🏰","🌌"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["末影之眼可以帮你找到要塞。","要塞是漂浮在天空中的城堡。","末地传送门藏在要塞里面。"],"explanation":"要塞藏在地下，不在天空中。"},"nb":{"statements":["Enderøyne hjelper deg å finne en festning.","En festning er et flytende slott i himmelen.","End-portalen er skjult inne i en festning."],"explanation":"Festninger ligger skjult under bakken, ikke i himmelen."}}},
+{"id":"minecraft-0059","topic":"minecraft","ageGroup":"10-12","statements":["Blazes live in Nether fortresses.","Blaze rods can be made into blaze powder.","Blazes are found swimming in ocean monuments."],"lieIndex":2,"explanation":"Blazes live in Nether fortresses. Guardians guard ocean monuments.","difficulty":2,"images":["🔥","⚗️","🌊"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["烈焰人住在下界要塞里。","烈焰棒可以做成烈焰粉。","烈焰人生活在海底神殿里游泳。"],"explanation":"烈焰人住在下界要塞里，守卫海底神殿的是守卫者。"},"nb":{"statements":["Blaze lever i Nether-festninger.","Blazestaver kan lages om til blazepulver.","Blaze svømmer rundt i havmonumenter."],"explanation":"Blaze bor i Nether-festninger. Det er guardianer som vokter havmonumenter."}}},
+{"id":"minecraft-0060","topic":"minecraft","ageGroup":"10-12","statements":["A zombie villager can never be turned back into a villager.","Villagers trade with players for emeralds.","Villagers have jobs such as farmer or librarian."],"lieIndex":0,"explanation":"A zombie villager can be cured with a splash potion of weakness and a golden apple.","difficulty":2,"images":["🧟","💚","📚"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["僵尸村民永远不能变回村民。","村民会和玩家用绿宝石交易。","村民有农民、图书管理员等职业。"],"explanation":"僵尸村民可以用虚弱喷溅药水和金苹果治好。"},"nb":{"statements":["En zombielandsbyboer kan aldri bli en vanlig landsbyboer igjen.","Landsbyboere handler med spillere mot smaragder.","Landsbyboere har yrker som bonde eller bibliotekar."],"explanation":"En zombielandsbyboer kan kureres med en svakhetsdrikk og et gulleple."}}},
+{"id":"minecraft-0061","topic":"minecraft","ageGroup":"10-12","statements":["One block in the Nether is like eight blocks in the Overworld.","Water works the same in the Nether as in the Overworld.","Piglins trade items for gold ingots."],"lieIndex":1,"explanation":"Water evaporates in the Nether, so you cannot place it there.","difficulty":2,"images":["🧭","cube:water","cube:gold"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["下界里的一格距离相当于主世界里的八格。","水在下界和在主世界里的作用一样。","猪灵会用物品交换金锭。"],"explanation":"水在下界会蒸发，所以不能放在那里。"},"nb":{"statements":["Én blokk i Nether er som åtte blokker i Overworld.","Vann fungerer likt i Nether som i Overworld.","Piglins bytter til seg gullbarrer mot gjenstander."],"explanation":"Vann fordamper i Nether, så du kan ikke plassere det der."}}},
+{"id":"minecraft-0062","topic":"minecraft","ageGroup":"10-12","statements":["Guardians protect ocean monuments.","Sponges are found in ocean monuments.","Ocean monuments are found high on snowy mountains."],"lieIndex":2,"explanation":"Ocean monuments are found in deep ocean water, not on mountains.","difficulty":2,"images":["🐡","🧽","🏔️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["守卫者保护着海底神殿。","海绵可以在海底神殿里找到。","海底神殿位于积雪的高山上。"],"explanation":"海底神殿在深海里，不在高山上。"},"nb":{"statements":["Guardianer vokter havmonumenter.","Svamper finnes i havmonumenter.","Havmonumenter ligger høyt oppe på snødekte fjell."],"explanation":"Havmonumenter ligger i dypt havvann, ikke på fjell."}}},
+{"id":"minecraft-0063","topic":"minecraft","ageGroup":"10-12","statements":["Gold tools last longer than diamond tools.","Diamond tools last longer than iron tools.","Stone tools last longer than wooden tools."],"lieIndex":0,"explanation":"Gold tools wear out very fast. Diamond tools last much longer.","difficulty":2,"images":["cube:gold","cube:diamond","cube:stone"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金工具比钻石工具更耐用。","钻石工具比铁工具更耐用。","石工具比木工具更耐用。"],"explanation":"金工具损坏得很快，钻石工具耐用得多。"},"nb":{"statements":["Gullverktøy varer lenger enn diamantverktøy.","Diamantverktøy varer lenger enn jernverktøy.","Steinverktøy varer lenger enn treverktøy."],"explanation":"Gullverktøy slites raskt. Diamantverktøy varer mye lenger."}}},
+{"id":"minecraft-0064","topic":"minecraft","ageGroup":"10-12","statements":["Mushroom fields are a rare biome.","Hostile monsters spawn all the time on mushroom fields.","Mooshrooms are red cows found in mushroom fields."],"lieIndex":1,"explanation":"Hostile monsters do not spawn naturally on mushroom fields.","difficulty":2,"images":["🍄","🧟","🐮"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蘑菇岛是一种稀有的生物群系。","敌对怪物总是会在蘑菇岛上生成。","哞菇是长在蘑菇岛上的红色奶牛。"],"explanation":"敌对怪物不会在蘑菇岛上自然生成。"},"nb":{"statements":["Soppøyer er et sjeldent biom.","Fiendtlige monstre dukker hele tiden opp på soppøyer.","Mooshroomer er røde kuer som finnes på soppøyer."],"explanation":"Fiendtlige monstre dukker ikke opp av seg selv på soppøyer."}}},
+{"id":"minecraft-0065","topic":"minecraft","ageGroup":"10-12","statements":["Falling into water can save you from fall damage.","A boat can carry you across a lake.","A boat only works on land."],"lieIndex":2,"explanation":"Boats are made for water. They float on it, so they do not work on land.","difficulty":2,"images":["💧","⛵","🏜️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["掉进水里可以避免摔落伤害。","船可以载你渡过湖泊。","船只能在陆地上使用。"],"explanation":"船是为水而造的，它漂浮在水面上，所以在陆地上不好用。"},"nb":{"statements":["Å lande i vann kan redde deg fra fallskade.","En båt kan frakte deg over en innsjø.","En båt virker bare på land."],"explanation":"Båter er laget for vann. De flyter, så de fungerer ikke på land."}}},
+{"id":"minecraft-0066","topic":"minecraft","ageGroup":"10-12","statements":["Beacons are made using a Nether star.","Nether stars come from defeating the Wither.","Nether stars are dug up in the Overworld like coal."],"lieIndex":2,"explanation":"Nether stars drop from the Wither boss, not from digging.","difficulty":2,"images":["🌟","🌑","cube:coal"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["信标是用下界之星合成的。","下界之星来自击败凋灵。","下界之星像煤一样在主世界挖出来。"],"explanation":"下界之星来自凋灵首领，不是挖出来的。"},"nb":{"statements":["Beacons lages med en Nether-stjerne.","Nether-stjerner kommer fra å beseire Wither.","Nether-stjerner graves opp i Overworld som kull."],"explanation":"Nether-stjerner kommer fra Wither-sjefen, ikke fra graving."}}},
+{"id":"minecraft-0067","topic":"minecraft","ageGroup":"10-12","statements":["Notch is the nickname of Minecraft's first creator.","Minecraft was first called Cave Game.","Mojang is based in Brazil."],"lieIndex":2,"explanation":"Mojang started in Sweden, so it is not based in Brazil.","difficulty":2,"images":["👨‍💻","⛰️","🌎"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["Notch 是 Minecraft 第一位创作者的昵称。","Minecraft 最初叫“洞穴游戏”。","Mojang 的总部在巴西。"],"explanation":"Mojang 起源于瑞典，不在巴西。"},"nb":{"statements":["Notch er kallenavnet til Minecrafts første skaper.","Minecraft het først Cave Game.","Mojang holder til i Brasil."],"explanation":"Mojang startet i Sverige, så de holder ikke til i Brasil."}}},
+{"id":"minecraft-0068","topic":"minecraft","ageGroup":"10-12","statements":["Tamed cats can be told to sit.","Phantoms can appear if you go many nights without sleep.","Cats can be tamed with a golden apple."],"lieIndex":2,"explanation":"Cats are tamed with raw cod or raw salmon, not a golden apple.","difficulty":2,"images":["🐱","🦇","🍎"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["被驯服的猫可以让它坐下。","如果你连续好几个晚上不睡觉，幻翼可能会出现。","猫可以用金苹果驯服。"],"explanation":"猫要用生鳕鱼或生鲑鱼驯服，不是金苹果。"},"nb":{"statements":["Temmede katter kan få beskjed om å sitte.","Fantomer kan dukke opp hvis du er våken mange netter på rad.","Katter kan temmes med et gulleple."],"explanation":"Katter temmes med rå torsk eller rå laks, ikke et gulleple."}}},
+{"id":"minecraft-0069","topic":"minecraft","ageGroup":"10-12","statements":["Redstone repeaters make a signal move faster than a wire.","Pistons can push blocks.","A button can send a short redstone signal."],"lieIndex":0,"explanation":"Repeaters add a small delay and boost the signal. They do not speed it up.","difficulty":2,"images":["⏩","🔧","🔘"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["红石中继器能让信号比导线传得更快。","活塞可以推动方块。","按钮可以发出短暂的红石信号。"],"explanation":"中继器会增加一点延迟并增强信号，不会让它变快。"},"nb":{"statements":["Redstone-repeatere får signalet til å gå raskere enn en ledning.","Stempler kan skyve blokker.","En knapp kan sende et kort redstone-signal."],"explanation":"Repeatere gir en liten forsinkelse og forsterker signalet. De gjør det ikke raskere."}}},
+{"id":"minecraft-0070","topic":"minecraft","ageGroup":"10-12","statements":["Fire can spread to wooden blocks.","Fire spreads across stone blocks.","Water can put out a fire."],"lieIndex":1,"explanation":"Stone cannot burn, so fire does not spread across it.","difficulty":2,"images":["🔥","cube:stone","cube:water"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火可以蔓延到木头方块上。","火会在石头方块上蔓延。","水可以扑灭火。"],"explanation":"石头不会燃烧，所以火不会在上面蔓延。"},"nb":{"statements":["Ild kan spre seg til trebokker.","Ild sprer seg over steinblokker.","Vann kan slukke en brann."],"explanation":"Stein brenner ikke, så ilden sprer seg ikke over den."}}},
+{"id":"minecraft-0071","topic":"minecraft","ageGroup":"10-12","statements":["Potions are brewed in a brewing stand.","Nether wart is a key ingredient for many potions.","Brewing stands are powered by redstone dust."],"lieIndex":2,"explanation":"Brewing stands are fueled by blaze powder, not redstone dust.","difficulty":2,"images":["⚗️","🍄","🔴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["药水在酿造台里酿造。","下界疣是很多药水的关键原料。","酿造台由红石粉提供动力。"],"explanation":"酿造台的燃料是烈焰粉，不是红石粉。"},"nb":{"statements":["Eliksirer brygges i et bryggestativ.","Nether-vorte er en viktig ingrediens i mange eliksirer.","Bryggestativer drives av redstone-støv."],"explanation":"Bryggestativ får brensel fra blazepulver, ikke redstone-støv."}}},
+{"id":"minecraft-0072","topic":"minecraft","ageGroup":"10-12","statements":["Diamond tools can be crafted from iron ingots.","Iron pickaxes can mine diamond ore.","Stone pickaxes can mine iron ore."],"lieIndex":0,"explanation":"Diamond tools are crafted from diamonds, not iron ingots.","difficulty":2,"images":["cube:iron","cube:diamond","cube:stone"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["钻石工具可以用铁锭合成。","铁镐可以挖钻石矿。","石镐可以挖铁矿。"],"explanation":"钻石工具要用钻石合成，不是铁锭。"},"nb":{"statements":["Diamantverktøy kan lages av jernbarrer.","Jernhakker kan hakke diamantmalm.","Steinhakker kan hakke jernmalm."],"explanation":"Diamantverktøy lages av diamanter, ikke jernbarrer."}}},
+{"id":"minecraft-0073","topic":"minecraft","ageGroup":"10-12","statements":["The Ender Dragon is a boss.","The Ender Dragon lives in the Nether.","Ender crystals help heal the Ender Dragon."],"lieIndex":1,"explanation":"The Ender Dragon lives in the End, not the Nether.","difficulty":2,"images":["🐉","cube:lava","💎"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["末影龙是一个首领怪物。","末影龙住在下界。","末影水晶可以帮末影龙恢复。"],"explanation":"末影龙住在末地，不是下界。"},"nb":{"statements":["Enderdragen er en sjef.","Enderdragen bor i Nether.","Ender-krystaller hjelper Enderdragen å lege seg."],"explanation":"Enderdragen bor i End, ikke i Nether."}}},
+{"id":"minecraft-0074","topic":"minecraft","ageGroup":"10-12","statements":["Pigs can be bred with carrots.","Wolves can be bred with meat.","Chickens can be bred with sand."],"lieIndex":2,"explanation":"Chickens are bred with seeds, not sand.","difficulty":2,"images":["🥕","🐺","cube:sand"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["可以用胡萝卜让猪繁殖。","可以用肉让狼繁殖。","可以用沙子让鸡繁殖。"],"explanation":"鸡用种子繁殖，不是沙子。"},"nb":{"statements":["Griser kan avles med gulrøtter.","Ulver kan avles med kjøtt.","Høner kan avles med sand."],"explanation":"Høner avles med frø, ikke sand."}}},
+{"id":"minecraft-0075","topic":"minecraft","ageGroup":"10-12","statements":["Snow golems are made from stone bricks.","Snow golems throw snowballs at monsters.","Iron golems help guard villages."],"lieIndex":0,"explanation":"Snow golems are built from two snow blocks and a pumpkin head.","difficulty":2,"images":["🧱","⛄","🤖"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["雪傀儡是用石砖做的。","雪傀儡会向怪物扔雪球。","铁傀儡会帮忙守卫村庄。"],"explanation":"雪傀儡是用两个雪块和一个南瓜头做成的。"},"nb":{"statements":["Snøgolemer er laget av steinmurstein.","Snøgolemer kaster snøballer på monstre.","Jerngolemer hjelper til med å vokte landsbyer."],"explanation":"Snøgolemer bygges av to snøblokker og et gresskarhode."}}},
+{"id":"minecraft-0076","topic":"minecraft","ageGroup":"10-12","statements":["Minecraft has a Java Edition and a Bedrock Edition.","Minecraft was first made in the 1980s.","Minecraft is sold on many devices."],"lieIndex":1,"explanation":"Minecraft was first released in 2009, not the 1980s.","difficulty":2,"images":["💻","📅","📱"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["Minecraft 有 Java 版和基岩版。","Minecraft 最早是在20世纪80年代开发的。","Minecraft 可以在很多设备上买到。"],"explanation":"Minecraft 首次发布于2009年，不是80年代。"},"nb":{"statements":["Minecraft har en Java Edition og en Bedrock Edition.","Minecraft ble først laget på 1980-tallet.","Minecraft selges på mange enheter."],"explanation":"Minecraft kom først ut i 2009, ikke på 1980-tallet."}}},
+{"id":"minecraft-0077","topic":"minecraft","ageGroup":"10-12","statements":["Fishing can bring up fish and sometimes treasure.","Gravel can drop flint when mined.","Flint and steel is crafted from two sticks."],"lieIndex":2,"explanation":"Flint and steel is crafted from an iron ingot and a piece of flint.","difficulty":2,"images":["🎣","cube:stone","🔥"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["钓鱼可以钓到鱼，有时还能钓到宝物。","挖砂砾有时会掉落燧石。","打火石是用两根木棍合成的。"],"explanation":"打火石是用一个铁锭和一块燧石合成的。"},"nb":{"statements":["Fiske kan gi fisk og noen ganger skatter.","Grus kan gi flint når du hakker det.","Flint og stål lages av to pinner."],"explanation":"Flint og stål lages av en jernbarre og en flintbit."}}},
+{"id":"minecraft-0078","topic":"minecraft","ageGroup":"13+","statements":["Microsoft announced its purchase of Mojang in 2014.","Mojang was founded in Brazil by a team of ten programmers.","Markus Persson is also known by the nickname Notch."],"lieIndex":1,"explanation":"Mojang is a Swedish studio, started in Stockholm, not in Brazil.","difficulty":2,"images":["🏢","🌎","👨‍💻"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["微软在2014年宣布收购 Mojang。","Mojang 是十位程序员在巴西创立的。","马库斯·佩尔松也被称为“Notch”。"],"explanation":"Mojang 是一家瑞典工作室，起源于斯德哥尔摩，不是在巴西。"},"nb":{"statements":["Microsoft kunngjorde kjøpet av Mojang i 2014.","Mojang ble grunnlagt i Brasil av ti programmerere.","Markus Persson er også kjent under kallenavnet Notch."],"explanation":"Mojang er et svensk studio som startet i Stockholm, ikke i Brasil."}}},
+{"id":"minecraft-0079","topic":"minecraft","ageGroup":"13+","statements":["The full 1.0 release of Minecraft came out in 2008.","The first public version, Minecraft Classic, ran in a web browser.","Jens Bergensten, known as Jeb, became the lead developer after Notch."],"lieIndex":0,"explanation":"The full 1.0 release came in November 2011. The game was first shown publicly in 2009.","difficulty":2,"images":["📅","🌐","👨‍💻"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["Minecraft 的 1.0 正式版在2008年发布。","第一个公开版本 Minecraft Classic 是在网页浏览器里运行的。","詹斯·贝尔格斯滕（Jeb）在 Notch 之后成为首席开发者。"],"explanation":"1.0 正式版发布于2011年11月，游戏最早在2009年公开。"},"nb":{"statements":["Den fullstendige 1.0-utgaven av Minecraft kom ut i 2008.","Den første offentlige versjonen, Minecraft Classic, kjørte i en nettleser.","Jens Bergensten, kalt Jeb, ble hovedutvikler etter Notch."],"explanation":"Den fullstendige 1.0-utgaven kom i november 2011. Spillet ble først vist offentlig i 2009."}}},
+{"id":"minecraft-0080","topic":"minecraft","ageGroup":"13+","statements":["The Nether is scaled so one block there equals eight blocks in the Overworld.","A Nether portal links to the Nether at a matching spot.","Beds work normally in the Nether, letting you skip the night there."],"lieIndex":2,"explanation":"Beds explode in the Nether and the End, so you cannot sleep there.","difficulty":2,"images":["🧭","cube:obsidian","🛏️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["下界是按比例缩小的，那里的一格相当于主世界的八格。","下界传送门会连接到下界里对应的位置。","床在下界里能正常使用，让你跳过夜晚。"],"explanation":"床在下界和末地会爆炸，所以不能在那里睡觉。"},"nb":{"statements":["Nether er skalert slik at én blokk tilsvarer åtte blokker i Overworld.","En Nether-portal kobler til Nether på et tilsvarende sted.","Senger virker normalt i Nether, så du kan hoppe over natta der."],"explanation":"Senger eksploderer i Nether og End, så du kan ikke sove der."}}},
+{"id":"minecraft-0081","topic":"minecraft","ageGroup":"13+","statements":["A Wither is summoned with soul sand and three Wither skeleton skulls.","The Ender Dragon must be summoned by building a statue of gold blocks.","Ender crystals on top of obsidian pillars heal the dragon."],"lieIndex":1,"explanation":"The Ender Dragon is already in the End when you arrive. You do not summon it with gold.","difficulty":2,"images":["🌑","cube:gold","💎"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["凋灵是用灵魂沙和三个凋灵骷髅头召唤的。","要召唤末影龙，必须用金块搭一座雕像。","黑曜石柱顶上的末影水晶可以让龙恢复。"],"explanation":"你到达末地时，末影龙已经在那里了，不用金块召唤。"},"nb":{"statements":["En Wither kalles fram med sjelesand og tre Wither-skjelettskaller.","Enderdragen må kalles fram ved å bygge en statue av gullblokker.","Ender-krystaller oppå obsidiansøyler får dragen til å lege seg."],"explanation":"Enderdragen er allerede i End når du kommer dit. Den kalles ikke fram med gull."}}},
+{"id":"minecraft-0082","topic":"minecraft","ageGroup":"13+","statements":["A redstone signal travels only 3 blocks before it fades away.","A repeater can refresh a redstone signal.","A sticky piston can pull a block back."],"lieIndex":0,"explanation":"A redstone signal can travel about 15 blocks along dust before it needs a repeater.","difficulty":2,"images":["🔴","🔁","🔧"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["红石信号只能传播3格就会消失。","中继器可以刷新红石信号。","黏性活塞可以把方块拉回来。"],"explanation":"红石信号沿着红石粉大约能传15格，之后就需要中继器。"},"nb":{"statements":["Et redstone-signal går bare 3 blokker før det forsvinner.","En repeater kan friske opp et redstone-signal.","Et klissete stempel kan trekke en blokk tilbake."],"explanation":"Et redstone-signal kan gå omtrent 15 blokker langs støv før det trenger en repeater."}}},
+{"id":"minecraft-0083","topic":"minecraft","ageGroup":"13+","statements":["A piston can push up to twelve blocks at once.","Obsidian cannot be pushed by a piston.","A hopper moves items only into the air."],"lieIndex":2,"explanation":"A hopper pulls items into itself and passes them into a container below or beside it.","difficulty":2,"images":["🔧","cube:obsidian","📦"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["一个活塞一次最多能推动十二个方块。","活塞推不动黑曜石。","漏斗只能把物品送进空气里。"],"explanation":"漏斗会吸入物品，再把它们送进下方或旁边的容器。"},"nb":{"statements":["Et stempel kan skyve opptil tolv blokker på én gang.","Obsidian kan ikke skyves av et stempel.","En trakt flytter bare gjenstander ut i lufta."],"explanation":"En trakt trekker inn gjenstander og sender dem til en beholder under eller ved siden av."}}},
+{"id":"minecraft-0084","topic":"minecraft","ageGroup":"13+","statements":["Mending makes a tool break faster.","Silk Touch lets you collect blocks like glass or ice.","Unbreaking helps tools last longer."],"lieIndex":0,"explanation":"Mending uses experience to repair an item, so it keeps tools from wearing out.","difficulty":2,"images":["✨","🔍","⛏️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["经验修补会让工具损坏得更快。","精准采集可以让你收集玻璃或冰这样的方块。","耐久附魔能让工具更耐用。"],"explanation":"经验修补会用经验值修复物品，让工具不容易用坏。"},"nb":{"statements":["Mending får et verktøy til å gå raskere i stykker.","Silk Touch lar deg samle blokker som glass eller is.","Unbreaking hjelper verktøy å vare lenger."],"explanation":"Mending bruker erfaring til å reparere en gjenstand, så verktøyet slites ikke ut."}}},
+{"id":"minecraft-0085","topic":"minecraft","ageGroup":"13+","statements":["A potion of night vision can be brewed using a golden carrot.","A potion of swiftness can be brewed using sugar.","A potion of fire resistance is brewed with a snowball."],"lieIndex":2,"explanation":"Fire resistance is brewed with magma cream, not a snowball.","difficulty":2,"images":["🥕","🍬","cube:snow"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["夜视药水可以用金胡萝卜酿造。","迅捷药水可以用糖酿造。","抗火药水是用雪球酿造的。"],"explanation":"抗火药水是用岩浆膏酿造的，不是雪球。"},"nb":{"statements":["En nattsynseliksir kan brygges med en gullgulrot.","En fartseliksir kan brygges med sukker.","En eliksir for brannmotstand brygges med en snøball."],"explanation":"Brannmotstand brygges med magmakrem, ikke en snøball."}}},
+{"id":"minecraft-0086","topic":"minecraft","ageGroup":"13+","statements":["Piglins become interested when a player holds gold.","Piglins attack you more if you wear gold armor.","Gold ingots can be traded to piglins for other items."],"lieIndex":1,"explanation":"Wearing even one piece of gold armor makes piglins leave you alone, unless you upset them.","difficulty":2,"images":["cube:gold","🛡️","🐷"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["玩家拿着金子时，猪灵会感兴趣。","穿金盔甲会让猪灵更爱攻击你。","金锭可以和猪灵交换其他物品。"],"explanation":"哪怕只穿一件金盔甲，猪灵也不会主动攻击你，除非你惹恼它们。"},"nb":{"statements":["Piglins blir interesserte når en spiller holder gull.","Piglins angriper deg mer hvis du har på gullrustning.","Gullbarrer kan byttes mot andre gjenstander hos piglins."],"explanation":"Selv én del gullrustning gjør at piglins lar deg være i fred, med mindre du plager dem."}}},
+{"id":"minecraft-0087","topic":"minecraft","ageGroup":"13+","statements":["Fire on netherrack can keep burning forever.","Nether fortresses contain Nether wart.","Ghasts are found in the End."],"lieIndex":2,"explanation":"Ghasts live in the Nether, not the End.","difficulty":2,"images":["🔥","🍄","☁️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["下界岩上的火可以一直烧下去。","下界要塞里有下界疣。","恶魂生活在末地。"],"explanation":"恶魂住在下界，不是末地。"},"nb":{"statements":["Ild på netherrack kan brenne for alltid.","Nether-festninger inneholder Nether-vorter.","Ghaster finnes i End."],"explanation":"Ghaster bor i Nether, ikke i End."}}},
+{"id":"minecraft-0088","topic":"minecraft","ageGroup":"13+","statements":["The best enchantment option at a table needs player level 30.","Enchanting at a table uses lapis lazuli.","Enchanting at an enchanting table is completely free."],"lieIndex":2,"explanation":"Using an enchanting table costs lapis lazuli and experience levels.","difficulty":2,"images":["✨","🔷","🆓"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["附魔台上最高的附魔选项需要玩家达到30级。","在附魔台附魔需要青金石。","在附魔台附魔是完全免费的。"],"explanation":"使用附魔台要花青金石和经验等级。"},"nb":{"statements":["Det beste fortryllelsesalternativet ved bordet krever at spilleren har nivå 30.","Fortrylling ved et bord bruker lapis lazuli.","Fortrylling ved et fortryllelsesbord er helt gratis."],"explanation":"Fortryllelsesbordet koster lapis lazuli og erfaringsnivåer."}}},
+{"id":"minecraft-0089","topic":"minecraft","ageGroup":"13+","statements":["Netherite items do not burn in lava.","A netherite ingot is crafted from netherite scraps and gold ingots.","Netherite armor is weaker than leather armor."],"lieIndex":2,"explanation":"Netherite is the strongest armor tier, stronger than diamond and far stronger than leather.","difficulty":2,"images":["cube:lava","⛏️","🛡️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["下界合金物品不会被岩浆烧毁。","下界合金锭是用下界合金碎片和金锭合成的。","下界合金盔甲比皮革盔甲更弱。"],"explanation":"下界合金是最强的盔甲等级，比钻石强，比皮革强得多。"},"nb":{"statements":["Netherite-gjenstander brenner ikke i lava.","En netherite-barre lages av netherite-skrap og gullbarrer.","Netherite-rustning er svakere enn lærrustning."],"explanation":"Netherite er det sterkeste rustningsnivået, sterkere enn diamant og mye sterkere enn lær."}}},
+{"id":"minecraft-0090","topic":"minecraft","ageGroup":"13+","statements":["You arrive in the End on a small obsidian platform.","The End has a bright blue sky with a sun.","Endermen are common in the End."],"lieIndex":1,"explanation":"The End has a dark, purple-toned sky and no sun.","difficulty":2,"images":["cube:obsidian","🌌","🟣"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["你会落在末地里一个小小的黑曜石平台上。","末地有蓝色的明亮天空和太阳。","末影人在末地很常见。"],"explanation":"末地的天空是暗沉的紫黑色，没有太阳。"},"nb":{"statements":["Du kommer til End på en liten obsidianplattform.","End har en klar blå himmel med en sol.","Endermen er vanlige i End."],"explanation":"End har en mørk, lilla himmel og ingen sol."}}},
+{"id":"minecraft-0091","topic":"minecraft","ageGroup":"13+","statements":["Clicking the dragon egg makes it teleport to another spot.","The dragon egg appears after the dragon is first defeated.","The dragon egg can be cooked and eaten."],"lieIndex":2,"explanation":"The dragon egg is a rare trophy block. You cannot cook or eat it.","difficulty":2,"images":["🥚","🐉","🍳"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["点击龙蛋，它会瞬移到另一个位置。","龙蛋会在龙第一次被击败后出现。","龙蛋可以烹饪后食用。"],"explanation":"龙蛋是稀有的纪念方块，不能烹饪也不能吃。"},"nb":{"statements":["Når du klikker på drageegget, teleporterer det seg til et annet sted.","Drageegget dukker opp etter at dragen er beseiret for første gang.","Drageegget kan stekes og spises."],"explanation":"Drageegget er en sjelden trofé-blokk. Du kan ikke steke eller spise det."}}},
+{"id":"minecraft-0092","topic":"minecraft","ageGroup":"13+","statements":["Slime blocks are crafted from nine slimeballs.","Honey blocks are sticky and slow you down when you walk on them.","Honey blocks are crafted from gravel."],"lieIndex":2,"explanation":"Honey blocks are crafted from honey bottles, not gravel.","difficulty":2,"images":["🟢","🍯","cube:stone"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["黏液块是用九个黏液球合成的。","蜂蜜块很黏，踩在上面会让你变慢。","蜂蜜块是用沙砾合成的。"],"explanation":"蜂蜜块是用蜂蜜瓶合成的，不是沙砾。"},"nb":{"statements":["Slimblokker lages av ni slimballer.","Honningblokker er klebrige og gjør deg tregere når du går på dem.","Honningblokker lages av grus."],"explanation":"Honningblokker lages av honningflasker, ikke grus."}}},
+{"id":"minecraft-0093","topic":"minecraft","ageGroup":"13+","statements":["The calm music of the early game was composed by C418.","Minecraft's original music was composed by Hans Zimmer.","Music discs can be played in a jukebox."],"lieIndex":1,"explanation":"Early Minecraft music was written by C418, the artist name of Daniel Rosenfeld.","difficulty":2,"images":["🎵","🎬","📀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["游戏早期舒缓的音乐是由 C418 创作的。","Minecraft 的原创音乐是由汉斯·季默创作的。","唱片可以放在唱片机里播放。"],"explanation":"早期的 Minecraft 音乐是 C418（丹尼尔·罗森菲尔德的艺名）创作的。"},"nb":{"statements":["Den rolige musikken i det tidlige spillet ble komponert av C418.","Minecrafts originale musikk ble komponert av Hans Zimmer.","Musikkplater kan spilles av i en jukeboks."],"explanation":"Musikken i det tidlige Minecraft ble skrevet av C418, artistnavnet til Daniel Rosenfeld."}}},
+{"id":"minecraft-0094","topic":"minecraft","ageGroup":"13+","statements":["A villager can claim a composter and become a farmer.","A villager can claim a lectern and become a librarian.","A villager becomes a farmer by touching a diamond."],"lieIndex":2,"explanation":"Villagers get jobs by claiming a nearby job site block, not by touching diamonds.","difficulty":2,"images":["🌾","📚","cube:diamond"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["村民可以认领堆肥桶成为农民。","村民可以认领讲台成为图书管理员。","村民碰一下钻石就会成为农民。"],"explanation":"村民是通过认领附近的工作方块来获得职业的，不是碰钻石。"},"nb":{"statements":["En landsbyboer kan ta en komposter i bruk og bli bonde.","En landsbyboer kan ta et lesepult i bruk og bli bibliotekar.","En landsbyboer blir bonde ved å ta på en diamant."],"explanation":"Landsbyboere får yrke ved å ta i bruk en jobbblokk i nærheten, ikke ved å ta på diamanter."}}},
+{"id":"minecraft-0095","topic":"minecraft","ageGroup":"13+","statements":["Prismarine is mined from jungle temples.","Sea lanterns glow underwater.","Prismarine is found in ocean monuments."],"lieIndex":0,"explanation":"Prismarine comes from ocean monuments, not jungle temples.","difficulty":2,"images":["🌿","💡","🌊"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["海晶石是从丛林神庙里挖来的。","海晶灯在水下也会发光。","海晶石可以在海底神殿里找到。"],"explanation":"海晶石来自海底神殿，不是丛林神庙。"},"nb":{"statements":["Prismarin hakkes fra jungeltempler.","Sjølykter lyser under vann.","Prismarin finnes i havmonumenter."],"explanation":"Prismarin kommer fra havmonumenter, ikke jungeltempler."}}},
+{"id":"minecraft-0096","topic":"minecraft","ageGroup":"13+","statements":["Elytra let you glide through the air.","Elytra can be found in End ships.","Elytra are crafted from feathers and string."],"lieIndex":2,"explanation":"Elytra cannot be crafted. You find them on ships in the End cities.","difficulty":2,"images":["🪂","🚢","🧵"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["鞘翅可以让你在空中滑翔。","鞘翅可以在末地船上找到。","鞘翅是用羽毛和线合成的。"],"explanation":"鞘翅不能合成，要到末地城的末地船上去找。"},"nb":{"statements":["Elytra lar deg gli gjennom lufta.","Elytra kan finnes i End-skip.","Elytra lages av fjær og tråd."],"explanation":"Elytra kan ikke lages. De finnes på skip i End-byene."}}},
+{"id":"minecraft-0097","topic":"minecraft","ageGroup":"13+","statements":["Fortune makes mobs stop spawning near you.","Fortune can increase the drops from some ores.","Looting can increase the drops from some mobs."],"lieIndex":0,"explanation":"Fortune is a tool enchantment that can give extra drops from some ores. It has nothing to do with spawning.","difficulty":2,"images":["🚫","⛏️","🎁"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["幸运附魔会让怪物不再在你附近生成。","幸运附魔可以增加某些矿石的掉落数量。","抢夺附魔可以增加某些生物的掉落物。"],"explanation":"幸运是工具的附魔，能让某些矿石多掉落物品，和怪物生成无关。"},"nb":{"statements":["Fortune gjør at monstre ikke dukker opp i nærheten av deg.","Fortune kan gi flere gjenstander fra noen malmer.","Looting kan gi flere gjenstander fra noen vesener."],"explanation":"Fortune er en verktøy-fortryllelse som kan gi ekstra utbytte fra noen malmer. Den har ingenting med spawning å gjøre."}}},
+{"id":"minecraft-0098","topic":"minecraft","ageGroup":"13+","statements":["Thunderstorms can bring lightning.","It rains in the Nether.","Rain can fill a cauldron with water."],"lieIndex":1,"explanation":"The Nether has no weather, so it never rains there.","difficulty":2,"images":["⛈️","cube:lava","🌧️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["雷暴天气会带来闪电。","下界里会下雨。","雨水可以把炼药锅灌满水。"],"explanation":"下界没有天气，所以那里不会下雨。"},"nb":{"statements":["Tordenvær kan gi lyn.","Det regner i Nether.","Regn kan fylle en gryte med vann."],"explanation":"Nether har ikke noe vær, så det regner aldri der."}}},
+{"id":"minecraft-0099","topic":"minecraft","ageGroup":"13+","statements":["Large slimes split into smaller slimes when defeated.","Slimes can appear in swamps.","Slimes drop honey."],"lieIndex":2,"explanation":"Slimes drop slimeballs, not honey. Bees are the honey makers.","difficulty":2,"images":["🟢","🌿","🍯"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["大史莱姆被击败后会分裂成小史莱姆。","史莱姆可以出现在沼泽里。","史莱姆会掉落蜂蜜。"],"explanation":"史莱姆掉落黏液球，不是蜂蜜，酿蜂蜜的是蜜蜂。"},"nb":{"statements":["Store slimer deler seg i mindre slimer når de beseires.","Slimer kan dukke opp i sumper.","Slimer gir fra seg honning."],"explanation":"Slimer gir slimballer, ikke honning. Det er biene som lager honning."}}},
+{"id":"minecraft-0100","topic":"minecraft","ageGroup":"13+","statements":["The Badlands biome has colorful layers of terracotta.","The ice spikes biome is found in the hot desert.","Jungles have tall trees and ocelots."],"lieIndex":1,"explanation":"Ice spikes are found in cold snowy plains, not the hot desert.","difficulty":2,"images":["🏜️","❄️","🌴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["恶地生物群系有彩色的陶瓦层。","冰刺平原生物群系出现在炎热的沙漠里。","丛林里有高大的树木和豹猫。"],"explanation":"冰刺出现在寒冷的雪原上，不在炎热的沙漠里。"},"nb":{"statements":["Badlands-biomet har fargerike lag av terrakotta.","Isspir-biomet finnes i den varme ørkenen.","Jungel har høye trær og ozeloter."],"explanation":"Isspir finnes på kalde snøsletter, ikke i den varme ørkenen."}}}
 ]

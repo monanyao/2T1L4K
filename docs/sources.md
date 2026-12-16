@@ -1,6 +1,6 @@
 # Content sources
 
-All 103 questions (including the food, fruit, vegetable and sweet topics) are **original**, written for this project. No text was imported from the services below.
+All 1,100 questions (100 per topic) are **original**, written by an AI assistant for this project and then checked once by a separate AI reviewer. A human fact-check and native-speaker review of the Chinese and Norwegian are still outstanding. No text was imported from the services below.
 
 | Source | Status | Notes |
 |--------|--------|-------|

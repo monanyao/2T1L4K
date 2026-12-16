@@ -41,5 +41,6 @@
   "leaveTitle": "要离开游戏吗？",
   "leaveBody": "回到起始页会结束当前的游戏。",
   "leaveStay": "继续游戏",
-  "leaveConfirm": "回到起始页"
+  "leaveConfirm": "回到起始页",
+  "changeAge": "更改"
 }

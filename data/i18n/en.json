@@ -41,5 +41,6 @@
   "leaveTitle": "Leave this game?",
   "leaveBody": "Going back to the start page ends your current game.",
   "leaveStay": "Keep playing",
-  "leaveConfirm": "Go to start page"
+  "leaveConfirm": "Go to start page",
+  "changeAge": "Change"
 }

@@ -1,477 +1,102 @@
 [
-  {
-    "id": "food-origins-0001",
-    "topic": "food-origins",
-    "ageGroup": "4-6",
-    "statements": [
-      "Milk comes from cows.",
-      "Eggs come from chickens.",
-      "Cheese comes from trees."
-    ],
-    "lieIndex": 2,
-    "explanation": "Cheese is made from milk. Farmers and cheese makers turn milk into cheese.",
-    "difficulty": 1,
-    "images": [
-      "🐮",
-      "🐔",
-      "🌳"
-    ],
-    "categories": [
-      "dairy",
-      "eggs",
-      "beverages"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "牛奶来自奶牛。",
-          "鸡蛋来自母鸡。",
-          "奶酪来自树。"
-        ],
-        "explanation": "奶酪是用牛奶做的。人们把牛奶做成奶酪。"
-      },
-      "nb": {
-        "statements": [
-          "Melk kommer fra kuer.",
-          "Egg kommer fra høner.",
-          "Ost kommer fra trær."
-        ],
-        "explanation": "Ost lages av melk. Bønder og ostemakere gjør melk om til ost."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0002",
-    "topic": "food-origins",
-    "ageGroup": "4-6",
-    "statements": [
-      "Honey comes from bees.",
-      "Orange juice comes from oranges.",
-      "Spaghetti grows on trees."
-    ],
-    "lieIndex": 2,
-    "explanation": "Spaghetti is made from flour, which comes from wheat. It is cooked, not picked!",
-    "difficulty": 1,
-    "images": [
-      "🐝",
-      "🍊",
-      "🌳"
-    ],
-    "categories": [
-      "sweeteners",
-      "beverages",
-      "fruits",
-      "grains-cereals"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "蜂蜜来自蜜蜂。",
-          "橙汁来自橙子。",
-          "意大利面长在树上。"
-        ],
-        "explanation": "意大利面是用面粉做的，面粉来自小麦。它是做出来的，不是摘下来的！"
-      },
-      "nb": {
-        "statements": [
-          "Honning kommer fra bier.",
-          "Appelsinjuice kommer fra appelsiner.",
-          "Spaghetti vokser på trær."
-        ],
-        "explanation": "Spaghetti lages av mel, som kommer fra hvete. Den blir kokt, ikke plukket!"
-      }
-    }
-  },
-  {
-    "id": "food-origins-0003",
-    "topic": "food-origins",
-    "ageGroup": "7-9",
-    "statements": [
-      "Flour comes from grinding grains like wheat.",
-      "Bacon comes from pigs.",
-      "Tofu is made from rice."
-    ],
-    "lieIndex": 2,
-    "explanation": "Tofu is made from soybeans.",
-    "difficulty": 1,
-    "images": [
-      "🌾",
-      "🐷",
-      "🌱"
-    ],
-    "categories": [
-      "grains-cereals",
-      "meat",
-      "beans-legumes"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "面粉是把小麦这样的谷物磨碎做成的。",
-          "培根来自猪。",
-          "豆腐是用大米做的。"
-        ],
-        "explanation": "豆腐是用大豆做的。"
-      },
-      "nb": {
-        "statements": [
-          "Mel lages ved å male korn som hvete.",
-          "Bacon kommer fra griser.",
-          "Tofu er laget av ris."
-        ],
-        "explanation": "Tofu er laget av soyabønner."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0004",
-    "topic": "food-origins",
-    "ageGroup": "7-9",
-    "statements": [
-      "Peanuts grow underground.",
-      "Olive oil comes from olives.",
-      "Cheese can only be made from cow's milk."
-    ],
-    "lieIndex": 2,
-    "explanation": "Cheese can also be made from the milk of goats, sheep, and buffalo.",
-    "difficulty": 1,
-    "images": [
-      "🥜",
-      "🫒",
-      "🧀"
-    ],
-    "categories": [
-      "nuts-seeds",
-      "beans-legumes",
-      "oils-fats",
-      "dairy"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "花生长在地下。",
-          "橄榄油来自橄榄。",
-          "奶酪只能用牛奶做。"
-        ],
-        "explanation": "奶酪也可以用山羊、绵羊和水牛的奶做。"
-      },
-      "nb": {
-        "statements": [
-          "Peanøtter vokser under jorda.",
-          "Olivenolje kommer fra oliven.",
-          "Ost kan bare lages av kumelk."
-        ],
-        "explanation": "Ost kan også lages av melk fra geiter, sauer og bøfler."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0005",
-    "topic": "food-origins",
-    "ageGroup": "10-12",
-    "statements": [
-      "Mushrooms are fungi, not plants.",
-      "Wheat, rice and corn are all grasses.",
-      "Yogurt is made by adding sugar to milk."
-    ],
-    "lieIndex": 2,
-    "explanation": "Yogurt is made by adding friendly bacteria to warm milk. The bacteria turn the milk thick and tangy.",
-    "difficulty": 2,
-    "images": [
-      "🍄",
-      "🌾",
-      "🥛"
-    ],
-    "categories": [
-      "mushrooms-fungi",
-      "grains-cereals",
-      "dairy",
-      "plants"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "蘑菇是真菌，不是植物。",
-          "小麦、水稻和玉米都是禾本科植物（草）。",
-          "酸奶是往牛奶里加糖做成的。"
-        ],
-        "explanation": "酸奶是往温牛奶里加有益细菌做成的，细菌会让牛奶变得浓稠带酸味。"
-      },
-      "nb": {
-        "statements": [
-          "Sopp er ikke planter.",
-          "Hvete, ris og mais er alle gressarter.",
-          "Yoghurt lages ved å tilsette sukker i melk."
-        ],
-        "explanation": "Yoghurt lages ved å tilsette snille bakterier i lunken melk. Bakteriene gjør melken tykk og syrlig."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0006",
-    "topic": "food-origins",
-    "ageGroup": "10-12",
-    "statements": [
-      "Many salmon are born in rivers, live in the ocean, then return to rivers.",
-      "Olives are fruits.",
-      "Black pepper grows underground like a root."
-    ],
-    "lieIndex": 2,
-    "explanation": "Pepper grows as small berries on a climbing vine. Peppercorns are the dried berries.",
-    "difficulty": 2,
-    "images": [
-      "🐟",
-      "🫒",
-      "⚫"
-    ],
-    "categories": [
-      "fish-seafood",
-      "fruits",
-      "oils-fats",
-      "herbs-spices"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "许多鲑鱼出生在河里，生活在海里，然后再回到河里。",
-          "橄榄是水果。",
-          "黑胡椒像根一样长在地下。"
-        ],
-        "explanation": "胡椒长在攀缘藤蔓上，是一粒粒小浆果。胡椒粒就是晒干的浆果。"
-      },
-      "nb": {
-        "statements": [
-          "Mange laks blir født i elver, lever i havet og vender så tilbake til elvene.",
-          "Oliven er frukt.",
-          "Svart pepper vokser under jorda som en rot."
-        ],
-        "explanation": "Pepper vokser som små bær på en klatrende liane. Pepperkorn er de tørkede bærene."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0007",
-    "topic": "food-origins",
-    "ageGroup": "13+",
-    "statements": [
-      "Most of the world's vanilla comes from Madagascar.",
-      "Cacao flowers are pollinated by tiny midges.",
-      "Cinnamon comes from the roots of a tree."
-    ],
-    "lieIndex": 2,
-    "explanation": "Cinnamon is made from the inner bark of cinnamon trees.",
-    "difficulty": 3,
-    "images": [
-      "🌺",
-      "🍫",
-      "🌳"
-    ],
-    "categories": [
-      "herbs-spices",
-      "sweeteners",
-      "plants"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "世界上大部分的香草来自马达加斯加。",
-          "可可花是由小蠓虫传粉的。",
-          "肉桂来自一种树的根。"
-        ],
-        "explanation": "肉桂是用肉桂树的内层树皮做成的。"
-      },
-      "nb": {
-        "statements": [
-          "Det meste av verdens vaniljeproduksjon kommer fra Madagaskar.",
-          "Kakaoblomster blir bestøvd av bittesmå knott.",
-          "Kanel kommer fra røttene til et tre."
-        ],
-        "explanation": "Kanel lages av innerbarken på kaneltrær."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0008",
-    "topic": "food-origins",
-    "ageGroup": "13+",
-    "statements": [
-      "Saffron comes from the tiny stigmas of crocus flowers, picked by hand.",
-      "Truffles are fungi that grow underground near tree roots.",
-      "Most wasabi paste in restaurants is pure ground wasabi root."
-    ],
-    "lieIndex": 2,
-    "explanation": "Real wasabi is rare and costly. Much of what is served is horseradish, mustard and green coloring.",
-    "difficulty": 3,
-    "images": [
-      "🌸",
-      "🍄",
-      "🟢"
-    ],
-    "categories": [
-      "herbs-spices",
-      "mushrooms-fungi",
-      "seasonings-condiments"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "藏红花来自番红花很小的柱头，要用手工采摘。",
-          "松露是长在地下、靠近树根的真菌。",
-          "餐馆里大多数芥末酱是纯的山葵根磨成的。"
-        ],
-        "explanation": "真正的山葵很稀少也很贵。很多餐馆里的“芥末”其实是辣根、芥末和绿色色素做的。"
-      },
-      "nb": {
-        "statements": [
-          "Safran kommer fra de bittesmå arrene i krokusblomster og plukkes for hånd.",
-          "Trøfler er sopp som vokser under jorda nær trerøtter.",
-          "Det meste av wasabipastaen på restauranter er ren malt wasabirot."
-        ],
-        "explanation": "Ekte wasabi er sjelden og dyr. Mye av det som serveres er pepperrot, sennep og grønt fargestoff."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0009",
-    "topic": "food-origins",
-    "ageGroup": "4-6",
-    "statements": [
-      "Hens lay eggs.",
-      "Fish swim in water.",
-      "Sausages grow on bushes."
-    ],
-    "lieIndex": 2,
-    "explanation": "Sausages are made by people, usually from meat like pork or beef.",
-    "difficulty": 1,
-    "images": [
-      "🐔",
-      "🐟",
-      "🌭"
-    ],
-    "categories": [
-      "eggs",
-      "fish-seafood",
-      "meat"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "母鸡会下蛋。",
-          "鱼在水里游。",
-          "香肠长在灌木丛上。"
-        ],
-        "explanation": "香肠是人做的，通常用猪肉或牛肉等肉类做成。"
-      },
-      "nb": {
-        "statements": [
-          "Høner legger egg.",
-          "Fisk svømmer i vann.",
-          "Pølser vokser på busker."
-        ],
-        "explanation": "Pølser lages av mennesker, vanligvis av kjøtt som svin eller storfe."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0010",
-    "topic": "food-origins",
-    "ageGroup": "7-9",
-    "statements": [
-      "Hamburger patties are made from ground beef, which comes from cows.",
-      "Salmon, tuna and cod are fish.",
-      "Shrimp are mammals."
-    ],
-    "lieIndex": 2,
-    "explanation": "Shrimp are crustaceans, like crabs and lobsters.",
-    "difficulty": 1,
-    "images": [
-      "🍔",
-      "🐟",
-      "🦐"
-    ],
-    "categories": [
-      "meat",
-      "fish-seafood"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "汉堡肉饼是用牛肉末做的，牛肉来自牛。",
-          "三文鱼、金枪鱼和鳕鱼都是鱼。",
-          "虾是哺乳动物。"
-        ],
-        "explanation": "虾是甲壳动物，和螃蟹、龙虾是一类。"
-      },
-      "nb": {
-        "statements": [
-          "Hamburgerbiffer er laget av kjøttdeig av storfe, som kommer fra kuer.",
-          "Laks, tunfisk og torsk er fisk.",
-          "Reker er pattedyr."
-        ],
-        "explanation": "Reker er krepsdyr, som krabber og hummer."
-      }
-    }
-  },
-  {
-    "id": "food-origins-0011",
-    "topic": "food-origins",
-    "ageGroup": "10-12",
-    "statements": [
-      "The color of an eggshell depends on the hen's breed.",
-      "Oysters are animals.",
-      "Brown eggs are much healthier than white eggs."
-    ],
-    "lieIndex": 2,
-    "explanation": "Brown and white eggs are nearly the same inside. Shell color only depends on the kind of hen.",
-    "difficulty": 2,
-    "images": [
-      "🥚",
-      "🦪",
-      "🟤"
-    ],
-    "categories": [
-      "eggs",
-      "fish-seafood"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "蛋壳的颜色取决于母鸡的品种。",
-          "牡蛎是动物。",
-          "棕色鸡蛋比白色鸡蛋健康得多。"
-        ],
-        "explanation": "棕壳蛋和白壳蛋里面几乎一样，壳的颜色只取决于母鸡的品种。"
-      },
-      "nb": {
-        "statements": [
-          "Fargen på eggeskallet avhenger av hønerasen.",
-          "Østers er dyr.",
-          "Brune egg er mye sunnere enn hvite egg."
-        ],
-        "explanation": "Brune og hvite egg er nesten like på innsiden. Skallfargen avhenger bare av hva slags høne det er."
-      }
-    }
-  }
+{"id":"food-origins-0001","topic":"food-origins","ageGroup":"4-6","statements":["Milk comes from cows.","Eggs come from chickens.","Cheese comes from trees."],"lieIndex":2,"explanation":"Cheese is made from milk. Farmers and cheese makers turn milk into cheese.","difficulty":1,"images":["🐮","🐔","🌳"],"categories":["dairy","eggs","beverages"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["牛奶来自奶牛。","鸡蛋来自母鸡。","奶酪来自树。"],"explanation":"奶酪是用牛奶做的。人们把牛奶做成奶酪。"},"nb":{"statements":["Melk kommer fra kuer.","Egg kommer fra høner.","Ost kommer fra trær."],"explanation":"Ost lages av melk. Bønder og ostemakere gjør melk om til ost."}}},
+{"id":"food-origins-0002","topic":"food-origins","ageGroup":"4-6","statements":["Honey comes from bees.","Orange juice comes from oranges.","Spaghetti grows on trees."],"lieIndex":2,"explanation":"Spaghetti is made from flour, which comes from wheat. It is cooked, not picked!","difficulty":1,"images":["🐝","🍊","🌳"],"categories":["sweeteners","beverages","fruits","grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蜂蜜来自蜜蜂。","橙汁来自橙子。","意大利面长在树上。"],"explanation":"意大利面是用面粉做的，面粉来自小麦。它是做出来的，不是摘下来的！"},"nb":{"statements":["Honning kommer fra bier.","Appelsinjuice kommer fra appelsiner.","Spaghetti vokser på trær."],"explanation":"Spaghetti lages av mel, som kommer fra hvete. Den blir kokt, ikke plukket!"}}},
+{"id":"food-origins-0003","topic":"food-origins","ageGroup":"7-9","statements":["Flour comes from grinding grains like wheat.","Bacon comes from pigs.","Tofu is made from rice."],"lieIndex":2,"explanation":"Tofu is made from soybeans.","difficulty":1,"images":["🌾","🐷","🌱"],"categories":["grains-cereals","meat","beans-legumes"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["面粉是把小麦这样的谷物磨碎做成的。","培根来自猪。","豆腐是用大米做的。"],"explanation":"豆腐是用大豆做的。"},"nb":{"statements":["Mel lages ved å male korn som hvete.","Bacon kommer fra griser.","Tofu er laget av ris."],"explanation":"Tofu er laget av soyabønner."}}},
+{"id":"food-origins-0004","topic":"food-origins","ageGroup":"7-9","statements":["Peanuts grow underground.","Olive oil comes from olives.","Cheese can only be made from cow's milk."],"lieIndex":2,"explanation":"Cheese can also be made from the milk of goats, sheep, and buffalo.","difficulty":1,"images":["🥜","🫒","🧀"],"categories":["nuts-seeds","beans-legumes","oils-fats","dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["花生长在地下。","橄榄油来自橄榄。","奶酪只能用牛奶做。"],"explanation":"奶酪也可以用山羊、绵羊和水牛的奶做。"},"nb":{"statements":["Peanøtter vokser under jorda.","Olivenolje kommer fra oliven.","Ost kan bare lages av kumelk."],"explanation":"Ost kan også lages av melk fra geiter, sauer og bøfler."}}},
+{"id":"food-origins-0005","topic":"food-origins","ageGroup":"10-12","statements":["Mushrooms are fungi, not plants.","Wheat, rice and corn are all grasses.","Yogurt is made by adding sugar to milk."],"lieIndex":2,"explanation":"Yogurt is made by adding friendly bacteria to warm milk. The bacteria turn the milk thick and tangy.","difficulty":2,"images":["🍄","🌾","🥛"],"categories":["mushrooms-fungi","grains-cereals","dairy","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蘑菇是真菌，不是植物。","小麦、水稻和玉米都是禾本科植物（草）。","酸奶是往牛奶里加糖做成的。"],"explanation":"酸奶是往温牛奶里加有益细菌做成的，细菌会让牛奶变得浓稠带酸味。"},"nb":{"statements":["Sopp er ikke planter.","Hvete, ris og mais er alle gressarter.","Yoghurt lages ved å tilsette sukker i melk."],"explanation":"Yoghurt lages ved å tilsette snille bakterier i lunken melk. Bakteriene gjør melken tykk og syrlig."}}},
+{"id":"food-origins-0006","topic":"food-origins","ageGroup":"10-12","statements":["Many salmon are born in rivers, live in the ocean, then return to rivers.","Olives are fruits.","Black pepper grows underground like a root."],"lieIndex":2,"explanation":"Pepper grows as small berries on a climbing vine. Peppercorns are the dried berries.","difficulty":2,"images":["🐟","🫒","⚫"],"categories":["fish-seafood","fruits","oils-fats","herbs-spices"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["许多鲑鱼出生在河里，生活在海里，然后再回到河里。","橄榄是水果。","黑胡椒像根一样长在地下。"],"explanation":"胡椒长在攀缘藤蔓上，是一粒粒小浆果。胡椒粒就是晒干的浆果。"},"nb":{"statements":["Mange laks blir født i elver, lever i havet og vender så tilbake til elvene.","Oliven er frukt.","Svart pepper vokser under jorda som en rot."],"explanation":"Pepper vokser som små bær på en klatrende liane. Pepperkorn er de tørkede bærene."}}},
+{"id":"food-origins-0007","topic":"food-origins","ageGroup":"13+","statements":["Most of the world's vanilla comes from Madagascar.","Cacao flowers are pollinated by tiny midges.","Cinnamon comes from the roots of a tree."],"lieIndex":2,"explanation":"Cinnamon is made from the inner bark of cinnamon trees.","difficulty":3,"images":["🌺","🍫","🌳"],"categories":["herbs-spices","sweeteners","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["世界上大部分的香草来自马达加斯加。","可可花是由小蠓虫传粉的。","肉桂来自一种树的根。"],"explanation":"肉桂是用肉桂树的内层树皮做成的。"},"nb":{"statements":["Det meste av verdens vaniljeproduksjon kommer fra Madagaskar.","Kakaoblomster blir bestøvd av bittesmå knott.","Kanel kommer fra røttene til et tre."],"explanation":"Kanel lages av innerbarken på kaneltrær."}}},
+{"id":"food-origins-0008","topic":"food-origins","ageGroup":"13+","statements":["Saffron comes from the tiny stigmas of crocus flowers, picked by hand.","Truffles are fungi that grow underground near tree roots.","Most wasabi paste in restaurants is pure ground wasabi root."],"lieIndex":2,"explanation":"Real wasabi is rare and costly. Much of what is served is horseradish, mustard and green coloring.","difficulty":3,"images":["🌸","🍄","🟢"],"categories":["herbs-spices","mushrooms-fungi","seasonings-condiments"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["藏红花来自番红花很小的柱头，要用手工采摘。","松露是长在地下、靠近树根的真菌。","餐馆里大多数芥末酱是纯的山葵根磨成的。"],"explanation":"真正的山葵很稀少也很贵。很多餐馆里的“芥末”其实是辣根、芥末和绿色色素做的。"},"nb":{"statements":["Safran kommer fra de bittesmå arrene i krokusblomster og plukkes for hånd.","Trøfler er sopp som vokser under jorda nær trerøtter.","Det meste av wasabipastaen på restauranter er ren malt wasabirot."],"explanation":"Ekte wasabi er sjelden og dyr. Mye av det som serveres er pepperrot, sennep og grønt fargestoff."}}},
+{"id":"food-origins-0009","topic":"food-origins","ageGroup":"4-6","statements":["Hens lay eggs.","Fish swim in water.","Sausages grow on bushes."],"lieIndex":2,"explanation":"Sausages are made by people, usually from meat like pork or beef.","difficulty":1,"images":["🐔","🐟","🌭"],"categories":["eggs","fish-seafood","meat"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["母鸡会下蛋。","鱼在水里游。","香肠长在灌木丛上。"],"explanation":"香肠是人做的，通常用猪肉或牛肉等肉类做成。"},"nb":{"statements":["Høner legger egg.","Fisk svømmer i vann.","Pølser vokser på busker."],"explanation":"Pølser lages av mennesker, vanligvis av kjøtt som svin eller storfe."}}},
+{"id":"food-origins-0010","topic":"food-origins","ageGroup":"7-9","statements":["Hamburger patties are made from ground beef, which comes from cows.","Salmon, tuna and cod are fish.","Shrimp are mammals."],"lieIndex":2,"explanation":"Shrimp are crustaceans, like crabs and lobsters.","difficulty":1,"images":["🍔","🐟","🦐"],"categories":["meat","fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["汉堡肉饼是用牛肉末做的，牛肉来自牛。","三文鱼、金枪鱼和鳕鱼都是鱼。","虾是哺乳动物。"],"explanation":"虾是甲壳动物，和螃蟹、龙虾是一类。"},"nb":{"statements":["Hamburgerbiffer er laget av kjøttdeig av storfe, som kommer fra kuer.","Laks, tunfisk og torsk er fisk.","Reker er pattedyr."],"explanation":"Reker er krepsdyr, som krabber og hummer."}}},
+{"id":"food-origins-0011","topic":"food-origins","ageGroup":"10-12","statements":["The color of an eggshell depends on the hen's breed.","Oysters are animals.","Brown eggs are much healthier than white eggs."],"lieIndex":2,"explanation":"Brown and white eggs are nearly the same inside. Shell color only depends on the kind of hen.","difficulty":2,"images":["🥚","🦪","🟤"],"categories":["eggs","fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蛋壳的颜色取决于母鸡的品种。","牡蛎是动物。","棕色鸡蛋比白色鸡蛋健康得多。"],"explanation":"棕壳蛋和白壳蛋里面几乎一样，壳的颜色只取决于母鸡的品种。"},"nb":{"statements":["Fargen på eggeskallet avhenger av hønerasen.","Østers er dyr.","Brune egg er mye sunnere enn hvite egg."],"explanation":"Brune og hvite egg er nesten like på innsiden. Skallfargen avhenger bare av hva slags høne det er."}}},
+{"id":"food-origins-0012","topic":"food-origins","ageGroup":"4-6","statements":["Apples grow in the sea.","Butter is made from milk.","Bread is made from flour."],"lieIndex":0,"explanation":"Apples grow on trees, not in the sea.","difficulty":1,"images":["🍎🌊","🧈","🍞"],"categories":["fruits","dairy","grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["苹果长在海里。","黄油是用牛奶做的。","面包是用面粉做的。"],"explanation":"苹果长在树上，不是长在海里。"},"nb":{"statements":["Epler vokser i havet.","Smør lages av melk.","Brød lages av mel."],"explanation":"Epler vokser på trær, ikke i havet."}}},
+{"id":"food-origins-0013","topic":"food-origins","ageGroup":"4-6","statements":["Rice grows in wet fields.","Bananas grow underground.","Carrots grow underground."],"lieIndex":1,"explanation":"Bananas hang in bunches on big plants above the ground.","difficulty":1,"images":["🌾","🍌","🥕"],"categories":["fruits","grains-cereals","vegetables"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["水稻长在有水的田里。","香蕉长在地下。","胡萝卜长在地下。"],"explanation":"香蕉一串串挂在地面上的大植株上。"},"nb":{"statements":["Ris vokser i våte åkre.","Bananer vokser under jorda.","Gulrøtter vokser under jorda."],"explanation":"Bananer henger i klaser på store planter over bakken."}}},
+{"id":"food-origins-0014","topic":"food-origins","ageGroup":"4-6","statements":["Tuna is a fish from the sea.","Cocoa powder comes from cacao beans.","Eggs come from cows."],"lieIndex":2,"explanation":"Eggs come from hens. Cows give us milk.","difficulty":1,"images":["🐟","🍫","🐄"],"categories":["eggs","fish-seafood","nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金枪鱼是来自海里的鱼。","可可粉来自可可豆。","鸡蛋来自奶牛。"],"explanation":"鸡蛋来自母鸡。奶牛给我们牛奶。"},"nb":{"statements":["Tunfisk er en fisk fra havet.","Kakaopulver kommer fra kakaobønner.","Egg kommer fra kuer."],"explanation":"Egg kommer fra høner. Kuer gir oss melk."}}},
+{"id":"food-origins-0015","topic":"food-origins","ageGroup":"4-6","statements":["Salt grows on trees.","Maple syrup comes from maple trees.","Sugar can come from sugar cane."],"lieIndex":0,"explanation":"Salt comes from the sea or from salt mines in the ground.","difficulty":1,"images":["🧂","🍁","🎋"],"categories":["seasonings-condiments","sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["盐长在树上。","枫糖浆来自枫树。","糖可以来自甘蔗。"],"explanation":"盐来自海水，或者来自地下的盐矿。"},"nb":{"statements":["Salt vokser på trær.","Lønnesirup kommer fra lønnetrær.","Sukker kan lages av sukkerrør."],"explanation":"Salt kommer fra havet eller fra saltgruver i bakken."}}},
+{"id":"food-origins-0016","topic":"food-origins","ageGroup":"4-6","statements":["Peas grow in pods.","Cheese grows in a garden.","Corn cobs grow on tall green stalks."],"lieIndex":1,"explanation":"Cheese is made from milk.","difficulty":1,"images":["🌱","🧀","🌽"],"categories":["dairy","beans-legumes","grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["豌豆长在豆荚里。","奶酪长在花园里。","玉米棒长在高高的绿茎上。"],"explanation":"奶酪是用牛奶做的。"},"nb":{"statements":["Erter vokser i belger.","Ost vokser i en hage.","Maiskolber vokser på høye grønne stilker."],"explanation":"Ost lages av melk."}}},
+{"id":"food-origins-0017","topic":"food-origins","ageGroup":"4-6","statements":["Tea is made from plant leaves.","Raisins are made from dried grapes.","Apple juice is made from carrots."],"lieIndex":2,"explanation":"Apple juice is made from apples.","difficulty":1,"images":["🍵","🍇","🥕"],"categories":["beverages","fruits"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["茶是用植物的叶子做的。","葡萄干是晒干的葡萄。","苹果汁是用胡萝卜做的。"],"explanation":"苹果汁是用苹果做的。"},"nb":{"statements":["Te lages av blader fra en plante.","Rosiner er tørkede druer.","Eplejuice lages av gulrøtter."],"explanation":"Eplejuice lages av epler."}}},
+{"id":"food-origins-0018","topic":"food-origins","ageGroup":"4-6","statements":["Mushrooms are a kind of fish.","Mushrooms often grow in damp places.","Pumpkins grow on vines."],"lieIndex":0,"explanation":"Mushrooms are fungi. They are not animals.","difficulty":1,"images":["🐠","🍄","🎃"],"categories":["mushrooms-fungi","vegetables"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蘑菇是一种鱼。","蘑菇常常长在潮湿的地方。","南瓜长在藤上。"],"explanation":"蘑菇是真菌，不是动物。"},"nb":{"statements":["Sopp er en slags fisk.","Sopp vokser ofte på fuktige steder.","Gresskar vokser på ranker."],"explanation":"Sopp er sopper. De er ikke dyr."}}},
+{"id":"food-origins-0019","topic":"food-origins","ageGroup":"4-6","statements":["Cows eat grass and hay.","Yogurt is made from fish.","Goats can give us milk."],"lieIndex":1,"explanation":"Yogurt is made from milk.","difficulty":1,"images":["🐄","🐟","🐐"],"categories":["dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["奶牛吃草和干草。","酸奶是用鱼做的。","山羊也能产奶。"],"explanation":"酸奶是用牛奶做的。"},"nb":{"statements":["Kyr spiser gress og høy.","Yoghurt lages av fisk.","Geiter kan gi oss melk."],"explanation":"Yoghurt lages av melk."}}},
+{"id":"food-origins-0020","topic":"food-origins","ageGroup":"4-6","statements":["Grapes grow in bunches on vines.","Potatoes grow underground.","Strawberries grow on tall trees."],"lieIndex":2,"explanation":"Strawberries grow on small plants near the ground.","difficulty":1,"images":["🍇","🥔","🍓"],"categories":["fruits","vegetables"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["葡萄成串长在藤上。","土豆长在地下。","草莓长在高高的树上。"],"explanation":"草莓长在贴近地面的小植株上。"},"nb":{"statements":["Druer vokser i klaser på vinranker.","Poteter vokser under jorda.","Jordbær vokser på høye trær."],"explanation":"Jordbær vokser på små planter nær bakken."}}},
+{"id":"food-origins-0021","topic":"food-origins","ageGroup":"4-6","statements":["Seaweed grows on mountains.","Many crabs live in the sea.","Sardines are small fish."],"lieIndex":0,"explanation":"Seaweed grows in the sea.","difficulty":1,"images":["⛰","🦀","🐟"],"categories":["fish-seafood","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["海藻长在山上。","许多螃蟹生活在海里。","沙丁鱼是小鱼。"],"explanation":"海藻长在海里。"},"nb":{"statements":["Tang vokser på fjell.","Mange krabber lever i havet.","Sardiner er små fisker."],"explanation":"Tang vokser i havet."}}},
+{"id":"food-origins-0022","topic":"food-origins","ageGroup":"4-6","statements":["Popcorn is made from corn.","Flour is made from milk.","Oats can be cooked into porridge."],"lieIndex":1,"explanation":"Flour is made from grains like wheat.","difficulty":1,"images":["🍿","🥛","🥣"],"categories":["grains-cereals","dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["爆米花是用玉米做的。","面粉是用牛奶做的。","燕麦可以煮成粥。"],"explanation":"面粉是用小麦等谷物做的。"},"nb":{"statements":["Popkorn lages av mais.","Mel lages av melk.","Havre kan kokes til grøt."],"explanation":"Mel lages av korn som hvete."}}},
+{"id":"food-origins-0023","topic":"food-origins","ageGroup":"4-6","statements":["Beef comes from cows.","Chicken meat comes from chickens.","Pork comes from sheep."],"lieIndex":2,"explanation":"Pork comes from pigs. Lamb comes from sheep.","difficulty":1,"images":["🐄","🐔","🐑"],"categories":["meat"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["牛肉来自牛。","鸡肉来自鸡。","猪肉来自绵羊。"],"explanation":"猪肉来自猪。羊肉来自羊。"},"nb":{"statements":["Biff kommer fra kuer.","Kyllingkjøtt kommer fra kyllinger.","Svinekjøtt kommer fra sauer."],"explanation":"Svinekjøtt kommer fra griser. Lammekjøtt kommer fra sauer."}}},
+{"id":"food-origins-0024","topic":"food-origins","ageGroup":"4-6","statements":["Almonds grow underground.","Coconuts hang high in palm trees.","Sunflower seeds come from sunflowers."],"lieIndex":0,"explanation":"Almonds grow on trees.","difficulty":1,"images":["🌰","🥥","🌻"],"categories":["nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["杏仁长在地下。","椰子高高挂在棕榈树上。","葵花籽来自向日葵。"],"explanation":"杏仁长在树上。"},"nb":{"statements":["Mandler vokser under jorda.","Kokosnøtter henger høyt oppe i palmer.","Solsikkefrø kommer fra solsikker."],"explanation":"Mandler vokser på trær."}}},
+{"id":"food-origins-0025","topic":"food-origins","ageGroup":"4-6","statements":["Soy milk is made from soybeans.","Hummus is made from fish.","Lentils are small seeds that we cook."],"lieIndex":1,"explanation":"Hummus is made from chickpeas.","difficulty":1,"images":["🥛","🐟","🍲"],"categories":["beans-legumes","dishes","beverages"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["豆浆是用大豆做的。","鹰嘴豆泥是用鱼做的。","小扁豆是我们煮来吃的小种子。"],"explanation":"鹰嘴豆泥是用鹰嘴豆做的。"},"nb":{"statements":["Soyamelk lages av soyabønner.","Hummus lages av fisk.","Linser er små frø som vi koker."],"explanation":"Hummus lages av kikerter."}}},
+{"id":"food-origins-0026","topic":"food-origins","ageGroup":"4-6","statements":["Bees collect nectar from flowers.","A beehive is a home for bees.","Bees make honey from sand."],"lieIndex":2,"explanation":"Bees make honey from the nectar of flowers.","difficulty":1,"images":["🐝","🍯","🏖"],"categories":["sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蜜蜂从花里采花蜜。","蜂巢是蜜蜂的家。","蜜蜂用沙子酿蜜。"],"explanation":"蜜蜂用花蜜酿成蜂蜜。"},"nb":{"statements":["Bier samler nektar fra blomster.","En bikube er et hjem for bier.","Bier lager honning av sand."],"explanation":"Bier lager honning av nektar fra blomster."}}},
+{"id":"food-origins-0027","topic":"food-origins","ageGroup":"4-6","statements":["Ducks do not lay eggs.","Quails lay tiny eggs.","Omelets are made from eggs."],"lieIndex":0,"explanation":"Ducks lay eggs, and people eat duck eggs too.","difficulty":1,"images":["🦆","🥚","🍳"],"categories":["eggs","dishes"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["鸭子不下蛋。","鹌鹑下很小的蛋。","煎蛋卷是用鸡蛋做的。"],"explanation":"鸭子会下蛋，人们也吃鸭蛋。"},"nb":{"statements":["Ender legger ikke egg.","Vaktler legger bittesmå egg.","Omelett lages av egg."],"explanation":"Ender legger egg, og folk spiser også andeegg."}}},
+{"id":"food-origins-0028","topic":"food-origins","ageGroup":"4-6","statements":["Sunflower oil is pressed from sunflower seeds.","Cooking oil is squeezed from rocks.","Peanut butter is made from peanuts."],"lieIndex":1,"explanation":"Oil is pressed from seeds and fruits, like sunflower seeds and olives.","difficulty":1,"images":["🌻","🪨","🥜"],"categories":["oils-fats","nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["葵花籽油是用葵花籽榨的。","食用油是从石头里挤出来的。","花生酱是用花生做的。"],"explanation":"油是从种子和水果里榨出来的，比如葵花籽和橄榄。"},"nb":{"statements":["Solsikkeolje presses av solsikkefrø.","Matolje presses av steiner.","Peanøttsmør lages av peanøtter."],"explanation":"Olje presses fra frø og frukter, som solsikkefrø og oliven."}}},
+{"id":"food-origins-0029","topic":"food-origins","ageGroup":"4-6","statements":["Mint is a plant with sweet-smelling leaves.","Basil is an herb we can put on pizza.","Garlic grows on tall trees."],"lieIndex":2,"explanation":"Garlic is a bulb that grows underground.","difficulty":1,"images":["🌿","🍕","🧄"],"categories":["herbs-spices","vegetables"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["薄荷是叶子香香的植物。","罗勒是可以放在披萨上的香草。","大蒜长在高高的树上。"],"explanation":"大蒜是长在地下的鳞茎。"},"nb":{"statements":["Mynte er en plante med velduftende blader.","Basilikum er en urt vi kan ha på pizza.","Hvitløk vokser på høye trær."],"explanation":"Hvitløk er en løk som vokser under jorda."}}},
+{"id":"food-origins-0030","topic":"food-origins","ageGroup":"4-6","statements":["Grape juice is made from potatoes.","Coconut water is found inside coconuts.","Lemonade is made with lemons."],"lieIndex":0,"explanation":"Grape juice is made from grapes.","difficulty":1,"images":["🥔","🥥","🍋"],"categories":["beverages","fruits"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["葡萄汁是用土豆做的。","椰子水在椰子里面。","柠檬水是用柠檬做的。"],"explanation":"葡萄汁是用葡萄做的。"},"nb":{"statements":["Druejuice lages av poteter.","Kokosvann finnes inni kokosnøtter.","Limonade lages med sitron."],"explanation":"Druejuice lages av druer."}}},
+{"id":"food-origins-0031","topic":"food-origins","ageGroup":"4-6","statements":["Fish fingers are made from fish.","Prawns grow on plants.","Fishing boats use nets to catch fish."],"lieIndex":1,"explanation":"Prawns are sea animals, not plants.","difficulty":1,"images":["🍤","🌿","🚤"],"categories":["fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["鱼条是用鱼做的。","虾长在植物上。","渔船用渔网捕鱼。"],"explanation":"虾是海里的动物，不是植物。"},"nb":{"statements":["Fiskepinner lages av fisk.","Reker vokser på planter.","Fiskebåter bruker garn for å fange fisk."],"explanation":"Reker er dyr i havet, ikke planter."}}},
+{"id":"food-origins-0032","topic":"food-origins","ageGroup":"4-6","statements":["A tractor can pull a plough.","Farmers plant seeds in the spring.","Tractors are used to catch fish."],"lieIndex":2,"explanation":"Tractors help on farms. Boats catch fish.","difficulty":1,"images":["🚜","🌱","🐟"],"categories":["grains-cereals","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["拖拉机能拉犁。","农民在春天播种。","拖拉机是用来捕鱼的。"],"explanation":"拖拉机在农场里帮忙。渔船才捕鱼。"},"nb":{"statements":["Traktoren kan dra en plog.","Bønder sår frø om våren.","Traktorer brukes til å fange fisk."],"explanation":"Traktorer hjelper på gårder. Båter fanger fisk."}}},
+{"id":"food-origins-0033","topic":"food-origins","ageGroup":"4-6","statements":["Bread grows on bushes.","Yeast helps bread dough rise.","Wheat grows in big fields."],"lieIndex":0,"explanation":"Bread is baked from flour, water and yeast.","difficulty":1,"images":["🍞","🥖","🌾"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["面包长在灌木上。","酵母让面团发起来。","小麦长在大田里。"],"explanation":"面包是用面粉、水和酵母烤成的。"},"nb":{"statements":["Brød vokser på busker.","Gjær får brøddeig til å heve.","Hvete vokser på store jorder."],"explanation":"Brød bakes av mel, vann og gjær."}}},
+{"id":"food-origins-0034","topic":"food-origins","ageGroup":"7-9","statements":["Bees turn flower nectar into honey.","Maple syrup is made from ground-up maple leaves.","Sugar can be made from sugar beet, a root crop."],"lieIndex":1,"explanation":"Maple syrup is made by boiling down the sap of maple trees.","difficulty":1,"images":["🐝","🍁","🌱"],"categories":["sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蜜蜂把花蜜变成蜂蜜。","枫糖浆是用磨碎的枫叶做的。","糖也可以用甜菜这种根茎作物制成。"],"explanation":"枫糖浆是把枫树的树汁煮浓做成的。"},"nb":{"statements":["Bier gjør nektar fra blomster om til honning.","Lønnesirup lages av malte lønneblader.","Sukker kan lages av sukkerbete, en rotvekst."],"explanation":"Lønnesirup lages ved å koke inn saften fra lønnetrær."}}},
+{"id":"food-origins-0035","topic":"food-origins","ageGroup":"7-9","statements":["Cheese is made from milk that has thickened into curds.","Cream rises to the top of fresh milk that sits still.","Butter is made by whisking egg whites."],"lieIndex":2,"explanation":"Butter is made by churning cream until it separates.","difficulty":1,"images":["🧀","🥛","🥚"],"categories":["dairy","eggs"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["奶酪是用凝成凝乳的牛奶做的。","静置的新鲜牛奶，奶油会浮到上面。","黄油是把蛋白打发做成的。"],"explanation":"黄油是把奶油搅拌到分离而成的。"},"nb":{"statements":["Ost lages av melk som har tykknet til ostemasse.","Fløte stiger til toppen av fersk melk som står i ro.","Smør lages ved å vispe eggehvite."],"explanation":"Smør lages ved å kjerne fløte til den skiller seg."}}},
+{"id":"food-origins-0036","topic":"food-origins","ageGroup":"7-9","statements":["Cacao pods grow underground like carrots.","Cacao beans grow inside pods.","Milk chocolate has milk powder in it."],"lieIndex":0,"explanation":"Cacao pods grow on the trunk and branches of cacao trees.","difficulty":2,"images":["🥕","🍫","🥛"],"categories":["nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["可可豆荚像胡萝卜一样长在地下。","可可豆长在豆荚里面。","牛奶巧克力里有奶粉。"],"explanation":"可可豆荚长在可可树的树干和树枝上。"},"nb":{"statements":["Kakaofrukter vokser under jorda som gulrøtter.","Kakaobønner vokser inni frukter.","Melkesjokolade inneholder melkepulver."],"explanation":"Kakaofrukter vokser på stammen og grenene til kakaotrær."}}},
+{"id":"food-origins-0037","topic":"food-origins","ageGroup":"7-9","statements":["Yeast makes tiny gas bubbles that make dough rise.","Yeast is a tiny insect.","Wholemeal flour is ground from the whole grain."],"lieIndex":1,"explanation":"Yeast is a tiny living fungus, not an insect.","difficulty":2,"images":["🍞","🔬","🌾"],"categories":["grains-cereals","mushrooms-fungi"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["酵母产生小气泡，让面团发起来。","酵母是一种小昆虫。","全麦面粉是用整粒谷物磨成的。"],"explanation":"酵母是一种微小的活真菌，不是昆虫。"},"nb":{"statements":["Gjær lager små gassbobler som får deigen til å heve.","Gjær er et lite insekt.","Fullkornsmel males av hele kornet."],"explanation":"Gjær er en liten levende sopp, ikke et insekt."}}},
+{"id":"food-origins-0038","topic":"food-origins","ageGroup":"7-9","statements":["Mussels attach themselves to rocks and ropes in the sea.","Cod is caught in cold ocean waters.","Crabs have a backbone like fish do."],"lieIndex":2,"explanation":"Crabs have a hard shell outside and no backbone.","difficulty":2,"images":["🐚","🐟","🦀"],"categories":["fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["贻贝附着在海里的岩石和绳子上。","鳕鱼是在寒冷的海水里捕到的。","螃蟹和鱼一样有脊椎。"],"explanation":"螃蟹外面有硬壳，没有脊椎。"},"nb":{"statements":["Blåskjell fester seg til steiner og tau i havet.","Torsk fanges i kalde hav.","Krabber har ryggrad slik fisk har."],"explanation":"Krabber har hardt skall utenpå og ingen ryggrad."}}},
+{"id":"food-origins-0039","topic":"food-origins","ageGroup":"7-9","statements":["A hen can only lay eggs if a rooster lives on the farm.","A quail egg is much smaller than a chicken egg.","An ostrich egg is much bigger than a chicken egg."],"lieIndex":0,"explanation":"Hens lay eggs even when there is no rooster around.","difficulty":2,"images":["🐓","🥚","🥚"],"categories":["eggs"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["母鸡只有在农场有公鸡时才能下蛋。","鹌鹑蛋比鸡蛋小得多。","鸵鸟蛋比鸡蛋大得多。"],"explanation":"没有公鸡，母鸡也会下蛋。"},"nb":{"statements":["En høne kan bare legge egg hvis det bor en hane på gården.","Et vaktelegg er mye mindre enn et hønsegg.","Et strutseegg er mye større enn et hønsegg."],"explanation":"Høner legger egg selv om det ikke er noen hane i nærheten."}}},
+{"id":"food-origins-0040","topic":"food-origins","ageGroup":"7-9","statements":["Ginger is a spice from an underground stem.","Cloves are the dried roots of a plant.","Vanilla pods come from a kind of orchid."],"lieIndex":1,"explanation":"Cloves are dried flower buds.","difficulty":2,"images":["🌱","🌿","🌸"],"categories":["herbs-spices"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["姜是一种来自地下茎的香料。","丁香是一种植物晒干的根。","香草荚来自一种兰花。"],"explanation":"丁香是晒干的花蕾。"},"nb":{"statements":["Ingefær er et krydder fra en underjordisk stengel.","Nellik er de tørkede røttene til en plante.","Vaniljestenger kommer fra en type orkidé."],"explanation":"Nellik er tørkede blomsterknopper."}}},
+{"id":"food-origins-0041","topic":"food-origins","ageGroup":"7-9","statements":["Sea salt is left behind when seawater dries up.","Some salt is dug from underground deposits.","Salt is made by grinding up sugar crystals."],"lieIndex":2,"explanation":"Salt is a mineral. It does not come from sugar.","difficulty":1,"images":["🌊","⛏","🍬"],"categories":["seasonings-condiments"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["海水晒干后留下的就是海盐。","有些盐是从地下的盐层里挖出来的。","盐是把糖的晶体磨碎做成的。"],"explanation":"盐是一种矿物，不是用糖做的。"},"nb":{"statements":["Havsalt blir igjen når sjøvann tørker inn.","Noe salt graves ut fra salt i bakken.","Salt lages ved å male opp sukkerkrystaller."],"explanation":"Salt er et mineral. Det kommer ikke fra sukker."}}},
+{"id":"food-origins-0042","topic":"food-origins","ageGroup":"7-9","statements":["Green tea and black tea come from two completely different plants.","Peppermint tea is made from mint leaves.","Tea leaves are picked, dried and then soaked in hot water."],"lieIndex":0,"explanation":"Both come from the same tea plant. They are just made in different ways.","difficulty":2,"images":["🍵","🌿","🍃"],"categories":["beverages","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["绿茶和红茶来自两种完全不同的植物。","薄荷茶是用薄荷叶做的。","茶叶要采摘、晒干，再用热水泡。"],"explanation":"两种茶来自同一种茶树，只是做法不同。"},"nb":{"statements":["Grønn te og svart te kommer fra to helt ulike planter.","Peppermynte-te lages av mynteblader.","Teblader plukkes, tørkes og settes så i varmt vann."],"explanation":"Begge kommer fra samme teplante. De lages bare på ulike måter."}}},
+{"id":"food-origins-0043","topic":"food-origins","ageGroup":"7-9","statements":["Apple juice is made by pressing apples.","Apple juice is made from the apple seeds.","Coconut water is the clear liquid inside young coconuts."],"lieIndex":1,"explanation":"Apple juice is pressed from the juicy part of the apple, not the seeds.","difficulty":1,"images":["🍏","🍎","🥥"],"categories":["beverages","fruits"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["苹果汁是把苹果压榨出来的。","苹果汁是用苹果籽做的。","椰子水是嫩椰子里面的清澈液体。"],"explanation":"苹果汁是从多汁的果肉里压出来的，不是从籽里。"},"nb":{"statements":["Eplejuice lages ved å presse epler.","Eplejuice lages av eplekjernene.","Kokosvann er den klare væsken inni unge kokosnøtter."],"explanation":"Eplejuice presses fra den saftige delen av eplet, ikke fra kjernene."}}},
+{"id":"food-origins-0044","topic":"food-origins","ageGroup":"7-9","statements":["Cashew nuts hang from a fruit called a cashew apple.","Chestnuts grow inside spiky husks.","Walnuts grow underground like peanuts."],"lieIndex":2,"explanation":"Walnuts grow on trees. Peanuts are the ones that grow underground.","difficulty":2,"images":["🌳","🌰","🥜"],"categories":["nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["腰果挂在一种叫腰果梨的果实下面。","栗子长在带刺的壳里。","核桃像花生一样长在地下。"],"explanation":"核桃长在树上。长在地下的是花生。"},"nb":{"statements":["Kasjunøtter henger under en frukt som kalles kasjuepler.","Kastanjer vokser inni piggete skall.","Valnøtter vokser under jorda som peanøtter."],"explanation":"Valnøtter vokser på trær. Det er peanøtter som vokser under jorda."}}},
+{"id":"food-origins-0045","topic":"food-origins","ageGroup":"7-9","statements":["Kidney beans grow on tall trees.","Edamame are young soybeans.","Peas, beans and lentils belong to the legume family."],"lieIndex":0,"explanation":"Kidney beans grow on climbing or bushy plants, not on trees.","difficulty":2,"images":["🌳","🌱","🍲"],"categories":["beans-legumes"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["芸豆长在高大的树上。","毛豆是年轻的大豆。","豌豆、豆子和小扁豆都属于豆科。"],"explanation":"芸豆长在攀爬的或灌木状的植物上，不是长在树上。"},"nb":{"statements":["Kidneybønner vokser på høye trær.","Edamame er unge soyabønner.","Erter, bønner og linser tilhører belgplantene."],"explanation":"Kidneybønner vokser på klatreplanter eller busker, ikke på trær."}}},
+{"id":"food-origins-0046","topic":"food-origins","ageGroup":"7-9","statements":["Mushrooms can grow from tiny spores.","Mushrooms make their food from sunlight, like plants.","Many mushrooms are grown on farms in dark, damp rooms."],"lieIndex":1,"explanation":"Mushrooms cannot use sunlight. They feed on decaying plant material and other matter.","difficulty":2,"images":["🍄","☀","🏠"],"categories":["mushrooms-fungi"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蘑菇可以从很小的孢子长出来。","蘑菇像植物一样用阳光制造食物。","许多蘑菇是在又暗又湿的房间里种出来的。"],"explanation":"蘑菇不能利用阳光，它们靠腐烂的植物等物质生活。"},"nb":{"statements":["Sopp kan vokse fra bittesmå sporer.","Sopp lager maten sin av sollys, som planter.","Mange sopper dyrkes på gårder i mørke, fuktige rom."],"explanation":"Sopp kan ikke bruke sollys. De lever av råtnende plantemateriale og annet."}}},
+{"id":"food-origins-0047","topic":"food-origins","ageGroup":"7-9","statements":["Some fish are raised on farms, in ponds or sea pens.","Herring are small fish that swim in large groups.","All the fish we eat live in rivers and lakes."],"lieIndex":2,"explanation":"Many of the fish we eat, like cod and tuna, live in the sea.","difficulty":2,"images":["🐟","🐠","🏞"],"categories":["fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["有些鱼是在养殖场的池塘或海上网箱里养大的。","鲱鱼是成群游动的小鱼。","我们吃的鱼全都生活在河流和湖泊里。"],"explanation":"我们吃的许多鱼，比如鳕鱼和金枪鱼，生活在海里。"},"nb":{"statements":["Noe fisk blir oppdrettet i dammer eller merder i sjøen.","Sild er små fisker som svømmer i store stimer.","All fisk vi spiser lever i elver og innsjøer."],"explanation":"Mye av fisken vi spiser, som torsk og tunfisk, lever i havet."}}},
+{"id":"food-origins-0048","topic":"food-origins","ageGroup":"7-9","statements":["A combine harvester is used to milk cows.","A combine harvester cuts and sorts out the grain.","A plough turns over the soil before seeds are planted."],"lieIndex":0,"explanation":"Cows are milked by milking machines or by hand. A harvester cuts grain.","difficulty":1,"images":["🐄","🚜","🌱"],"categories":["grains-cereals","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["联合收割机是用来给奶牛挤奶的。","联合收割机能收割谷物并把谷粒分出来。","犁在播种前把土翻起来。"],"explanation":"奶牛由挤奶机或手工挤奶。收割机是用来收割谷物的。"},"nb":{"statements":["En skurtresker brukes til å melke kyr.","En skurtresker høster kornet og skiller ut kjernene.","En plog snur jorda før frøene sås."],"explanation":"Kyr melkes med melkemaskin eller for hånd. En skurtresker høster korn."}}},
+{"id":"food-origins-0049","topic":"food-origins","ageGroup":"7-9","statements":["Mozzarella can be made from buffalo milk.","Pasteurization means freezing milk to make it safe.","Feta is traditionally made from sheep milk."],"lieIndex":1,"explanation":"Pasteurization heats milk for a short time to get rid of harmful germs.","difficulty":2,"images":["🧀","🌡","🐑"],"categories":["dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["马苏里拉奶酪可以用水牛奶做。","巴氏杀菌就是把牛奶冷冻来让它变安全。","费塔奶酪传统上是用绵羊奶做的。"],"explanation":"巴氏杀菌是把牛奶短时间加热，去除有害细菌。"},"nb":{"statements":["Mozzarella kan lages av buffelmelk.","Pasteurisering betyr å fryse melk for å gjøre den trygg.","Feta lages tradisjonelt av saumelk."],"explanation":"Pasteurisering varmer opp melk en kort stund for å bli kvitt skadelige bakterier."}}},
+{"id":"food-origins-0050","topic":"food-origins","ageGroup":"7-9","statements":["Brown rice still has its outer bran layer.","Rice is the main food for billions of people.","White rice and brown rice come from different plants."],"lieIndex":2,"explanation":"Both come from the same rice plant. White rice has had its bran removed.","difficulty":2,"images":["🍚","🌏","🌾"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["糙米还保留着外面的麸皮层。","大米是几十亿人的主食。","白米和糙米来自不同的植物。"],"explanation":"两种米来自同一种水稻。白米去掉了麸皮。"},"nb":{"statements":["Brunt ris har fortsatt kli-laget utenpå.","Ris er hovedmaten for milliarder av mennesker.","Hvitt ris og brunt ris kommer fra ulike planter."],"explanation":"Begge kommer fra samme risplante. Hvitt ris har fått fjernet kli-laget."}}},
+{"id":"food-origins-0051","topic":"food-origins","ageGroup":"7-9","statements":["Popcorn pops because the kernels contain tiny bubbles of air.","Popcorn is made from a special kind of corn.","Cornflakes are made from corn."],"lieIndex":0,"explanation":"A little water inside turns to steam and makes the kernel burst open.","difficulty":2,"images":["🍿","🌽","🥣"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["爆米花会爆开，是因为玉米粒里有小气泡。","爆米花是用一种特别的玉米做的。","玉米片是用玉米做的。"],"explanation":"里面的一点水变成蒸汽，把玉米粒撑开。"},"nb":{"statements":["Popkorn spretter fordi kjernene inneholder bittesmå luftbobler.","Popkorn lages av en spesiell type mais.","Cornflakes lages av mais."],"explanation":"Litt vann inni blir til damp og får kjernen til å sprekke opp."}}},
+{"id":"food-origins-0052","topic":"food-origins","ageGroup":"7-9","statements":["Kelp is a big seaweed that grows in underwater forests.","Nori, the wrapper for sushi rolls, is made from dried fish skin.","Seaweed is eaten as food in many countries."],"lieIndex":1,"explanation":"Nori is made from seaweed that is dried into thin sheets.","difficulty":2,"images":["🌊","🐟","🥗"],"categories":["plants","fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["海带是一种长在水下森林里的大型海藻。","做寿司卷的海苔是用晒干的鱼皮做的。","许多国家的人们把海藻当作食物。"],"explanation":"海苔是把海藻晒成薄片做的。"},"nb":{"statements":["Tare er en stor tang som vokser i undervannsskoger.","Nori, innpakningen på sushirull, lages av tørket fiskeskinn.","Tang spises som mat i mange land."],"explanation":"Nori lages av tang som tørkes til tynne ark."}}},
+{"id":"food-origins-0053","topic":"food-origins","ageGroup":"7-9","statements":["Coconut oil comes from the white flesh of coconuts.","Palm oil comes from the fruit of oil palm trees.","Sesame oil is pressed from sesame roots."],"lieIndex":2,"explanation":"Sesame oil is pressed from sesame seeds.","difficulty":2,"images":["🥥","🌴","🌿"],"categories":["oils-fats","nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["椰子油来自椰子白色的果肉。","棕榈油来自油棕树的果实。","芝麻油是用芝麻的根榨的。"],"explanation":"芝麻油是用芝麻籽榨的。"},"nb":{"statements":["Kokosolje kommer fra det hvite fruktkjøttet i kokosnøtter.","Palmeolje kommer fra frukten til oljepalmer.","Sesamolje presses fra sesamrøtter."],"explanation":"Sesamolje presses fra sesamfrø."}}},
+{"id":"food-origins-0054","topic":"food-origins","ageGroup":"7-9","statements":["Ham comes from sheep.","Lamb is meat from young sheep.","Sausages are often made from minced meat and spices."],"lieIndex":0,"explanation":"Ham comes from pigs.","difficulty":1,"images":["🐑","🍖","🌭"],"categories":["meat"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火腿来自绵羊。","羊羔肉是小羊的肉。","香肠常常是用肉末和香料做的。"],"explanation":"火腿来自猪。"},"nb":{"statements":["Skinke kommer fra sauer.","Lammekjøtt er kjøtt fra unge sauer.","Pølser lages ofte av kjøttdeig og krydder."],"explanation":"Skinke kommer fra griser."}}},
+{"id":"food-origins-0055","topic":"food-origins","ageGroup":"7-9","statements":["Sugar cane is a tall grass with sweet juice in its stalks.","Sugar cane grows underground like a carrot.","Molasses is a thick, dark syrup made when sugar is produced."],"lieIndex":1,"explanation":"Sugar cane grows above ground as tall stalks.","difficulty":2,"images":["🎋","🥕","🍯"],"categories":["sweeteners","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["甘蔗是一种高大的草，茎里有甜汁。","甘蔗像胡萝卜一样长在地下。","糖蜜是制糖时得到的深色浓稠糖浆。"],"explanation":"甘蔗是在地面上长成的高高的茎。"},"nb":{"statements":["Sukkerrør er et høyt gress med søt saft i stengelen.","Sukkerrør vokser under jorda som en gulrot.","Melasse er en tykk, mørk sirup som oppstår når sukker lages."],"explanation":"Sukkerrør vokser over bakken som høye stengler."}}},
+{"id":"food-origins-0056","topic":"food-origins","ageGroup":"10-12","statements":["Cocoa butter is the fat pressed from cacao beans.","Cacao trees grow in warm, rainy tropical regions.","Cacao beans are turned into chocolate without ever being fermented or dried."],"lieIndex":2,"explanation":"Cacao beans are fermented and dried first. This develops the chocolate flavor.","difficulty":2,"images":["🧈","🌴","🍫"],"categories":["nuts-seeds","sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["可可脂是从可可豆里榨出来的脂肪。","可可树生长在温暖多雨的热带地区。","可可豆从不经过发酵或干燥就直接做成巧克力。"],"explanation":"可可豆要先发酵再干燥，这样才会形成巧克力的味道。"},"nb":{"statements":["Kakaosmør er fettet som presses ut av kakaobønner.","Kakaotrær vokser i varme, regnfulle tropiske strøk.","Kakaobønner gjøres til sjokolade uten å bli gjæret eller tørket."],"explanation":"Kakaobønner gjæres og tørkes først. Det gir sjokoladesmaken."}}},
+{"id":"food-origins-0057","topic":"food-origins","ageGroup":"10-12","statements":["The holes in Swiss cheese are made by tiny insects.","Cheese makers use rennet or similar enzymes to make milk form curds.","Whey is the liquid left over when curds are separated from milk."],"lieIndex":0,"explanation":"The holes are gas bubbles made by helpful bacteria as the cheese ripens.","difficulty":2,"images":["🧀","🥛","🥣"],"categories":["dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["瑞士奶酪上的洞是小昆虫钻出来的。","奶酪师用凝乳酶或类似的酶让牛奶凝成凝乳。","乳清是凝乳从牛奶里分离出来后剩下的液体。"],"explanation":"那些洞是奶酪成熟时有益细菌产生的气泡。"},"nb":{"statements":["Hullene i sveitserost lages av små insekter.","Osteprodusenter bruker løpe eller liknende enzymer for å få melk til å danne ostemasse.","Myse er væsken som blir igjen når ostemassen skilles fra melken."],"explanation":"Hullene er gassbobler som nyttige bakterier lager mens osten modnes."}}},
+{"id":"food-origins-0058","topic":"food-origins","ageGroup":"10-12","statements":["Rice grows well in paddies flooded with shallow water.","Wheat grains and rice grains come from the same plant.","Oats, barley and rye are all cereal grains."],"lieIndex":1,"explanation":"Wheat and rice are different plants, though both are grasses.","difficulty":2,"images":["🍚","🌾","🥣"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["水稻在灌了浅水的稻田里长得很好。","小麦粒和稻米粒来自同一种植物。","燕麦、大麦和黑麦都是谷类。"],"explanation":"小麦和水稻是不同的植物，不过它们都是禾本科草类。"},"nb":{"statements":["Ris vokser godt i rismarker oversvømt med grunt vann.","Hvetekorn og riskorn kommer fra samme plante.","Havre, bygg og rug er alle kornsorter."],"explanation":"Hvete og ris er ulike planter, selv om begge er gress."}}},
+{"id":"food-origins-0059","topic":"food-origins","ageGroup":"10-12","statements":["Matcha is a powder made from ground green tea leaves.","China and India are among the biggest tea producers in the world.","Chamomile tea is made from true tea leaves."],"lieIndex":2,"explanation":"Chamomile tea is made from dried flowers. True tea comes from the tea plant.","difficulty":2,"images":["🍵","🌏","🌼"],"categories":["beverages","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["抹茶是用磨碎的绿茶叶做成的粉。","中国和印度是世界上最大的茶叶生产国之一。","洋甘菊茶是用真正的茶叶做的。"],"explanation":"洋甘菊茶是用干花做的。真正的茶来自茶树。"},"nb":{"statements":["Matcha er et pulver laget av malte grønne teblader.","Kina og India er blant verdens største teprodusenter.","Kamillete lages av ekte teblader."],"explanation":"Kamillete lages av tørkede blomster. Ekte te kommer fra teplanten."}}},
+{"id":"food-origins-0060","topic":"food-origins","ageGroup":"10-12","statements":["Honeybees make wax from the pollen they collect.","Bees fan their wings to help thicken honey by drying out nectar.","Beekeepers keep bees in boxes called hives."],"lieIndex":0,"explanation":"Bees make beeswax in their own bodies, from special glands.","difficulty":2,"images":["🐝","🍯","📦"],"categories":["sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蜜蜂是用采集的花粉做蜂蜡的。","蜜蜂扇动翅膀，让花蜜变干变稠成为蜂蜜。","养蜂人把蜜蜂养在叫蜂箱的盒子里。"],"explanation":"蜜蜂的蜂蜡是它们自己身体里的特殊腺体分泌的。"},"nb":{"statements":["Honningbier lager voks av pollenet de samler.","Bier vifter med vingene for å tørke nektar og gjøre honning tykkere.","Birøktere holder bier i kasser som kalles kuber."],"explanation":"Bier lager bivoks i sin egen kropp, fra spesielle kjertler."}}},
+{"id":"food-origins-0061","topic":"food-origins","ageGroup":"10-12","statements":["Caviar is made from fish eggs.","Fish sauce is made by fermenting seaweed.","Anchovies are tiny fish that are often used in cooking and sauces."],"lieIndex":1,"explanation":"Fish sauce is made by fermenting small fish with salt.","difficulty":2,"images":["🥄","🌿","🐟"],"categories":["fish-seafood","seasonings-condiments"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["鱼子酱是用鱼卵做的。","鱼露是用海藻发酵做成的。","凤尾鱼是小鱼，常用来做菜和调酱汁。"],"explanation":"鱼露是把小鱼加盐发酵做成的。"},"nb":{"statements":["Kaviar lages av fiskeegg.","Fiskesaus lages ved å gjære tang.","Ansjos er bittesmå fisker som ofte brukes i matlaging og sauser."],"explanation":"Fiskesaus lages ved å gjære små fisker med salt."}}},
+{"id":"food-origins-0062","topic":"food-origins","ageGroup":"10-12","statements":["Shiitake mushrooms are often grown on logs.","Yeast and mushrooms are both fungi.","The blue veins in blue cheese come from bacteria, not mold."],"lieIndex":2,"explanation":"The blue veins are a harmless mold that is added to the cheese.","difficulty":2,"images":["🍄","🍞","🧀"],"categories":["mushrooms-fungi","dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["香菇常常种在木段上。","酵母和蘑菇都是真菌。","蓝纹奶酪里的蓝色纹路来自细菌，不是霉菌。"],"explanation":"蓝色纹路是加入奶酪里的无害霉菌。"},"nb":{"statements":["Shiitake-sopp dyrkes ofte på tømmerstokker.","Gjær og sopp er begge sopper.","De blå årene i blåmuggost kommer fra bakterier, ikke mugg."],"explanation":"De blå årene er en ufarlig mugg som tilsettes osten."}}},
+{"id":"food-origins-0063","topic":"food-origins","ageGroup":"10-12","statements":["Table salt is made of sodium and iron.","Sea salt can be made by drying seawater in shallow ponds.","Rock salt is mined from deposits left by ancient dried-up seas."],"lieIndex":0,"explanation":"Table salt is made of sodium and chlorine.","difficulty":2,"images":["🧂","🌊","⛏"],"categories":["seasonings-condiments"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["食盐是由钠和铁组成的。","海盐可以把海水放在浅池里晒干得到。","岩盐是从古代干涸海洋留下的盐层里开采出来的。"],"explanation":"食盐是由钠和氯组成的。"},"nb":{"statements":["Bordsalt består av natrium og jern.","Havsalt kan lages ved å la sjøvann tørke i grunne dammer.","Steinsalt utvinnes fra avleiringer etter uttørkede hav fra gammel tid."],"explanation":"Bordsalt består av natrium og klor."}}},
+{"id":"food-origins-0064","topic":"food-origins","ageGroup":"10-12","statements":["Cranberries grow on low vines in wet bogs.","Cloudy apple juice has had cream added to it.","Juice from concentrate has had water removed and later added back."],"lieIndex":1,"explanation":"Cloudy juice just has tiny bits of apple that were not filtered out.","difficulty":2,"images":["🌱","🍎","🧃"],"categories":["beverages","fruits"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蔓越莓长在潮湿沼泽地里的矮藤上。","浑浊的苹果汁里加了奶油。","浓缩还原果汁是先去掉水分，之后又加回水的。"],"explanation":"浑浊的果汁只是没有滤掉细小的苹果颗粒。"},"nb":{"statements":["Tranebær vokser på lave ranker i fuktige myrer.","Uklar eplejuice har fått tilsatt fløte.","Juice av konsentrat har fått fjernet vann som senere er tilsatt igjen."],"explanation":"Uklar juice har bare små biter av eple som ikke er silt bort."}}},
+{"id":"food-origins-0065","topic":"food-origins","ageGroup":"10-12","statements":["Durum wheat is used to make most dried pasta.","Couscous is made from tiny granules of wheat semolina.","Gluten is a type of sugar found in wheat."],"lieIndex":2,"explanation":"Gluten is a protein. It makes dough stretchy.","difficulty":2,"images":["🍝","🍚","🍬"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["大多数干意大利面是用硬粒小麦做的。","古斯米是用小麦粗粉做成的小颗粒。","麸质是小麦里的一种糖。"],"explanation":"麸质是一种蛋白质，让面团有弹性。"},"nb":{"statements":["Durumhvete brukes til å lage det meste av tørket pasta.","Couscous lages av bittesmå korn av semule fra hvete.","Gluten er en type sukker som finnes i hvete."],"explanation":"Gluten er et protein. Det gjør deig seigt og elastisk."}}},
+{"id":"food-origins-0066","topic":"food-origins","ageGroup":"10-12","statements":["A cow has just one stomach chamber, like ours.","Cows chew cud, which means bringing food back up to chew again.","Pigs eat both plants and animal foods."],"lieIndex":0,"explanation":"A cow has a stomach with four chambers.","difficulty":2,"images":["🐄","🌿","🐖"],"categories":["meat","dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["牛和我们一样，只有一个胃。","牛会反刍，就是把食物吐回嘴里再嚼。","猪既吃植物也吃动物性食物。"],"explanation":"牛的胃分成四个室。"},"nb":{"statements":["En ku har bare én mage, slik som oss.","Kyr tygger drøv, det vil si at de henter opp mat for å tygge på nytt.","Griser spiser både planter og animalsk mat."],"explanation":"En ku har en mage med fire rom."}}},
+{"id":"food-origins-0067","topic":"food-origins","ageGroup":"10-12","statements":["Cinnamon sticks are curled strips of inner bark.","Black pepper and chili peppers come from the same plant.","Turmeric is a root-like stem that gives curry its yellow color."],"lieIndex":1,"explanation":"They are different plants. Black pepper is a climbing vine, chili is a small bushy plant.","difficulty":2,"images":["🌳","🌶","🍛"],"categories":["herbs-spices"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["肉桂棒是卷起来的树皮内层。","黑胡椒和辣椒来自同一种植物。","姜黄是一种根状茎，让咖喱呈黄色。"],"explanation":"它们是不同的植物：黑胡椒是藤本植物，辣椒是矮小的灌木状植物。"},"nb":{"statements":["Kanelstenger er krøllede strimler av innerbark.","Svart pepper og chilipepper kommer fra samme plante.","Gurkemeie er en rotlignende stengel som gir karri den gule fargen."],"explanation":"De er ulike planter. Svart pepper er en klatreplante, chili er en liten busk."}}},
+{"id":"food-origins-0068","topic":"food-origins","ageGroup":"10-12","statements":["Peanuts are legumes, related to peas and beans.","Almonds are related to peaches and plums.","Brazil nuts grow on small bushes."],"lieIndex":2,"explanation":"Brazil nuts grow on very tall rainforest trees.","difficulty":2,"images":["🥜","🍑","🌰"],"categories":["nuts-seeds","beans-legumes"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["花生是豆科植物，和豌豆、豆子是亲戚。","杏仁和桃子、李子是亲戚。","巴西坚果长在小灌木上。"],"explanation":"巴西坚果长在雨林里非常高大的树上。"},"nb":{"statements":["Peanøtter er belgfrukter, i slekt med erter og bønner.","Mandler er i slekt med ferskener og plommer.","Paranøtter vokser på små busker."],"explanation":"Paranøtter vokser på svært høye regnskogstrær."}}},
+{"id":"food-origins-0069","topic":"food-origins","ageGroup":"10-12","statements":["Scallops are fish that swim with fins.","Squid, octopuses and snails are all mollusks.","Lobsters and shrimp are both crustaceans."],"lieIndex":0,"explanation":"Scallops are mollusks with two shells, not fish.","difficulty":2,"images":["🐟","🐙","🦞"],"categories":["fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["扇贝是用鳍游动的鱼。","鱿鱼、章鱼和蜗牛都是软体动物。","龙虾和虾都是甲壳动物。"],"explanation":"扇贝是有两片壳的软体动物，不是鱼。"},"nb":{"statements":["Kamskjell er fisker som svømmer med finner.","Kalmar, blekksprut og snegler er alle bløtdyr.","Hummer og reker er begge krepsdyr."],"explanation":"Kamskjell er bløtdyr med to skall, ikke fisk."}}},
+{"id":"food-origins-0070","topic":"food-origins","ageGroup":"10-12","statements":["Stevia sweetener is made from the leaves of the stevia plant.","Icing sugar is made by melting sugar with butter.","Brown sugar gets its color from molasses."],"lieIndex":1,"explanation":"Icing sugar is just sugar ground into a very fine powder.","difficulty":2,"images":["🌿","🧁","🍯"],"categories":["sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["甜菊糖是用甜菊植物的叶子做的。","糖粉是把糖和黄油一起融化做成的。","红糖的颜色来自糖蜜。"],"explanation":"糖粉只是把糖磨成很细的粉。"},"nb":{"statements":["Stevia-søtningsmiddel lages av bladene på steviaplanten.","Melis er laget ved å smelte sukker med smør.","Brunt sukker får fargen sin fra melasse."],"explanation":"Melis er bare sukker malt til et veldig fint pulver."}}},
+{"id":"food-origins-0071","topic":"food-origins","ageGroup":"10-12","statements":["Canola oil comes from the seeds of the rapeseed plant.","Extra virgin olive oil is pressed without chemicals or high heat.","Ghee is made from olive oil."],"lieIndex":2,"explanation":"Ghee is butter heated to remove its water and milk solids.","difficulty":2,"images":["🌼","🌿","🧈"],"categories":["oils-fats","dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["菜籽油来自油菜的种子。","特级初榨橄榄油是不用化学品、不高温压榨的。","酥油是用橄榄油做的。"],"explanation":"酥油是把黄油加热去掉水分和奶固体做成的。"},"nb":{"statements":["Rapsolje kommer fra frøene til rapsplanten.","Ekstra virgin olivenolje presses uten kjemikalier eller høy varme.","Ghee lages av olivenolje."],"explanation":"Ghee er smør som er varmet opp for å fjerne vann og melkestoff."}}},
+{"id":"food-origins-0072","topic":"food-origins","ageGroup":"10-12","statements":["Farmers harvest wheat while the stalks are still bright green and wet.","Wheat is ready to harvest when the plants dry and turn golden.","In the northern hemisphere, apples are mostly picked in autumn."],"lieIndex":0,"explanation":"Wheat is harvested once it is dry and golden, so the grain can be stored.","difficulty":2,"images":["🌾","🌾","🍎"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["农民在麦秆还是鲜绿湿润时就收割小麦。","小麦的植株变干变金黄时就可以收割了。","在北半球，苹果大多在秋天采摘。"],"explanation":"小麦要等变干变金黄才收割，这样谷粒才能储存。"},"nb":{"statements":["Bønder høster hvete mens strået fortsatt er knallgrønt og vått.","Hvete er klar til å høstes når plantene tørker og blir gylne.","På den nordlige halvkule plukkes epler mest om høsten."],"explanation":"Hvete høstes når den er tørr og gyllen, slik at kornet kan lagres."}}},
+{"id":"food-origins-0073","topic":"food-origins","ageGroup":"10-12","statements":["Cornmeal is ground from dried corn.","Buckwheat is a type of wheat.","Rice flour is ground rice, used in gluten-free baking."],"lieIndex":1,"explanation":"Buckwheat is not wheat. It is the seed of a flowering plant.","difficulty":2,"images":["🌽","🌾","🍚"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["玉米粉是用干玉米磨成的。","荞麦是一种小麦。","米粉是磨碎的大米，可用于无麸质烘焙。"],"explanation":"荞麦不是小麦，它是一种开花植物的种子。"},"nb":{"statements":["Maismel males av tørket mais.","Bokhvete er en type hvete.","Rismel er malt ris og brukes i glutenfri baking."],"explanation":"Bokhvete er ikke hvete. Det er frøet til en blomstrende plante."}}},
+{"id":"food-origins-0074","topic":"food-origins","ageGroup":"10-12","statements":["Almond trees rely heavily on bees for pollination.","Apple blossoms are pollinated by insects such as bees.","Wheat needs bees to pollinate its flowers."],"lieIndex":2,"explanation":"Wheat is a grass pollinated by wind, not by bees.","difficulty":3,"images":["🌸","🍎","🐝"],"categories":["nuts-seeds","fruits"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["杏仁树很依赖蜜蜂授粉。","苹果花由蜜蜂等昆虫授粉。","小麦的花需要蜜蜂来授粉。"],"explanation":"小麦是靠风授粉的草类，不靠蜜蜂。"},"nb":{"statements":["Mandeltrær er sterkt avhengige av bier for bestøving.","Epleblomster bestøves av insekter som bier.","Hvete trenger bier for å bestøve blomstene sine."],"explanation":"Hvete er et gress som bestøves av vind, ikke av bier."}}},
+{"id":"food-origins-0075","topic":"food-origins","ageGroup":"10-12","statements":["Cacao beans are legumes, like kidney beans.","Bacteria in legume roots help add nitrogen to the soil.","Soy sauce is made from fermented soybeans and wheat."],"lieIndex":0,"explanation":"Cacao seeds come from a cacao tree. They are not legumes.","difficulty":2,"images":["🍫","🌱","🥢"],"categories":["beans-legumes","seasonings-condiments"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["可可豆是豆科植物，就像芸豆一样。","豆科植物根部的细菌能给土壤增加氮。","酱油是用发酵的大豆和小麦做的。"],"explanation":"可可籽来自可可树，不是豆科植物。"},"nb":{"statements":["Kakaobønner er belgfrukter, som kidneybønner.","Bakterier i røttene til belgplanter bidrar til å tilføre nitrogen til jorda.","Soyasaus lages av gjærede soyabønner og hvete."],"explanation":"Kakaofrø kommer fra kakaotreet. De er ikke belgfrukter."}}},
+{"id":"food-origins-0076","topic":"food-origins","ageGroup":"10-12","statements":["Salami is a sausage that is cured and dried.","Ham is made by freezing pork for months.","Beef jerky is meat that has been dried."],"lieIndex":1,"explanation":"Ham is cured with salt, which keeps the meat from spoiling.","difficulty":2,"images":["🌭","🥶","🍖"],"categories":["meat"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["萨拉米是腌制后风干的香肠。","火腿是把猪肉冷冻几个月做成的。","牛肉干是风干的肉。"],"explanation":"火腿用盐腌制，肉就不容易变坏。"},"nb":{"statements":["Salami er en pølse som er saltet og tørket.","Skinke lages ved å fryse svinekjøtt i flere måneder.","Biff-jerky er kjøtt som er tørket."],"explanation":"Skinke er saltet, og saltet hindrer at kjøttet blir dårlig."}}},
+{"id":"food-origins-0077","topic":"food-origins","ageGroup":"10-12","statements":["Wakame and kombu are edible seaweeds.","Many fish caught at sea are frozen on board the fishing boat.","Kombu is a type of mushroom."],"lieIndex":2,"explanation":"Kombu is a seaweed that grows in the sea.","difficulty":2,"images":["🌿","🚢","🍄"],"categories":["plants","fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["裙带菜和昆布都是可以吃的海藻。","许多在海上捕到的鱼会在渔船上直接冷冻。","昆布是一种蘑菇。"],"explanation":"昆布是一种长在海里的海藻。"},"nb":{"statements":["Wakame og kombu er spiselig tang.","Mye fisk som fanges på havet fryses om bord på fiskebåten.","Kombu er en type sopp."],"explanation":"Kombu er en tang som vokser i havet."}}},
+{"id":"food-origins-0078","topic":"food-origins","ageGroup":"13+","statements":["Miso is made from fermented rice only, with no soybeans.","Soy sauce is made by fermenting soybeans and roasted wheat with a mold.","Natto is a Japanese food made from fermented soybeans."],"lieIndex":0,"explanation":"Miso is made mainly from soybeans fermented with a mold called koji.","difficulty":3,"images":["🍚","🥢","🍱"],"categories":["seasonings-condiments","beans-legumes"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["味噌只用发酵的大米做成，不含大豆。","酱油是用大豆和烤过的小麦加霉菌发酵做成的。","纳豆是一种用发酵大豆做成的日本食物。"],"explanation":"味噌主要是用大豆加名为曲的霉菌发酵做成的。"},"nb":{"statements":["Miso lages bare av gjæret ris, uten soyabønner.","Soyasaus lages ved å gjære soyabønner og ristet hvete med en mugg.","Natto er en japansk mat laget av gjærede soyabønner."],"explanation":"Miso lages hovedsakelig av soyabønner gjæret med en mugg som kalles koji."}}},
+{"id":"food-origins-0079","topic":"food-origins","ageGroup":"13+","statements":["Matcha tea plants are shaded for weeks before harvest.","Yerba mate is made from the leaves of a South American cactus.","Rooibos tea comes from a shrub that grows in South Africa."],"lieIndex":1,"explanation":"Yerba mate comes from a kind of holly tree, not from a cactus.","difficulty":2,"images":["🍵","🌵","🌿"],"categories":["beverages","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["抹茶的茶树在采摘前要遮阴数周。","马黛茶是用南美一种仙人掌的叶子做的。","路易波士茶来自南非的一种灌木。"],"explanation":"马黛茶来自一种冬青树，不是仙人掌。"},"nb":{"statements":["Teplantene til matcha skygges i flere uker før høsting.","Yerba mate lages av bladene til en søramerikansk kaktus.","Rooibos-te kommer fra en busk som vokser i Sør-Afrika."],"explanation":"Yerba mate kommer fra en type kristtorn, ikke fra en kaktus."}}},
+{"id":"food-origins-0080","topic":"food-origins","ageGroup":"13+","statements":["Vanilla comes from the seed pods of an orchid.","On most farms, vanilla flowers are pollinated by hand.","Fresh vanilla pods already have their full flavor on the vine."],"lieIndex":2,"explanation":"Vanilla pods must be cured for weeks or months to develop their flavor.","difficulty":3,"images":["🌸","✋","🌱"],"categories":["herbs-spices","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["香草来自一种兰花的种荚。","在大多数农场，香草花是人工授粉的。","新鲜的香草荚在藤上就已经有完整的香味。"],"explanation":"香草荚要经过数周或数月的发酵晾晒，才会形成香味。"},"nb":{"statements":["Vanilje kommer fra frøkapslene til en orkidé.","På de fleste gårder blir vaniljeblomstene bestøvet for hånd.","Ferske vaniljestenger har full smak allerede på planten."],"explanation":"Vaniljestenger må herdes i uker eller måneder for å utvikle smaken."}}},
+{"id":"food-origins-0081","topic":"food-origins","ageGroup":"13+","statements":["Homogenization removes the fat from milk.","Pasteurization is named after the scientist Louis Pasteur.","Unopened UHT milk can be kept at room temperature for months."],"lieIndex":0,"explanation":"Homogenization breaks fat into tiny droplets so cream does not separate.","difficulty":3,"images":["🥛","🔬","📦"],"categories":["dairy"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["均质化会把牛奶里的脂肪去掉。","巴氏杀菌是以科学家路易·巴斯德命名的。","没开封的超高温灭菌奶可以在室温下存放数月。"],"explanation":"均质化把脂肪打成极小的颗粒，奶油就不会分层。"},"nb":{"statements":["Homogenisering fjerner fettet fra melk.","Pasteurisering er oppkalt etter forskeren Louis Pasteur.","Uåpnet UHT-melk kan oppbevares i romtemperatur i flere måneder."],"explanation":"Homogenisering deler fettet i bittesmå dråper slik at fløten ikke skiller seg."}}},
+{"id":"food-origins-0082","topic":"food-origins","ageGroup":"13+","statements":["Roquefort is made from sheep milk.","Camembert is ripened with a blue mold.","True Parmigiano Reggiano is aged for at least 12 months."],"lieIndex":1,"explanation":"Camembert is covered with a white mold rind, not a blue one.","difficulty":3,"images":["🐑","🧀","⏳"],"categories":["dairy","mushrooms-fungi"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["洛克福奶酪是用绵羊奶做的。","卡芒贝尔奶酪是用蓝色霉菌熟成的。","正宗的帕尔玛干酪至少要熟成12个月。"],"explanation":"卡芒贝尔奶酪外面是白色霉菌外皮，不是蓝色的。"},"nb":{"statements":["Roquefort lages av saumelk.","Camembert modnes med en blå mugg.","Ekte Parmigiano Reggiano lagres i minst 12 måneder."],"explanation":"Camembert har en hvit muggskorpe, ikke en blå."}}},
+{"id":"food-origins-0083","topic":"food-origins","ageGroup":"13+","statements":["Sourdough rises thanks to wild yeasts and bacteria in a starter.","Rye flour has less gluten than wheat flour.","A sourdough starter contains no living microorganisms."],"lieIndex":2,"explanation":"A starter is a living mix of wild yeast and bacteria that needs feeding.","difficulty":3,"images":["🍞","🌾","🥖"],"categories":["grains-cereals","mushrooms-fungi"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["酸面包靠发酵种里的野生酵母和细菌发起来。","黑麦面粉的麸质比小麦面粉少。","酸面包的发酵种里没有活的微生物。"],"explanation":"发酵种是野生酵母和细菌的活混合物，需要定期喂养。"},"nb":{"statements":["Surdeig hever takket være ville gjærsopper og bakterier i en starter.","Rugmel har mindre gluten enn hvetemel.","En surdeigsstarter inneholder ingen levende mikroorganismer."],"explanation":"En starter er en levende blanding av vill gjær og bakterier som må mates."}}},
+{"id":"food-origins-0084","topic":"food-origins","ageGroup":"13+","statements":["All rice varieties can only grow in flooded paddies.","Most of the world's rice is grown in Asia.","Basmati and jasmine are aromatic varieties of rice."],"lieIndex":0,"explanation":"Upland rice varieties grow in dry fields without flooding.","difficulty":3,"images":["🌊","🌏","🍚"],"categories":["grains-cereals"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["所有水稻品种都只能在灌水的稻田里生长。","世界上大部分的大米产自亚洲。","印度香米和茉莉香米是香味浓的稻米品种。"],"explanation":"旱稻品种可以在不灌水的旱地里生长。"},"nb":{"statements":["Alle risvarianter kan bare vokse i oversvømte rismarker.","Mesteparten av verdens ris dyrkes i Asia.","Basmati og jasmin er aromatiske risvarianter."],"explanation":"Tørrris-varianter vokser på tørre jorder uten oversvømmelse."}}},
+{"id":"food-origins-0085","topic":"food-origins","ageGroup":"13+","statements":["Cacao trees grow only within about 20 degrees of the equator.","Most of the world's cocoa is grown in Europe.","Ivory Coast and Ghana are two of the world's biggest cocoa producers."],"lieIndex":1,"explanation":"Most cocoa grows in West Africa, because cacao needs a warm, wet climate.","difficulty":3,"images":["🌍","🏰","🍫"],"categories":["nuts-seeds","sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["可可树只能生长在赤道南北大约20度以内。","世界上大部分可可是在欧洲种植的。","科特迪瓦和加纳是世界上最大的可可生产国中的两个。"],"explanation":"大部分可可产自西非，因为可可树需要温暖潮湿的气候。"},"nb":{"statements":["Kakaotrær vokser bare innenfor omtrent 20 grader fra ekvator.","Mesteparten av verdens kakao dyrkes i Europa.","Elfenbenskysten og Ghana er blant verdens største kakaoprodusenter."],"explanation":"Mesteparten av kakaoen vokser i Vest-Afrika, fordi kakao trenger varmt og fuktig klima."}}},
+{"id":"food-origins-0086","topic":"food-origins","ageGroup":"13+","statements":["Sugar from cane and from beet is the same chemical, sucrose.","Brazil is the world's largest producer of sugar cane.","Sugar beet needs tropical heat to grow, unlike sugar cane."],"lieIndex":2,"explanation":"Sugar beet is a temperate-climate crop, grown in cooler countries.","difficulty":3,"images":["🔬","🎋","🌴"],"categories":["sweeteners","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["甘蔗糖和甜菜糖是同一种化学物质：蔗糖。","巴西是世界上最大的甘蔗生产国。","甜菜和甘蔗不同，需要热带的高温才能生长。"],"explanation":"甜菜是温带作物，种在较凉爽的国家。"},"nb":{"statements":["Sukker fra rør og fra bete er det samme stoffet, sakkarose.","Brasil er verdens største produsent av sukkerrør.","Sukkerbete trenger tropisk varme for å vokse, i motsetning til sukkerrør."],"explanation":"Sukkerbete er en vekst for tempererte strøk, dyrket i kjøligere land."}}},
+{"id":"food-origins-0087","topic":"food-origins","ageGroup":"13+","statements":["Chili peppers are close relatives of black pepper.","The heat of chili peppers is measured on the Scoville scale.","Wasabi is related to mustard and cabbage."],"lieIndex":0,"explanation":"Chili and black pepper are unrelated plants from different plant families.","difficulty":3,"images":["🌶","🔥","🥬"],"categories":["herbs-spices","seasonings-condiments"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["辣椒是黑胡椒的近亲。","辣椒的辣度用斯科维尔指数来衡量。","山葵和芥末、卷心菜是亲戚。"],"explanation":"辣椒和黑胡椒是不同科的、没有亲缘关系的植物。"},"nb":{"statements":["Chilipepper er nære slektninger av svart pepper.","Styrken til chilipepper måles på Scoville-skalaen.","Wasabi er i slekt med sennep og kål."],"explanation":"Chili og svart pepper er ikke i slekt, de tilhører ulike plantefamilier."}}},
+{"id":"food-origins-0088","topic":"food-origins","ageGroup":"13+","statements":["Lamb comes from young sheep, while mutton comes from older sheep.","Veal is meat from young pigs.","Bacon is cured pork, usually from the belly or back."],"lieIndex":1,"explanation":"Veal is meat from young cattle, called calves.","difficulty":3,"images":["🐑","🐖","🥓"],"categories":["meat"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["羔羊肉来自小羊，成年羊肉来自年纪较大的羊。","小牛肉是小猪的肉。","培根是腌制的猪肉，通常取自腹部或背部。"],"explanation":"小牛肉是小牛的肉，也就是幼年的牛。"},"nb":{"statements":["Lam kommer fra unge sauer, mens fårekjøtt kommer fra eldre sauer.","Kalvekjøtt er kjøtt fra unge griser.","Bacon er saltet svinekjøtt, vanligvis fra buken eller ryggen."],"explanation":"Kalvekjøtt er kjøtt fra unge storfe, kalt kalver."}}},
+{"id":"food-origins-0089","topic":"food-origins","ageGroup":"13+","statements":["Sardines and anchovies are oily fish rich in omega-3 fats.","Cod liver oil is made from the livers of cod.","Imitation crab sticks are made from pressed real crab meat."],"lieIndex":2,"explanation":"Crab sticks are usually made from surimi, a paste of minced white fish.","difficulty":3,"images":["🐟","🧴","🦀"],"categories":["fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["沙丁鱼和凤尾鱼是富含欧米伽-3脂肪的多脂鱼。","鱼肝油是用鳕鱼的肝脏做的。","蟹肉棒是用压制成型的真蟹肉做的。"],"explanation":"蟹肉棒通常是用鱼糜做的，也就是碎白鱼肉糊。"},"nb":{"statements":["Sardiner og ansjos er fete fisker rike på omega-3-fett.","Tran lages av lever fra torsk.","Krabbepinner lages av presset ekte krabbekjøtt."],"explanation":"Krabbepinner lages vanligvis av surimi, en masse av oppmalt hvit fisk."}}},
+{"id":"food-origins-0090","topic":"food-origins","ageGroup":"13+","statements":["The mushroom we eat is the root system of the fungus.","Mycelium is the network of threads that forms the main body of a fungus.","Oyster mushrooms can be grown on straw or wood."],"lieIndex":0,"explanation":"The mushroom is the fungus's fruiting body. Its main body is mycelium hidden below.","difficulty":3,"images":["🍄","🕸","🌾"],"categories":["mushrooms-fungi"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["我们吃的蘑菇是真菌的根系。","菌丝体是由细丝织成的网络，构成真菌的主体。","平菇可以种在稻草或木头上。"],"explanation":"蘑菇是真菌的子实体，真菌主体是藏在下面的菌丝体。"},"nb":{"statements":["Soppen vi spiser er rotsystemet til sopporganismen.","Mycel er nettverket av tråder som utgjør hoveddelen av en sopp.","Østerssopp kan dyrkes på halm eller tre."],"explanation":"Soppen er fruktlegemet. Hovedkroppen er mycel som er skjult under."}}},
+{"id":"food-origins-0091","topic":"food-origins","ageGroup":"13+","statements":["Pine nuts are seeds taken from certain pine cones.","Macadamia nuts are native to Hawaii.","Cashew trees belong to the same plant family as mango trees."],"lieIndex":1,"explanation":"Macadamias come from eastern Australia, though Hawaii grows many.","difficulty":3,"images":["🌲","🌺","🥭"],"categories":["nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["松子是从某些松果里取出的种子。","澳洲坚果原产于夏威夷。","腰果树和芒果树属于同一个科。"],"explanation":"澳洲坚果原产于澳大利亚东部，只是夏威夷也大量种植。"},"nb":{"statements":["Pinjekjerner er frø hentet fra visse kongler.","Macadamianøtter er hjemmehørende på Hawaii.","Kasjutrær tilhører samme plantefamilie som mangotrær."],"explanation":"Macadamia kommer fra Øst-Australia, selv om Hawaii dyrker mange."}}},
+{"id":"food-origins-0092","topic":"food-origins","ageGroup":"13+","statements":["Corn oil is pressed from the germ of corn kernels.","Palm oil comes from the fruit of oil palms grown in tropical regions.","Canola oil is made from corn kernels."],"lieIndex":2,"explanation":"Canola oil is pressed from the seeds of the rapeseed plant.","difficulty":3,"images":["🌽","🌴","🛢"],"categories":["oils-fats"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["玉米油是从玉米粒的胚芽里榨出来的。","棕榈油来自热带地区种植的油棕果实。","菜籽油是用玉米粒做的。"],"explanation":"菜籽油是从油菜的种子里榨出来的。"},"nb":{"statements":["Maisolje presses fra kimen i maiskjerner.","Palmeolje kommer fra frukten til oljepalmer dyrket i tropiske strøk.","Rapsolje lages av maiskjerner."],"explanation":"Rapsolje presses fra frøene til rapsplanten."}}},
+{"id":"food-origins-0093","topic":"food-origins","ageGroup":"13+","statements":["Quinoa is a type of wheat.","Quinoa is the seed of a plant that comes from the Andes.","Barley was one of the first crops farmed by people."],"lieIndex":0,"explanation":"Quinoa is not wheat. It is related to spinach and beets.","difficulty":3,"images":["🌾","⛰","🌾"],"categories":["grains-cereals","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["藜麦是一种小麦。","藜麦是原产于安第斯山脉的一种植物的种子。","大麦是人类最早种植的作物之一。"],"explanation":"藜麦不是小麦，它和菠菜、甜菜是亲戚。"},"nb":{"statements":["Quinoa er en type hvete.","Quinoa er frøet til en plante som stammer fra Andesfjellene.","Bygg var en av de første vekstene mennesker dyrket."],"explanation":"Quinoa er ikke hvete. Den er i slekt med spinat og bete."}}},
+{"id":"food-origins-0094","topic":"food-origins","ageGroup":"13+","statements":["Eggshells are made mostly of calcium carbonate.","Most eggs sold in shops are fertilized and would hatch if kept warm.","A hen's diet can change the color of the egg yolk."],"lieIndex":1,"explanation":"Hens lay eggs without a rooster, and those eggs are not fertilized.","difficulty":3,"images":["🥚","🥚","🌽"],"categories":["eggs"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["蛋壳主要由碳酸钙构成。","商店里卖的大多数鸡蛋都是受精卵，保温就能孵出小鸡。","母鸡的饲料可以改变蛋黄的颜色。"],"explanation":"没有公鸡母鸡也会下蛋，这样的蛋没有受精。"},"nb":{"statements":["Eggeskall består for det meste av kalsiumkarbonat.","De fleste eggene i butikken er befruktet og ville klekket om de ble holdt varme.","Hønas fôr kan endre fargen på eggeplommen."],"explanation":"Høner legger egg uten hane, og slike egg er ikke befruktet."}}},
+{"id":"food-origins-0095","topic":"food-origins","ageGroup":"13+","statements":["Many figs are pollinated by tiny wasps.","Corn is mostly pollinated by wind.","Most commercial bananas are grown from seeds planted each year."],"lieIndex":2,"explanation":"Cavendish bananas have no viable seeds, so farmers grow them from shoots.","difficulty":3,"images":["🌿","🌽","🍌"],"categories":["fruits","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["许多无花果是由小黄蜂授粉的。","玉米主要靠风授粉。","大多数商业香蕉是每年播种子种出来的。"],"explanation":"卡文迪许香蕉没有能发芽的种子，农民用幼芽来繁殖它们。"},"nb":{"statements":["Mange fiken blir bestøvet av bittesmå veps.","Mais bestøves for det meste av vind.","De fleste kommersielle bananer dyrkes fra frø som sås hvert år."],"explanation":"Cavendish-bananer har ingen spiredyktige frø, så bøndene dyrker dem fra skudd."}}},
+{"id":"food-origins-0096","topic":"food-origins","ageGroup":"13+","statements":["Coconut milk is the clear liquid found inside a coconut.","Oat milk is made by blending oats with water and straining them.","Soy milk is made from soaked, ground soybeans."],"lieIndex":0,"explanation":"The clear liquid is coconut water. Coconut milk is made from grated flesh.","difficulty":3,"images":["🥥","🥣","🥛"],"categories":["beverages","nuts-seeds","beans-legumes"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["椰奶是椰子里面的那种清澈液体。","燕麦奶是把燕麦和水搅碎再过滤做成的。","豆浆是用泡过的大豆磨成的。"],"explanation":"那种清澈的液体是椰子水。椰奶是用磨碎的果肉做的。"},"nb":{"statements":["Kokosmelk er den klare væsken inni en kokosnøtt.","Havremelk lages ved å blande havre med vann og sile den.","Soyamelk lages av bløtlagte, malte soyabønner."],"explanation":"Den klare væsken er kokosvann. Kokosmelk lages av revet fruktkjøtt."}}},
+{"id":"food-origins-0097","topic":"food-origins","ageGroup":"13+","statements":["Sesame seeds grow in pods that burst open when ripe.","Chia seeds come from a type of grass.","Sunflower seeds form in a large flower head."],"lieIndex":1,"explanation":"Chia seeds come from a plant in the mint family.","difficulty":3,"images":["🌱","🌾","🌻"],"categories":["nuts-seeds"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["芝麻长在果荚里，成熟后荚会裂开。","奇亚籽来自一种草。","葵花籽长在大大的花盘里。"],"explanation":"奇亚籽来自薄荷科的一种植物。"},"nb":{"statements":["Sesamfrø vokser i kapsler som sprekker opp når de er modne.","Chiafrø kommer fra en type gress.","Solsikkefrø dannes i et stort blomsterhode."],"explanation":"Chiafrø kommer fra en plante i mynte-familien."}}},
+{"id":"food-origins-0098","topic":"food-origins","ageGroup":"13+","statements":["Agar, used to set jelly desserts, comes from seaweed.","Spirulina is a kind of blue-green bacteria that grows in water.","Seaweed takes in nutrients through roots, like land plants."],"lieIndex":2,"explanation":"Seaweed absorbs nutrients through its whole surface and holds on with a holdfast.","difficulty":3,"images":["🍮","💧","🌿"],"categories":["plants","fish-seafood"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["用来让果冻甜点凝固的琼脂来自海藻。","螺旋藻是一种生长在水里的蓝绿色细菌（蓝藻）。","海藻像陆地植物一样通过根吸收养分。"],"explanation":"海藻通过整个表面吸收养分，并用固着器抓牢岩石。"},"nb":{"statements":["Agar, som brukes til å stivne geléretter, kommer fra tang.","Spirulina er en type blågrønne bakterier som vokser i vann.","Tang tar opp næring gjennom røtter, som landplanter."],"explanation":"Tang tar opp næring over hele overflaten og fester seg med en festeskive."}}},
+{"id":"food-origins-0099","topic":"food-origins","ageGroup":"13+","statements":["Maple sap is collected in autumn when the leaves fall.","About 40 liters of maple sap are boiled down to make 1 liter of syrup.","Canada produces most of the world's maple syrup."],"lieIndex":0,"explanation":"Sap is collected in late winter or early spring, when nights freeze and days warm.","difficulty":3,"images":["🍂","🍁","🍁"],"categories":["sweeteners"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["枫树汁是在树叶掉落的秋天收集的。","大约要煮浓40升枫树汁才能得到1升糖浆。","加拿大生产世界上大部分的枫糖浆。"],"explanation":"枫树汁在冬末或早春收集，那时夜里结冰、白天回暖。"},"nb":{"statements":["Lønnesaft samles inn om høsten når bladene faller.","Omtrent 40 liter lønnesaft kokes inn til 1 liter sirup.","Canada produserer mesteparten av verdens lønnesirup."],"explanation":"Saften samles sent på vinteren eller tidlig på våren, når nettene er kalde og dagene mildere."}}},
+{"id":"food-origins-0100","topic":"food-origins","ageGroup":"13+","statements":["Coriander seeds and cilantro leaves come from the same plant.","Cilantro and parsley are the same plant.","Basil, mint and rosemary belong to the mint family."],"lieIndex":1,"explanation":"Cilantro and parsley are different plants, though they look alike.","difficulty":3,"images":["🌱","🌿","🍃"],"categories":["herbs-spices","plants"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["芫荽籽和香菜叶来自同一种植物。","香菜和欧芹是同一种植物。","罗勒、薄荷和迷迭香都属于唇形科（薄荷科）。"],"explanation":"香菜和欧芹是不同的植物，只是长得有点像。"},"nb":{"statements":["Korianderfrø og korianderblader kommer fra samme plante.","Koriander og persille er samme plante.","Basilikum, mynte og rosmarin tilhører mynte-familien."],"explanation":"Koriander og persille er ulike planter, selv om de ser like ut."}}}
 ]

@@ -1,610 +1,102 @@
 [
-  {
-    "id": "space-0001",
-    "topic": "space",
-    "ageGroup": "4-6",
-    "statements": [
-      "The Sun is cold.",
-      "The Sun is a star.",
-      "The Moon goes around the Earth."
-    ],
-    "lieIndex": 0,
-    "explanation": "The Sun is a super hot star. It warms our Earth!",
-    "difficulty": 1,
-    "images": [
-      "🥶",
-      "☀️",
-      "🌙"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "太阳是冰冷的。",
-          "太阳是一颗星星。",
-          "月亮绕着地球转。"
-        ],
-        "explanation": "太阳是一颗超级热的星星，它让地球变得暖和！"
-      },
-      "nb": {
-        "statements": [
-          "Sola er kald.",
-          "Sola er en stjerne.",
-          "Månen går rundt jorda."
-        ],
-        "explanation": "Sola er en kjempevarm stjerne. Den varmer opp jorda vår!"
-      }
-    }
-  },
-  {
-    "id": "space-0002",
-    "topic": "space",
-    "ageGroup": "4-6",
-    "statements": [
-      "The Moon is made of cheese.",
-      "Earth is a planet.",
-      "We can see stars at night."
-    ],
-    "lieIndex": 0,
-    "explanation": "The Moon is made of rock and dust, not cheese.",
-    "difficulty": 1,
-    "images": [
-      "🧀",
-      "🌍",
-      "⭐"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "月亮是奶酪做的。",
-          "地球是一颗行星。",
-          "晚上我们能看到星星。"
-        ],
-        "explanation": "月亮是岩石和尘土做的，不是奶酪。"
-      },
-      "nb": {
-        "statements": [
-          "Månen er laget av ost.",
-          "Jorda er en planet.",
-          "Vi kan se stjerner om natten."
-        ],
-        "explanation": "Månen er laget av stein og støv, ikke ost."
-      }
-    }
-  },
-  {
-    "id": "space-0003",
-    "topic": "space",
-    "ageGroup": "4-6",
-    "statements": [
-      "Astronauts travel in rockets.",
-      "People live on the Sun.",
-      "Earth is the planet we live on."
-    ],
-    "lieIndex": 1,
-    "explanation": "The Sun is much too hot for anyone to live on. We live on planet Earth.",
-    "difficulty": 1,
-    "images": [
-      "🚀",
-      "☀️",
-      "🌍"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "宇航员坐火箭旅行。",
-          "人住在太阳上。",
-          "地球是我们居住的星球。"
-        ],
-        "explanation": "太阳太热了，没有人能住在上面。我们住在地球上。"
-      },
-      "nb": {
-        "statements": [
-          "Astronauter reiser med raketter.",
-          "Folk bor på sola.",
-          "Jorda er planeten vi bor på."
-        ],
-        "explanation": "Sola er alt for varm til at noen kan bo der. Vi bor på planeten jorda."
-      }
-    }
-  },
-  {
-    "id": "space-0004",
-    "topic": "space",
-    "ageGroup": "4-6",
-    "statements": [
-      "A rocket can go up into the sky.",
-      "The Moon is bigger than the Sun.",
-      "Earth goes around the Sun."
-    ],
-    "lieIndex": 1,
-    "explanation": "The Sun is much, much bigger. The Moon looks about the same size because it is so much closer to us.",
-    "difficulty": 1,
-    "images": [
-      "🚀",
-      "🌙",
-      "🌍"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "火箭可以飞上天空。",
-          "月亮比太阳大。",
-          "地球绕着太阳转。"
-        ],
-        "explanation": "太阳要大得多。月亮看起来差不多大，是因为它离我们近得多。"
-      },
-      "nb": {
-        "statements": [
-          "En rakett kan fly opp i himmelen.",
-          "Månen er større enn sola.",
-          "Jorda går rundt sola."
-        ],
-        "explanation": "Sola er mye, mye større. Månen ser omtrent like stor ut fordi den er så mye nærmere oss."
-      }
-    }
-  },
-  {
-    "id": "space-0005",
-    "topic": "space",
-    "ageGroup": "7-9",
-    "statements": [
-      "There are eight planets in our solar system.",
-      "Jupiter is the biggest planet.",
-      "Mars is the closest planet to the Sun."
-    ],
-    "lieIndex": 2,
-    "explanation": "Mercury is the closest planet to the Sun. Mars is the fourth planet.",
-    "difficulty": 1,
-    "images": [
-      "🪐",
-      "🪐",
-      "🔴"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "太阳系里有八颗行星。",
-          "木星是最大的行星。",
-          "火星是离太阳最近的行星。"
-        ],
-        "explanation": "离太阳最近的是水星。火星是第四颗行星。"
-      },
-      "nb": {
-        "statements": [
-          "Det er åtte planeter i solsystemet vårt.",
-          "Jupiter er den største planeten.",
-          "Mars er planeten som er nærmest sola."
-        ],
-        "explanation": "Merkur er planeten nærmest sola. Mars er den fjerde planeten."
-      }
-    }
-  },
-  {
-    "id": "space-0006",
-    "topic": "space",
-    "ageGroup": "7-9",
-    "statements": [
-      "The Sun goes around the Earth.",
-      "Earth takes about one year to go around the Sun.",
-      "The Moon is made of rock."
-    ],
-    "lieIndex": 0,
-    "explanation": "It is the other way around: Earth goes around the Sun. The Sun only looks like it moves across the sky because Earth spins.",
-    "difficulty": 1,
-    "images": [
-      "☀️",
-      "🌍",
-      "🌙"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "太阳绕着地球转。",
-          "地球绕太阳一圈大约需要一年。",
-          "月亮是由岩石组成的。"
-        ],
-        "explanation": "其实是地球绕着太阳转。太阳看起来在天空移动，是因为地球在自转。"
-      },
-      "nb": {
-        "statements": [
-          "Sola går rundt jorda.",
-          "Det tar jorda omtrent ett år å gå rundt sola.",
-          "Månen er laget av stein."
-        ],
-        "explanation": "Det er omvendt: Jorda går rundt sola. Sola ser bare ut til å bevege seg over himmelen fordi jorda snurrer rundt."
-      }
-    }
-  },
-  {
-    "id": "space-0007",
-    "topic": "space",
-    "ageGroup": "7-9",
-    "statements": [
-      "Earth is the only planet that has a moon.",
-      "Jupiter has dozens of moons.",
-      "Saturn has rings."
-    ],
-    "lieIndex": 0,
-    "explanation": "Many planets have moons. Mars has two small ones, and Jupiter and Saturn have lots!",
-    "difficulty": 2,
-    "images": [
-      "🌍",
-      "🪐",
-      "🪐"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "地球是唯一有卫星的行星。",
-          "木星有几十颗卫星。",
-          "土星有光环。"
-        ],
-        "explanation": "很多行星都有卫星。火星有两颗小卫星，木星和土星有很多颗！"
-      },
-      "nb": {
-        "statements": [
-          "Jorda er den eneste planeten som har en måne.",
-          "Jupiter har flere dusin måner.",
-          "Saturn har ringer."
-        ],
-        "explanation": "Mange planeter har måner. Mars har to små, og Jupiter og Saturn har veldig mange!"
-      }
-    }
-  },
-  {
-    "id": "space-0008",
-    "topic": "space",
-    "ageGroup": "7-9",
-    "statements": [
-      "Sunlight takes about 8 minutes to reach Earth.",
-      "The Sun is a star.",
-      "The Moon is farther away than the Sun."
-    ],
-    "lieIndex": 2,
-    "explanation": "The Moon is our nearest neighbor in space. The Sun is about 400 times farther away.",
-    "difficulty": 2,
-    "images": [
-      "☀️",
-      "⭐",
-      "🌙"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "阳光大约需要8分钟才能到达地球。",
-          "太阳是一颗恒星。",
-          "月亮比太阳离我们更远。"
-        ],
-        "explanation": "月亮是我们在太空中最近的邻居。太阳比月亮远大约400倍。"
-      },
-      "nb": {
-        "statements": [
-          "Sollys bruker omtrent 8 minutter på å nå jorda.",
-          "Sola er en stjerne.",
-          "Månen er lenger unna enn sola."
-        ],
-        "explanation": "Månen er vår nærmeste nabo i rommet. Sola er omtrent 400 ganger lenger unna."
-      }
-    }
-  },
-  {
-    "id": "space-0009",
-    "topic": "space",
-    "ageGroup": "10-12",
-    "statements": [
-      "A day on Venus is longer than a year on Venus.",
-      "Mars has the tallest volcano in our solar system.",
-      "The Sun is the largest star in the universe."
-    ],
-    "lieIndex": 2,
-    "explanation": "The Sun is a medium-sized star. Some stars are hundreds of times wider.",
-    "difficulty": 2,
-    "images": [
-      "🪐",
-      "🌋",
-      "☀️"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "金星上的一天比一年还长。",
-          "火星上有太阳系里最高的火山。",
-          "太阳是宇宙中最大的恒星。"
-        ],
-        "explanation": "太阳只是一颗中等大小的恒星，有些恒星比它宽几百倍。"
-      },
-      "nb": {
-        "statements": [
-          "En dag på Venus er lengre enn et år på Venus.",
-          "Mars har den høyeste vulkanen i solsystemet vårt.",
-          "Sola er den største stjernen i universet."
-        ],
-        "explanation": "Sola er en middels stor stjerne. Noen stjerner er hundrevis av ganger bredere."
-      }
-    }
-  },
-  {
-    "id": "space-0010",
-    "topic": "space",
-    "ageGroup": "10-12",
-    "statements": [
-      "Sunlight takes about 8 minutes to reach Earth.",
-      "Jupiter's Great Red Spot is a giant storm.",
-      "The Moon has no gravity."
-    ],
-    "lieIndex": 2,
-    "explanation": "The Moon does have gravity, but only about one sixth of Earth's. That is why astronauts bounce there.",
-    "difficulty": 2,
-    "images": [
-      "☀️",
-      "🌪️",
-      "🌙"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "阳光大约需要8分钟到达地球。",
-          "木星的大红斑是一场巨大的风暴。",
-          "月球没有引力。"
-        ],
-        "explanation": "月球有引力，只是大约只有地球的六分之一，所以宇航员在上面会蹦蹦跳跳。"
-      },
-      "nb": {
-        "statements": [
-          "Sollys bruker omtrent 8 minutter på å nå jorda.",
-          "Den store røde flekken på Jupiter er en kjempestor storm.",
-          "Månen har ingen tyngdekraft."
-        ],
-        "explanation": "Månen har tyngdekraft, men bare omtrent en sjettedel av jordas. Derfor spretter astronauter rundt der."
-      }
-    }
-  },
-  {
-    "id": "space-0011",
-    "topic": "space",
-    "ageGroup": "10-12",
-    "statements": [
-      "Saturn is so light for its size that it would float in a giant bathtub of water.",
-      "Mercury is the hottest planet because it is closest to the Sun.",
-      "Pluto is classified as a dwarf planet."
-    ],
-    "lieIndex": 1,
-    "explanation": "Venus is the hottest planet. Its thick air traps heat like a blanket.",
-    "difficulty": 2,
-    "images": [
-      "🛁",
-      "🔥",
-      "🪐"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "土星相对体积来说很轻，如果有个巨大的浴缸，它会浮在水面上。",
-          "水星离太阳最近，所以它是最热的行星。",
-          "冥王星被归类为矮行星。"
-        ],
-        "explanation": "最热的行星是金星。它厚厚的大气像毯子一样把热量锁住。"
-      },
-      "nb": {
-        "statements": [
-          "Saturn er så lett for størrelsen at den ville flytet i et gigantisk badekar med vann.",
-          "Merkur er den varmeste planeten fordi den er nærmest sola.",
-          "Pluto er klassifisert som en dvergplanet."
-        ],
-        "explanation": "Venus er den varmeste planeten. Den tykke atmosfæren holder på varmen som et teppe."
-      }
-    }
-  },
-  {
-    "id": "space-0012",
-    "topic": "space",
-    "ageGroup": "10-12",
-    "statements": [
-      "Space is silent because sound needs air or something else to travel through.",
-      "Footprints on the Moon can last a very long time.",
-      "The Great Wall of China can be seen from the Moon."
-    ],
-    "lieIndex": 2,
-    "explanation": "The Moon is about 384,000 km away. Nothing built by people can be seen from there with the naked eye.",
-    "difficulty": 2,
-    "images": [
-      "🔇",
-      "👣",
-      "🧱"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "太空是寂静的，因为声音需要空气或其他物质才能传播。",
-          "月球上的脚印可以保留很长很长时间。",
-          "在月球上可以看到中国的长城。"
-        ],
-        "explanation": "月球离我们大约38.4万公里，从那里用肉眼看不到任何人造建筑。"
-      },
-      "nb": {
-        "statements": [
-          "Verdensrommet er stille fordi lyd trenger luft eller noe annet å bevege seg gjennom.",
-          "Fotspor på månen kan vare veldig lenge.",
-          "Den kinesiske mur kan sees fra månen."
-        ],
-        "explanation": "Månen er omtrent 384 000 km unna. Ingenting menneskene har bygget kan sees derfra med det blotte øye."
-      }
-    }
-  },
-  {
-    "id": "space-0013",
-    "topic": "space",
-    "ageGroup": "13+",
-    "statements": [
-      "A teaspoon of neutron star material would weigh billions of tons.",
-      "A year on Mercury is shorter than 100 Earth days.",
-      "The Sun shines by burning fuel with oxygen, like a campfire."
-    ],
-    "lieIndex": 2,
-    "explanation": "The Sun shines through nuclear fusion, which turns hydrogen into helium. There is no oxygen fire.",
-    "difficulty": 3,
-    "images": [
-      "⭐",
-      "🪐",
-      "🔥"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "一茶匙中子星物质的重量可达数十亿吨。",
-          "水星上的一年不到100个地球日。",
-          "太阳像篝火一样，靠氧气燃烧燃料来发光。"
-        ],
-        "explanation": "太阳靠核聚变发光，它把氢变成氦，并不是用氧气燃烧。"
-      },
-      "nb": {
-        "statements": [
-          "En teskje med nøytronstjernemateriale ville veid milliarder av tonn.",
-          "Et år på Merkur er kortere enn 100 jorddøgn.",
-          "Sola skinner ved å brenne drivstoff med oksygen, som et bål."
-        ],
-        "explanation": "Sola skinner ved kjernefusjon, som gjør hydrogen om til helium. Det er ikke noe oksygenbål."
-      }
-    }
-  },
-  {
-    "id": "space-0014",
-    "topic": "space",
-    "ageGroup": "13+",
-    "statements": [
-      "The Milky Way is a galaxy.",
-      "If the Sun became a black hole of the same mass, Earth would be pulled in.",
-      "Light from some stars we see tonight left them thousands of years ago."
-    ],
-    "lieIndex": 1,
-    "explanation": "The black hole would have the same gravity as the Sun, so Earth would keep orbiting. It would just be dark and cold.",
-    "difficulty": 3,
-    "images": [
-      "🌌",
-      "🕳️",
-      "✨"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "银河系是一个星系。",
-          "如果太阳变成质量相同的黑洞，地球会被吸进去。",
-          "今晚我们看到的一些星光，是几千年前从恒星出发的。"
-        ],
-        "explanation": "黑洞的引力和太阳一样，所以地球会继续绕着它转，只是会变得又暗又冷。"
-      },
-      "nb": {
-        "statements": [
-          "Melkeveien er en galakse.",
-          "Hvis sola ble et svart hull med samme masse, ville jorda blitt trukket inn.",
-          "Lyset fra noen stjerner vi ser i kveld, forlot dem for tusenvis av år siden."
-        ],
-        "explanation": "Det svarte hullet ville hatt samme tyngdekraft som sola, så jorda ville fortsatt gått i bane. Det ville bare blitt mørkt og kaldt."
-      }
-    }
-  },
-  {
-    "id": "space-0015",
-    "topic": "space",
-    "ageGroup": "13+",
-    "statements": [
-      "Venus spins in the opposite direction to most planets.",
-      "Jupiter has more than twice the mass of all other planets combined.",
-      "Saturn is the only planet with rings."
-    ],
-    "lieIndex": 2,
-    "explanation": "Jupiter, Uranus, and Neptune have rings too. Saturn's are just the biggest and brightest.",
-    "difficulty": 3,
-    "images": [
-      "🔄",
-      "🪐",
-      "💍"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "金星的自转方向与大多数行星相反。",
-          "木星的质量是其他所有行星总和的两倍多。",
-          "土星是唯一有光环的行星。"
-        ],
-        "explanation": "木星、天王星和海王星也有光环，只是土星的最大最亮。"
-      },
-      "nb": {
-        "statements": [
-          "Venus snurrer motsatt vei av de fleste planeter.",
-          "Jupiter har mer enn dobbelt så stor masse som alle de andre planetene til sammen.",
-          "Saturn er den eneste planeten med ringer."
-        ],
-        "explanation": "Jupiter, Uranus og Neptun har også ringer. Saturns er bare de største og lyseste."
-      }
-    }
-  },
-  {
-    "id": "space-0016",
-    "topic": "space",
-    "ageGroup": "13+",
-    "statements": [
-      "Astronauts grow slightly taller in space.",
-      "On the Moon you would weigh about one sixth of your Earth weight.",
-      "There is no gravity on the International Space Station."
-    ],
-    "lieIndex": 2,
-    "explanation": "Gravity there is still about 90% as strong as on Earth. Astronauts float because they are in constant free fall around Earth.",
-    "difficulty": 3,
-    "images": [
-      "🧑‍🚀",
-      "⚖️",
-      "🛰️"
-    ],
-    "reviewStatus": "approved",
-    "origin": "original",
-    "translations": {
-      "zh-Hans": {
-        "statements": [
-          "宇航员在太空中会稍微长高一点。",
-          "在月球上，你的体重大约只有地球上的六分之一。",
-          "国际空间站里没有重力。"
-        ],
-        "explanation": "那里的重力仍然有地面的约90%。宇航员会漂浮，是因为他们一直在绕着地球做自由落体运动。"
-      },
-      "nb": {
-        "statements": [
-          "Astronauter blir litt høyere i verdensrommet.",
-          "På månen ville du veid omtrent en sjettedel av vekten din på jorda.",
-          "Det er ingen tyngdekraft på den internasjonale romstasjonen."
-        ],
-        "explanation": "Tyngdekraften der er fortsatt omtrent 90 % så sterk som på jorda. Astronautene svever fordi de hele tiden er i fritt fall rundt jorda."
-      }
-    }
-  }
+{"id":"space-0001","topic":"space","ageGroup":"4-6","statements":["The Sun is cold.","The Sun is a star.","The Moon goes around the Earth."],"lieIndex":0,"explanation":"The Sun is a super hot star. It warms our Earth!","difficulty":1,"images":["🥶","☀️","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳是冰冷的。","太阳是一颗星星。","月亮绕着地球转。"],"explanation":"太阳是一颗超级热的星星，它让地球变得暖和！"},"nb":{"statements":["Sola er kald.","Sola er en stjerne.","Månen går rundt jorda."],"explanation":"Sola er en kjempevarm stjerne. Den varmer opp jorda vår!"}}},
+{"id":"space-0002","topic":"space","ageGroup":"4-6","statements":["The Moon is made of cheese.","Earth is a planet.","We can see stars at night."],"lieIndex":0,"explanation":"The Moon is made of rock and dust, not cheese.","difficulty":1,"images":["🧀","🌍","⭐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月亮是奶酪做的。","地球是一颗行星。","晚上我们能看到星星。"],"explanation":"月亮是岩石和尘土做的，不是奶酪。"},"nb":{"statements":["Månen er laget av ost.","Jorda er en planet.","Vi kan se stjerner om natten."],"explanation":"Månen er laget av stein og støv, ikke ost."}}},
+{"id":"space-0003","topic":"space","ageGroup":"4-6","statements":["Astronauts travel in rockets.","People live on the Sun.","Earth is the planet we live on."],"lieIndex":1,"explanation":"The Sun is much too hot for anyone to live on. We live on planet Earth.","difficulty":1,"images":["🚀","☀️","🌍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["宇航员坐火箭旅行。","人住在太阳上。","地球是我们居住的星球。"],"explanation":"太阳太热了，没有人能住在上面。我们住在地球上。"},"nb":{"statements":["Astronauter reiser med raketter.","Folk bor på sola.","Jorda er planeten vi bor på."],"explanation":"Sola er alt for varm til at noen kan bo der. Vi bor på planeten jorda."}}},
+{"id":"space-0004","topic":"space","ageGroup":"4-6","statements":["A rocket can go up into the sky.","The Moon is bigger than the Sun.","Earth goes around the Sun."],"lieIndex":1,"explanation":"The Sun is much, much bigger. The Moon looks about the same size because it is so much closer to us.","difficulty":1,"images":["🚀","🌙","🌍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火箭可以飞上天空。","月亮比太阳大。","地球绕着太阳转。"],"explanation":"太阳要大得多。月亮看起来差不多大，是因为它离我们近得多。"},"nb":{"statements":["En rakett kan fly opp i himmelen.","Månen er større enn sola.","Jorda går rundt sola."],"explanation":"Sola er mye, mye større. Månen ser omtrent like stor ut fordi den er så mye nærmere oss."}}},
+{"id":"space-0005","topic":"space","ageGroup":"7-9","statements":["There are eight planets in our solar system.","Jupiter is the biggest planet.","Mars is the closest planet to the Sun."],"lieIndex":2,"explanation":"Mercury is the closest planet to the Sun. Mars is the fourth planet.","difficulty":1,"images":["🪐","🪐","🔴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳系里有八颗行星。","木星是最大的行星。","火星是离太阳最近的行星。"],"explanation":"离太阳最近的是水星。火星是第四颗行星。"},"nb":{"statements":["Det er åtte planeter i solsystemet vårt.","Jupiter er den største planeten.","Mars er planeten som er nærmest sola."],"explanation":"Merkur er planeten nærmest sola. Mars er den fjerde planeten."}}},
+{"id":"space-0006","topic":"space","ageGroup":"7-9","statements":["The Sun goes around the Earth.","Earth takes about one year to go around the Sun.","The Moon is made of rock."],"lieIndex":0,"explanation":"It is the other way around: Earth goes around the Sun. The Sun only looks like it moves across the sky because Earth spins.","difficulty":1,"images":["☀️","🌍","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳绕着地球转。","地球绕太阳一圈大约需要一年。","月亮是由岩石组成的。"],"explanation":"其实是地球绕着太阳转。太阳看起来在天空移动，是因为地球在自转。"},"nb":{"statements":["Sola går rundt jorda.","Det tar jorda omtrent ett år å gå rundt sola.","Månen er laget av stein."],"explanation":"Det er omvendt: Jorda går rundt sola. Sola ser bare ut til å bevege seg over himmelen fordi jorda snurrer rundt."}}},
+{"id":"space-0007","topic":"space","ageGroup":"7-9","statements":["Earth is the only planet that has a moon.","Jupiter has dozens of moons.","Saturn has rings."],"lieIndex":0,"explanation":"Many planets have moons. Mars has two small ones, and Jupiter and Saturn have lots!","difficulty":2,"images":["🌍","🪐","🪐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地球是唯一有卫星的行星。","木星有几十颗卫星。","土星有光环。"],"explanation":"很多行星都有卫星。火星有两颗小卫星，木星和土星有很多颗！"},"nb":{"statements":["Jorda er den eneste planeten som har en måne.","Jupiter har flere dusin måner.","Saturn har ringer."],"explanation":"Mange planeter har måner. Mars har to små, og Jupiter og Saturn har veldig mange!"}}},
+{"id":"space-0008","topic":"space","ageGroup":"7-9","statements":["Sunlight takes about 8 minutes to reach Earth.","The Sun is a star.","The Moon is farther away than the Sun."],"lieIndex":2,"explanation":"The Moon is our nearest neighbor in space. The Sun is about 400 times farther away.","difficulty":2,"images":["☀️","⭐","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["阳光大约需要8分钟才能到达地球。","太阳是一颗恒星。","月亮比太阳离我们更远。"],"explanation":"月亮是我们在太空中最近的邻居。太阳比月亮远大约400倍。"},"nb":{"statements":["Sollys bruker omtrent 8 minutter på å nå jorda.","Sola er en stjerne.","Månen er lenger unna enn sola."],"explanation":"Månen er vår nærmeste nabo i rommet. Sola er omtrent 400 ganger lenger unna."}}},
+{"id":"space-0009","topic":"space","ageGroup":"10-12","statements":["A day on Venus is longer than a year on Venus.","Mars has the tallest volcano in our solar system.","The Sun is the largest star in the universe."],"lieIndex":2,"explanation":"The Sun is a medium-sized star. Some stars are hundreds of times wider.","difficulty":2,"images":["🪐","🌋","☀️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金星上的一天比一年还长。","火星上有太阳系里最高的火山。","太阳是宇宙中最大的恒星。"],"explanation":"太阳只是一颗中等大小的恒星，有些恒星比它宽几百倍。"},"nb":{"statements":["En dag på Venus er lengre enn et år på Venus.","Mars har den høyeste vulkanen i solsystemet vårt.","Sola er den største stjernen i universet."],"explanation":"Sola er en middels stor stjerne. Noen stjerner er hundrevis av ganger bredere."}}},
+{"id":"space-0010","topic":"space","ageGroup":"10-12","statements":["Sunlight takes about 8 minutes to reach Earth.","Jupiter's Great Red Spot is a giant storm.","The Moon has no gravity."],"lieIndex":2,"explanation":"The Moon does have gravity, but only about one sixth of Earth's. That is why astronauts bounce there.","difficulty":2,"images":["☀️","🌪️","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["阳光大约需要8分钟到达地球。","木星的大红斑是一场巨大的风暴。","月球没有引力。"],"explanation":"月球有引力，只是大约只有地球的六分之一，所以宇航员在上面会蹦蹦跳跳。"},"nb":{"statements":["Sollys bruker omtrent 8 minutter på å nå jorda.","Den store røde flekken på Jupiter er en kjempestor storm.","Månen har ingen tyngdekraft."],"explanation":"Månen har tyngdekraft, men bare omtrent en sjettedel av jordas. Derfor spretter astronauter rundt der."}}},
+{"id":"space-0011","topic":"space","ageGroup":"10-12","statements":["Saturn is so light for its size that it would float in a giant bathtub of water.","Mercury is the hottest planet because it is closest to the Sun.","Pluto is classified as a dwarf planet."],"lieIndex":1,"explanation":"Venus is the hottest planet. Its thick air traps heat like a blanket.","difficulty":2,"images":["🛁","🔥","🪐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["土星相对体积来说很轻，如果有个巨大的浴缸，它会浮在水面上。","水星离太阳最近，所以它是最热的行星。","冥王星被归类为矮行星。"],"explanation":"最热的行星是金星。它厚厚的大气像毯子一样把热量锁住。"},"nb":{"statements":["Saturn er så lett for størrelsen at den ville flytet i et gigantisk badekar med vann.","Merkur er den varmeste planeten fordi den er nærmest sola.","Pluto er klassifisert som en dvergplanet."],"explanation":"Venus er den varmeste planeten. Den tykke atmosfæren holder på varmen som et teppe."}}},
+{"id":"space-0012","topic":"space","ageGroup":"10-12","statements":["Space is silent because sound needs air or something else to travel through.","Footprints on the Moon can last a very long time.","The Great Wall of China can be seen from the Moon."],"lieIndex":2,"explanation":"The Moon is about 384,000 km away. Nothing built by people can be seen from there with the naked eye.","difficulty":2,"images":["🔇","👣","🧱"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太空是寂静的，因为声音需要空气或其他物质才能传播。","月球上的脚印可以保留很长很长时间。","在月球上可以看到中国的长城。"],"explanation":"月球离我们大约38.4万公里，从那里用肉眼看不到任何人造建筑。"},"nb":{"statements":["Verdensrommet er stille fordi lyd trenger luft eller noe annet å bevege seg gjennom.","Fotspor på månen kan vare veldig lenge.","Den kinesiske mur kan sees fra månen."],"explanation":"Månen er omtrent 384 000 km unna. Ingenting menneskene har bygget kan sees derfra med det blotte øye."}}},
+{"id":"space-0013","topic":"space","ageGroup":"13+","statements":["A teaspoon of neutron star material would weigh billions of tons.","A year on Mercury is shorter than 100 Earth days.","The Sun shines by burning fuel with oxygen, like a campfire."],"lieIndex":2,"explanation":"The Sun shines through nuclear fusion, which turns hydrogen into helium. There is no oxygen fire.","difficulty":3,"images":["⭐","🪐","🔥"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["一茶匙中子星物质的重量可达数十亿吨。","水星上的一年不到100个地球日。","太阳像篝火一样，靠氧气燃烧燃料来发光。"],"explanation":"太阳靠核聚变发光，它把氢变成氦，并不是用氧气燃烧。"},"nb":{"statements":["En teskje med nøytronstjernemateriale ville veid milliarder av tonn.","Et år på Merkur er kortere enn 100 jorddøgn.","Sola skinner ved å brenne drivstoff med oksygen, som et bål."],"explanation":"Sola skinner ved kjernefusjon, som gjør hydrogen om til helium. Det er ikke noe oksygenbål."}}},
+{"id":"space-0014","topic":"space","ageGroup":"13+","statements":["The Milky Way is a galaxy.","If the Sun became a black hole of the same mass, Earth would be pulled in.","Light from some stars we see tonight left them thousands of years ago."],"lieIndex":1,"explanation":"The black hole would have the same gravity as the Sun, so Earth would keep orbiting. It would just be dark and cold.","difficulty":3,"images":["🌌","🕳️","✨"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["银河系是一个星系。","如果太阳变成质量相同的黑洞，地球会被吸进去。","今晚我们看到的一些星光，是几千年前从恒星出发的。"],"explanation":"黑洞的引力和太阳一样，所以地球会继续绕着它转，只是会变得又暗又冷。"},"nb":{"statements":["Melkeveien er en galakse.","Hvis sola ble et svart hull med samme masse, ville jorda blitt trukket inn.","Lyset fra noen stjerner vi ser i kveld, forlot dem for tusenvis av år siden."],"explanation":"Det svarte hullet ville hatt samme tyngdekraft som sola, så jorda ville fortsatt gått i bane. Det ville bare blitt mørkt og kaldt."}}},
+{"id":"space-0015","topic":"space","ageGroup":"13+","statements":["Venus spins in the opposite direction to most planets.","Jupiter has more than twice the mass of all other planets combined.","Saturn is the only planet with rings."],"lieIndex":2,"explanation":"Jupiter, Uranus, and Neptune have rings too. Saturn's are just the biggest and brightest.","difficulty":3,"images":["🔄","🪐","💍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金星的自转方向与大多数行星相反。","木星的质量是其他所有行星总和的两倍多。","土星是唯一有光环的行星。"],"explanation":"木星、天王星和海王星也有光环，只是土星的最大最亮。"},"nb":{"statements":["Venus snurrer motsatt vei av de fleste planeter.","Jupiter har mer enn dobbelt så stor masse som alle de andre planetene til sammen.","Saturn er den eneste planeten med ringer."],"explanation":"Jupiter, Uranus og Neptun har også ringer. Saturns er bare de største og lyseste."}}},
+{"id":"space-0016","topic":"space","ageGroup":"13+","statements":["Astronauts grow slightly taller in space.","On the Moon you would weigh about one sixth of your Earth weight.","There is no gravity on the International Space Station."],"lieIndex":2,"explanation":"Gravity there is still about 90% as strong as on Earth. Astronauts float because they are in constant free fall around Earth.","difficulty":3,"images":["🧑‍🚀","⚖️","🛰️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["宇航员在太空中会稍微长高一点。","在月球上，你的体重大约只有地球上的六分之一。","国际空间站里没有重力。"],"explanation":"那里的重力仍然有地面的约90%。宇航员会漂浮，是因为他们一直在绕着地球做自由落体运动。"},"nb":{"statements":["Astronauter blir litt høyere i verdensrommet.","På månen ville du veid omtrent en sjettedel av vekten din på jorda.","Det er ingen tyngdekraft på den internasjonale romstasjonen."],"explanation":"Tyngdekraften der er fortsatt omtrent 90 % så sterk som på jorda. Astronautene svever fordi de hele tiden er i fritt fall rundt jorda."}}},
+{"id":"space-0017","topic":"space","ageGroup":"4-6","statements":["The Moon is a planet.","Stars twinkle in the night sky.","Rockets blast off from Earth."],"lieIndex":0,"explanation":"The Moon is not a planet. It goes around Earth.","difficulty":1,"images":["🌕","🌃","🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月亮是一颗行星。","星星在夜空中一闪一闪。","火箭从地球发射升空。"],"explanation":"月亮不是行星，它绕着地球转。"},"nb":{"statements":["Månen er en planet.","Stjerner blinker på nattehimmelen.","Raketter skytes opp fra jorda."],"explanation":"Månen er ikke en planet. Den går rundt jorda."}}},
+{"id":"space-0018","topic":"space","ageGroup":"4-6","statements":["The Sun rises in the morning.","The Sun sets in the morning.","The Moon can be seen at night."],"lieIndex":1,"explanation":"The Sun rises in the morning and sets in the evening.","difficulty":1,"images":["🌅","🌇","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳在早晨升起。","太阳在早晨落下。","晚上可以看到月亮。"],"explanation":"太阳早晨升起，傍晚落下。"},"nb":{"statements":["Sola står opp om morgenen.","Sola går ned om morgenen.","Vi kan se månen om natten."],"explanation":"Sola står opp om morgenen og går ned om kvelden."}}},
+{"id":"space-0019","topic":"space","ageGroup":"4-6","statements":["Saturn has big rings.","Mars is a red-looking planet.","Earth has big rings like Saturn."],"lieIndex":2,"explanation":"Earth has no big rings. Saturn is the planet famous for its rings.","difficulty":1,"images":["🪐","🔴","🌍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["土星有巨大的光环。","火星看起来是红色的。","地球有像土星一样的大光环。"],"explanation":"地球没有大光环，土星才以光环闻名。"},"nb":{"statements":["Saturn har store ringer.","Mars ser rød ut.","Jorda har store ringer som Saturn."],"explanation":"Jorda har ingen store ringer. Saturn er kjent for ringene sine."}}},
+{"id":"space-0020","topic":"space","ageGroup":"4-6","statements":["Astronauts walk on the Sun.","Astronauts wear space suits.","Astronauts have been to the Moon."],"lieIndex":0,"explanation":"The Sun is way too hot to visit. Astronauts have walked on the Moon.","difficulty":1,"images":["☀️","🧑‍🚀","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["宇航员在太阳上散步。","宇航员穿太空服。","宇航员去过月球。"],"explanation":"太阳太热了，不能去。宇航员在月球上走过路。"},"nb":{"statements":["Astronauter går på sola.","Astronauter bruker romdrakter.","Astronauter har vært på månen."],"explanation":"Sola er altfor varm å besøke. Astronauter har gått på månen."}}},
+{"id":"space-0021","topic":"space","ageGroup":"4-6","statements":["The Moon looks bright because the Sun lights it.","The Moon makes its own light.","The Moon looks different shapes in a month."],"lieIndex":1,"explanation":"The Moon does not make light. It shines because the Sun lights it up.","difficulty":1,"images":["🌗","💡","🌒"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月亮看起来亮，是因为太阳照着它。","月亮自己会发光。","一个月里月亮会变成不同的形状。"],"explanation":"月亮自己不发光，它是被太阳照亮的。"},"nb":{"statements":["Månen ser lys ut fordi sola lyser på den.","Månen lager sitt eget lys.","Månen ser ut som ulike former i løpet av en måned."],"explanation":"Månen lager ikke lys selv. Den lyser fordi sola lyser på den."}}},
+{"id":"space-0022","topic":"space","ageGroup":"4-6","statements":["Comets are balls of ice and dust.","Stars look tiny because they are far away.","Comets swim in the ocean."],"lieIndex":2,"explanation":"Comets fly through space, not the ocean. They are made of ice and dust.","difficulty":1,"images":["☄️","🌟","🌊"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["彗星是冰和尘土做成的球。","星星看起来很小，是因为它们离得很远。","彗星在海洋里游泳。"],"explanation":"彗星在太空中飞行，不在海里。它们由冰和尘土组成。"},"nb":{"statements":["Kometer er baller av is og støv.","Stjerner ser små ut fordi de er langt unna.","Kometer svømmer i havet."],"explanation":"Kometer flyr gjennom rommet, ikke havet. De er laget av is og støv."}}},
+{"id":"space-0023","topic":"space","ageGroup":"4-6","statements":["A telescope helps us hear stars.","A telescope helps us see far things.","A space station goes around Earth."],"lieIndex":0,"explanation":"A telescope helps us see far away things. It does not play sounds.","difficulty":1,"images":["👂","🔭","🛰️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["望远镜能帮我们听到星星的声音。","望远镜帮我们看清远处的东西。","空间站绕着地球转。"],"explanation":"望远镜帮我们看远处，它不是用来听声音的。"},"nb":{"statements":["Et teleskop hjelper oss å høre stjerner.","Et teleskop hjelper oss å se langt unna.","En romstasjon går rundt jorda."],"explanation":"Et teleskop hjelper oss å se ting langt unna. Det spiller ikke lyd."}}},
+{"id":"space-0024","topic":"space","ageGroup":"4-6","statements":["Earth looks blue and white from space.","Earth is the biggest planet.","Earth spins around like a top."],"lieIndex":1,"explanation":"Jupiter is the biggest planet. Earth is much smaller.","difficulty":1,"images":["🌎","🏆","🌀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["从太空看，地球是蓝白色的。","地球是最大的行星。","地球像陀螺一样转个不停。"],"explanation":"木星才是最大的行星，地球要小得多。"},"nb":{"statements":["Jorda ser blå og hvit ut fra verdensrommet.","Jorda er den største planeten.","Jorda snurrer rundt som en snurrebass."],"explanation":"Jupiter er den største planeten. Jorda er mye mindre."}}},
+{"id":"space-0025","topic":"space","ageGroup":"4-6","statements":["Mars looks red.","Jupiter is a very big planet.","The Sun is a planet."],"lieIndex":2,"explanation":"The Sun is a star, not a planet.","difficulty":1,"images":["🔴","🪐","☀️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火星看起来是红色的。","木星是一颗很大的行星。","太阳是一颗行星。"],"explanation":"太阳是一颗恒星，不是行星。"},"nb":{"statements":["Mars ser rød ut.","Jupiter er en veldig stor planet.","Sola er en planet."],"explanation":"Sola er en stjerne, ikke en planet."}}},
+{"id":"space-0026","topic":"space","ageGroup":"4-6","statements":["The Sun turns off at night.","It is day when we face the Sun.","Earth spinning makes day and night."],"lieIndex":0,"explanation":"The Sun never turns off. At night our side of Earth turns away from it.","difficulty":1,"images":["🔌","🌞","🌍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳晚上会关掉。","我们面向太阳时就是白天。","地球转动带来白天和黑夜。"],"explanation":"太阳从不关掉。晚上是我们这一边转到了背对太阳的方向。"},"nb":{"statements":["Sola slår seg av om natten.","Det er dag når vi vender mot sola.","Jorda som snurrer gir dag og natt."],"explanation":"Sola slår seg aldri av. Om natten har vår side av jorda snudd seg bort fra den."}}},
+{"id":"space-0027","topic":"space","ageGroup":"4-6","statements":["Astronauts float in space.","Astronauts can fly to the Sun.","Astronauts sleep in space."],"lieIndex":1,"explanation":"The Sun is much too hot to visit. Astronauts stay far away from it.","difficulty":1,"images":["🎈","🔥","😴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["宇航员在太空中漂浮。","宇航员可以飞到太阳上去。","宇航员在太空中睡觉。"],"explanation":"太阳太热了，去不了。宇航员离它很远。"},"nb":{"statements":["Astronauter svever i verdensrommet.","Astronauter kan fly til sola.","Astronauter sover i verdensrommet."],"explanation":"Sola er altfor varm å besøke. Astronautene holder seg langt unna."}}},
+{"id":"space-0028","topic":"space","ageGroup":"4-6","statements":["The Sun is the star closest to us.","Many stars are far, far away.","Stars are low, just above the clouds."],"lieIndex":2,"explanation":"Stars are very, very far away. They are much higher than clouds.","difficulty":1,"images":["☀️","✨","☁️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳是离我们最近的恒星。","很多星星离我们非常非常远。","星星很低，就在云朵上面。"],"explanation":"星星离我们非常非常远，比云朵高得多。"},"nb":{"statements":["Sola er stjernen som er nærmest oss.","Mange stjerner er langt, langt unna.","Stjerner er lave, rett over skyene."],"explanation":"Stjerner er veldig, veldig langt unna. De er mye høyere enn skyene."}}},
+{"id":"space-0029","topic":"space","ageGroup":"4-6","statements":["Birds can fly to the Moon.","Rockets need fuel to fly.","There is no air to breathe in space."],"lieIndex":0,"explanation":"Birds cannot fly to the Moon. There is no air in space.","difficulty":1,"images":["🐦","⛽","💨"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["小鸟能飞到月球。","火箭需要燃料才能飞。","太空里没有可以呼吸的空气。"],"explanation":"小鸟飞不到月球，太空里没有空气。"},"nb":{"statements":["Fugler kan fly til månen.","Raketter trenger drivstoff for å fly.","Det er ingen luft å puste i verdensrommet."],"explanation":"Fugler kan ikke fly til månen. Det er ingen luft i rommet."}}},
+{"id":"space-0030","topic":"space","ageGroup":"4-6","statements":["The Moon has holes called craters.","The Moon has lots of trees.","The Moon is smaller than Earth."],"lieIndex":1,"explanation":"The Moon has no trees. It has rocks, dust and craters.","difficulty":1,"images":["🕳️","🌳","🌍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月亮上有叫环形山的大坑。","月亮上有很多树。","月亮比地球小。"],"explanation":"月亮上没有树，只有石头、尘土和环形山。"},"nb":{"statements":["Månen har hull som heter kratere.","Månen har masse trær.","Månen er mindre enn jorda."],"explanation":"Månen har ingen trær. Der er det stein, støv og kratere."}}},
+{"id":"space-0031","topic":"space","ageGroup":"4-6","statements":["Rockets go very, very fast.","Some rockets carry astronauts.","A rocket is slower than a snail."],"lieIndex":2,"explanation":"Rockets are super fast. A snail is much slower.","difficulty":1,"images":["🚀","🧑‍🚀","🐌"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火箭飞得非常非常快。","有些火箭载着宇航员。","火箭比蜗牛还慢。"],"explanation":"火箭飞得超级快，蜗牛慢多了。"},"nb":{"statements":["Raketter går veldig, veldig fort.","Noen raketter har astronauter om bord.","En rakett er tregere enn en snegle."],"explanation":"Raketter er superraske. En snegle er mye tregere."}}},
+{"id":"space-0032","topic":"space","ageGroup":"4-6","statements":["Earth has five moons.","Saturn is a planet.","Earth has one big Moon."],"lieIndex":0,"explanation":"Earth has just one Moon.","difficulty":1,"images":["🌕","🪐","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地球有五个月亮。","土星是一颗行星。","地球有一个大月亮。"],"explanation":"地球只有一个月亮。"},"nb":{"statements":["Jorda har fem måner.","Saturn er en planet.","Jorda har én stor måne."],"explanation":"Jorda har bare én måne."}}},
+{"id":"space-0033","topic":"space","ageGroup":"4-6","statements":["The Sun gives us light and heat.","The Sun is smaller than Earth.","We must never stare at the Sun."],"lieIndex":1,"explanation":"The Sun is much, much bigger than Earth.","difficulty":1,"images":["🌞","🌍","🕶️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳给我们光和热。","太阳比地球小。","我们绝对不能盯着太阳看。"],"explanation":"太阳比地球大得多。"},"nb":{"statements":["Sola gir oss lys og varme.","Sola er mindre enn jorda.","Vi må aldri stirre på sola."],"explanation":"Sola er mye, mye større enn jorda."}}},
+{"id":"space-0034","topic":"space","ageGroup":"4-6","statements":["A shooting star is really a tiny space rock.","We can see shooting stars at night.","A shooting star is a big star falling down."],"lieIndex":2,"explanation":"A shooting star is a tiny rock that glows as it zooms into our air.","difficulty":1,"images":["🌠","🌃","⭐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["流星其实是一块小小的太空石头。","我们晚上可以看到流星。","流星是一颗大星星掉下来了。"],"explanation":"流星是一小块石头，飞进地球的空气里时会发光。"},"nb":{"statements":["En stjerneskudd er egentlig en liten steinbit fra rommet.","Vi kan se stjerneskudd om natten.","Et stjerneskudd er en stor stjerne som faller ned."],"explanation":"Et stjerneskudd er en liten stein som gløder når den suser inn i lufta vår."}}},
+{"id":"space-0035","topic":"space","ageGroup":"4-6","statements":["Planets go around the Moon.","Planets go around the Sun.","Space is very big."],"lieIndex":0,"explanation":"Planets go around the Sun, not the Moon.","difficulty":1,"images":["🌙","🪐","🌌"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["行星绕着月亮转。","行星绕着太阳转。","太空非常非常大。"],"explanation":"行星绕着太阳转，不是绕着月亮。"},"nb":{"statements":["Planeter går rundt månen.","Planeter går rundt sola.","Verdensrommet er kjempestort."],"explanation":"Planetene går rundt sola, ikke månen."}}},
+{"id":"space-0036","topic":"space","ageGroup":"4-6","statements":["A full Moon looks round.","A full Moon looks square.","The Moon is far from Earth."],"lieIndex":1,"explanation":"A full Moon looks like a round circle.","difficulty":1,"images":["🌕","🔲","🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["满月看起来是圆的。","满月看起来是方的。","月亮离地球很远。"],"explanation":"满月看起来是一个圆。"},"nb":{"statements":["Fullmånen ser rund ut.","Fullmånen ser firkantet ut.","Månen er langt unna jorda."],"explanation":"Fullmånen ser ut som en rund sirkel."}}},
+{"id":"space-0037","topic":"space","ageGroup":"4-6","statements":["Astronauts live in a space station for months.","Astronauts take photos of Earth from space.","Astronauts live in houses on the Moon."],"lieIndex":2,"explanation":"Nobody lives on the Moon. Astronauts live on a space station that flies around Earth.","difficulty":1,"images":["🛰️","📸","🏠"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["宇航员会在空间站里住好几个月。","宇航员在太空里给地球拍照。","宇航员住在月球上的房子里。"],"explanation":"月球上没有人住。宇航员住在绕着地球飞的空间站里。"},"nb":{"statements":["Astronauter bor på en romstasjon i flere måneder.","Astronauter tar bilder av jorda fra rommet.","Astronauter bor i hus på månen."],"explanation":"Ingen bor på månen. Astronautene bor på en romstasjon som flyr rundt jorda."}}},
+{"id":"space-0038","topic":"space","ageGroup":"7-9","statements":["Venus is the planet farthest from the Sun.","Neptune is the planet farthest from the Sun.","Mercury is the smallest planet."],"lieIndex":0,"explanation":"Neptune is the farthest planet. Venus is the second planet from the Sun.","difficulty":1,"images":["✨","🔵","🪐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金星是离太阳最远的行星。","海王星是离太阳最远的行星。","水星是最小的行星。"],"explanation":"海王星才是最远的行星，金星是离太阳第二近的行星。"},"nb":{"statements":["Venus er planeten lengst unna sola.","Neptun er planeten lengst unna sola.","Merkur er den minste planeten."],"explanation":"Neptun er den fjerneste planeten. Venus er den andre planeten fra sola."}}},
+{"id":"space-0039","topic":"space","ageGroup":"7-9","statements":["The Moon always shows the same side to Earth.","The Moon has thick air like Earth does.","A full Moon comes about once a month."],"lieIndex":1,"explanation":"The Moon has almost no air. That is why astronauts need space suits there.","difficulty":2,"images":["🌓","💨","🌕"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月亮总是用同一面对着地球。","月亮上有像地球一样厚的空气。","满月大约每个月出现一次。"],"explanation":"月亮上几乎没有空气，所以宇航员在那里需要穿太空服。"},"nb":{"statements":["Månen viser alltid samme side mot jorda.","Månen har tykk luft slik som jorda.","Fullmåne kommer omtrent én gang i måneden."],"explanation":"Månen har nesten ingen luft. Derfor trenger astronauter romdrakt der."}}},
+{"id":"space-0040","topic":"space","ageGroup":"7-9","statements":["Neil Armstrong was the first person to walk on the Moon.","Yuri Gagarin was the first person to travel into space.","The Apollo missions took astronauts to Mars."],"lieIndex":2,"explanation":"The Apollo missions went to the Moon. No person has been to Mars yet.","difficulty":2,"images":["👨‍🚀","🚀","🔴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["尼尔·阿姆斯特朗是第一个在月球上行走的人。","尤里·加加林是第一个进入太空的人。","阿波罗任务把宇航员送到了火星。"],"explanation":"阿波罗任务去的是月球，到现在还没有人去过火星。"},"nb":{"statements":["Neil Armstrong var den første personen som gikk på månen.","Jurij Gagarin var den første personen som reiste ut i rommet.","Apollo-oppdragene tok astronauter til Mars."],"explanation":"Apollo-oppdragene dro til månen. Ingen mennesker har vært på Mars ennå."}}},
+{"id":"space-0041","topic":"space","ageGroup":"7-9","statements":["Jupiter is mostly solid rock.","Uranus spins tipped over on its side.","Mars has two small moons."],"lieIndex":0,"explanation":"Jupiter is mostly gas and liquid. It has no solid ground like Earth.","difficulty":2,"images":["🪐","🔵","🔴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["木星主要是固体岩石。","天王星是侧着身子自转的。","火星有两颗小卫星。"],"explanation":"木星主要是气体和液体，没有像地球那样的坚硬地面。"},"nb":{"statements":["Jupiter er stort sett fast stein.","Uranus snurrer tippet over på siden.","Mars har to små måner."],"explanation":"Jupiter er mest gass og væske. Den har ikke fast grunn som jorda."}}},
+{"id":"space-0042","topic":"space","ageGroup":"7-9","statements":["Comets are made of ice, dust and rock.","A comet is a star that burns with fire.","A comet's tail points away from the Sun."],"lieIndex":1,"explanation":"A comet is a ball of ice and dust, not a star. Its tail forms when the Sun heats it.","difficulty":2,"images":["☄️","🔥","💫"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["彗星由冰、尘土和岩石组成。","彗星是一颗燃烧着火焰的恒星。","彗星的尾巴指向远离太阳的方向。"],"explanation":"彗星是冰和尘土做成的球，不是恒星。太阳加热它时就形成了尾巴。"},"nb":{"statements":["Kometer er laget av is, støv og stein.","En komet er en stjerne som brenner med ild.","Halen på en komet peker bort fra sola."],"explanation":"En komet er en ball av is og støv, ikke en stjerne. Halen dannes når sola varmer den."}}},
+{"id":"space-0043","topic":"space","ageGroup":"7-9","statements":["The Sun is more than 100 times wider than Earth.","More than a million Earths could fit inside the Sun.","The Sun is about the same size as Earth."],"lieIndex":2,"explanation":"The Sun is huge. Over a million Earths could fit inside it.","difficulty":2,"images":["☀️","🔢","🌍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳的宽度是地球的一百多倍。","一百多万个地球可以装进太阳里。","太阳和地球差不多大。"],"explanation":"太阳非常大，一百多万个地球都装得下。"},"nb":{"statements":["Sola er mer enn 100 ganger bredere enn jorda.","Over en million jordkloder kunne fått plass inni sola.","Sola er omtrent like stor som jorda."],"explanation":"Sola er kjempestor. Over en million jordkloder ville fått plass inni den."}}},
+{"id":"space-0044","topic":"space","ageGroup":"7-9","statements":["The space station goes around Earth once every 24 hours.","The space station was built by many countries together.","Astronauts on the space station see about 16 sunrises a day."],"lieIndex":0,"explanation":"It circles Earth about every 90 minutes. That is why astronauts see so many sunrises.","difficulty":2,"images":["🛰️","🤝","🌅"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["空间站每24小时绕地球一圈。","空间站是许多国家一起建造的。","空间站上的宇航员每天能看到大约16次日出。"],"explanation":"它大约每90分钟绕地球一圈，所以宇航员能看到那么多次日出。"},"nb":{"statements":["Romstasjonen går rundt jorda én gang hvert døgn.","Romstasjonen ble bygget av mange land sammen.","Astronauter på romstasjonen ser omtrent 16 soloppganger om dagen."],"explanation":"Den går rundt jorda omtrent hvert 90. minutt. Derfor ser astronautene så mange soloppganger."}}},
+{"id":"space-0045","topic":"space","ageGroup":"7-9","statements":["Earth has seasons because it is tilted.","Summer happens because Earth is closer to the Sun.","Earth spins once about every 24 hours."],"lieIndex":1,"explanation":"Seasons come from Earth's tilt, not from its distance from the Sun.","difficulty":2,"images":["🍂","☀️","🌍"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地球有四季是因为它是倾斜的。","夏天是因为地球离太阳更近。","地球大约每24小时自转一圈。"],"explanation":"四季来自地球的倾斜，而不是离太阳的远近。"},"nb":{"statements":["Jorda har årstider fordi den står på skrå.","Sommer kommer fordi jorda er nærmere sola.","Jorda snurrer rundt omtrent én gang i døgnet."],"explanation":"Årstidene kommer av at jorda står på skrå, ikke av avstanden til sola."}}},
+{"id":"space-0046","topic":"space","ageGroup":"7-9","statements":["A solar eclipse happens when the Moon covers the Sun.","You need special glasses to watch a solar eclipse safely.","A lunar eclipse happens when the Moon passes in front of the Sun."],"lieIndex":2,"explanation":"In a lunar eclipse, Earth's shadow falls on the Moon. The Moon covers the Sun in a solar eclipse.","difficulty":2,"images":["🌑","🕶️","🌘"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["日食是月亮遮住太阳时发生的。","要安全地看日食，需要戴特殊的眼镜。","月食是月亮从太阳前面经过时发生的。"],"explanation":"月食是地球的影子落在月亮上。月亮遮住太阳时是日食。"},"nb":{"statements":["En solformørkelse skjer når månen dekker sola.","Du trenger spesielle briller for å se en solformørkelse trygt.","En måneformørkelse skjer når månen går foran sola."],"explanation":"Ved en måneformørkelse faller jordas skygge på månen. Når månen dekker sola, er det solformørkelse."}}},
+{"id":"space-0047","topic":"space","ageGroup":"7-9","statements":["The Hubble Space Telescope sits on a mountain in Chile.","The Hubble Space Telescope orbits Earth.","Galileo used a telescope to look at the Moon and Jupiter."],"lieIndex":0,"explanation":"Hubble flies high above Earth's air in space, so it sees very clearly.","difficulty":2,"images":["⛰️","🛰️","🔭"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["哈勃太空望远镜建在智利的一座山上。","哈勃太空望远镜绕着地球转。","伽利略用望远镜观察过月亮和木星。"],"explanation":"哈勃在高高的太空中飞行，在空气之上，所以能看得很清楚。"},"nb":{"statements":["Romteleskopet Hubble står på et fjell i Chile.","Romteleskopet Hubble går i bane rundt jorda.","Galilei brukte et teleskop til å se på månen og Jupiter."],"explanation":"Hubble flyr høyt over lufta i rommet, så det ser veldig klart."}}},
+{"id":"space-0048","topic":"space","ageGroup":"7-9","statements":["The Moon's pull helps cause ocean tides.","Ocean tides are caused mainly by Jupiter.","The Moon is slowly drifting away from Earth."],"lieIndex":1,"explanation":"Tides come mostly from the Moon's pull, with some help from the Sun.","difficulty":2,"images":["🌊","🪐","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月亮的引力帮助形成了海洋的潮汐。","海洋潮汐主要是木星造成的。","月亮正在慢慢地远离地球。"],"explanation":"潮汐主要来自月亮的引力，太阳也有一点作用。"},"nb":{"statements":["Månens dragning er med på å skape tidevann i havet.","Tidevann i havet skyldes hovedsakelig Jupiter.","Månen driver sakte bort fra jorda."],"explanation":"Tidevann kommer mest av månens dragning, med litt hjelp fra sola."}}},
+{"id":"space-0049","topic":"space","ageGroup":"7-9","statements":["Saturn's rings are made of pieces of ice and rock.","Saturn is the second-biggest planet.","Saturn's rings are one solid, hard plate."],"lieIndex":2,"explanation":"The rings are made of countless separate pieces, from dust grains to big chunks.","difficulty":2,"images":["🪐","🥈","💿"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["土星的光环由许多冰块和岩石碎块组成。","土星是第二大的行星。","土星的光环是一整块坚硬的圆盘。"],"explanation":"光环由无数分开的碎块组成，小到尘粒，大到大石块。"},"nb":{"statements":["Saturns ringer er laget av biter av is og stein.","Saturn er den nest største planeten.","Saturns ringer er én fast, hard plate."],"explanation":"Ringene består av utallige separate biter, fra støvkorn til store klumper."}}},
+{"id":"space-0050","topic":"space","ageGroup":"7-9","statements":["The first Moon landing was in 1989.","The first Moon landing was in 1969.","Sputnik 1 was the first satellite sent into orbit."],"lieIndex":0,"explanation":"The first people landed on the Moon in 1969.","difficulty":2,"images":["📅","🌙","🛰️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["人类第一次登月是在1989年。","人类第一次登月是在1969年。","斯普特尼克1号是第一颗进入轨道的卫星。"],"explanation":"人类第一次登上月球是在1969年。"},"nb":{"statements":["Den første månelandingen var i 1989.","Den første månelandingen var i 1969.","Sputnik 1 var den første satellitten som ble sendt i bane."],"explanation":"De første menneskene landet på månen i 1969."}}},
+{"id":"space-0051","topic":"space","ageGroup":"7-9","statements":["Venus is the brightest planet in our night sky.","Venus has deep blue oceans.","Venus is sometimes called the evening star."],"lieIndex":1,"explanation":"Venus is dry and super hot. It has no oceans at all.","difficulty":2,"images":["✨","🌊","🌆"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金星是夜空中最亮的行星。","金星上有深蓝色的海洋。","金星有时被叫作傍晚的“长庚星”。"],"explanation":"金星干燥又超级热，一点海洋都没有。"},"nb":{"statements":["Venus er den lyseste planeten på nattehimmelen vår.","Venus har dype blå hav.","Venus kalles noen ganger aftenstjernen."],"explanation":"Venus er tørr og kjempevarm. Den har ingen hav i det hele tatt."}}},
+{"id":"space-0052","topic":"space","ageGroup":"7-9","statements":["Robots called rovers have explored Mars.","A day on Mars is about as long as a day on Earth.","Mars is bigger than Earth."],"lieIndex":2,"explanation":"Mars is only about half as wide as Earth.","difficulty":1,"images":["🤖","⏰","🔴"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["叫做火星车的机器人探索过火星。","火星上的一天和地球上的一天差不多长。","火星比地球大。"],"explanation":"火星的宽度只有地球的一半左右。"},"nb":{"statements":["Roboter som kalles rovere har utforsket Mars.","En dag på Mars er omtrent like lang som en dag på jorda.","Mars er større enn jorda."],"explanation":"Mars er bare omtrent halvparten så bred som jorda."}}},
+{"id":"space-0053","topic":"space","ageGroup":"7-9","statements":["The Milky Way is the only galaxy in the universe.","A galaxy is a huge group of stars, gas and dust.","Our solar system is in the Milky Way galaxy."],"lieIndex":0,"explanation":"There are billions of galaxies. The Milky Way is just one of them.","difficulty":1,"images":["🔭","💫","🌌"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["银河系是宇宙里唯一的星系。","星系是由恒星、气体和尘埃组成的巨大集合。","我们的太阳系在银河系里。"],"explanation":"宇宙里有几十亿个星系，银河系只是其中一个。"},"nb":{"statements":["Melkeveien er den eneste galaksen i universet.","En galakse er en gigantisk samling av stjerner, gass og støv.","Solsystemet vårt ligger i galaksen Melkeveien."],"explanation":"Det finnes milliarder av galakser. Melkeveien er bare én av dem."}}},
+{"id":"space-0054","topic":"space","ageGroup":"7-9","statements":["Astronauts practice spacewalks underwater.","Water poured out in the space station stays in a puddle.","Astronauts exercise a lot to keep their bones strong."],"lieIndex":1,"explanation":"Without gravity pulling it down, water floats around in wobbly blobs.","difficulty":2,"images":["🏊","💧","🏋️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["宇航员在水下练习太空行走。","在空间站里倒出的水会留在地上形成一摊。","宇航员会做很多运动来保持骨骼强壮。"],"explanation":"没有重力往下拉，水会变成一团团晃动的水球飘在空中。"},"nb":{"statements":["Astronauter øver på romvandring under vann.","Vann som helles ut på romstasjonen blir liggende i en pøl.","Astronauter trener mye for å holde skjelettet sterkt."],"explanation":"Uten tyngdekraft som drar den ned, flyter vannet rundt i vaklende kuler."}}},
+{"id":"space-0055","topic":"space","ageGroup":"7-9","statements":["A year on Neptune lasts more than 100 Earth years.","Neptune is a very cold planet.","Neptune is the hottest planet in the solar system."],"lieIndex":2,"explanation":"Neptune is far from the Sun, so it is freezing cold. Venus is the hottest planet.","difficulty":2,"images":["🔵","🥶","🔥"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["海王星上的一年超过100个地球年。","海王星是一颗非常冷的行星。","海王星是太阳系里最热的行星。"],"explanation":"海王星离太阳很远，冷得要命。最热的行星是金星。"},"nb":{"statements":["Et år på Neptun varer mer enn 100 jordår.","Neptun er en veldig kald planet.","Neptun er den varmeste planeten i solsystemet."],"explanation":"Neptun er langt fra sola, så den er iskald. Venus er den varmeste planeten."}}},
+{"id":"space-0056","topic":"space","ageGroup":"7-9","statements":["Asteroids are all bigger than the Moon.","Asteroids are rocky or metal objects.","Most asteroids orbit in a belt between Mars and Jupiter."],"lieIndex":0,"explanation":"Even the biggest asteroids are smaller than the Moon, and many are tiny rocks.","difficulty":2,"images":["🌙","🪨","🌌"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["小行星都比月亮大。","小行星是由岩石或金属组成的天体。","大多数小行星在火星和木星之间的带状区域里绕太阳转。"],"explanation":"就连最大的小行星也比月亮小，很多还只是小石头。"},"nb":{"statements":["Alle asteroider er større enn månen.","Asteroider er steinete eller metallholdige objekter.","De fleste asteroider går i et belte mellom Mars og Jupiter."],"explanation":"Selv de største asteroidene er mindre enn månen, og mange er bare små steiner."}}},
+{"id":"space-0057","topic":"space","ageGroup":"7-9","statements":["The Moon goes through phases, like new Moon and full Moon.","The Moon's phases happen when Earth's shadow covers part of it.","The Moon takes about a month to go around Earth."],"lieIndex":1,"explanation":"Phases happen because we see more or less of the Moon's sunlit half as it orbits.","difficulty":2,"images":["🌖","🌘","📆"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月亮有盈亏变化，比如新月和满月。","月相是因为地球的影子盖住了月亮的一部分。","月亮绕地球一圈大约需要一个月。"],"explanation":"月相是因为月亮绕地球转时，我们看到被太阳照亮的那一半的多少不同。"},"nb":{"statements":["Månen har faser, som nymåne og fullmåne.","Månens faser skjer fordi jordas skygge dekker en del av den.","Det tar månen omtrent en måned å gå rundt jorda."],"explanation":"Fasene kommer av at vi ser mer eller mindre av månens solbelyste halvdel når den går i bane."}}},
+{"id":"space-0058","topic":"space","ageGroup":"7-9","statements":["Rockets move by shooting hot gas out of their engines.","A rocket must go very fast to stay in orbit around Earth.","Rockets can only work if they push against air."],"lieIndex":2,"explanation":"Rockets work fine in space. They push the gas out, and the gas pushes them forward.","difficulty":2,"images":["🚀","💨","🌬️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火箭靠从发动机里喷出热气体来前进。","火箭必须飞得很快才能留在环绕地球的轨道上。","火箭只有推着空气才能工作。"],"explanation":"火箭在太空里照样能工作：它把气体喷出去，气体把它往前推。"},"nb":{"statements":["Raketter beveger seg ved å skyte varm gass ut av motorene.","En rakett må gå veldig fort for å holde seg i bane rundt jorda.","Raketter virker bare hvis de skyver mot luft."],"explanation":"Raketter virker fint i rommet. De skyter gassen ut, og gassen skyver dem fremover."}}},
+{"id":"space-0059","topic":"space","ageGroup":"10-12","statements":["Earth's Moon is the biggest moon in the solar system.","Europa, a moon of Jupiter, is thought to hide an ocean under its ice.","Titan, a moon of Saturn, has a thick atmosphere."],"lieIndex":0,"explanation":"Jupiter's moon Ganymede is the biggest moon. It is even larger than the planet Mercury.","difficulty":2,"images":["🌙","🧊","🪐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地球的月球是太阳系里最大的卫星。","木星的卫星木卫二被认为在冰层下藏着一片海洋。","土星的卫星土卫六有厚厚的大气层。"],"explanation":"木星的卫星木卫三才是最大的卫星，它甚至比水星还大。"},"nb":{"statements":["Jordas måne er den største månen i solsystemet.","Europa, en måne rundt Jupiter, antas å skjule et hav under isen.","Titan, en måne rundt Saturn, har en tykk atmosfære."],"explanation":"Jupiters måne Ganymedes er den største månen. Den er til og med større enn planeten Merkur."}}},
+{"id":"space-0060","topic":"space","ageGroup":"10-12","statements":["Uranus was discovered with a telescope in 1781.","Mars, Jupiter and Saturn were first seen after telescopes were invented.","Neptune's position was predicted with maths before it was seen."],"lieIndex":1,"explanation":"Mars, Jupiter and Saturn are bright enough to see without a telescope. People watched them for thousands of years.","difficulty":2,"images":["🔭","👀","🔵"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["天王星是1781年用望远镜发现的。","火星、木星和土星是在发明望远镜之后才第一次被人看到的。","海王星的位置在被看到之前，就先用数学算出来了。"],"explanation":"火星、木星和土星很亮，不用望远镜也能看到，人们看了几千年了。"},"nb":{"statements":["Uranus ble oppdaget med teleskop i 1781.","Mars, Jupiter og Saturn ble først sett etter at teleskopet ble oppfunnet.","Neptuns plassering ble regnet ut med matematikk før den ble sett."],"explanation":"Mars, Jupiter og Saturn er lyssterke nok til å sees uten teleskop. Folk har sett dem i tusenvis av år."}}},
+{"id":"space-0061","topic":"space","ageGroup":"10-12","statements":["The Sun is about 4.6 billion years old.","In billions of years the Sun will swell into a red giant.","The Sun will end its life as a supernova explosion."],"lieIndex":2,"explanation":"The Sun is not heavy enough for a supernova. It will swell into a red giant, shed its outer layers, and leave a small white dwarf.","difficulty":2,"images":["🎂","🔴","🌟"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳大约有46亿岁。","再过几十亿年，太阳会膨胀成一颗红巨星。","太阳会以超新星大爆炸的方式结束生命。"],"explanation":"太阳不够重，不会变成超新星。它会先膨胀成红巨星，抛出外层物质，最后留下一颗白矮星。"},"nb":{"statements":["Sola er omtrent 4,6 milliarder år gammel.","Om milliarder av år vil sola svulme opp til en rød kjempe.","Sola vil avslutte livet som en supernovaeksplosjon."],"explanation":"Sola er ikke tung nok til en supernova. Den vil svulme opp til en rød kjempe, kaste av seg ytre lag og bli en liten hvit dverg."}}},
+{"id":"space-0062","topic":"space","ageGroup":"10-12","statements":["A light-year is a unit of time equal to one year.","The nearest star after the Sun is more than four light-years away.","Light from the Sun takes about eight minutes to reach Earth."],"lieIndex":0,"explanation":"A light-year is the distance light travels in a year, about 9.5 trillion kilometers.","difficulty":2,"images":["⏳","⭐","☀️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["光年是一个时间单位，等于一年。","除太阳外离我们最近的恒星有四光年多远。","太阳的光大约需要八分钟才能到达地球。"],"explanation":"光年是光在一年里走过的距离，大约是9.5万亿公里。"},"nb":{"statements":["Et lysår er en tidsenhet som tilsvarer ett år.","Den nærmeste stjernen etter sola er mer enn fire lysår unna.","Lyset fra sola bruker omtrent åtte minutter på å nå jorda."],"explanation":"Et lysår er avstanden lyset reiser på ett år, omtrent 9,5 billioner kilometer."}}},
+{"id":"space-0063","topic":"space","ageGroup":"10-12","statements":["Valentina Tereshkova was the first woman in space.","Yuri Gagarin was the first person to walk on the Moon.","Sally Ride was the first American woman in space."],"lieIndex":1,"explanation":"Gagarin was the first person in space in 1961. Neil Armstrong was the first to walk on the Moon in 1969.","difficulty":2,"images":["👩‍🚀","🌙","🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["瓦莲京娜·捷列什科娃是第一位进入太空的女性。","尤里·加加林是第一个在月球上行走的人。","萨莉·赖德是第一位进入太空的美国女性。"],"explanation":"加加林是1961年第一个进入太空的人。第一个在月球上行走的是1969年的尼尔·阿姆斯特朗。"},"nb":{"statements":["Valentina Teresjkova var den første kvinnen i rommet.","Jurij Gagarin var den første som gikk på månen.","Sally Ride var den første amerikanske kvinnen i rommet."],"explanation":"Gagarin var den første i rommet i 1961. Neil Armstrong var den første som gikk på månen i 1969."}}},
+{"id":"space-0064","topic":"space","ageGroup":"10-12","statements":["Venus has a thick atmosphere made mostly of carbon dioxide.","Mars has a very thin atmosphere.","Earth's air is mostly oxygen."],"lieIndex":2,"explanation":"Earth's air is mostly nitrogen, about 78 percent. Oxygen is about 21 percent.","difficulty":2,"images":["🌫️","🔴","🌬️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金星有厚厚的大气层，主要由二氧化碳组成。","火星的大气层非常稀薄。","地球的空气主要是氧气。"],"explanation":"地球的空气主要是氮气，约占78%。氧气约占21%。"},"nb":{"statements":["Venus har en tykk atmosfære som mest består av karbondioksid.","Mars har en veldig tynn atmosfære.","Lufta på jorda er for det meste oksygen."],"explanation":"Lufta på jorda er mest nitrogen, omtrent 78 prosent. Oksygen er omtrent 21 prosent."}}},
+{"id":"space-0065","topic":"space","ageGroup":"10-12","statements":["Black holes pull in everything in their galaxy.","Our galaxy has a huge black hole at its center.","A black hole's gravity is so strong that light cannot escape it."],"lieIndex":0,"explanation":"A black hole only pulls on things that come close. Far away, its gravity is like that of any object of the same mass.","difficulty":2,"images":["🌀","🌌","🕳️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["黑洞会把星系里的一切都吸进去。","我们的银河系中心有一个巨大的黑洞。","黑洞的引力非常强，连光都逃不出去。"],"explanation":"黑洞只会吸引靠近它的东西。在远处，它的引力和同样质量的其他天体差不多。"},"nb":{"statements":["Svarte hull trekker inn alt i galaksen sin.","Galaksen vår har et kjempestort svart hull i midten.","Tyngdekraften til et svart hull er så sterk at ikke lyset slipper unna."],"explanation":"Et svart hull trekker bare i ting som kommer nær. Langt unna er tyngdekraften som hos alle andre ting med samme masse."}}},
+{"id":"space-0066","topic":"space","ageGroup":"10-12","statements":["Stars are born inside giant clouds of gas and dust.","Red stars are the hottest stars.","Hot stars look blue and cooler stars look red."],"lieIndex":1,"explanation":"Blue-white stars are the hottest. Red stars are the coolest.","difficulty":2,"images":["☁️","🔴","🔵"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["恒星诞生在巨大的气体和尘埃云里。","红色的恒星是最热的恒星。","很热的恒星看起来偏蓝，较冷的恒星看起来偏红。"],"explanation":"蓝白色的恒星最热，红色的恒星最冷。"},"nb":{"statements":["Stjerner blir født inni gigantiske skyer av gass og støv.","Røde stjerner er de varmeste stjernene.","Varme stjerner ser blå ut og kjøligere stjerner ser røde ut."],"explanation":"Blåhvite stjerner er de varmeste. Røde stjerner er de kaldeste."}}},
+{"id":"space-0067","topic":"space","ageGroup":"10-12","statements":["Earth's axis is tilted by about 23 degrees.","When it is summer in the north, it is winter in the south.","When it is summer in Norway, it is summer in Australia too."],"lieIndex":2,"explanation":"The two halves of Earth have opposite seasons. Australia has summer while Norway has winter.","difficulty":2,"images":["📐","❄️","🦘"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地球的自转轴倾斜了大约23度。","北半球是夏天的时候，南半球是冬天。","挪威是夏天的时候，澳大利亚也是夏天。"],"explanation":"地球南北两半的季节是相反的。挪威是冬天时澳大利亚是夏天。"},"nb":{"statements":["Jordas akse heller omtrent 23 grader.","Når det er sommer i nord, er det vinter i sør.","Når det er sommer i Norge, er det sommer i Australia også."],"explanation":"De to halvdelene av jorda har motsatte årstider. Australia har sommer mens Norge har vinter."}}},
+{"id":"space-0068","topic":"space","ageGroup":"10-12","statements":["Mercury has a thick atmosphere that keeps it warm at night.","Mercury has no moons.","Mercury has almost no atmosphere."],"lieIndex":0,"explanation":"Mercury cannot hold much air, so its nights get extremely cold.","difficulty":2,"images":["🌡️","🌙","🪐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["水星有厚厚的大气层，夜里也能保持温暖。","水星没有卫星。","水星几乎没有大气层。"],"explanation":"水星留不住多少空气，所以夜里冷得要命。"},"nb":{"statements":["Merkur har en tykk atmosfære som holder den varm om natten.","Merkur har ingen måner.","Merkur har nesten ingen atmosfære."],"explanation":"Merkur kan ikke holde på mye luft, så nettene blir ekstremt kalde."}}},
+{"id":"space-0069","topic":"space","ageGroup":"10-12","statements":["Voyager 1 was launched in 1977.","Voyager 1 landed on Pluto.","Voyager 1 has travelled beyond the planets into interstellar space."],"lieIndex":1,"explanation":"Voyager 1 never visited Pluto. It flew past Jupiter and Saturn and is still travelling.","difficulty":2,"images":["🛰️","🪐","🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["旅行者1号于1977年发射。","旅行者1号降落在冥王星上。","旅行者1号已经飞到了所有行星之外，进入了星际空间。"],"explanation":"旅行者1号没有去过冥王星。它飞掠了木星和土星，现在还在继续飞行。"},"nb":{"statements":["Voyager 1 ble skutt opp i 1977.","Voyager 1 landet på Pluto.","Voyager 1 har reist forbi planetene og ut i det interstellare rommet."],"explanation":"Voyager 1 har aldri besøkt Pluto. Den fløy forbi Jupiter og Saturn og er fortsatt på reise."}}},
+{"id":"space-0070","topic":"space","ageGroup":"10-12","statements":["A day on Jupiter is only about 10 hours long.","Jupiter has a faint ring system.","Jupiter has only one moon."],"lieIndex":2,"explanation":"Jupiter has dozens of moons. Four big ones can be seen with simple binoculars.","difficulty":2,"images":["⏱️","💍","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["木星上的一天只有大约10个小时。","木星有一圈很暗淡的光环。","木星只有一颗卫星。"],"explanation":"木星有几十颗卫星，其中四颗大的用普通双筒望远镜就能看到。"},"nb":{"statements":["En dag på Jupiter varer bare omtrent 10 timer.","Jupiter har et svakt ringsystem.","Jupiter har bare én måne."],"explanation":"Jupiter har flere dusin måner. Fire store kan sees med en enkel kikkert."}}},
+{"id":"space-0071","topic":"space","ageGroup":"10-12","statements":["A lunar eclipse can happen at new Moon.","During a total lunar eclipse the Moon can look reddish.","A total solar eclipse is seen only from a narrow path on Earth."],"lieIndex":0,"explanation":"A lunar eclipse can only happen at full Moon, when Earth is between the Sun and the Moon.","difficulty":3,"images":["🌚","🔴","🌑"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月食可能发生在新月的时候。","月全食的时候，月亮可能会呈现红色。","日全食只能在地球上一条狭窄的路径上看到。"],"explanation":"月食只会在满月时发生，这时地球位于太阳和月亮之间。"},"nb":{"statements":["En måneformørkelse kan skje ved nymåne.","Under en total måneformørkelse kan månen se rødlig ut.","En total solformørkelse sees bare fra et smalt belte på jorda."],"explanation":"En måneformørkelse kan bare skje ved fullmåne, når jorda er mellom sola og månen."}}},
+{"id":"space-0072","topic":"space","ageGroup":"10-12","statements":["Apollo 11's landing craft was named Eagle.","All three Apollo 11 astronauts walked on the Moon.","Three astronauts flew on Apollo 11 and two walked on the Moon."],"lieIndex":1,"explanation":"Michael Collins stayed in orbit around the Moon while Armstrong and Aldrin went down.","difficulty":2,"images":["🦅","🌙","👨‍🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["阿波罗11号的登月舱名叫“鹰”。","阿波罗11号的三名宇航员都在月球上行走过。","阿波罗11号上有三名宇航员，其中两人在月球上行走。"],"explanation":"迈克尔·柯林斯留在绕月轨道上，阿姆斯特朗和奥尔德林才下到月面。"},"nb":{"statements":["Landingsfartøyet til Apollo 11 het Eagle.","Alle tre astronautene på Apollo 11 gikk på månen.","Tre astronauter fløy med Apollo 11, og to gikk på månen."],"explanation":"Michael Collins ble igjen i bane rundt månen mens Armstrong og Aldrin gikk ned."}}},
+{"id":"space-0073","topic":"space","ageGroup":"10-12","statements":["The Kuiper Belt lies beyond the orbit of Neptune.","Pluto orbits in the Kuiper Belt.","The Kuiper Belt lies between Mars and Jupiter."],"lieIndex":2,"explanation":"The asteroid belt is between Mars and Jupiter. The Kuiper Belt is far out beyond Neptune.","difficulty":3,"images":["🧊","🪐","🌌"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["柯伊伯带位于海王星轨道的外面。","冥王星在柯伊伯带里绕太阳转。","柯伊伯带位于火星和木星之间。"],"explanation":"火星和木星之间的是小行星带。柯伊伯带在遥远的海王星之外。"},"nb":{"statements":["Kuiperbeltet ligger utenfor banen til Neptun.","Pluto går i bane i Kuiperbeltet.","Kuiperbeltet ligger mellom Mars og Jupiter."],"explanation":"Asteroidebeltet ligger mellom Mars og Jupiter. Kuiperbeltet ligger langt ute bak Neptun."}}},
+{"id":"space-0074","topic":"space","ageGroup":"10-12","statements":["Halley's Comet is a small planet near Mars.","Halley's Comet last passed close to the Sun in 1986.","Halley's Comet comes back about every 76 years."],"lieIndex":0,"explanation":"Halley's Comet is a ball of ice and dust. Its orbit is long and stretches out past Neptune.","difficulty":2,"images":["🔴","📅","☄️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["哈雷彗星是火星附近的一颗小行星。","哈雷彗星上一次飞近太阳是在1986年。","哈雷彗星大约每76年回来一次。"],"explanation":"哈雷彗星是冰和尘土做成的球，轨道又长又远，一直伸到海王星之外。"},"nb":{"statements":["Halleys komet er en liten planet nær Mars.","Halleys komet var sist nær sola i 1986.","Halleys komet kommer tilbake omtrent hvert 76. år."],"explanation":"Halleys komet er en ball av is og støv. Banen er lang og strekker seg forbi Neptun."}}},
+{"id":"space-0075","topic":"space","ageGroup":"10-12","statements":["Gravity keeps the planets in orbit around the Sun.","Planets travel around the Sun in straight lines.","Planets move around the Sun in slightly oval paths."],"lieIndex":1,"explanation":"Planets follow curved paths because the Sun's gravity keeps pulling them inward.","difficulty":2,"images":["🌌","📏","🥚"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["引力让行星一直绕着太阳转。","行星沿着直线绕太阳运动。","行星沿着略呈椭圆的轨道绕太阳运动。"],"explanation":"行星走的是弯曲的路线，因为太阳的引力一直把它们往里拉。"},"nb":{"statements":["Tyngdekraften holder planetene i bane rundt sola.","Planetene reiser rundt sola i rette linjer.","Planetene beveger seg rundt sola i svakt ovale baner."],"explanation":"Planetene følger buede baner fordi solas tyngdekraft hele tiden drar dem innover."}}},
+{"id":"space-0076","topic":"space","ageGroup":"10-12","statements":["Space suits give astronauts air to breathe on spacewalks.","Astronauts exercise in space to keep their muscles and bones strong.","Astronauts do not need exercise in space because floating makes bones stronger."],"lieIndex":2,"explanation":"Floating makes muscles and bones weaker, so astronauts exercise about two hours every day.","difficulty":2,"images":["🧑‍🚀","🏋️","🎈"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太空服能在太空行走时给宇航员提供呼吸用的空气。","宇航员在太空中锻炼身体，来保持肌肉和骨骼强壮。","宇航员在太空中不用锻炼，因为漂浮会让骨骼更强壮。"],"explanation":"漂浮会让肌肉和骨骼变弱，所以宇航员每天要锻炼大约两个小时。"},"nb":{"statements":["Romdrakter gir astronauter luft å puste under romvandringer.","Astronauter trener i rommet for å holde musklene og skjelettet sterkt.","Astronauter trenger ikke trene i rommet fordi svevingen gjør skjelettet sterkere."],"explanation":"Svevingen gjør muskler og skjelett svakere, så astronautene trener omtrent to timer hver dag."}}},
+{"id":"space-0077","topic":"space","ageGroup":"10-12","statements":["The Sun's visible surface is the hottest part of the Sun.","The Sun's outer layer, the corona, is hotter than its visible surface.","The Sun's core is millions of degrees hot."],"lieIndex":0,"explanation":"The core is the hottest part, at about 15 million degrees Celsius. The surface is about 5,500 degrees.","difficulty":3,"images":["☀️","👑","🔥"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳看得见的表面是太阳最热的地方。","太阳的外层大气，日冕，比我们看到的表面更热。","太阳的核心有几百万度那么热。"],"explanation":"核心才是最热的，大约1500万摄氏度。表面大约是5500摄氏度。"},"nb":{"statements":["Solas synlige overflate er den varmeste delen av sola.","Solas ytre lag, koronaen, er varmere enn den synlige overflaten.","Kjernen i sola er flere millioner grader varm."],"explanation":"Kjernen er den varmeste delen, omtrent 15 millioner grader celsius. Overflaten er omtrent 5500 grader."}}},
+{"id":"space-0078","topic":"space","ageGroup":"10-12","statements":["Mars has seasons because it is tilted like Earth.","Mars has more moons than Jupiter.","Mars's two moons are called Phobos and Deimos."],"lieIndex":1,"explanation":"Mars has two moons. Jupiter has dozens of them.","difficulty":2,"images":["🍂","🪐","🌑"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["火星和地球一样是倾斜的，所以有四季。","火星的卫星比木星还多。","火星的两颗卫星叫火卫一和火卫二。"],"explanation":"火星有两颗卫星，木星有几十颗。"},"nb":{"statements":["Mars har årstider fordi den heller som jorda.","Mars har flere måner enn Jupiter.","Marsmånene heter Phobos og Deimos."],"explanation":"Mars har to måner. Jupiter har flere dusin."}}},
+{"id":"space-0079","topic":"space","ageGroup":"10-12","statements":["Auroras are caused by particles from the Sun hitting our atmosphere.","The Southern Lights are also called aurora australis.","The Northern Lights are the Moon's light bouncing off snow."],"lieIndex":2,"explanation":"Auroras happen high in the air when charged particles from the Sun hit gases, making them glow.","difficulty":2,"images":["🌌","🐧","❄️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["极光是太阳发出的粒子撞击我们的大气层造成的。","南极光的学名叫 aurora australis。","北极光是月光被雪反射出来的光。"],"explanation":"极光出现在高空，太阳的带电粒子撞到气体，使气体发光。"},"nb":{"statements":["Nordlys og sørlys skyldes partikler fra sola som treffer atmosfæren vår.","Sørlyset kalles også aurora australis.","Nordlyset er månelys som spretter av snø."],"explanation":"Nordlys oppstår høyt oppe når ladde partikler fra sola treffer gasser og får dem til å gløde."}}},
+{"id":"space-0080","topic":"space","ageGroup":"13+","statements":["A neutron star is about as wide as the Sun.","Neutron stars are left behind when some massive stars explode as supernovae.","A pulsar is a spinning neutron star that sends out beams of radiation."],"lieIndex":0,"explanation":"A neutron star is only about 20 kilometers across, yet it holds more mass than the Sun.","difficulty":3,"images":["☀️","💥","💫"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["中子星的宽度和太阳差不多。","一些大质量恒星发生超新星爆发后，会留下中子星。","脉冲星是一颗旋转的中子星，会发出一束束辐射。"],"explanation":"中子星直径只有大约20公里，质量却比太阳还大。"},"nb":{"statements":["En nøytronstjerne er omtrent like bred som sola.","Nøytronstjerner blir igjen når noen massive stjerner eksploderer som supernovaer.","En pulsar er en roterende nøytronstjerne som sender ut stråler."],"explanation":"En nøytronstjerne er bare omtrent 20 kilometer på tvers, men har mer masse enn sola."}}},
+{"id":"space-0081","topic":"space","ageGroup":"13+","statements":["Gravitational waves were first detected directly in 2015.","Gravitational waves are sound waves traveling through empty space.","Gravitational waves are ripples in spacetime predicted by Einstein's theory."],"lieIndex":1,"explanation":"Sound cannot travel through empty space. Gravitational waves are ripples in spacetime itself.","difficulty":3,"images":["🌊","🔊","🧠"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["引力波是在2015年第一次被直接探测到的。","引力波是在真空太空中传播的声波。","引力波是时空中的涟漪，是爱因斯坦的理论所预言的。"],"explanation":"声音无法在真空中传播。引力波是时空本身的涟漪。"},"nb":{"statements":["Gravitasjonsbølger ble først påvist direkte i 2015.","Gravitasjonsbølger er lydbølger som beveger seg gjennom tomt rom.","Gravitasjonsbølger er krusninger i romtiden som Einsteins teori forutså."],"explanation":"Lyd kan ikke bevege seg gjennom tomt rom. Gravitasjonsbølger er krusninger i selve romtiden."}}},
+{"id":"space-0082","topic":"space","ageGroup":"13+","statements":["The universe is about 13.8 billion years old.","Galaxies are moving apart because space itself is expanding.","The Big Bang was an explosion in an empty space that already existed."],"lieIndex":2,"explanation":"The Big Bang was not an explosion into empty space. Space itself began expanding everywhere.","difficulty":3,"images":["🎂","🎈","💥"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["宇宙大约有138亿年的历史。","星系在彼此远离，是因为空间本身在膨胀。","大爆炸是在一个早就存在的空旷空间里发生的爆炸。"],"explanation":"大爆炸不是在空旷空间里的爆炸，而是空间本身开始在各处膨胀。"},"nb":{"statements":["Universet er omtrent 13,8 milliarder år gammelt.","Galakser beveger seg fra hverandre fordi selve rommet utvider seg.","Big Bang var en eksplosjon i et tomt rom som allerede fantes."],"explanation":"Big Bang var ikke en eksplosjon ut i tomt rom. Selve rommet begynte å utvide seg overalt."}}},
+{"id":"space-0083","topic":"space","ageGroup":"13+","statements":["Io is covered in thick ice and has no volcanoes.","Io's volcanoes are powered by heat from Jupiter's gravitational squeezing.","Io, a moon of Jupiter, is the most volcanically active body in the solar system."],"lieIndex":0,"explanation":"Io is covered in sulfur and volcanoes. Jupiter's gravity flexes it, which heats its insides.","difficulty":3,"images":["🧊","🔥","🌋"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["木卫一被厚厚的冰覆盖，没有火山。","木卫一的火山靠木星引力不断挤压产生的热量驱动。","木星的卫星木卫一是太阳系里火山活动最活跃的天体。"],"explanation":"木卫一上覆盖着硫磺和火山。木星的引力不断揉捏它，让它内部发热。"},"nb":{"statements":["Io er dekket av tykk is og har ingen vulkaner.","Vulkanene på Io drives av varme fra Jupiters tyngdekraft som presser og strekker den.","Io, en måne rundt Jupiter, er det mest vulkansk aktive objektet i solsystemet."],"explanation":"Io er dekket av svovel og vulkaner. Jupiters tyngdekraft bøyer den og varmer opp innsiden."}}},
+{"id":"space-0084","topic":"space","ageGroup":"13+","statements":["Telescopes that look at distant objects see them as they were in the past.","The James Webb Space Telescope orbits close to Earth, like Hubble.","The James Webb Space Telescope observes mainly infrared light."],"lieIndex":1,"explanation":"Webb orbits the Sun about 1.5 million km from Earth, much farther than Hubble.","difficulty":3,"images":["⏪","🛰️","🔭"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["望远镜看遥远的天体，看到的是它们过去的样子。","詹姆斯·韦伯太空望远镜像哈勃一样在离地球很近的轨道上运行。","詹姆斯·韦伯太空望远镜主要观测红外光。"],"explanation":"韦伯在离地球约150万公里的地方绕着太阳运行，比哈勃远得多。"},"nb":{"statements":["Teleskoper som ser på fjerne objekter, ser dem slik de var i fortiden.","James Webb-romteleskopet går i bane nær jorda, som Hubble.","James Webb-romteleskopet observerer hovedsakelig infrarødt lys."],"explanation":"Webb går i bane rundt sola omtrent 1,5 millioner km fra jorda, mye lenger unna enn Hubble."}}},
+{"id":"space-0085","topic":"space","ageGroup":"13+","statements":["The Sun orbits the center of the Milky Way.","One trip of the Sun around the galaxy takes over 200 million years.","The Sun sits at the very center of the Milky Way."],"lieIndex":2,"explanation":"The Sun is about 26,000 light-years from the center, in a small spiral arm.","difficulty":3,"images":["🌌","⏳","🎯"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳绕着银河系的中心运行。","太阳绕银河系一圈需要两亿多年。","太阳位于银河系的正中心。"],"explanation":"太阳距离银河系中心约26000光年，在一条小旋臂里。"},"nb":{"statements":["Sola går i bane rundt sentrum av Melkeveien.","Én runde for sola rundt galaksen tar over 200 millioner år.","Sola ligger midt i sentrum av Melkeveien."],"explanation":"Sola ligger omtrent 26 000 lysår fra sentrum, i en liten spiralarm."}}},
+{"id":"space-0086","topic":"space","ageGroup":"13+","statements":["The first black hole picture was taken by a single camera on the space station.","It shows the black hole in the galaxy M87.","The first picture of a black hole was released in 2019."],"lieIndex":0,"explanation":"It was made by the Event Horizon Telescope, a network of radio telescopes around the world.","difficulty":3,"images":["🛰️","🌌","📸"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["第一张黑洞照片是空间站上的一台相机拍的。","它拍的是M87星系里的黑洞。","第一张黑洞照片在2019年公布。"],"explanation":"它是事件视界望远镜拍的，这是由世界各地的射电望远镜组成的网络。"},"nb":{"statements":["Det første bildet av et svart hull ble tatt av ett enkelt kamera på romstasjonen.","Det viser det svarte hullet i galaksen M87.","Det første bildet av et svart hull ble offentliggjort i 2019."],"explanation":"Det ble laget av Event Horizon Telescope, et nettverk av radioteleskoper verden over."}}},
+{"id":"space-0087","topic":"space","ageGroup":"13+","statements":["Saturn's moon Enceladus shoots plumes of water ice into space.","Cassini spent its mission orbiting Neptune.","The Cassini spacecraft orbited Saturn for more than a decade."],"lieIndex":1,"explanation":"Cassini went to Saturn, arriving in 2004 and ending in 2017. Neptune has only had a fly-by.","difficulty":3,"images":["⛲","🔵","🛰️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["土星的卫星土卫二向太空喷出水冰羽流。","卡西尼号在整个任务期间都在环绕海王星。","卡西尼号探测器绕土星运行了十多年。"],"explanation":"卡西尼号去的是土星，2004年抵达，2017年结束。海王星只被飞掠过一次。"},"nb":{"statements":["Saturns måne Enceladus skyter fontener av vannis ut i rommet.","Cassini brukte hele oppdraget på å gå i bane rundt Neptun.","Romsonden Cassini gikk i bane rundt Saturn i over ti år."],"explanation":"Cassini dro til Saturn, kom dit i 2004 og avsluttet i 2017. Neptun har bare fått en forbiflyvning."}}},
+{"id":"space-0088","topic":"space","ageGroup":"13+","statements":["In microgravity, body fluids shift toward an astronaut's head.","Astronauts lose bone density on long space missions.","Microgravity makes astronauts' bones denser."],"lieIndex":2,"explanation":"Without gravity's load, bones lose density, so astronauts exercise a lot.","difficulty":3,"images":["🧠","🦴","🏋️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["在微重力下，体液会向宇航员的头部移动。","宇航员在长期太空任务中骨密度会下降。","微重力会让宇航员的骨骼变得更致密。"],"explanation":"没有重力的压力，骨头会变得不那么致密，所以宇航员要做很多锻炼。"},"nb":{"statements":["I vektløshet forskyves kroppsvæsker mot hodet til en astronaut.","Astronauter mister beintetthet på lange romoppdrag.","Vektløshet gjør beina til astronautene tettere."],"explanation":"Uten tyngdekraftens belastning mister beina tetthet, så astronautene trener mye."}}},
+{"id":"space-0089","topic":"space","ageGroup":"13+","statements":["Earth's day has stayed exactly 24 hours for billions of years.","Days were shorter when the dinosaurs lived.","Tides are slowly slowing Earth's spin, so days get longer over time."],"lieIndex":0,"explanation":"The Moon's tides act like a brake on Earth's spin. Days were shorter long ago, and they are still slowly getting longer.","difficulty":3,"images":["⏰","🦖","🌊"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地球的一天几十亿年来一直恰好是24小时。","恐龙生活的时代，一天比现在短。","潮汐正在慢慢减慢地球的自转，所以一天会越来越长。"],"explanation":"月球引起的潮汐像刹车一样减慢地球自转。很久以前一天更短，现在还在慢慢变长。"},"nb":{"statements":["Jordas døgn har vært nøyaktig 24 timer i milliarder av år.","Døgnene var kortere da dinosaurene levde.","Tidevann bremser jordas rotasjon sakte, så døgnene blir lengre over tid."],"explanation":"Månens tidevann virker som en brems på jordas rotasjon. Døgnene var kortere for lenge siden, og de blir fortsatt sakte lengre."}}},
+{"id":"space-0090","topic":"space","ageGroup":"13+","statements":["Pluto's biggest moon, Charon, is so large that the two orbit a point between them.","Pluto is larger than Earth's Moon.","The New Horizons spacecraft flew past Pluto in 2015."],"lieIndex":1,"explanation":"Pluto is about two thirds the Moon's width. It is smaller than our Moon.","difficulty":3,"images":["🌕","🌙","🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["冥王星最大的卫星卡戎很大，两者绕着它们之间的一个点转动。","冥王星比地球的月球大。","新视野号探测器在2015年飞掠了冥王星。"],"explanation":"冥王星的宽度只有月球的三分之二左右，比我们的月球小。"},"nb":{"statements":["Plutos største måne, Charon, er så stor at de to går i bane rundt et punkt mellom seg.","Pluto er større enn jordas måne.","Romsonden New Horizons fløy forbi Pluto i 2015."],"explanation":"Pluto er omtrent to tredjedeler så bred som månen. Den er mindre enn vår måne."}}},
+{"id":"space-0091","topic":"space","ageGroup":"13+","statements":["Energy made in the Sun's core takes many thousands of years to reach its surface.","The Sun turns millions of tons of matter into energy every second.","Energy made in the Sun's core reaches the surface in about eight minutes."],"lieIndex":2,"explanation":"The energy bounces around inside the dense Sun for many thousands of years. Only the final trip to Earth takes eight minutes.","difficulty":3,"images":["⏳","⚛️","⏱️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳核心产生的能量要花成千上万年才能到达太阳表面。","太阳每秒钟把几百万吨物质变成能量。","太阳核心产生的能量大约八分钟就能到达表面。"],"explanation":"能量在致密的太阳内部来回弹射成千上万年。只有最后飞向地球的一程才需要八分钟。"},"nb":{"statements":["Energi som lages i kjernen av sola bruker mange tusen år på å nå overflaten.","Sola gjør millioner av tonn materie om til energi hvert sekund.","Energi som lages i kjernen av sola når overflaten på omtrent åtte minutter."],"explanation":"Energien spretter rundt i den tette sola i mange tusen år. Bare den siste reisen til jorda tar åtte minutter."}}},
+{"id":"space-0092","topic":"space","ageGroup":"13+","statements":["Astronomers have photographed the surface of an exoplanet up close.","Thousands of planets orbiting other stars have been confirmed.","Astronomers can find exoplanets by watching for tiny dips in a star's brightness."],"lieIndex":0,"explanation":"Exoplanets are far too distant for that. Most are found indirectly, and we cannot see their surfaces.","difficulty":3,"images":["📸","🪐","📉"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["天文学家已经近距离拍到过一颗系外行星的表面。","已经确认了数千颗围绕其他恒星运行的行星。","天文学家可以通过观察恒星亮度的微小变暗来寻找系外行星。"],"explanation":"系外行星太远了，做不到这一点。大多数是间接发现的，我们看不到它们的表面。"},"nb":{"statements":["Astronomer har tatt nærbilder av overflaten til en eksoplanet.","Tusenvis av planeter som går i bane rundt andre stjerner er bekreftet.","Astronomer kan finne eksoplaneter ved å se etter små dupper i lysstyrken til en stjerne."],"explanation":"Eksoplaneter er altfor langt unna til det. De fleste finnes indirekte, og vi kan ikke se overflatene deres."}}},
+{"id":"space-0093","topic":"space","ageGroup":"13+","statements":["Apollo 8 was the first crewed mission to orbit the Moon.","Apollo 8 landed astronauts on the Moon.","During Apollo 11, Michael Collins stayed in lunar orbit while two crewmates walked on the Moon."],"lieIndex":1,"explanation":"Apollo 8 only orbited the Moon in 1968. The first landing was Apollo 11 in 1969.","difficulty":3,"images":["🌖","🌕","🧑‍🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["阿波罗8号是第一次载人绕月飞行的任务。","阿波罗8号让宇航员登上了月球。","阿波罗11号任务中，迈克尔·柯林斯留在绕月轨道上，另外两名队友在月球上行走。"],"explanation":"阿波罗8号在1968年只是绕月飞行。第一次登月是1969年的阿波罗11号。"},"nb":{"statements":["Apollo 8 var det første bemannede oppdraget som gikk i bane rundt månen.","Apollo 8 landet astronauter på månen.","Under Apollo 11 ble Michael Collins i månebane mens to kolleger gikk på månen."],"explanation":"Apollo 8 gikk bare i bane rundt månen i 1968. Den første landingen var Apollo 11 i 1969."}}},
+{"id":"space-0094","topic":"space","ageGroup":"13+","statements":["Venus has a surface pressure about 90 times that of Earth.","Venus's clouds contain droplets of sulfuric acid.","Venus's atmosphere is thinner than Earth's."],"lieIndex":2,"explanation":"Venus's atmosphere is far thicker than ours, which also traps heat.","difficulty":3,"images":["🗜️","☁️","🌫️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["金星表面的气压大约是地球的90倍。","金星的云里含有硫酸液滴。","金星的大气层比地球的稀薄。"],"explanation":"金星的大气层比我们的厚得多，还会把热量锁住。"},"nb":{"statements":["Venus har et overflatetrykk som er omtrent 90 ganger jordas.","Skyene på Venus inneholder dråper av svovelsyre.","Atmosfæren på Venus er tynnere enn jordas."],"explanation":"Atmosfæren på Venus er mye tykkere enn vår, og den holder på varmen."}}},
+{"id":"space-0095","topic":"space","ageGroup":"13+","statements":["The far side of the Moon is permanently dark.","The far side of the Moon gets as much sunlight as the near side.","China's Chang'e 4 was the first spacecraft to land on the Moon's far side."],"lieIndex":0,"explanation":"The far side is not dark. It faces away from Earth but has day and night just like the near side.","difficulty":3,"images":["🌑","☀️","🚀"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月球背面永远是黑暗的。","月球背面得到的阳光和正面一样多。","中国的嫦娥四号是第一个在月球背面着陆的航天器。"],"explanation":"月球背面并不黑暗。它只是背对地球，和正面一样也有白天和黑夜。"},"nb":{"statements":["Baksiden av månen er permanent mørk.","Baksiden av månen får like mye sollys som forsiden.","Kinas Chang'e 4 var det første romfartøyet som landet på månens bakside."],"explanation":"Baksiden er ikke mørk. Den vender bort fra jorda, men har dag og natt akkurat som forsiden."}}},
+{"id":"space-0096","topic":"space","ageGroup":"13+","statements":["Betelgeuse is a red supergiant star in the constellation Orion.","Polaris, the North Star, is the brightest star in the night sky.","Sirius is the brightest star in the night sky."],"lieIndex":1,"explanation":"Polaris is not especially bright. It is famous because it stays nearly above the North Pole.","difficulty":3,"images":["🔴","🧭","⭐"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["参宿四是猎户座里的一颗红超巨星。","北极星是夜空中最亮的恒星。","天狼星是夜空中最亮的恒星。"],"explanation":"北极星并不特别亮，它出名是因为它几乎一直在北极正上方。"},"nb":{"statements":["Betelgeuse er en rød superkjempe i stjernebildet Orion.","Polaris, Nordstjernen, er den klareste stjernen på nattehimmelen.","Sirius er den klareste stjernen på nattehimmelen."],"explanation":"Polaris er ikke spesielt lyssterk. Den er berømt fordi den står nesten rett over nordpolen."}}},
+{"id":"space-0097","topic":"space","ageGroup":"13+","statements":["A geostationary satellite stays above the same spot on Earth.","Geostationary orbit is about 36,000 km above Earth.","Geostationary satellites orbit only about 400 km up, like the space station."],"lieIndex":2,"explanation":"Geostationary satellites are about 36,000 km up. At that height one orbit takes exactly one day.","difficulty":3,"images":["📡","📏","🛰️"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["地球静止卫星一直停在地球上同一个地点的上空。","地球静止轨道距离地面大约36000公里。","地球静止卫星像空间站一样，只在大约400公里的高度运行。"],"explanation":"静止卫星在大约36000公里高处，在那个高度绕一圈正好是一天。"},"nb":{"statements":["En geostasjonær satellitt blir stående over det samme stedet på jorda.","Geostasjonær bane ligger omtrent 36 000 km over jorda.","Geostasjonære satellitter går bare omtrent 400 km oppe, som romstasjonen."],"explanation":"Geostasjonære satellitter er omtrent 36 000 km oppe. I den høyden tar én runde nøyaktig ett døgn."}}},
+{"id":"space-0098","topic":"space","ageGroup":"13+","statements":["The Moon does not rotate at all.","Mercury spins three times on its axis for every two orbits of the Sun.","The Moon rotates exactly once for each orbit around Earth."],"lieIndex":0,"explanation":"The Moon does rotate, once per orbit. That is why we always see the same side.","difficulty":3,"images":["🚫","🪐","🌙"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["月球根本不自转。","水星每绕太阳公转两圈，自转三圈。","月球绕地球公转一圈，自转恰好一圈。"],"explanation":"月球是自转的，公转一圈自转一圈，所以我们总是看到同一面。"},"nb":{"statements":["Månen roterer ikke i det hele tatt.","Merkur snurrer tre ganger rundt sin egen akse for hver andre runde rundt sola.","Månen roterer nøyaktig én gang for hver runde rundt jorda."],"explanation":"Månen roterer faktisk, én gang per runde. Derfor ser vi alltid samme side."}}},
+{"id":"space-0099","topic":"space","ageGroup":"13+","statements":["Thousands of pieces of space junk orbit Earth.","All space junk falls back to Earth within a week.","Even a tiny flake of paint can damage a spacecraft."],"lieIndex":1,"explanation":"Some junk stays in high orbits for decades or centuries, so it is a real problem.","difficulty":3,"images":["🗑️","📆","🎨"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["有成千上万块太空垃圾在绕着地球转。","所有太空垃圾一周之内都会掉回地球。","哪怕一小片油漆碎屑也可能损坏航天器。"],"explanation":"有些垃圾会在高轨道上待几十年甚至几百年，所以这是个实实在在的问题。"},"nb":{"statements":["Tusenvis av biter romsøppel går i bane rundt jorda.","Alt romsøppel faller tilbake til jorda i løpet av en uke.","Selv en liten malingflekk kan skade et romfartøy."],"explanation":"Noe søppel blir i høye baner i tiår eller århundrer, så det er et reelt problem."}}},
+{"id":"space-0100","topic":"space","ageGroup":"13+","statements":["The Sun's sunspot cycle lasts about 11 years.","Sunspots look dark because they are cooler than their surroundings.","Sunspots are the hottest parts of the Sun's surface."],"lieIndex":2,"explanation":"Sunspots are cooler, about 3,500 to 4,500 degrees, compared with about 5,500 around them.","difficulty":3,"images":["☀️","⚫","🔥"],"reviewStatus":"approved","origin":"original","translations":{"zh-Hans":{"statements":["太阳黑子周期大约持续11年。","太阳黑子看起来暗，是因为它们比周围更冷。","太阳黑子是太阳表面最热的地方。"],"explanation":"黑子温度较低，大约3500到4500度，周围大约是5500度。"},"nb":{"statements":["Solflekksyklusen til sola varer omtrent 11 år.","Solflekker ser mørke ut fordi de er kjøligere enn omgivelsene.","Solflekker er de varmeste delene av solas overflate."],"explanation":"Solflekker er kjøligere, omtrent 3500 til 4500 grader, mot omtrent 5500 rundt dem."}}}
 ]

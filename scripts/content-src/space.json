@@ -1,0 +1,2354 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Moon is a planet.",
+   "Stars twinkle in the night sky.",
+   "Rockets blast off from Earth."
+  ],
+  "lie": 0,
+  "x": "The Moon is not a planet. It goes around Earth.",
+  "zh": [
+   "月亮是一颗行星。",
+   "星星在夜空中一闪一闪。",
+   "火箭从地球发射升空。"
+  ],
+  "zx": "月亮不是行星，它绕着地球转。",
+  "nb": [
+   "Månen er en planet.",
+   "Stjerner blinker på nattehimmelen.",
+   "Raketter skytes opp fra jorda."
+  ],
+  "nx": "Månen er ikke en planet. Den går rundt jorda.",
+  "img": [
+   "🌕",
+   "🌃",
+   "🚀"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Sun rises in the morning.",
+   "The Sun sets in the morning.",
+   "The Moon can be seen at night."
+  ],
+  "lie": 1,
+  "x": "The Sun rises in the morning and sets in the evening.",
+  "zh": [
+   "太阳在早晨升起。",
+   "太阳在早晨落下。",
+   "晚上可以看到月亮。"
+  ],
+  "zx": "太阳早晨升起，傍晚落下。",
+  "nb": [
+   "Sola står opp om morgenen.",
+   "Sola går ned om morgenen.",
+   "Vi kan se månen om natten."
+  ],
+  "nx": "Sola står opp om morgenen og går ned om kvelden.",
+  "img": [
+   "🌅",
+   "🌇",
+   "🌙"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Saturn has big rings.",
+   "Mars is a red-looking planet.",
+   "Earth has big rings like Saturn."
+  ],
+  "lie": 2,
+  "x": "Earth has no big rings. Saturn is the planet famous for its rings.",
+  "zh": [
+   "土星有巨大的光环。",
+   "火星看起来是红色的。",
+   "地球有像土星一样的大光环。"
+  ],
+  "zx": "地球没有大光环，土星才以光环闻名。",
+  "nb": [
+   "Saturn har store ringer.",
+   "Mars ser rød ut.",
+   "Jorda har store ringer som Saturn."
+  ],
+  "nx": "Jorda har ingen store ringer. Saturn er kjent for ringene sine.",
+  "img": [
+   "🪐",
+   "🔴",
+   "🌍"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Astronauts walk on the Sun.",
+   "Astronauts wear space suits.",
+   "Astronauts have been to the Moon."
+  ],
+  "lie": 0,
+  "x": "The Sun is way too hot to visit. Astronauts have walked on the Moon.",
+  "zh": [
+   "宇航员在太阳上散步。",
+   "宇航员穿太空服。",
+   "宇航员去过月球。"
+  ],
+  "zx": "太阳太热了，不能去。宇航员在月球上走过路。",
+  "nb": [
+   "Astronauter går på sola.",
+   "Astronauter bruker romdrakter.",
+   "Astronauter har vært på månen."
+  ],
+  "nx": "Sola er altfor varm å besøke. Astronauter har gått på månen.",
+  "img": [
+   "☀️",
+   "🧑‍🚀",
+   "🌙"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Moon looks bright because the Sun lights it.",
+   "The Moon makes its own light.",
+   "The Moon looks different shapes in a month."
+  ],
+  "lie": 1,
+  "x": "The Moon does not make light. It shines because the Sun lights it up.",
+  "zh": [
+   "月亮看起来亮，是因为太阳照着它。",
+   "月亮自己会发光。",
+   "一个月里月亮会变成不同的形状。"
+  ],
+  "zx": "月亮自己不发光，它是被太阳照亮的。",
+  "nb": [
+   "Månen ser lys ut fordi sola lyser på den.",
+   "Månen lager sitt eget lys.",
+   "Månen ser ut som ulike former i løpet av en måned."
+  ],
+  "nx": "Månen lager ikke lys selv. Den lyser fordi sola lyser på den.",
+  "img": [
+   "🌗",
+   "💡",
+   "🌒"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Comets are balls of ice and dust.",
+   "Stars look tiny because they are far away.",
+   "Comets swim in the ocean."
+  ],
+  "lie": 2,
+  "x": "Comets fly through space, not the ocean. They are made of ice and dust.",
+  "zh": [
+   "彗星是冰和尘土做成的球。",
+   "星星看起来很小，是因为它们离得很远。",
+   "彗星在海洋里游泳。"
+  ],
+  "zx": "彗星在太空中飞行，不在海里。它们由冰和尘土组成。",
+  "nb": [
+   "Kometer er baller av is og støv.",
+   "Stjerner ser små ut fordi de er langt unna.",
+   "Kometer svømmer i havet."
+  ],
+  "nx": "Kometer flyr gjennom rommet, ikke havet. De er laget av is og støv.",
+  "img": [
+   "☄️",
+   "🌟",
+   "🌊"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A telescope helps us hear stars.",
+   "A telescope helps us see far things.",
+   "A space station goes around Earth."
+  ],
+  "lie": 0,
+  "x": "A telescope helps us see far away things. It does not play sounds.",
+  "zh": [
+   "望远镜能帮我们听到星星的声音。",
+   "望远镜帮我们看清远处的东西。",
+   "空间站绕着地球转。"
+  ],
+  "zx": "望远镜帮我们看远处，它不是用来听声音的。",
+  "nb": [
+   "Et teleskop hjelper oss å høre stjerner.",
+   "Et teleskop hjelper oss å se langt unna.",
+   "En romstasjon går rundt jorda."
+  ],
+  "nx": "Et teleskop hjelper oss å se ting langt unna. Det spiller ikke lyd.",
+  "img": [
+   "👂",
+   "🔭",
+   "🛰️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Earth looks blue and white from space.",
+   "Earth is the biggest planet.",
+   "Earth spins around like a top."
+  ],
+  "lie": 1,
+  "x": "Jupiter is the biggest planet. Earth is much smaller.",
+  "zh": [
+   "从太空看，地球是蓝白色的。",
+   "地球是最大的行星。",
+   "地球像陀螺一样转个不停。"
+  ],
+  "zx": "木星才是最大的行星，地球要小得多。",
+  "nb": [
+   "Jorda ser blå og hvit ut fra verdensrommet.",
+   "Jorda er den største planeten.",
+   "Jorda snurrer rundt som en snurrebass."
+  ],
+  "nx": "Jupiter er den største planeten. Jorda er mye mindre.",
+  "img": [
+   "🌎",
+   "🏆",
+   "🌀"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Mars looks red.",
+   "Jupiter is a very big planet.",
+   "The Sun is a planet."
+  ],
+  "lie": 2,
+  "x": "The Sun is a star, not a planet.",
+  "zh": [
+   "火星看起来是红色的。",
+   "木星是一颗很大的行星。",
+   "太阳是一颗行星。"
+  ],
+  "zx": "太阳是一颗恒星，不是行星。",
+  "nb": [
+   "Mars ser rød ut.",
+   "Jupiter er en veldig stor planet.",
+   "Sola er en planet."
+  ],
+  "nx": "Sola er en stjerne, ikke en planet.",
+  "img": [
+   "🔴",
+   "🪐",
+   "☀️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Sun turns off at night.",
+   "It is day when we face the Sun.",
+   "Earth spinning makes day and night."
+  ],
+  "lie": 0,
+  "x": "The Sun never turns off. At night our side of Earth turns away from it.",
+  "zh": [
+   "太阳晚上会关掉。",
+   "我们面向太阳时就是白天。",
+   "地球转动带来白天和黑夜。"
+  ],
+  "zx": "太阳从不关掉。晚上是我们这一边转到了背对太阳的方向。",
+  "nb": [
+   "Sola slår seg av om natten.",
+   "Det er dag når vi vender mot sola.",
+   "Jorda som snurrer gir dag og natt."
+  ],
+  "nx": "Sola slår seg aldri av. Om natten har vår side av jorda snudd seg bort fra den.",
+  "img": [
+   "🔌",
+   "🌞",
+   "🌍"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Astronauts float in space.",
+   "Astronauts can fly to the Sun.",
+   "Astronauts sleep in space."
+  ],
+  "lie": 1,
+  "x": "The Sun is much too hot to visit. Astronauts stay far away from it.",
+  "zh": [
+   "宇航员在太空中漂浮。",
+   "宇航员可以飞到太阳上去。",
+   "宇航员在太空中睡觉。"
+  ],
+  "zx": "太阳太热了，去不了。宇航员离它很远。",
+  "nb": [
+   "Astronauter svever i verdensrommet.",
+   "Astronauter kan fly til sola.",
+   "Astronauter sover i verdensrommet."
+  ],
+  "nx": "Sola er altfor varm å besøke. Astronautene holder seg langt unna.",
+  "img": [
+   "🎈",
+   "🔥",
+   "😴"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Sun is the star closest to us.",
+   "Many stars are far, far away.",
+   "Stars are low, just above the clouds."
+  ],
+  "lie": 2,
+  "x": "Stars are very, very far away. They are much higher than clouds.",
+  "zh": [
+   "太阳是离我们最近的恒星。",
+   "很多星星离我们非常非常远。",
+   "星星很低，就在云朵上面。"
+  ],
+  "zx": "星星离我们非常非常远，比云朵高得多。",
+  "nb": [
+   "Sola er stjernen som er nærmest oss.",
+   "Mange stjerner er langt, langt unna.",
+   "Stjerner er lave, rett over skyene."
+  ],
+  "nx": "Stjerner er veldig, veldig langt unna. De er mye høyere enn skyene.",
+  "img": [
+   "☀️",
+   "✨",
+   "☁️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Birds can fly to the Moon.",
+   "Rockets need fuel to fly.",
+   "There is no air to breathe in space."
+  ],
+  "lie": 0,
+  "x": "Birds cannot fly to the Moon. There is no air in space.",
+  "zh": [
+   "小鸟能飞到月球。",
+   "火箭需要燃料才能飞。",
+   "太空里没有可以呼吸的空气。"
+  ],
+  "zx": "小鸟飞不到月球，太空里没有空气。",
+  "nb": [
+   "Fugler kan fly til månen.",
+   "Raketter trenger drivstoff for å fly.",
+   "Det er ingen luft å puste i verdensrommet."
+  ],
+  "nx": "Fugler kan ikke fly til månen. Det er ingen luft i rommet.",
+  "img": [
+   "🐦",
+   "⛽",
+   "💨"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Moon has holes called craters.",
+   "The Moon has lots of trees.",
+   "The Moon is smaller than Earth."
+  ],
+  "lie": 1,
+  "x": "The Moon has no trees. It has rocks, dust and craters.",
+  "zh": [
+   "月亮上有叫环形山的大坑。",
+   "月亮上有很多树。",
+   "月亮比地球小。"
+  ],
+  "zx": "月亮上没有树，只有石头、尘土和环形山。",
+  "nb": [
+   "Månen har hull som heter kratere.",
+   "Månen har masse trær.",
+   "Månen er mindre enn jorda."
+  ],
+  "nx": "Månen har ingen trær. Der er det stein, støv og kratere.",
+  "img": [
+   "🕳️",
+   "🌳",
+   "🌍"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Rockets go very, very fast.",
+   "Some rockets carry astronauts.",
+   "A rocket is slower than a snail."
+  ],
+  "lie": 2,
+  "x": "Rockets are super fast. A snail is much slower.",
+  "zh": [
+   "火箭飞得非常非常快。",
+   "有些火箭载着宇航员。",
+   "火箭比蜗牛还慢。"
+  ],
+  "zx": "火箭飞得超级快，蜗牛慢多了。",
+  "nb": [
+   "Raketter går veldig, veldig fort.",
+   "Noen raketter har astronauter om bord.",
+   "En rakett er tregere enn en snegle."
+  ],
+  "nx": "Raketter er superraske. En snegle er mye tregere.",
+  "img": [
+   "🚀",
+   "🧑‍🚀",
+   "🐌"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Earth has five moons.",
+   "Saturn is a planet.",
+   "Earth has one big Moon."
+  ],
+  "lie": 0,
+  "x": "Earth has just one Moon.",
+  "zh": [
+   "地球有五个月亮。",
+   "土星是一颗行星。",
+   "地球有一个大月亮。"
+  ],
+  "zx": "地球只有一个月亮。",
+  "nb": [
+   "Jorda har fem måner.",
+   "Saturn er en planet.",
+   "Jorda har én stor måne."
+  ],
+  "nx": "Jorda har bare én måne.",
+  "img": [
+   "🌕",
+   "🪐",
+   "🌙"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Sun gives us light and heat.",
+   "The Sun is smaller than Earth.",
+   "We must never stare at the Sun."
+  ],
+  "lie": 1,
+  "x": "The Sun is much, much bigger than Earth.",
+  "zh": [
+   "太阳给我们光和热。",
+   "太阳比地球小。",
+   "我们绝对不能盯着太阳看。"
+  ],
+  "zx": "太阳比地球大得多。",
+  "nb": [
+   "Sola gir oss lys og varme.",
+   "Sola er mindre enn jorda.",
+   "Vi må aldri stirre på sola."
+  ],
+  "nx": "Sola er mye, mye større enn jorda.",
+  "img": [
+   "🌞",
+   "🌍",
+   "🕶️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A shooting star is really a tiny space rock.",
+   "We can see shooting stars at night.",
+   "A shooting star is a big star falling down."
+  ],
+  "lie": 2,
+  "x": "A shooting star is a tiny rock that glows as it zooms into our air.",
+  "zh": [
+   "流星其实是一块小小的太空石头。",
+   "我们晚上可以看到流星。",
+   "流星是一颗大星星掉下来了。"
+  ],
+  "zx": "流星是一小块石头，飞进地球的空气里时会发光。",
+  "nb": [
+   "En stjerneskudd er egentlig en liten steinbit fra rommet.",
+   "Vi kan se stjerneskudd om natten.",
+   "Et stjerneskudd er en stor stjerne som faller ned."
+  ],
+  "nx": "Et stjerneskudd er en liten stein som gløder når den suser inn i lufta vår.",
+  "img": [
+   "🌠",
+   "🌃",
+   "⭐"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Planets go around the Moon.",
+   "Planets go around the Sun.",
+   "Space is very big."
+  ],
+  "lie": 0,
+  "x": "Planets go around the Sun, not the Moon.",
+  "zh": [
+   "行星绕着月亮转。",
+   "行星绕着太阳转。",
+   "太空非常非常大。"
+  ],
+  "zx": "行星绕着太阳转，不是绕着月亮。",
+  "nb": [
+   "Planeter går rundt månen.",
+   "Planeter går rundt sola.",
+   "Verdensrommet er kjempestort."
+  ],
+  "nx": "Planetene går rundt sola, ikke månen.",
+  "img": [
+   "🌙",
+   "🪐",
+   "🌌"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A full Moon looks round.",
+   "A full Moon looks square.",
+   "The Moon is far from Earth."
+  ],
+  "lie": 1,
+  "x": "A full Moon looks like a round circle.",
+  "zh": [
+   "满月看起来是圆的。",
+   "满月看起来是方的。",
+   "月亮离地球很远。"
+  ],
+  "zx": "满月看起来是一个圆。",
+  "nb": [
+   "Fullmånen ser rund ut.",
+   "Fullmånen ser firkantet ut.",
+   "Månen er langt unna jorda."
+  ],
+  "nx": "Fullmånen ser ut som en rund sirkel.",
+  "img": [
+   "🌕",
+   "🔲",
+   "🚀"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Astronauts live in a space station for months.",
+   "Astronauts take photos of Earth from space.",
+   "Astronauts live in houses on the Moon."
+  ],
+  "lie": 2,
+  "x": "Nobody lives on the Moon. Astronauts live on a space station that flies around Earth.",
+  "zh": [
+   "宇航员会在空间站里住好几个月。",
+   "宇航员在太空里给地球拍照。",
+   "宇航员住在月球上的房子里。"
+  ],
+  "zx": "月球上没有人住。宇航员住在绕着地球飞的空间站里。",
+  "nb": [
+   "Astronauter bor på en romstasjon i flere måneder.",
+   "Astronauter tar bilder av jorda fra rommet.",
+   "Astronauter bor i hus på månen."
+  ],
+  "nx": "Ingen bor på månen. Astronautene bor på en romstasjon som flyr rundt jorda.",
+  "img": [
+   "🛰️",
+   "📸",
+   "🏠"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Venus is the planet farthest from the Sun.",
+   "Neptune is the planet farthest from the Sun.",
+   "Mercury is the smallest planet."
+  ],
+  "lie": 0,
+  "x": "Neptune is the farthest planet. Venus is the second planet from the Sun.",
+  "zh": [
+   "金星是离太阳最远的行星。",
+   "海王星是离太阳最远的行星。",
+   "水星是最小的行星。"
+  ],
+  "zx": "海王星才是最远的行星，金星是离太阳第二近的行星。",
+  "nb": [
+   "Venus er planeten lengst unna sola.",
+   "Neptun er planeten lengst unna sola.",
+   "Merkur er den minste planeten."
+  ],
+  "nx": "Neptun er den fjerneste planeten. Venus er den andre planeten fra sola.",
+  "img": [
+   "✨",
+   "🔵",
+   "🪐"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The Moon always shows the same side to Earth.",
+   "The Moon has thick air like Earth does.",
+   "A full Moon comes about once a month."
+  ],
+  "lie": 1,
+  "x": "The Moon has almost no air. That is why astronauts need space suits there.",
+  "zh": [
+   "月亮总是用同一面对着地球。",
+   "月亮上有像地球一样厚的空气。",
+   "满月大约每个月出现一次。"
+  ],
+  "zx": "月亮上几乎没有空气，所以宇航员在那里需要穿太空服。",
+  "nb": [
+   "Månen viser alltid samme side mot jorda.",
+   "Månen har tykk luft slik som jorda.",
+   "Fullmåne kommer omtrent én gang i måneden."
+  ],
+  "nx": "Månen har nesten ingen luft. Derfor trenger astronauter romdrakt der.",
+  "img": [
+   "🌓",
+   "💨",
+   "🌕"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Neil Armstrong was the first person to walk on the Moon.",
+   "Yuri Gagarin was the first person to travel into space.",
+   "The Apollo missions took astronauts to Mars."
+  ],
+  "lie": 2,
+  "x": "The Apollo missions went to the Moon. No person has been to Mars yet.",
+  "zh": [
+   "尼尔·阿姆斯特朗是第一个在月球上行走的人。",
+   "尤里·加加林是第一个进入太空的人。",
+   "阿波罗任务把宇航员送到了火星。"
+  ],
+  "zx": "阿波罗任务去的是月球，到现在还没有人去过火星。",
+  "nb": [
+   "Neil Armstrong var den første personen som gikk på månen.",
+   "Jurij Gagarin var den første personen som reiste ut i rommet.",
+   "Apollo-oppdragene tok astronauter til Mars."
+  ],
+  "nx": "Apollo-oppdragene dro til månen. Ingen mennesker har vært på Mars ennå.",
+  "img": [
+   "👨‍🚀",
+   "🚀",
+   "🔴"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Jupiter is mostly solid rock.",
+   "Uranus spins tipped over on its side.",
+   "Mars has two small moons."
+  ],
+  "lie": 0,
+  "x": "Jupiter is mostly gas and liquid. It has no solid ground like Earth.",
+  "zh": [
+   "木星主要是固体岩石。",
+   "天王星是侧着身子自转的。",
+   "火星有两颗小卫星。"
+  ],
+  "zx": "木星主要是气体和液体，没有像地球那样的坚硬地面。",
+  "nb": [
+   "Jupiter er stort sett fast stein.",
+   "Uranus snurrer tippet over på siden.",
+   "Mars har to små måner."
+  ],
+  "nx": "Jupiter er mest gass og væske. Den har ikke fast grunn som jorda.",
+  "img": [
+   "🪐",
+   "🔵",
+   "🔴"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Comets are made of ice, dust and rock.",
+   "A comet is a star that burns with fire.",
+   "A comet's tail points away from the Sun."
+  ],
+  "lie": 1,
+  "x": "A comet is a ball of ice and dust, not a star. Its tail forms when the Sun heats it.",
+  "zh": [
+   "彗星由冰、尘土和岩石组成。",
+   "彗星是一颗燃烧着火焰的恒星。",
+   "彗星的尾巴指向远离太阳的方向。"
+  ],
+  "zx": "彗星是冰和尘土做成的球，不是恒星。太阳加热它时就形成了尾巴。",
+  "nb": [
+   "Kometer er laget av is, støv og stein.",
+   "En komet er en stjerne som brenner med ild.",
+   "Halen på en komet peker bort fra sola."
+  ],
+  "nx": "En komet er en ball av is og støv, ikke en stjerne. Halen dannes når sola varmer den.",
+  "img": [
+   "☄️",
+   "🔥",
+   "💫"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The Sun is more than 100 times wider than Earth.",
+   "More than a million Earths could fit inside the Sun.",
+   "The Sun is about the same size as Earth."
+  ],
+  "lie": 2,
+  "x": "The Sun is huge. Over a million Earths could fit inside it.",
+  "zh": [
+   "太阳的宽度是地球的一百多倍。",
+   "一百多万个地球可以装进太阳里。",
+   "太阳和地球差不多大。"
+  ],
+  "zx": "太阳非常大，一百多万个地球都装得下。",
+  "nb": [
+   "Sola er mer enn 100 ganger bredere enn jorda.",
+   "Over en million jordkloder kunne fått plass inni sola.",
+   "Sola er omtrent like stor som jorda."
+  ],
+  "nx": "Sola er kjempestor. Over en million jordkloder ville fått plass inni den.",
+  "img": [
+   "☀️",
+   "🔢",
+   "🌍"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The space station goes around Earth once every 24 hours.",
+   "The space station was built by many countries together.",
+   "Astronauts on the space station see about 16 sunrises a day."
+  ],
+  "lie": 0,
+  "x": "It circles Earth about every 90 minutes. That is why astronauts see so many sunrises.",
+  "zh": [
+   "空间站每24小时绕地球一圈。",
+   "空间站是许多国家一起建造的。",
+   "空间站上的宇航员每天能看到大约16次日出。"
+  ],
+  "zx": "它大约每90分钟绕地球一圈，所以宇航员能看到那么多次日出。",
+  "nb": [
+   "Romstasjonen går rundt jorda én gang hvert døgn.",
+   "Romstasjonen ble bygget av mange land sammen.",
+   "Astronauter på romstasjonen ser omtrent 16 soloppganger om dagen."
+  ],
+  "nx": "Den går rundt jorda omtrent hvert 90. minutt. Derfor ser astronautene så mange soloppganger.",
+  "img": [
+   "🛰️",
+   "🤝",
+   "🌅"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Earth has seasons because it is tilted.",
+   "Summer happens because Earth is closer to the Sun.",
+   "Earth spins once about every 24 hours."
+  ],
+  "lie": 1,
+  "x": "Seasons come from Earth's tilt, not from its distance from the Sun.",
+  "zh": [
+   "地球有四季是因为它是倾斜的。",
+   "夏天是因为地球离太阳更近。",
+   "地球大约每24小时自转一圈。"
+  ],
+  "zx": "四季来自地球的倾斜，而不是离太阳的远近。",
+  "nb": [
+   "Jorda har årstider fordi den står på skrå.",
+   "Sommer kommer fordi jorda er nærmere sola.",
+   "Jorda snurrer rundt omtrent én gang i døgnet."
+  ],
+  "nx": "Årstidene kommer av at jorda står på skrå, ikke av avstanden til sola.",
+  "img": [
+   "🍂",
+   "☀️",
+   "🌍"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A solar eclipse happens when the Moon covers the Sun.",
+   "You need special glasses to watch a solar eclipse safely.",
+   "A lunar eclipse happens when the Moon passes in front of the Sun."
+  ],
+  "lie": 2,
+  "x": "In a lunar eclipse, Earth's shadow falls on the Moon. The Moon covers the Sun in a solar eclipse.",
+  "zh": [
+   "日食是月亮遮住太阳时发生的。",
+   "要安全地看日食，需要戴特殊的眼镜。",
+   "月食是月亮从太阳前面经过时发生的。"
+  ],
+  "zx": "月食是地球的影子落在月亮上。月亮遮住太阳时是日食。",
+  "nb": [
+   "En solformørkelse skjer når månen dekker sola.",
+   "Du trenger spesielle briller for å se en solformørkelse trygt.",
+   "En måneformørkelse skjer når månen går foran sola."
+  ],
+  "nx": "Ved en måneformørkelse faller jordas skygge på månen. Når månen dekker sola, er det solformørkelse.",
+  "img": [
+   "🌑",
+   "🕶️",
+   "🌘"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The Hubble Space Telescope sits on a mountain in Chile.",
+   "The Hubble Space Telescope orbits Earth.",
+   "Galileo used a telescope to look at the Moon and Jupiter."
+  ],
+  "lie": 0,
+  "x": "Hubble flies high above Earth's air in space, so it sees very clearly.",
+  "zh": [
+   "哈勃太空望远镜建在智利的一座山上。",
+   "哈勃太空望远镜绕着地球转。",
+   "伽利略用望远镜观察过月亮和木星。"
+  ],
+  "zx": "哈勃在高高的太空中飞行，在空气之上，所以能看得很清楚。",
+  "nb": [
+   "Romteleskopet Hubble står på et fjell i Chile.",
+   "Romteleskopet Hubble går i bane rundt jorda.",
+   "Galilei brukte et teleskop til å se på månen og Jupiter."
+  ],
+  "nx": "Hubble flyr høyt over lufta i rommet, så det ser veldig klart.",
+  "img": [
+   "⛰️",
+   "🛰️",
+   "🔭"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The Moon's pull helps cause ocean tides.",
+   "Ocean tides are caused mainly by Jupiter.",
+   "The Moon is slowly drifting away from Earth."
+  ],
+  "lie": 1,
+  "x": "Tides come mostly from the Moon's pull, with some help from the Sun.",
+  "zh": [
+   "月亮的引力帮助形成了海洋的潮汐。",
+   "海洋潮汐主要是木星造成的。",
+   "月亮正在慢慢地远离地球。"
+  ],
+  "zx": "潮汐主要来自月亮的引力，太阳也有一点作用。",
+  "nb": [
+   "Månens dragning er med på å skape tidevann i havet.",
+   "Tidevann i havet skyldes hovedsakelig Jupiter.",
+   "Månen driver sakte bort fra jorda."
+  ],
+  "nx": "Tidevann kommer mest av månens dragning, med litt hjelp fra sola.",
+  "img": [
+   "🌊",
+   "🪐",
+   "🌙"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Saturn's rings are made of pieces of ice and rock.",
+   "Saturn is the second-biggest planet.",
+   "Saturn's rings are one solid, hard plate."
+  ],
+  "lie": 2,
+  "x": "The rings are made of countless separate pieces, from dust grains to big chunks.",
+  "zh": [
+   "土星的光环由许多冰块和岩石碎块组成。",
+   "土星是第二大的行星。",
+   "土星的光环是一整块坚硬的圆盘。"
+  ],
+  "zx": "光环由无数分开的碎块组成，小到尘粒，大到大石块。",
+  "nb": [
+   "Saturns ringer er laget av biter av is og stein.",
+   "Saturn er den nest største planeten.",
+   "Saturns ringer er én fast, hard plate."
+  ],
+  "nx": "Ringene består av utallige separate biter, fra støvkorn til store klumper.",
+  "img": [
+   "🪐",
+   "🥈",
+   "💿"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The first Moon landing was in 1989.",
+   "The first Moon landing was in 1969.",
+   "Sputnik 1 was the first satellite sent into orbit."
+  ],
+  "lie": 0,
+  "x": "The first people landed on the Moon in 1969.",
+  "zh": [
+   "人类第一次登月是在1989年。",
+   "人类第一次登月是在1969年。",
+   "斯普特尼克1号是第一颗进入轨道的卫星。"
+  ],
+  "zx": "人类第一次登上月球是在1969年。",
+  "nb": [
+   "Den første månelandingen var i 1989.",
+   "Den første månelandingen var i 1969.",
+   "Sputnik 1 var den første satellitten som ble sendt i bane."
+  ],
+  "nx": "De første menneskene landet på månen i 1969.",
+  "img": [
+   "📅",
+   "🌙",
+   "🛰️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Venus is the brightest planet in our night sky.",
+   "Venus has deep blue oceans.",
+   "Venus is sometimes called the evening star."
+  ],
+  "lie": 1,
+  "x": "Venus is dry and super hot. It has no oceans at all.",
+  "zh": [
+   "金星是夜空中最亮的行星。",
+   "金星上有深蓝色的海洋。",
+   "金星有时被叫作傍晚的“长庚星”。"
+  ],
+  "zx": "金星干燥又超级热，一点海洋都没有。",
+  "nb": [
+   "Venus er den lyseste planeten på nattehimmelen vår.",
+   "Venus har dype blå hav.",
+   "Venus kalles noen ganger aftenstjernen."
+  ],
+  "nx": "Venus er tørr og kjempevarm. Den har ingen hav i det hele tatt.",
+  "img": [
+   "✨",
+   "🌊",
+   "🌆"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Robots called rovers have explored Mars.",
+   "A day on Mars is about as long as a day on Earth.",
+   "Mars is bigger than Earth."
+  ],
+  "lie": 2,
+  "x": "Mars is only about half as wide as Earth.",
+  "zh": [
+   "叫做火星车的机器人探索过火星。",
+   "火星上的一天和地球上的一天差不多长。",
+   "火星比地球大。"
+  ],
+  "zx": "火星的宽度只有地球的一半左右。",
+  "nb": [
+   "Roboter som kalles rovere har utforsket Mars.",
+   "En dag på Mars er omtrent like lang som en dag på jorda.",
+   "Mars er større enn jorda."
+  ],
+  "nx": "Mars er bare omtrent halvparten så bred som jorda.",
+  "img": [
+   "🤖",
+   "⏰",
+   "🔴"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "The Milky Way is the only galaxy in the universe.",
+   "A galaxy is a huge group of stars, gas and dust.",
+   "Our solar system is in the Milky Way galaxy."
+  ],
+  "lie": 0,
+  "x": "There are billions of galaxies. The Milky Way is just one of them.",
+  "zh": [
+   "银河系是宇宙里唯一的星系。",
+   "星系是由恒星、气体和尘埃组成的巨大集合。",
+   "我们的太阳系在银河系里。"
+  ],
+  "zx": "宇宙里有几十亿个星系，银河系只是其中一个。",
+  "nb": [
+   "Melkeveien er den eneste galaksen i universet.",
+   "En galakse er en gigantisk samling av stjerner, gass og støv.",
+   "Solsystemet vårt ligger i galaksen Melkeveien."
+  ],
+  "nx": "Det finnes milliarder av galakser. Melkeveien er bare én av dem.",
+  "img": [
+   "🔭",
+   "💫",
+   "🌌"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Astronauts practice spacewalks underwater.",
+   "Water poured out in the space station stays in a puddle.",
+   "Astronauts exercise a lot to keep their bones strong."
+  ],
+  "lie": 1,
+  "x": "Without gravity pulling it down, water floats around in wobbly blobs.",
+  "zh": [
+   "宇航员在水下练习太空行走。",
+   "在空间站里倒出的水会留在地上形成一摊。",
+   "宇航员会做很多运动来保持骨骼强壮。"
+  ],
+  "zx": "没有重力往下拉，水会变成一团团晃动的水球飘在空中。",
+  "nb": [
+   "Astronauter øver på romvandring under vann.",
+   "Vann som helles ut på romstasjonen blir liggende i en pøl.",
+   "Astronauter trener mye for å holde skjelettet sterkt."
+  ],
+  "nx": "Uten tyngdekraft som drar den ned, flyter vannet rundt i vaklende kuler.",
+  "img": [
+   "🏊",
+   "💧",
+   "🏋️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A year on Neptune lasts more than 100 Earth years.",
+   "Neptune is a very cold planet.",
+   "Neptune is the hottest planet in the solar system."
+  ],
+  "lie": 2,
+  "x": "Neptune is far from the Sun, so it is freezing cold. Venus is the hottest planet.",
+  "zh": [
+   "海王星上的一年超过100个地球年。",
+   "海王星是一颗非常冷的行星。",
+   "海王星是太阳系里最热的行星。"
+  ],
+  "zx": "海王星离太阳很远，冷得要命。最热的行星是金星。",
+  "nb": [
+   "Et år på Neptun varer mer enn 100 jordår.",
+   "Neptun er en veldig kald planet.",
+   "Neptun er den varmeste planeten i solsystemet."
+  ],
+  "nx": "Neptun er langt fra sola, så den er iskald. Venus er den varmeste planeten.",
+  "img": [
+   "🔵",
+   "🥶",
+   "🔥"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Asteroids are all bigger than the Moon.",
+   "Asteroids are rocky or metal objects.",
+   "Most asteroids orbit in a belt between Mars and Jupiter."
+  ],
+  "lie": 0,
+  "x": "Even the biggest asteroids are smaller than the Moon, and many are tiny rocks.",
+  "zh": [
+   "小行星都比月亮大。",
+   "小行星是由岩石或金属组成的天体。",
+   "大多数小行星在火星和木星之间的带状区域里绕太阳转。"
+  ],
+  "zx": "就连最大的小行星也比月亮小，很多还只是小石头。",
+  "nb": [
+   "Alle asteroider er større enn månen.",
+   "Asteroider er steinete eller metallholdige objekter.",
+   "De fleste asteroider går i et belte mellom Mars og Jupiter."
+  ],
+  "nx": "Selv de største asteroidene er mindre enn månen, og mange er bare små steiner.",
+  "img": [
+   "🌙",
+   "🪨",
+   "🌌"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The Moon goes through phases, like new Moon and full Moon.",
+   "The Moon's phases happen when Earth's shadow covers part of it.",
+   "The Moon takes about a month to go around Earth."
+  ],
+  "lie": 1,
+  "x": "Phases happen because we see more or less of the Moon's sunlit half as it orbits.",
+  "zh": [
+   "月亮有盈亏变化，比如新月和满月。",
+   "月相是因为地球的影子盖住了月亮的一部分。",
+   "月亮绕地球一圈大约需要一个月。"
+  ],
+  "zx": "月相是因为月亮绕地球转时，我们看到被太阳照亮的那一半的多少不同。",
+  "nb": [
+   "Månen har faser, som nymåne og fullmåne.",
+   "Månens faser skjer fordi jordas skygge dekker en del av den.",
+   "Det tar månen omtrent en måned å gå rundt jorda."
+  ],
+  "nx": "Fasene kommer av at vi ser mer eller mindre av månens solbelyste halvdel når den går i bane.",
+  "img": [
+   "🌖",
+   "🌘",
+   "📆"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Rockets move by shooting hot gas out of their engines.",
+   "A rocket must go very fast to stay in orbit around Earth.",
+   "Rockets can only work if they push against air."
+  ],
+  "lie": 2,
+  "x": "Rockets work fine in space. They push the gas out, and the gas pushes them forward.",
+  "zh": [
+   "火箭靠从发动机里喷出热气体来前进。",
+   "火箭必须飞得很快才能留在环绕地球的轨道上。",
+   "火箭只有推着空气才能工作。"
+  ],
+  "zx": "火箭在太空里照样能工作：它把气体喷出去，气体把它往前推。",
+  "nb": [
+   "Raketter beveger seg ved å skyte varm gass ut av motorene.",
+   "En rakett må gå veldig fort for å holde seg i bane rundt jorda.",
+   "Raketter virker bare hvis de skyver mot luft."
+  ],
+  "nx": "Raketter virker fint i rommet. De skyter gassen ut, og gassen skyver dem fremover.",
+  "img": [
+   "🚀",
+   "💨",
+   "🌬️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Earth's Moon is the biggest moon in the solar system.",
+   "Europa, a moon of Jupiter, is thought to hide an ocean under its ice.",
+   "Titan, a moon of Saturn, has a thick atmosphere."
+  ],
+  "lie": 0,
+  "x": "Jupiter's moon Ganymede is the biggest moon. It is even larger than the planet Mercury.",
+  "zh": [
+   "地球的月球是太阳系里最大的卫星。",
+   "木星的卫星木卫二被认为在冰层下藏着一片海洋。",
+   "土星的卫星土卫六有厚厚的大气层。"
+  ],
+  "zx": "木星的卫星木卫三才是最大的卫星，它甚至比水星还大。",
+  "nb": [
+   "Jordas måne er den største månen i solsystemet.",
+   "Europa, en måne rundt Jupiter, antas å skjule et hav under isen.",
+   "Titan, en måne rundt Saturn, har en tykk atmosfære."
+  ],
+  "nx": "Jupiters måne Ganymedes er den største månen. Den er til og med større enn planeten Merkur.",
+  "img": [
+   "🌙",
+   "🧊",
+   "🪐"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Uranus was discovered with a telescope in 1781.",
+   "Mars, Jupiter and Saturn were first seen after telescopes were invented.",
+   "Neptune's position was predicted with maths before it was seen."
+  ],
+  "lie": 1,
+  "x": "Mars, Jupiter and Saturn are bright enough to see without a telescope. People watched them for thousands of years.",
+  "zh": [
+   "天王星是1781年用望远镜发现的。",
+   "火星、木星和土星是在发明望远镜之后才第一次被人看到的。",
+   "海王星的位置在被看到之前，就先用数学算出来了。"
+  ],
+  "zx": "火星、木星和土星很亮，不用望远镜也能看到，人们看了几千年了。",
+  "nb": [
+   "Uranus ble oppdaget med teleskop i 1781.",
+   "Mars, Jupiter og Saturn ble først sett etter at teleskopet ble oppfunnet.",
+   "Neptuns plassering ble regnet ut med matematikk før den ble sett."
+  ],
+  "nx": "Mars, Jupiter og Saturn er lyssterke nok til å sees uten teleskop. Folk har sett dem i tusenvis av år.",
+  "img": [
+   "🔭",
+   "👀",
+   "🔵"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The Sun is about 4.6 billion years old.",
+   "In billions of years the Sun will swell into a red giant.",
+   "The Sun will end its life as a supernova explosion."
+  ],
+  "lie": 2,
+  "x": "The Sun is not heavy enough for a supernova. It will swell into a red giant, shed its outer layers, and leave a small white dwarf.",
+  "zh": [
+   "太阳大约有46亿岁。",
+   "再过几十亿年，太阳会膨胀成一颗红巨星。",
+   "太阳会以超新星大爆炸的方式结束生命。"
+  ],
+  "zx": "太阳不够重，不会变成超新星。它会先膨胀成红巨星，抛出外层物质，最后留下一颗白矮星。",
+  "nb": [
+   "Sola er omtrent 4,6 milliarder år gammel.",
+   "Om milliarder av år vil sola svulme opp til en rød kjempe.",
+   "Sola vil avslutte livet som en supernovaeksplosjon."
+  ],
+  "nx": "Sola er ikke tung nok til en supernova. Den vil svulme opp til en rød kjempe, kaste av seg ytre lag og bli en liten hvit dverg.",
+  "img": [
+   "🎂",
+   "🔴",
+   "🌟"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A light-year is a unit of time equal to one year.",
+   "The nearest star after the Sun is more than four light-years away.",
+   "Light from the Sun takes about eight minutes to reach Earth."
+  ],
+  "lie": 0,
+  "x": "A light-year is the distance light travels in a year, about 9.5 trillion kilometers.",
+  "zh": [
+   "光年是一个时间单位，等于一年。",
+   "除太阳外离我们最近的恒星有四光年多远。",
+   "太阳的光大约需要八分钟才能到达地球。"
+  ],
+  "zx": "光年是光在一年里走过的距离，大约是9.5万亿公里。",
+  "nb": [
+   "Et lysår er en tidsenhet som tilsvarer ett år.",
+   "Den nærmeste stjernen etter sola er mer enn fire lysår unna.",
+   "Lyset fra sola bruker omtrent åtte minutter på å nå jorda."
+  ],
+  "nx": "Et lysår er avstanden lyset reiser på ett år, omtrent 9,5 billioner kilometer.",
+  "img": [
+   "⏳",
+   "⭐",
+   "☀️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Valentina Tereshkova was the first woman in space.",
+   "Yuri Gagarin was the first person to walk on the Moon.",
+   "Sally Ride was the first American woman in space."
+  ],
+  "lie": 1,
+  "x": "Gagarin was the first person in space in 1961. Neil Armstrong was the first to walk on the Moon in 1969.",
+  "zh": [
+   "瓦莲京娜·捷列什科娃是第一位进入太空的女性。",
+   "尤里·加加林是第一个在月球上行走的人。",
+   "萨莉·赖德是第一位进入太空的美国女性。"
+  ],
+  "zx": "加加林是1961年第一个进入太空的人。第一个在月球上行走的是1969年的尼尔·阿姆斯特朗。",
+  "nb": [
+   "Valentina Teresjkova var den første kvinnen i rommet.",
+   "Jurij Gagarin var den første som gikk på månen.",
+   "Sally Ride var den første amerikanske kvinnen i rommet."
+  ],
+  "nx": "Gagarin var den første i rommet i 1961. Neil Armstrong var den første som gikk på månen i 1969.",
+  "img": [
+   "👩‍🚀",
+   "🌙",
+   "🚀"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Venus has a thick atmosphere made mostly of carbon dioxide.",
+   "Mars has a very thin atmosphere.",
+   "Earth's air is mostly oxygen."
+  ],
+  "lie": 2,
+  "x": "Earth's air is mostly nitrogen, about 78 percent. Oxygen is about 21 percent.",
+  "zh": [
+   "金星有厚厚的大气层，主要由二氧化碳组成。",
+   "火星的大气层非常稀薄。",
+   "地球的空气主要是氧气。"
+  ],
+  "zx": "地球的空气主要是氮气，约占78%。氧气约占21%。",
+  "nb": [
+   "Venus har en tykk atmosfære som mest består av karbondioksid.",
+   "Mars har en veldig tynn atmosfære.",
+   "Lufta på jorda er for det meste oksygen."
+  ],
+  "nx": "Lufta på jorda er mest nitrogen, omtrent 78 prosent. Oksygen er omtrent 21 prosent.",
+  "img": [
+   "🌫️",
+   "🔴",
+   "🌬️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Black holes pull in everything in their galaxy.",
+   "Our galaxy has a huge black hole at its center.",
+   "A black hole's gravity is so strong that light cannot escape it."
+  ],
+  "lie": 0,
+  "x": "A black hole only pulls on things that come close. Far away, its gravity is like that of any object of the same mass.",
+  "zh": [
+   "黑洞会把星系里的一切都吸进去。",
+   "我们的银河系中心有一个巨大的黑洞。",
+   "黑洞的引力非常强，连光都逃不出去。"
+  ],
+  "zx": "黑洞只会吸引靠近它的东西。在远处，它的引力和同样质量的其他天体差不多。",
+  "nb": [
+   "Svarte hull trekker inn alt i galaksen sin.",
+   "Galaksen vår har et kjempestort svart hull i midten.",
+   "Tyngdekraften til et svart hull er så sterk at ikke lyset slipper unna."
+  ],
+  "nx": "Et svart hull trekker bare i ting som kommer nær. Langt unna er tyngdekraften som hos alle andre ting med samme masse.",
+  "img": [
+   "🌀",
+   "🌌",
+   "🕳️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Stars are born inside giant clouds of gas and dust.",
+   "Red stars are the hottest stars.",
+   "Hot stars look blue and cooler stars look red."
+  ],
+  "lie": 1,
+  "x": "Blue-white stars are the hottest. Red stars are the coolest.",
+  "zh": [
+   "恒星诞生在巨大的气体和尘埃云里。",
+   "红色的恒星是最热的恒星。",
+   "很热的恒星看起来偏蓝，较冷的恒星看起来偏红。"
+  ],
+  "zx": "蓝白色的恒星最热，红色的恒星最冷。",
+  "nb": [
+   "Stjerner blir født inni gigantiske skyer av gass og støv.",
+   "Røde stjerner er de varmeste stjernene.",
+   "Varme stjerner ser blå ut og kjøligere stjerner ser røde ut."
+  ],
+  "nx": "Blåhvite stjerner er de varmeste. Røde stjerner er de kaldeste.",
+  "img": [
+   "☁️",
+   "🔴",
+   "🔵"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Earth's axis is tilted by about 23 degrees.",
+   "When it is summer in the north, it is winter in the south.",
+   "When it is summer in Norway, it is summer in Australia too."
+  ],
+  "lie": 2,
+  "x": "The two halves of Earth have opposite seasons. Australia has summer while Norway has winter.",
+  "zh": [
+   "地球的自转轴倾斜了大约23度。",
+   "北半球是夏天的时候，南半球是冬天。",
+   "挪威是夏天的时候，澳大利亚也是夏天。"
+  ],
+  "zx": "地球南北两半的季节是相反的。挪威是冬天时澳大利亚是夏天。",
+  "nb": [
+   "Jordas akse heller omtrent 23 grader.",
+   "Når det er sommer i nord, er det vinter i sør.",
+   "Når det er sommer i Norge, er det sommer i Australia også."
+  ],
+  "nx": "De to halvdelene av jorda har motsatte årstider. Australia har sommer mens Norge har vinter.",
+  "img": [
+   "📐",
+   "❄️",
+   "🦘"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Mercury has a thick atmosphere that keeps it warm at night.",
+   "Mercury has no moons.",
+   "Mercury has almost no atmosphere."
+  ],
+  "lie": 0,
+  "x": "Mercury cannot hold much air, so its nights get extremely cold.",
+  "zh": [
+   "水星有厚厚的大气层，夜里也能保持温暖。",
+   "水星没有卫星。",
+   "水星几乎没有大气层。"
+  ],
+  "zx": "水星留不住多少空气，所以夜里冷得要命。",
+  "nb": [
+   "Merkur har en tykk atmosfære som holder den varm om natten.",
+   "Merkur har ingen måner.",
+   "Merkur har nesten ingen atmosfære."
+  ],
+  "nx": "Merkur kan ikke holde på mye luft, så nettene blir ekstremt kalde.",
+  "img": [
+   "🌡️",
+   "🌙",
+   "🪐"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Voyager 1 was launched in 1977.",
+   "Voyager 1 landed on Pluto.",
+   "Voyager 1 has travelled beyond the planets into interstellar space."
+  ],
+  "lie": 1,
+  "x": "Voyager 1 never visited Pluto. It flew past Jupiter and Saturn and is still travelling.",
+  "zh": [
+   "旅行者1号于1977年发射。",
+   "旅行者1号降落在冥王星上。",
+   "旅行者1号已经飞到了所有行星之外，进入了星际空间。"
+  ],
+  "zx": "旅行者1号没有去过冥王星。它飞掠了木星和土星，现在还在继续飞行。",
+  "nb": [
+   "Voyager 1 ble skutt opp i 1977.",
+   "Voyager 1 landet på Pluto.",
+   "Voyager 1 har reist forbi planetene og ut i det interstellare rommet."
+  ],
+  "nx": "Voyager 1 har aldri besøkt Pluto. Den fløy forbi Jupiter og Saturn og er fortsatt på reise.",
+  "img": [
+   "🛰️",
+   "🪐",
+   "🚀"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A day on Jupiter is only about 10 hours long.",
+   "Jupiter has a faint ring system.",
+   "Jupiter has only one moon."
+  ],
+  "lie": 2,
+  "x": "Jupiter has dozens of moons. Four big ones can be seen with simple binoculars.",
+  "zh": [
+   "木星上的一天只有大约10个小时。",
+   "木星有一圈很暗淡的光环。",
+   "木星只有一颗卫星。"
+  ],
+  "zx": "木星有几十颗卫星，其中四颗大的用普通双筒望远镜就能看到。",
+  "nb": [
+   "En dag på Jupiter varer bare omtrent 10 timer.",
+   "Jupiter har et svakt ringsystem.",
+   "Jupiter har bare én måne."
+  ],
+  "nx": "Jupiter har flere dusin måner. Fire store kan sees med en enkel kikkert.",
+  "img": [
+   "⏱️",
+   "💍",
+   "🌙"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 3,
+  "s": [
+   "A lunar eclipse can happen at new Moon.",
+   "During a total lunar eclipse the Moon can look reddish.",
+   "A total solar eclipse is seen only from a narrow path on Earth."
+  ],
+  "lie": 0,
+  "x": "A lunar eclipse can only happen at full Moon, when Earth is between the Sun and the Moon.",
+  "zh": [
+   "月食可能发生在新月的时候。",
+   "月全食的时候，月亮可能会呈现红色。",
+   "日全食只能在地球上一条狭窄的路径上看到。"
+  ],
+  "zx": "月食只会在满月时发生，这时地球位于太阳和月亮之间。",
+  "nb": [
+   "En måneformørkelse kan skje ved nymåne.",
+   "Under en total måneformørkelse kan månen se rødlig ut.",
+   "En total solformørkelse sees bare fra et smalt belte på jorda."
+  ],
+  "nx": "En måneformørkelse kan bare skje ved fullmåne, når jorda er mellom sola og månen.",
+  "img": [
+   "🌚",
+   "🔴",
+   "🌑"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Apollo 11's landing craft was named Eagle.",
+   "All three Apollo 11 astronauts walked on the Moon.",
+   "Three astronauts flew on Apollo 11 and two walked on the Moon."
+  ],
+  "lie": 1,
+  "x": "Michael Collins stayed in orbit around the Moon while Armstrong and Aldrin went down.",
+  "zh": [
+   "阿波罗11号的登月舱名叫“鹰”。",
+   "阿波罗11号的三名宇航员都在月球上行走过。",
+   "阿波罗11号上有三名宇航员，其中两人在月球上行走。"
+  ],
+  "zx": "迈克尔·柯林斯留在绕月轨道上，阿姆斯特朗和奥尔德林才下到月面。",
+  "nb": [
+   "Landingsfartøyet til Apollo 11 het Eagle.",
+   "Alle tre astronautene på Apollo 11 gikk på månen.",
+   "Tre astronauter fløy med Apollo 11, og to gikk på månen."
+  ],
+  "nx": "Michael Collins ble igjen i bane rundt månen mens Armstrong og Aldrin gikk ned.",
+  "img": [
+   "🦅",
+   "🌙",
+   "👨‍🚀"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 3,
+  "s": [
+   "The Kuiper Belt lies beyond the orbit of Neptune.",
+   "Pluto orbits in the Kuiper Belt.",
+   "The Kuiper Belt lies between Mars and Jupiter."
+  ],
+  "lie": 2,
+  "x": "The asteroid belt is between Mars and Jupiter. The Kuiper Belt is far out beyond Neptune.",
+  "zh": [
+   "柯伊伯带位于海王星轨道的外面。",
+   "冥王星在柯伊伯带里绕太阳转。",
+   "柯伊伯带位于火星和木星之间。"
+  ],
+  "zx": "火星和木星之间的是小行星带。柯伊伯带在遥远的海王星之外。",
+  "nb": [
+   "Kuiperbeltet ligger utenfor banen til Neptun.",
+   "Pluto går i bane i Kuiperbeltet.",
+   "Kuiperbeltet ligger mellom Mars og Jupiter."
+  ],
+  "nx": "Asteroidebeltet ligger mellom Mars og Jupiter. Kuiperbeltet ligger langt ute bak Neptun.",
+  "img": [
+   "🧊",
+   "🪐",
+   "🌌"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Halley's Comet is a small planet near Mars.",
+   "Halley's Comet last passed close to the Sun in 1986.",
+   "Halley's Comet comes back about every 76 years."
+  ],
+  "lie": 0,
+  "x": "Halley's Comet is a ball of ice and dust. Its orbit is long and stretches out past Neptune.",
+  "zh": [
+   "哈雷彗星是火星附近的一颗小行星。",
+   "哈雷彗星上一次飞近太阳是在1986年。",
+   "哈雷彗星大约每76年回来一次。"
+  ],
+  "zx": "哈雷彗星是冰和尘土做成的球，轨道又长又远，一直伸到海王星之外。",
+  "nb": [
+   "Halleys komet er en liten planet nær Mars.",
+   "Halleys komet var sist nær sola i 1986.",
+   "Halleys komet kommer tilbake omtrent hvert 76. år."
+  ],
+  "nx": "Halleys komet er en ball av is og støv. Banen er lang og strekker seg forbi Neptun.",
+  "img": [
+   "🔴",
+   "📅",
+   "☄️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Gravity keeps the planets in orbit around the Sun.",
+   "Planets travel around the Sun in straight lines.",
+   "Planets move around the Sun in slightly oval paths."
+  ],
+  "lie": 1,
+  "x": "Planets follow curved paths because the Sun's gravity keeps pulling them inward.",
+  "zh": [
+   "引力让行星一直绕着太阳转。",
+   "行星沿着直线绕太阳运动。",
+   "行星沿着略呈椭圆的轨道绕太阳运动。"
+  ],
+  "zx": "行星走的是弯曲的路线，因为太阳的引力一直把它们往里拉。",
+  "nb": [
+   "Tyngdekraften holder planetene i bane rundt sola.",
+   "Planetene reiser rundt sola i rette linjer.",
+   "Planetene beveger seg rundt sola i svakt ovale baner."
+  ],
+  "nx": "Planetene følger buede baner fordi solas tyngdekraft hele tiden drar dem innover.",
+  "img": [
+   "🌌",
+   "📏",
+   "🥚"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Space suits give astronauts air to breathe on spacewalks.",
+   "Astronauts exercise in space to keep their muscles and bones strong.",
+   "Astronauts do not need exercise in space because floating makes bones stronger."
+  ],
+  "lie": 2,
+  "x": "Floating makes muscles and bones weaker, so astronauts exercise about two hours every day.",
+  "zh": [
+   "太空服能在太空行走时给宇航员提供呼吸用的空气。",
+   "宇航员在太空中锻炼身体，来保持肌肉和骨骼强壮。",
+   "宇航员在太空中不用锻炼，因为漂浮会让骨骼更强壮。"
+  ],
+  "zx": "漂浮会让肌肉和骨骼变弱，所以宇航员每天要锻炼大约两个小时。",
+  "nb": [
+   "Romdrakter gir astronauter luft å puste under romvandringer.",
+   "Astronauter trener i rommet for å holde musklene og skjelettet sterkt.",
+   "Astronauter trenger ikke trene i rommet fordi svevingen gjør skjelettet sterkere."
+  ],
+  "nx": "Svevingen gjør muskler og skjelett svakere, så astronautene trener omtrent to timer hver dag.",
+  "img": [
+   "🧑‍🚀",
+   "🏋️",
+   "🎈"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 3,
+  "s": [
+   "The Sun's visible surface is the hottest part of the Sun.",
+   "The Sun's outer layer, the corona, is hotter than its visible surface.",
+   "The Sun's core is millions of degrees hot."
+  ],
+  "lie": 0,
+  "x": "The core is the hottest part, at about 15 million degrees Celsius. The surface is about 5,500 degrees.",
+  "zh": [
+   "太阳看得见的表面是太阳最热的地方。",
+   "太阳的外层大气，日冕，比我们看到的表面更热。",
+   "太阳的核心有几百万度那么热。"
+  ],
+  "zx": "核心才是最热的，大约1500万摄氏度。表面大约是5500摄氏度。",
+  "nb": [
+   "Solas synlige overflate er den varmeste delen av sola.",
+   "Solas ytre lag, koronaen, er varmere enn den synlige overflaten.",
+   "Kjernen i sola er flere millioner grader varm."
+  ],
+  "nx": "Kjernen er den varmeste delen, omtrent 15 millioner grader celsius. Overflaten er omtrent 5500 grader.",
+  "img": [
+   "☀️",
+   "👑",
+   "🔥"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Mars has seasons because it is tilted like Earth.",
+   "Mars has more moons than Jupiter.",
+   "Mars's two moons are called Phobos and Deimos."
+  ],
+  "lie": 1,
+  "x": "Mars has two moons. Jupiter has dozens of them.",
+  "zh": [
+   "火星和地球一样是倾斜的，所以有四季。",
+   "火星的卫星比木星还多。",
+   "火星的两颗卫星叫火卫一和火卫二。"
+  ],
+  "zx": "火星有两颗卫星，木星有几十颗。",
+  "nb": [
+   "Mars har årstider fordi den heller som jorda.",
+   "Mars har flere måner enn Jupiter.",
+   "Marsmånene heter Phobos og Deimos."
+  ],
+  "nx": "Mars har to måner. Jupiter har flere dusin.",
+  "img": [
+   "🍂",
+   "🪐",
+   "🌑"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Auroras are caused by particles from the Sun hitting our atmosphere.",
+   "The Southern Lights are also called aurora australis.",
+   "The Northern Lights are the Moon's light bouncing off snow."
+  ],
+  "lie": 2,
+  "x": "Auroras happen high in the air when charged particles from the Sun hit gases, making them glow.",
+  "zh": [
+   "极光是太阳发出的粒子撞击我们的大气层造成的。",
+   "南极光的学名叫 aurora australis。",
+   "北极光是月光被雪反射出来的光。"
+  ],
+  "zx": "极光出现在高空，太阳的带电粒子撞到气体，使气体发光。",
+  "nb": [
+   "Nordlys og sørlys skyldes partikler fra sola som treffer atmosfæren vår.",
+   "Sørlyset kalles også aurora australis.",
+   "Nordlyset er månelys som spretter av snø."
+  ],
+  "nx": "Nordlys oppstår høyt oppe når ladde partikler fra sola treffer gasser og får dem til å gløde.",
+  "img": [
+   "🌌",
+   "🐧",
+   "❄️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "A neutron star is about as wide as the Sun.",
+   "Neutron stars are left behind when some massive stars explode as supernovae.",
+   "A pulsar is a spinning neutron star that sends out beams of radiation."
+  ],
+  "lie": 0,
+  "x": "A neutron star is only about 20 kilometers across, yet it holds more mass than the Sun.",
+  "zh": [
+   "中子星的宽度和太阳差不多。",
+   "一些大质量恒星发生超新星爆发后，会留下中子星。",
+   "脉冲星是一颗旋转的中子星，会发出一束束辐射。"
+  ],
+  "zx": "中子星直径只有大约20公里，质量却比太阳还大。",
+  "nb": [
+   "En nøytronstjerne er omtrent like bred som sola.",
+   "Nøytronstjerner blir igjen når noen massive stjerner eksploderer som supernovaer.",
+   "En pulsar er en roterende nøytronstjerne som sender ut stråler."
+  ],
+  "nx": "En nøytronstjerne er bare omtrent 20 kilometer på tvers, men har mer masse enn sola.",
+  "img": [
+   "☀️",
+   "💥",
+   "💫"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Gravitational waves were first detected directly in 2015.",
+   "Gravitational waves are sound waves traveling through empty space.",
+   "Gravitational waves are ripples in spacetime predicted by Einstein's theory."
+  ],
+  "lie": 1,
+  "x": "Sound cannot travel through empty space. Gravitational waves are ripples in spacetime itself.",
+  "zh": [
+   "引力波是在2015年第一次被直接探测到的。",
+   "引力波是在真空太空中传播的声波。",
+   "引力波是时空中的涟漪，是爱因斯坦的理论所预言的。"
+  ],
+  "zx": "声音无法在真空中传播。引力波是时空本身的涟漪。",
+  "nb": [
+   "Gravitasjonsbølger ble først påvist direkte i 2015.",
+   "Gravitasjonsbølger er lydbølger som beveger seg gjennom tomt rom.",
+   "Gravitasjonsbølger er krusninger i romtiden som Einsteins teori forutså."
+  ],
+  "nx": "Lyd kan ikke bevege seg gjennom tomt rom. Gravitasjonsbølger er krusninger i selve romtiden.",
+  "img": [
+   "🌊",
+   "🔊",
+   "🧠"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The universe is about 13.8 billion years old.",
+   "Galaxies are moving apart because space itself is expanding.",
+   "The Big Bang was an explosion in an empty space that already existed."
+  ],
+  "lie": 2,
+  "x": "The Big Bang was not an explosion into empty space. Space itself began expanding everywhere.",
+  "zh": [
+   "宇宙大约有138亿年的历史。",
+   "星系在彼此远离，是因为空间本身在膨胀。",
+   "大爆炸是在一个早就存在的空旷空间里发生的爆炸。"
+  ],
+  "zx": "大爆炸不是在空旷空间里的爆炸，而是空间本身开始在各处膨胀。",
+  "nb": [
+   "Universet er omtrent 13,8 milliarder år gammelt.",
+   "Galakser beveger seg fra hverandre fordi selve rommet utvider seg.",
+   "Big Bang var en eksplosjon i et tomt rom som allerede fantes."
+  ],
+  "nx": "Big Bang var ikke en eksplosjon ut i tomt rom. Selve rommet begynte å utvide seg overalt.",
+  "img": [
+   "🎂",
+   "🎈",
+   "💥"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Io is covered in thick ice and has no volcanoes.",
+   "Io's volcanoes are powered by heat from Jupiter's gravitational squeezing.",
+   "Io, a moon of Jupiter, is the most volcanically active body in the solar system."
+  ],
+  "lie": 0,
+  "x": "Io is covered in sulfur and volcanoes. Jupiter's gravity flexes it, which heats its insides.",
+  "zh": [
+   "木卫一被厚厚的冰覆盖，没有火山。",
+   "木卫一的火山靠木星引力不断挤压产生的热量驱动。",
+   "木星的卫星木卫一是太阳系里火山活动最活跃的天体。"
+  ],
+  "zx": "木卫一上覆盖着硫磺和火山。木星的引力不断揉捏它，让它内部发热。",
+  "nb": [
+   "Io er dekket av tykk is og har ingen vulkaner.",
+   "Vulkanene på Io drives av varme fra Jupiters tyngdekraft som presser og strekker den.",
+   "Io, en måne rundt Jupiter, er det mest vulkansk aktive objektet i solsystemet."
+  ],
+  "nx": "Io er dekket av svovel og vulkaner. Jupiters tyngdekraft bøyer den og varmer opp innsiden.",
+  "img": [
+   "🧊",
+   "🔥",
+   "🌋"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Telescopes that look at distant objects see them as they were in the past.",
+   "The James Webb Space Telescope orbits close to Earth, like Hubble.",
+   "The James Webb Space Telescope observes mainly infrared light."
+  ],
+  "lie": 1,
+  "x": "Webb orbits the Sun about 1.5 million km from Earth, much farther than Hubble.",
+  "zh": [
+   "望远镜看遥远的天体，看到的是它们过去的样子。",
+   "詹姆斯·韦伯太空望远镜像哈勃一样在离地球很近的轨道上运行。",
+   "詹姆斯·韦伯太空望远镜主要观测红外光。"
+  ],
+  "zx": "韦伯在离地球约150万公里的地方绕着太阳运行，比哈勃远得多。",
+  "nb": [
+   "Teleskoper som ser på fjerne objekter, ser dem slik de var i fortiden.",
+   "James Webb-romteleskopet går i bane nær jorda, som Hubble.",
+   "James Webb-romteleskopet observerer hovedsakelig infrarødt lys."
+  ],
+  "nx": "Webb går i bane rundt sola omtrent 1,5 millioner km fra jorda, mye lenger unna enn Hubble.",
+  "img": [
+   "⏪",
+   "🛰️",
+   "🔭"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The Sun orbits the center of the Milky Way.",
+   "One trip of the Sun around the galaxy takes over 200 million years.",
+   "The Sun sits at the very center of the Milky Way."
+  ],
+  "lie": 2,
+  "x": "The Sun is about 26,000 light-years from the center, in a small spiral arm.",
+  "zh": [
+   "太阳绕着银河系的中心运行。",
+   "太阳绕银河系一圈需要两亿多年。",
+   "太阳位于银河系的正中心。"
+  ],
+  "zx": "太阳距离银河系中心约26000光年，在一条小旋臂里。",
+  "nb": [
+   "Sola går i bane rundt sentrum av Melkeveien.",
+   "Én runde for sola rundt galaksen tar over 200 millioner år.",
+   "Sola ligger midt i sentrum av Melkeveien."
+  ],
+  "nx": "Sola ligger omtrent 26 000 lysår fra sentrum, i en liten spiralarm.",
+  "img": [
+   "🌌",
+   "⏳",
+   "🎯"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The first black hole picture was taken by a single camera on the space station.",
+   "It shows the black hole in the galaxy M87.",
+   "The first picture of a black hole was released in 2019."
+  ],
+  "lie": 0,
+  "x": "It was made by the Event Horizon Telescope, a network of radio telescopes around the world.",
+  "zh": [
+   "第一张黑洞照片是空间站上的一台相机拍的。",
+   "它拍的是M87星系里的黑洞。",
+   "第一张黑洞照片在2019年公布。"
+  ],
+  "zx": "它是事件视界望远镜拍的，这是由世界各地的射电望远镜组成的网络。",
+  "nb": [
+   "Det første bildet av et svart hull ble tatt av ett enkelt kamera på romstasjonen.",
+   "Det viser det svarte hullet i galaksen M87.",
+   "Det første bildet av et svart hull ble offentliggjort i 2019."
+  ],
+  "nx": "Det ble laget av Event Horizon Telescope, et nettverk av radioteleskoper verden over.",
+  "img": [
+   "🛰️",
+   "🌌",
+   "📸"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Saturn's moon Enceladus shoots plumes of water ice into space.",
+   "Cassini spent its mission orbiting Neptune.",
+   "The Cassini spacecraft orbited Saturn for more than a decade."
+  ],
+  "lie": 1,
+  "x": "Cassini went to Saturn, arriving in 2004 and ending in 2017. Neptune has only had a fly-by.",
+  "zh": [
+   "土星的卫星土卫二向太空喷出水冰羽流。",
+   "卡西尼号在整个任务期间都在环绕海王星。",
+   "卡西尼号探测器绕土星运行了十多年。"
+  ],
+  "zx": "卡西尼号去的是土星，2004年抵达，2017年结束。海王星只被飞掠过一次。",
+  "nb": [
+   "Saturns måne Enceladus skyter fontener av vannis ut i rommet.",
+   "Cassini brukte hele oppdraget på å gå i bane rundt Neptun.",
+   "Romsonden Cassini gikk i bane rundt Saturn i over ti år."
+  ],
+  "nx": "Cassini dro til Saturn, kom dit i 2004 og avsluttet i 2017. Neptun har bare fått en forbiflyvning.",
+  "img": [
+   "⛲",
+   "🔵",
+   "🛰️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "In microgravity, body fluids shift toward an astronaut's head.",
+   "Astronauts lose bone density on long space missions.",
+   "Microgravity makes astronauts' bones denser."
+  ],
+  "lie": 2,
+  "x": "Without gravity's load, bones lose density, so astronauts exercise a lot.",
+  "zh": [
+   "在微重力下，体液会向宇航员的头部移动。",
+   "宇航员在长期太空任务中骨密度会下降。",
+   "微重力会让宇航员的骨骼变得更致密。"
+  ],
+  "zx": "没有重力的压力，骨头会变得不那么致密，所以宇航员要做很多锻炼。",
+  "nb": [
+   "I vektløshet forskyves kroppsvæsker mot hodet til en astronaut.",
+   "Astronauter mister beintetthet på lange romoppdrag.",
+   "Vektløshet gjør beina til astronautene tettere."
+  ],
+  "nx": "Uten tyngdekraftens belastning mister beina tetthet, så astronautene trener mye.",
+  "img": [
+   "🧠",
+   "🦴",
+   "🏋️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Earth's day has stayed exactly 24 hours for billions of years.",
+   "Days were shorter when the dinosaurs lived.",
+   "Tides are slowly slowing Earth's spin, so days get longer over time."
+  ],
+  "lie": 0,
+  "x": "The Moon's tides act like a brake on Earth's spin. Days were shorter long ago, and they are still slowly getting longer.",
+  "zh": [
+   "地球的一天几十亿年来一直恰好是24小时。",
+   "恐龙生活的时代，一天比现在短。",
+   "潮汐正在慢慢减慢地球的自转，所以一天会越来越长。"
+  ],
+  "zx": "月球引起的潮汐像刹车一样减慢地球自转。很久以前一天更短，现在还在慢慢变长。",
+  "nb": [
+   "Jordas døgn har vært nøyaktig 24 timer i milliarder av år.",
+   "Døgnene var kortere da dinosaurene levde.",
+   "Tidevann bremser jordas rotasjon sakte, så døgnene blir lengre over tid."
+  ],
+  "nx": "Månens tidevann virker som en brems på jordas rotasjon. Døgnene var kortere for lenge siden, og de blir fortsatt sakte lengre.",
+  "img": [
+   "⏰",
+   "🦖",
+   "🌊"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Pluto's biggest moon, Charon, is so large that the two orbit a point between them.",
+   "Pluto is larger than Earth's Moon.",
+   "The New Horizons spacecraft flew past Pluto in 2015."
+  ],
+  "lie": 1,
+  "x": "Pluto is about two thirds the Moon's width. It is smaller than our Moon.",
+  "zh": [
+   "冥王星最大的卫星卡戎很大，两者绕着它们之间的一个点转动。",
+   "冥王星比地球的月球大。",
+   "新视野号探测器在2015年飞掠了冥王星。"
+  ],
+  "zx": "冥王星的宽度只有月球的三分之二左右，比我们的月球小。",
+  "nb": [
+   "Plutos største måne, Charon, er så stor at de to går i bane rundt et punkt mellom seg.",
+   "Pluto er større enn jordas måne.",
+   "Romsonden New Horizons fløy forbi Pluto i 2015."
+  ],
+  "nx": "Pluto er omtrent to tredjedeler så bred som månen. Den er mindre enn vår måne.",
+  "img": [
+   "🌕",
+   "🌙",
+   "🚀"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Energy made in the Sun's core takes many thousands of years to reach its surface.",
+   "The Sun turns millions of tons of matter into energy every second.",
+   "Energy made in the Sun's core reaches the surface in about eight minutes."
+  ],
+  "lie": 2,
+  "x": "The energy bounces around inside the dense Sun for many thousands of years. Only the final trip to Earth takes eight minutes.",
+  "zh": [
+   "太阳核心产生的能量要花成千上万年才能到达太阳表面。",
+   "太阳每秒钟把几百万吨物质变成能量。",
+   "太阳核心产生的能量大约八分钟就能到达表面。"
+  ],
+  "zx": "能量在致密的太阳内部来回弹射成千上万年。只有最后飞向地球的一程才需要八分钟。",
+  "nb": [
+   "Energi som lages i kjernen av sola bruker mange tusen år på å nå overflaten.",
+   "Sola gjør millioner av tonn materie om til energi hvert sekund.",
+   "Energi som lages i kjernen av sola når overflaten på omtrent åtte minutter."
+  ],
+  "nx": "Energien spretter rundt i den tette sola i mange tusen år. Bare den siste reisen til jorda tar åtte minutter.",
+  "img": [
+   "⏳",
+   "⚛️",
+   "⏱️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Astronomers have photographed the surface of an exoplanet up close.",
+   "Thousands of planets orbiting other stars have been confirmed.",
+   "Astronomers can find exoplanets by watching for tiny dips in a star's brightness."
+  ],
+  "lie": 0,
+  "x": "Exoplanets are far too distant for that. Most are found indirectly, and we cannot see their surfaces.",
+  "zh": [
+   "天文学家已经近距离拍到过一颗系外行星的表面。",
+   "已经确认了数千颗围绕其他恒星运行的行星。",
+   "天文学家可以通过观察恒星亮度的微小变暗来寻找系外行星。"
+  ],
+  "zx": "系外行星太远了，做不到这一点。大多数是间接发现的，我们看不到它们的表面。",
+  "nb": [
+   "Astronomer har tatt nærbilder av overflaten til en eksoplanet.",
+   "Tusenvis av planeter som går i bane rundt andre stjerner er bekreftet.",
+   "Astronomer kan finne eksoplaneter ved å se etter små dupper i lysstyrken til en stjerne."
+  ],
+  "nx": "Eksoplaneter er altfor langt unna til det. De fleste finnes indirekte, og vi kan ikke se overflatene deres.",
+  "img": [
+   "📸",
+   "🪐",
+   "📉"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Apollo 8 was the first crewed mission to orbit the Moon.",
+   "Apollo 8 landed astronauts on the Moon.",
+   "During Apollo 11, Michael Collins stayed in lunar orbit while two crewmates walked on the Moon."
+  ],
+  "lie": 1,
+  "x": "Apollo 8 only orbited the Moon in 1968. The first landing was Apollo 11 in 1969.",
+  "zh": [
+   "阿波罗8号是第一次载人绕月飞行的任务。",
+   "阿波罗8号让宇航员登上了月球。",
+   "阿波罗11号任务中，迈克尔·柯林斯留在绕月轨道上，另外两名队友在月球上行走。"
+  ],
+  "zx": "阿波罗8号在1968年只是绕月飞行。第一次登月是1969年的阿波罗11号。",
+  "nb": [
+   "Apollo 8 var det første bemannede oppdraget som gikk i bane rundt månen.",
+   "Apollo 8 landet astronauter på månen.",
+   "Under Apollo 11 ble Michael Collins i månebane mens to kolleger gikk på månen."
+  ],
+  "nx": "Apollo 8 gikk bare i bane rundt månen i 1968. Den første landingen var Apollo 11 i 1969.",
+  "img": [
+   "🌖",
+   "🌕",
+   "🧑‍🚀"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Venus has a surface pressure about 90 times that of Earth.",
+   "Venus's clouds contain droplets of sulfuric acid.",
+   "Venus's atmosphere is thinner than Earth's."
+  ],
+  "lie": 2,
+  "x": "Venus's atmosphere is far thicker than ours, which also traps heat.",
+  "zh": [
+   "金星表面的气压大约是地球的90倍。",
+   "金星的云里含有硫酸液滴。",
+   "金星的大气层比地球的稀薄。"
+  ],
+  "zx": "金星的大气层比我们的厚得多，还会把热量锁住。",
+  "nb": [
+   "Venus har et overflatetrykk som er omtrent 90 ganger jordas.",
+   "Skyene på Venus inneholder dråper av svovelsyre.",
+   "Atmosfæren på Venus er tynnere enn jordas."
+  ],
+  "nx": "Atmosfæren på Venus er mye tykkere enn vår, og den holder på varmen.",
+  "img": [
+   "🗜️",
+   "☁️",
+   "🌫️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The far side of the Moon is permanently dark.",
+   "The far side of the Moon gets as much sunlight as the near side.",
+   "China's Chang'e 4 was the first spacecraft to land on the Moon's far side."
+  ],
+  "lie": 0,
+  "x": "The far side is not dark. It faces away from Earth but has day and night just like the near side.",
+  "zh": [
+   "月球背面永远是黑暗的。",
+   "月球背面得到的阳光和正面一样多。",
+   "中国的嫦娥四号是第一个在月球背面着陆的航天器。"
+  ],
+  "zx": "月球背面并不黑暗。它只是背对地球，和正面一样也有白天和黑夜。",
+  "nb": [
+   "Baksiden av månen er permanent mørk.",
+   "Baksiden av månen får like mye sollys som forsiden.",
+   "Kinas Chang'e 4 var det første romfartøyet som landet på månens bakside."
+  ],
+  "nx": "Baksiden er ikke mørk. Den vender bort fra jorda, men har dag og natt akkurat som forsiden.",
+  "img": [
+   "🌑",
+   "☀️",
+   "🚀"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Betelgeuse is a red supergiant star in the constellation Orion.",
+   "Polaris, the North Star, is the brightest star in the night sky.",
+   "Sirius is the brightest star in the night sky."
+  ],
+  "lie": 1,
+  "x": "Polaris is not especially bright. It is famous because it stays nearly above the North Pole.",
+  "zh": [
+   "参宿四是猎户座里的一颗红超巨星。",
+   "北极星是夜空中最亮的恒星。",
+   "天狼星是夜空中最亮的恒星。"
+  ],
+  "zx": "北极星并不特别亮，它出名是因为它几乎一直在北极正上方。",
+  "nb": [
+   "Betelgeuse er en rød superkjempe i stjernebildet Orion.",
+   "Polaris, Nordstjernen, er den klareste stjernen på nattehimmelen.",
+   "Sirius er den klareste stjernen på nattehimmelen."
+  ],
+  "nx": "Polaris er ikke spesielt lyssterk. Den er berømt fordi den står nesten rett over nordpolen.",
+  "img": [
+   "🔴",
+   "🧭",
+   "⭐"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "A geostationary satellite stays above the same spot on Earth.",
+   "Geostationary orbit is about 36,000 km above Earth.",
+   "Geostationary satellites orbit only about 400 km up, like the space station."
+  ],
+  "lie": 2,
+  "x": "Geostationary satellites are about 36,000 km up. At that height one orbit takes exactly one day.",
+  "zh": [
+   "地球静止卫星一直停在地球上同一个地点的上空。",
+   "地球静止轨道距离地面大约36000公里。",
+   "地球静止卫星像空间站一样，只在大约400公里的高度运行。"
+  ],
+  "zx": "静止卫星在大约36000公里高处，在那个高度绕一圈正好是一天。",
+  "nb": [
+   "En geostasjonær satellitt blir stående over det samme stedet på jorda.",
+   "Geostasjonær bane ligger omtrent 36 000 km over jorda.",
+   "Geostasjonære satellitter går bare omtrent 400 km oppe, som romstasjonen."
+  ],
+  "nx": "Geostasjonære satellitter er omtrent 36 000 km oppe. I den høyden tar én runde nøyaktig ett døgn.",
+  "img": [
+   "📡",
+   "📏",
+   "🛰️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The Moon does not rotate at all.",
+   "Mercury spins three times on its axis for every two orbits of the Sun.",
+   "The Moon rotates exactly once for each orbit around Earth."
+  ],
+  "lie": 0,
+  "x": "The Moon does rotate, once per orbit. That is why we always see the same side.",
+  "zh": [
+   "月球根本不自转。",
+   "水星每绕太阳公转两圈，自转三圈。",
+   "月球绕地球公转一圈，自转恰好一圈。"
+  ],
+  "zx": "月球是自转的，公转一圈自转一圈，所以我们总是看到同一面。",
+  "nb": [
+   "Månen roterer ikke i det hele tatt.",
+   "Merkur snurrer tre ganger rundt sin egen akse for hver andre runde rundt sola.",
+   "Månen roterer nøyaktig én gang for hver runde rundt jorda."
+  ],
+  "nx": "Månen roterer faktisk, én gang per runde. Derfor ser vi alltid samme side.",
+  "img": [
+   "🚫",
+   "🪐",
+   "🌙"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Thousands of pieces of space junk orbit Earth.",
+   "All space junk falls back to Earth within a week.",
+   "Even a tiny flake of paint can damage a spacecraft."
+  ],
+  "lie": 1,
+  "x": "Some junk stays in high orbits for decades or centuries, so it is a real problem.",
+  "zh": [
+   "有成千上万块太空垃圾在绕着地球转。",
+   "所有太空垃圾一周之内都会掉回地球。",
+   "哪怕一小片油漆碎屑也可能损坏航天器。"
+  ],
+  "zx": "有些垃圾会在高轨道上待几十年甚至几百年，所以这是个实实在在的问题。",
+  "nb": [
+   "Tusenvis av biter romsøppel går i bane rundt jorda.",
+   "Alt romsøppel faller tilbake til jorda i løpet av en uke.",
+   "Selv en liten malingflekk kan skade et romfartøy."
+  ],
+  "nx": "Noe søppel blir i høye baner i tiår eller århundrer, så det er et reelt problem.",
+  "img": [
+   "🗑️",
+   "📆",
+   "🎨"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The Sun's sunspot cycle lasts about 11 years.",
+   "Sunspots look dark because they are cooler than their surroundings.",
+   "Sunspots are the hottest parts of the Sun's surface."
+  ],
+  "lie": 2,
+  "x": "Sunspots are cooler, about 3,500 to 4,500 degrees, compared with about 5,500 around them.",
+  "zh": [
+   "太阳黑子周期大约持续11年。",
+   "太阳黑子看起来暗，是因为它们比周围更冷。",
+   "太阳黑子是太阳表面最热的地方。"
+  ],
+  "zx": "黑子温度较低，大约3500到4500度，周围大约是5500度。",
+  "nb": [
+   "Solflekksyklusen til sola varer omtrent 11 år.",
+   "Solflekker ser mørke ut fordi de er kjøligere enn omgivelsene.",
+   "Solflekker er de varmeste delene av solas overflate."
+  ],
+  "nx": "Solflekker er kjøligere, omtrent 3500 til 4500 grader, mot omtrent 5500 rundt dem.",
+  "img": [
+   "☀️",
+   "⚫",
+   "🔥"
+  ]
+ }
+]

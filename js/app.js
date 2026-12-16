@@ -1,4 +1,4 @@
-import { getEligible, pickNext, shuffleStatements, topicsWithQuestions, filterByMode } from './game.js';
+import { getEligible, pickNext, shuffleStatements, topicsWithQuestions, filterByMode, MINECRAFT_TOPIC } from './game.js';
 import { loadPrefs, savePrefs, clearPrefs } from './storage.js';
 import { loadJson } from './data.js';
 import { pictureElement } from './pictures.js';
@@ -17,6 +17,7 @@ const state = {
   lang: 'en',
   mode: 'normal', // normal | minecraft
   age: null,
+  setupStep: 'age', // age | topics (normal mode)
   topicIds: [], // empty = surprise me (all topics)
   screen: 'setup', // setup | round | reveal | credits | end
   seen: new Set(),
@@ -94,6 +95,7 @@ function inGame() {
 
 function goHome() {
   state.screen = 'setup';
+  state.setupStep = 'age';
   state.current = null;
   state.seen = new Set();
   state.roundNumber = 0;
@@ -117,8 +119,17 @@ function onLogoClick() {
   dialog.showModal();
 }
 
-function toggleMode() {
-  state.mode = state.mode === 'minecraft' ? 'normal' : 'minecraft';
+async function toggleMode() {
+  const next = state.mode === 'minecraft' ? 'normal' : 'minecraft';
+  try {
+    await ensureQuestions(next);
+  } catch (err) {
+    console.error(err);
+    showError();
+    return;
+  }
+  state.mode = next;
+  state.setupStep = 'age';
   state.topicIds = [];
   state.seen = new Set();
   state.current = null;
@@ -158,6 +169,33 @@ function switchLang(id) {
 }
 
 /* ---------- Screens ---------- */
+// Make every screen fit the viewport without scrolling: shrink text a little, then hide optional
+// hints, then (last resort) pictures. The screen can still scroll if it is extremely cramped.
+function fit() {
+  const over = () => app.scrollHeight > app.clientHeight + 1;
+  app.classList.remove('tight', 'tighter');
+  const shrink = (from, to) => {
+    for (let fs = from; fs >= to; fs -= 0.5) {
+      app.style.setProperty('--fs', fs + 'px');
+      if (!over()) return true;
+    }
+    return false;
+  };
+  app.style.removeProperty('--fs');
+  if (!over()) return;
+  if (shrink(17.5, 14.5)) return;
+  app.classList.add('tight');
+  if (shrink(17.5, 13)) return;
+  app.classList.add('tighter');
+  shrink(14, 11);
+}
+
+let fitTimer;
+window.addEventListener('resize', () => {
+  clearTimeout(fitTimer);
+  fitTimer = setTimeout(fit, 120);
+});
+
 function render(moveFocus = true) {
   app.replaceChildren();
   // The Minecraft mode button is only offered before a game starts.
@@ -167,13 +205,58 @@ function render(moveFocus = true) {
   if (state.mode === 'minecraft' && (state.screen === 'round' || state.screen === 'reveal')) {
     show(el('p', { class: 'disclaimer', text: t('unofficialNotice') }));
   }
+  fit();
   if (moveFocus) focusHeading();
 }
 
+function startGame() {
+  state.notice = '';
+  state.seen = new Set();
+  state.roundNumber = 0;
+  state.played = 0;
+  nextRound();
+}
+
+// Setup is two short steps in normal mode (age, then topics) so each fits on a phone screen without scrolling.
 function renderSetup() {
   const mc = state.mode === 'minecraft';
-  const available = state.age ? topicsWithQuestions(pool(), state.age) : new Set();
-  const visibleTopics = state.topics.filter((tp) => available.has(tp.id));
+  const onTopics = !mc && state.age && state.setupStep === 'topics';
+  const ageGroup = state.ageGroups.find((a) => a.id === state.age);
+  const notice = state.notice ? el('p', { class: 'notice', role: 'status', text: state.notice }) : null;
+  state.notice = '';
+  const playButton = el('button', { type: 'button', class: 'primary', disabled: !state.age, onclick: startGame }, t('play'));
+
+  if (onTopics) {
+    const available = topicsWithQuestions(pool(), state.age);
+    const topicButtons = state.topics.filter((tp) => available.has(tp.id)).map((tp) =>
+      el('button', {
+        type: 'button',
+        class: 'choice',
+        'aria-pressed': String(state.topicIds.includes(tp.id)),
+        onclick: () => {
+          state.topicIds = state.topicIds.includes(tp.id) ? state.topicIds.filter((id) => id !== tp.id) : [...state.topicIds, tp.id];
+          persist();
+          render(false);
+        },
+      }, el('span', { class: 'emoji', 'aria-hidden': 'true', text: tp.emoji }), pick(tp.label)));
+    const surprise = el('button', {
+      type: 'button',
+      class: 'choice',
+      'aria-pressed': String(state.topicIds.length === 0),
+      onclick: () => { state.topicIds = []; persist(); render(false); },
+    }, t('surprise'));
+    show(
+      notice,
+      el('div', { class: 'age-bar' },
+        el('span', { class: 'age-chip' }, el('span', { class: 'emoji', 'aria-hidden': 'true', text: ageGroup.emoji }), ' ' + pick(ageGroup.label)),
+        el('button', { type: 'button', class: 'link', onclick: () => { state.setupStep = 'age'; render(); } }, t('changeAge'))),
+      el('h1', { 'data-focus': true, text: t('chooseTopics') }),
+      el('p', { class: 'hint optional', text: t('chooseTopicsHint') }),
+      el('div', { class: 'choices topics' }, surprise, ...topicButtons),
+      playButton,
+    );
+    return;
+  }
 
   const ageButtons = state.ageGroups.map((ag) =>
     el('button', {
@@ -184,70 +267,25 @@ function renderSetup() {
         state.age = ag.id;
         const valid = new Set(topicsWithQuestions(pool(), ag.id));
         state.topicIds = state.topicIds.filter((id) => valid.has(id));
+        state.setupStep = 'topics';
         persist();
-        render(false);
+        render(true);
       },
-    }, el('span', { class: 'emoji', 'aria-hidden': 'true', text: ag.emoji }), pick(ag.label)),
-  );
-
-  const topicButtons = visibleTopics.map((tp) =>
-    el('button', {
-      type: 'button',
-      class: 'choice',
-      'aria-pressed': String(state.topicIds.includes(tp.id)),
-      onclick: () => {
-        state.topicIds = state.topicIds.includes(tp.id)
-          ? state.topicIds.filter((id) => id !== tp.id)
-          : [...state.topicIds, tp.id];
-        persist();
-        render(false);
-      },
-    }, el('span', { class: 'emoji', 'aria-hidden': 'true', text: tp.emoji }), pick(tp.label)),
-  );
-
-  const surprise = el('button', {
-    type: 'button',
-    class: 'choice',
-    'aria-pressed': String(state.topicIds.length === 0),
-    onclick: () => {
-      state.topicIds = [];
-      persist();
-      render(false);
-    },
-  }, t('surprise'));
+    }, el('span', { class: 'emoji', 'aria-hidden': 'true', text: ag.emoji }), pick(ag.label)));
 
   show(
     el('h1', { 'data-focus': true, text: t('appTitle') }),
     mc ? el('p', { class: 'mode-banner' }, pictureElement('cube:grass'), t('mcModeLabel')) : null,
-    el('p', { class: 'lead', text: mc ? t('mcTagline') : t('tagline') }),
-    state.notice ? el('p', { class: 'notice', role: 'status', text: state.notice }) : null,
-    el('section', { 'aria-labelledby': 'age-h' },
+    el('p', { class: 'lead optional', text: mc ? t('mcTagline') : t('tagline') }),
+    notice,
+    el('section', { class: 'grow', 'aria-labelledby': 'age-h' },
       el('h2', { id: 'age-h', text: t('chooseAge') }),
-      el('div', { class: 'choices' }, ...ageButtons)),
-    mc
-      ? (state.age ? el('p', { class: 'hint', text: t('mcAllAbout') }) : el('p', { class: 'hint', text: t('pickAgeFirst') }))
-      : state.age
-      ? el('section', { 'aria-labelledby': 'topic-h' },
-        el('h2', { id: 'topic-h', text: t('chooseTopics') }),
-        el('p', { class: 'hint', text: t('chooseTopicsHint') }),
-        el('div', { class: 'choices' }, surprise, ...topicButtons))
-      : el('p', { class: 'hint', text: t('pickAgeFirst') }),
+      el('div', { class: 'choices ages' }, ...ageButtons)),
+    mc ? el('p', { class: 'hint optional', text: t('mcAllAbout') }) : null,
     mc ? el('p', { class: 'disclaimer', text: t('unofficialNotice') }) : null,
-    el('button', {
-      type: 'button',
-      class: 'primary',
-      disabled: !state.age,
-      onclick: () => {
-        state.notice = '';
-        state.seen = new Set();
-        state.roundNumber = 0;
-        state.played = 0;
-        nextRound();
-      },
-    }, t('play')),
+    mc ? playButton : null,
     footer(),
   );
-  state.notice = '';
 }
 
 function footer() {
@@ -256,11 +294,12 @@ function footer() {
     el('button', {
       type: 'button',
       class: 'link',
-      onclick: () => {
+      onclick: async () => {
         clearPrefs();
         state.age = null;
         state.topicIds = [];
         state.mode = 'normal';
+        await ensureQuestions('normal'); // the saved mode may have been Minecraft
         applyMode();
         renderModeButton();
         state.notice = t('resetDone');
@@ -327,9 +366,9 @@ function renderRound() {
     el('p', { class: 'round-no', text: t('round', { n: state.roundNumber }) }),
     el('h1', { 'data-focus': true, text: t('whichLie') }),
     state.notice ? el('p', { class: 'notice', role: 'status', text: state.notice }) : null,
-    el('p', { class: 'lead', text: t('tapLie') }),
+    el('p', { class: 'lead optional', text: t('tapLie') }),
     statementList(false),
-    el('p', { class: 'hint', text: t('adultTip') }),
+    el('p', { class: 'hint optional', text: t('adultTip') }),
     el('div', { class: 'footer' },
       el('button', { type: 'button', class: 'link', onclick: goSetup }, t('change'))),
   );
@@ -337,6 +376,7 @@ function renderRound() {
 
 function goSetup() {
   state.screen = 'setup';
+  state.setupStep = state.age ? 'topics' : 'age';
   render();
 }
 
@@ -377,11 +417,17 @@ function renderCredits() {
 /* ---------- Bootstrap ---------- */
 async function load() {
   const [ageGroups, topics] = await Promise.all([loadJson('data/age-groups.json'), loadJson('data/topics.json')]);
-  const files = topics.filter((tp) => tp.file);
-  const lists = await Promise.all(files.map((tp) => loadJson(`data/questions/${tp.file}`)));
   state.ageGroups = ageGroups;
   state.topics = topics;
-  state.questions = lists.flat().filter((q) => q.reviewStatus === 'approved');
+}
+
+// Question files are loaded per mode, so normal play never downloads the Minecraft questions and vice versa.
+const loadedFiles = new Set();
+async function ensureQuestions(mode) {
+  const files = state.topics.filter((tp) => tp.file && !loadedFiles.has(tp.file) && (tp.id === MINECRAFT_TOPIC) === (mode === 'minecraft'));
+  const lists = await Promise.all(files.map((tp) => loadJson(`data/questions/${tp.file}`)));
+  files.forEach((tp) => loadedFiles.add(tp.file));
+  state.questions.push(...lists.flat().filter((q) => q.reviewStatus === 'approved'));
 }
 
 function showError() {
@@ -405,10 +451,12 @@ async function start() {
     renderLogo();
     await load();
     state.mode = prefs.mode === 'minecraft' ? 'minecraft' : 'normal';
+    await ensureQuestions(state.mode);
     applyMode();
     renderModeButton();
     if (prefs.age && state.ageGroups.some((a) => a.id === prefs.age)) {
       state.age = prefs.age;
+      state.setupStep = 'topics';
       const valid = topicsWithQuestions(pool(), state.age);
       state.topicIds = (prefs.topicIds || []).filter((id) => valid.has(id));
     }

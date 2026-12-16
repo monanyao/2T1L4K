@@ -152,7 +152,7 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [x] Add `images` (3 per question) to all questions; validator requires them.
 - [x] Draw SVG flags in `js/flags.js` and render pictures in `js/pictures.js`; flags shown for country statements.
 - [x] Validator: unknown category or flag fails the build; prints category coverage and warns on empty categories.
-- [ ] Grow each food topic toward 10 questions per age group (currently 2), and add flags for more countries as needed.
+- [x] Grow every active topic to 100 questions (about 21 to 26 per age group) via `scripts/content-src/*.json`, with an independent AI review pass; 32 flags and 22 cubes cover the pictures.
 - [ ] Human fact-check, age-appropriateness review, and native-speaker review of the new questions.
 - [x] Add Norwegian (Bokmål, `nb`): UI strings, labels, and a translation for every question (`scripts/translations-nb.mjs`); validator requires it.
 - [ ] Native-speaker review of the Norwegian and Chinese translations.
@@ -160,7 +160,8 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [x] Add an app logo (top left, `js/logo.js`) that returns to the start page, with a leave-game confirmation dialog during play (specs §3.7.2).
 - [x] Show the "Minecraft mode" button only on the start screen (before a game begins).
 - [x] Make Minecraft a dedicated mode: toggle button, Minecraft-only questions (excluded from normal play), Minecraft-style theme (`body.mc`), mode saved in preferences (specs §3.7.1).
-- [ ] Grow the Minecraft topic and have a Minecraft-savvy person fact-check it (versions change; tag facts with the game version if needed).
+- [x] Grow the Minecraft topic to 100 questions (served only in Minecraft mode, never in Surprise me). [ ] Still needs a Minecraft-savvy person to fact-check it (versions change; tag facts with the game version if needed).
+- [x] No-scroll phone layout: two-step setup, flex-fill screens, `fit()` shrinking, lazy loading of question files per mode.
 - [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
 
 ## Dependencies and Order

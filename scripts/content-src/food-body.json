@@ -1,0 +1,2798 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "You taste food with your elbow.",
+   "You chew food with your teeth.",
+   "Your tongue helps you taste."
+  ],
+  "lie": 0,
+  "x": "You taste with your tongue! Your elbow bends your arm.",
+  "zh": [
+   "你用手肘尝味道。",
+   "你用牙齿嚼食物。",
+   "舌头帮你尝味道。"
+  ],
+  "zx": "你用舌头尝味道！手肘是用来弯手臂的。",
+  "nb": [
+   "Du smaker maten med albuen.",
+   "Du tygger maten med tennene.",
+   "Tunga hjelper deg å smake."
+  ],
+  "nx": "Du smaker med tunga! Albuen bøyer armen din.",
+  "img": [
+   "💪",
+   "🦷",
+   "👅"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Your lungs help you breathe.",
+   "Your lungs are in your toes.",
+   "Your heart beats all day."
+  ],
+  "lie": 1,
+  "x": "Your lungs are in your chest. They fill with air when you breathe in.",
+  "zh": [
+   "肺帮你呼吸。",
+   "你的肺在脚趾里。",
+   "你的心脏一整天都在跳动。"
+  ],
+  "zx": "肺在你的胸口里。你吸气时，它会装满空气。",
+  "nb": [
+   "Lungene hjelper deg å puste.",
+   "Lungene dine sitter i tærne.",
+   "Hjertet ditt slår hele dagen."
+  ],
+  "nx": "Lungene sitter i brystet. De fylles med luft når du puster inn.",
+  "img": [
+   "🌬️",
+   "🦶",
+   "❤️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Your skeleton is inside your body.",
+   "Bones help you stand up.",
+   "Your bones are outside your skin."
+  ],
+  "lie": 2,
+  "x": "Your bones are inside you, under your skin and muscles.",
+  "zh": [
+   "你的骨架在身体里面。",
+   "骨头帮你站起来。",
+   "你的骨头长在皮肤外面。"
+  ],
+  "zx": "骨头在你的身体里面，在皮肤和肌肉下面。",
+  "nb": [
+   "Skjelettet ditt er inni kroppen.",
+   "Bein hjelper deg å stå oppreist.",
+   "Beina dine sitter utenpå huden."
+  ],
+  "nx": "Beina dine sitter inni kroppen, under hud og muskler.",
+  "img": [
+   "🦴",
+   "🧍",
+   "🧦"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Milk comes from carrots.",
+   "Cows give us milk.",
+   "Cheese is made from milk."
+  ],
+  "lie": 0,
+  "x": "Milk comes from animals like cows, not from carrots.",
+  "zh": [
+   "牛奶来自胡萝卜。",
+   "奶牛给我们牛奶。",
+   "奶酪是用牛奶做的。"
+  ],
+  "zx": "牛奶来自奶牛这样的动物，不是胡萝卜。",
+  "nb": [
+   "Melk kommer fra gulrøtter.",
+   "Kyr gir oss melk.",
+   "Ost lages av melk."
+  ],
+  "nx": "Melk kommer fra dyr som kyr, ikke fra gulrøtter.",
+  "img": [
+   "🥕",
+   "🐄",
+   "🧀"
+  ],
+  "cats": [
+   "dairy",
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Wash your hands before you eat.",
+   "Soap is for eating.",
+   "Brushing keeps your teeth clean."
+  ],
+  "lie": 1,
+  "x": "Soap is for washing, not eating. It cleans germs off your hands.",
+  "zh": [
+   "吃东西前要洗手。",
+   "肥皂是用来吃的。",
+   "刷牙让牙齿干干净净。"
+  ],
+  "zx": "肥皂是用来洗的，不能吃。它能洗掉手上的细菌。",
+  "nb": [
+   "Vask hendene før du spiser.",
+   "Såpe er til å spise.",
+   "Tannpuss holder tennene rene."
+  ],
+  "nx": "Såpe er til å vaske med, ikke til å spise. Den vasker bort bakterier fra hendene.",
+  "img": [
+   "🧼",
+   "🍽️",
+   "🪥"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Sleep gives your body a rest.",
+   "You need sleep to feel good.",
+   "You never need to sleep."
+  ],
+  "lie": 2,
+  "x": "Everyone needs sleep. It helps your body and brain rest.",
+  "zh": [
+   "睡觉让身体休息。",
+   "你需要睡觉才会感觉好。",
+   "你永远不需要睡觉。"
+  ],
+  "zx": "每个人都需要睡觉。睡觉能让身体和大脑休息。",
+  "nb": [
+   "Søvn gir kroppen hvile.",
+   "Du trenger søvn for å føle deg bra.",
+   "Du trenger aldri å sove."
+  ],
+  "nx": "Alle trenger søvn. Det gir kroppen og hjernen hvile.",
+  "img": [
+   "😴",
+   "🛏️",
+   "🌙"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Skin only covers your hands.",
+   "Skin covers your whole body.",
+   "Your skin helps keep you safe."
+  ],
+  "lie": 0,
+  "x": "Skin covers your whole body, from your head to your toes.",
+  "zh": [
+   "皮肤只盖住你的手。",
+   "皮肤盖住你的全身。",
+   "皮肤帮你保护身体。"
+  ],
+  "zx": "皮肤盖住你的全身，从头到脚趾。",
+  "nb": [
+   "Huden dekker bare hendene dine.",
+   "Huden dekker hele kroppen din.",
+   "Huden hjelper deg å være trygg."
+  ],
+  "nx": "Huden dekker hele kroppen, fra hode til tær.",
+  "img": [
+   "🖐️",
+   "🧒",
+   "🛡️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Oranges are a fruit.",
+   "Broccoli is a sweet candy.",
+   "Bananas have a peel."
+  ],
+  "lie": 1,
+  "x": "Broccoli is a green vegetable, not candy.",
+  "zh": [
+   "橙子是一种水果。",
+   "西兰花是甜甜的糖果。",
+   "香蕉有皮。"
+  ],
+  "zx": "西兰花是绿色的蔬菜，不是糖果。",
+  "nb": [
+   "Appelsiner er en frukt.",
+   "Brokkoli er søtt godteri.",
+   "Bananer har skall."
+  ],
+  "nx": "Brokkoli er en grønn grønnsak, ikke godteri.",
+  "img": [
+   "🍊",
+   "🥦",
+   "🍌"
+  ],
+  "cats": [
+   "fruits",
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Your heart is about the size of your fist.",
+   "You can feel your heartbeat.",
+   "Your heart is as big as a car."
+  ],
+  "lie": 2,
+  "x": "Your heart is small, about as big as your fist.",
+  "zh": [
+   "你的心脏大约和你的拳头一样大。",
+   "你能感觉到自己的心跳。",
+   "你的心脏和汽车一样大。"
+  ],
+  "zx": "心脏很小，大约和你的拳头一样大。",
+  "nb": [
+   "Hjertet ditt er omtrent like stort som neven din.",
+   "Du kan kjenne hjerteslagene dine.",
+   "Hjertet ditt er stort som en bil."
+  ],
+  "nx": "Hjertet er lite, omtrent like stort som neven din.",
+  "img": [
+   "✊",
+   "💓",
+   "🚗"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Your eyes can hear music.",
+   "Your ears help you hear music.",
+   "Your eyes help you see colors."
+  ],
+  "lie": 0,
+  "x": "You hear with your ears. Your eyes are for seeing.",
+  "zh": [
+   "你的眼睛能听音乐。",
+   "耳朵帮你听音乐。",
+   "眼睛帮你看见颜色。"
+  ],
+  "zx": "你用耳朵听。眼睛是用来看的。",
+  "nb": [
+   "Øynene dine kan høre musikk.",
+   "Ørene dine hjelper deg å høre musikk.",
+   "Øynene dine hjelper deg å se farger."
+  ],
+  "nx": "Du hører med ørene. Øynene er til å se med.",
+  "img": [
+   "👁️",
+   "🎵",
+   "🌈"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Chickens lay eggs.",
+   "Cows lay eggs.",
+   "You can cook eggs to eat them."
+  ],
+  "lie": 1,
+  "x": "Cows give milk. Hens are the birds that lay eggs.",
+  "zh": [
+   "母鸡会下蛋。",
+   "奶牛会下蛋。",
+   "鸡蛋可以煮熟来吃。"
+  ],
+  "zx": "奶牛给我们牛奶。下蛋的是母鸡这种鸟。",
+  "nb": [
+   "Høner legger egg.",
+   "Kyr legger egg.",
+   "Du kan koke egg og spise dem."
+  ],
+  "nx": "Kyr gir melk. Det er høner som legger egg.",
+  "img": [
+   "🐔",
+   "🐄",
+   "🍳"
+  ],
+  "cats": [
+   "eggs"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Food goes down to your tummy.",
+   "You chew food in your mouth.",
+   "Your tummy is in your head."
+  ],
+  "lie": 2,
+  "x": "Your tummy is in the middle of your body, not in your head.",
+  "zh": [
+   "食物会进到你的肚子里。",
+   "你在嘴巴里嚼食物。",
+   "你的肚子在头里。"
+  ],
+  "zx": "肚子在身体中间，不在头里。",
+  "nb": [
+   "Maten går ned til magen din.",
+   "Du tygger maten i munnen.",
+   "Magen din sitter i hodet."
+  ],
+  "nx": "Magen sitter midt i kroppen, ikke i hodet.",
+  "img": [
+   "🍽️",
+   "😋",
+   "🧒"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "You have two noses.",
+   "You have two ears.",
+   "You have two hands."
+  ],
+  "lie": 0,
+  "x": "You have just one nose. It has two little holes.",
+  "zh": [
+   "你有两个鼻子。",
+   "你有两只耳朵。",
+   "你有两只手。"
+  ],
+  "zx": "你只有一个鼻子。它有两个小洞。",
+  "nb": [
+   "Du har to neser.",
+   "Du har to ører.",
+   "Du har to hender."
+  ],
+  "nx": "Du har bare én nese. Den har to små hull.",
+  "img": [
+   "👃",
+   "👂",
+   "🤲"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Pasta is made from wheat.",
+   "Pasta grows on trees.",
+   "Peas grow in pods."
+  ],
+  "lie": 1,
+  "x": "Pasta is made from wheat flour. It does not grow on trees.",
+  "zh": [
+   "意大利面是用小麦做的。",
+   "意大利面长在树上。",
+   "豌豆长在豆荚里。"
+  ],
+  "zx": "意大利面是用小麦粉做的，不会长在树上。",
+  "nb": [
+   "Pasta lages av hvete.",
+   "Pasta vokser på trær.",
+   "Erter vokser i belger."
+  ],
+  "nx": "Pasta lages av hvetemel. Den vokser ikke på trær.",
+  "img": [
+   "🍝",
+   "🌳",
+   "🌱"
+  ],
+  "cats": [
+   "grains-cereals",
+   "dishes",
+   "beans-legumes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Brushing gets food bits off teeth.",
+   "You brush in the morning and at night.",
+   "You only brush your teeth once a year."
+  ],
+  "lie": 2,
+  "x": "We brush our teeth every day, in the morning and at night.",
+  "zh": [
+   "刷牙能刷掉牙上的食物渣。",
+   "你早上和晚上都要刷牙。",
+   "你一年只要刷一次牙。"
+  ],
+  "zx": "我们每天刷牙，早上刷，晚上也刷。",
+  "nb": [
+   "Tannpuss tar bort matrester fra tennene.",
+   "Du pusser tenner om morgenen og om kvelden.",
+   "Du trenger bare å pusse tennene én gang i året."
+  ],
+  "nx": "Vi pusser tennene hver dag, morgen og kveld.",
+  "img": [
+   "🪥",
+   "🌅",
+   "📅"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Yogurt is made from rocks.",
+   "Butter is made from cream.",
+   "Ice cream is a cold treat."
+  ],
+  "lie": 0,
+  "x": "Yogurt is made from milk, not rocks.",
+  "zh": [
+   "酸奶是用石头做的。",
+   "黄油是用奶油做的。",
+   "冰淇淋是冰凉的。"
+  ],
+  "zx": "酸奶是用牛奶做的，不是石头。",
+  "nb": [
+   "Yoghurt lages av steiner.",
+   "Smør lages av fløte.",
+   "Iskrem er kald."
+  ],
+  "nx": "Yoghurt lages av melk, ikke av steiner.",
+  "img": [
+   "🪨",
+   "🧈",
+   "🍦"
+  ],
+  "cats": [
+   "dairy"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Your hair grows on your head.",
+   "Hair grows on your teeth.",
+   "Your nails grow on your fingers."
+  ],
+  "lie": 1,
+  "x": "Teeth do not grow hair. Hair grows from your skin.",
+  "zh": [
+   "你的头发长在头上。",
+   "牙齿上会长头发。",
+   "你的指甲长在手指上。"
+  ],
+  "zx": "牙齿上不会长头发。头发长在皮肤上。",
+  "nb": [
+   "Håret ditt vokser på hodet.",
+   "Hår vokser på tennene.",
+   "Neglene dine vokser på fingrene."
+  ],
+  "nx": "Tenner får ikke hår. Hår vokser ut av huden.",
+  "img": [
+   "💇",
+   "🦷",
+   "💅"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Honey is made by cows.",
+   "Honeybees make honey.",
+   "Honey tastes sweet."
+  ],
+  "lie": 0,
+  "x": "Bees make honey from flower nectar. Cows give milk.",
+  "zh": [
+   "蜂蜜是奶牛做的。",
+   "蜜蜂会酿蜂蜜。",
+   "蜂蜜尝起来是甜的。"
+  ],
+  "zx": "蜜蜂用花蜜酿出蜂蜜。奶牛给我们牛奶。",
+  "nb": [
+   "Honning lages av kuer.",
+   "Bier lager honning.",
+   "Honning smaker søtt."
+  ],
+  "nx": "Bier lager honning av nektar fra blomster. Kyr gir melk.",
+  "img": [
+   "🐄",
+   "🐝",
+   "🍯"
+  ],
+  "cats": [
+   "sweeteners"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Lemons are sour fruits.",
+   "Grapes grow on vines.",
+   "Lemons taste like sugar."
+  ],
+  "lie": 2,
+  "x": "Lemons taste sour, not sweet like sugar.",
+  "zh": [
+   "柠檬尝起来是酸的。",
+   "葡萄长在藤上。",
+   "柠檬尝起来像糖一样甜。"
+  ],
+  "zx": "柠檬是酸的，不像糖那样甜。",
+  "nb": [
+   "Sitroner smaker surt.",
+   "Druer vokser på vinranker.",
+   "Sitroner smaker som sukker."
+  ],
+  "nx": "Sitroner smaker surt, ikke søtt som sukker.",
+  "img": [
+   "🍋",
+   "🍇",
+   "🍬"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Babies get bigger as they grow.",
+   "Babies get smaller every day.",
+   "Kids grow taller over time."
+  ],
+  "lie": 1,
+  "x": "Babies grow bigger every day, not smaller.",
+  "zh": [
+   "宝宝长大会变得更大。",
+   "宝宝每天都变得更小。",
+   "小朋友会慢慢长高。"
+  ],
+  "zx": "宝宝每天都在长大，不会变小。",
+  "nb": [
+   "Babyer blir større når de vokser.",
+   "Babyer blir mindre hver dag.",
+   "Barn blir høyere med tiden."
+  ],
+  "nx": "Babyer vokser og blir større hver dag, ikke mindre.",
+  "img": [
+   "👶",
+   "🔽",
+   "📏"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A sneeze goes through your toes.",
+   "You blink with your eyes.",
+   "You sneeze with your nose."
+  ],
+  "lie": 0,
+  "x": "A sneeze comes out of your nose and mouth, not your toes.",
+  "zh": [
+   "喷嚏从你的脚趾冒出来。",
+   "你用眼睛眨眼。",
+   "你用鼻子打喷嚏。"
+  ],
+  "zx": "喷嚏从鼻子和嘴巴出来，不是从脚趾。",
+  "nb": [
+   "Et nys går ut gjennom tærne.",
+   "Du blunker med øynene.",
+   "Du nyser med nesen."
+  ],
+  "nx": "Et nys kommer ut av nese og munn, ikke tærne.",
+  "img": [
+   "🦶",
+   "👀",
+   "🤧"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Your lungs take in oxygen from the air.",
+   "Your heart pumps blood around your body.",
+   "Your lungs are where your food gets digested."
+  ],
+  "lie": 2,
+  "x": "Food is digested in your stomach and intestines. Your lungs only deal with the air you breathe.",
+  "zh": [
+   "你的肺从空气中吸入氧气。",
+   "你的心脏把血液泵到全身。",
+   "你的肺是消化食物的地方。"
+  ],
+  "zx": "食物是在胃和肠里消化的。肺只负责处理你呼吸的空气。",
+  "nb": [
+   "Lungene dine tar opp oksygen fra luften.",
+   "Hjertet ditt pumper blod rundt i kroppen.",
+   "Lungene dine er stedet der maten fordøyes."
+  ],
+  "nx": "Maten fordøyes i magesekken og tarmene. Lungene tar seg bare av luften du puster.",
+  "img": [
+   "🌬️",
+   "❤️",
+   "🍝"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Enamel is the hard outer layer of a tooth.",
+   "Teeth are made of soft jelly.",
+   "Most children start losing baby teeth around age six."
+  ],
+  "lie": 1,
+  "x": "Teeth are very hard. Enamel, on the outside, is the hardest part of your body.",
+  "zh": [
+   "牙釉质是牙齿坚硬的外层。",
+   "牙齿是软软的果冻做的。",
+   "大多数孩子六岁左右开始换乳牙。"
+  ],
+  "zx": "牙齿非常坚硬。外面的牙釉质是你身体里最硬的部分。",
+  "nb": [
+   "Emaljen er det harde ytterlaget på en tann.",
+   "Tenner er laget av myk gelé.",
+   "De fleste barn begynner å miste melketenner rundt seks år."
+  ],
+  "nx": "Tenner er veldig harde. Emaljen ytterst er den hardeste delen av kroppen din.",
+  "img": [
+   "🦷",
+   "😁",
+   "👧"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "The pupil is the black circle in the middle of your eye.",
+   "Your ears help you keep your balance.",
+   "Your eyes are the main part you use to hear."
+  ],
+  "lie": 2,
+  "x": "You hear with your ears. Your eyes are for seeing.",
+  "zh": [
+   "瞳孔是眼睛中间的黑色圆圈。",
+   "你的耳朵还能帮你保持平衡。",
+   "你主要用眼睛来听声音。"
+  ],
+  "zx": "你用耳朵听声音，眼睛是用来看的。",
+  "nb": [
+   "Pupillen er den svarte sirkelen midt i øyet.",
+   "Ørene hjelper deg å holde balansen.",
+   "Øynene er den viktigste delen du bruker til å høre."
+  ],
+  "nx": "Du hører med ørene. Øynene er til å se med.",
+  "img": [
+   "👁️",
+   "👂",
+   "🎧"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Your thigh bone is the smallest bone in your body.",
+   "Your skull protects your brain.",
+   "An adult has more than 200 bones."
+  ],
+  "lie": 0,
+  "x": "The thigh bone (femur) is the longest bone in your body. The smallest bones are tiny ones inside your ears.",
+  "zh": [
+   "大腿骨是你身体里最小的骨头。",
+   "你的头骨保护着大脑。",
+   "成年人有两百多块骨头。"
+  ],
+  "zx": "大腿骨是身体里最长的骨头。最小的骨头是耳朵里的小骨头。",
+  "nb": [
+   "Lårbeinet er det minste beinet i kroppen din.",
+   "Hodeskallen beskytter hjernen din.",
+   "En voksen har mer enn 200 bein."
+  ],
+  "nx": "Lårbeinet er det lengste beinet i kroppen. De minste beina er bittesmå bein inni ørene.",
+  "img": [
+   "🦵",
+   "💀",
+   "🦴"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Blood carries oxygen to every part of your body.",
+   "Blood inside your veins is blue.",
+   "Your blood is pumped by your heart."
+  ],
+  "lie": 1,
+  "x": "Blood is always red. Veins just look bluish through your skin.",
+  "zh": [
+   "血液把氧气送到身体的每个角落。",
+   "你静脉里的血是蓝色的。",
+   "你的血液由心脏泵送。"
+  ],
+  "zx": "血液一直是红色的。静脉透过皮肤看起来有点发蓝而已。",
+  "nb": [
+   "Blod frakter oksygen til alle deler av kroppen din.",
+   "Blodet inni venene dine er blått.",
+   "Blodet ditt pumpes av hjertet."
+  ],
+  "nx": "Blod er alltid rødt. Venene ser bare blåaktige ut gjennom huden.",
+  "img": [
+   "🩸",
+   "🩺",
+   "❤️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Your brain sends messages along nerves.",
+   "Your brain keeps working while you sleep.",
+   "Your brain is a part of your digestive system."
+  ],
+  "lie": 2,
+  "x": "Your brain is part of your nervous system, not your digestive system.",
+  "zh": [
+   "你的大脑通过神经传递信息。",
+   "你睡觉时大脑仍在工作。",
+   "大脑是消化系统的一部分。"
+  ],
+  "zx": "大脑属于神经系统，不属于消化系统。",
+  "nb": [
+   "Hjernen din sender beskjeder langs nerver.",
+   "Hjernen din jobber videre mens du sover.",
+   "Hjernen din er en del av fordøyelsessystemet."
+  ],
+  "nx": "Hjernen er en del av nervesystemet, ikke fordøyelsessystemet.",
+  "img": [
+   "🧠",
+   "😴",
+   "🍽️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Skin is the largest organ of your body.",
+   "Your skin never replaces itself with new skin cells.",
+   "Sweating helps cool your body down."
+  ],
+  "lie": 1,
+  "x": "Your skin is always making new cells, and old ones flake off.",
+  "zh": [
+   "皮肤是你身体里最大的器官。",
+   "你的皮肤从来不会长出新的皮肤细胞。",
+   "出汗能帮身体降温。"
+  ],
+  "zx": "皮肤一直在产生新细胞，旧的细胞会脱落。",
+  "nb": [
+   "Huden er det største organet i kroppen din.",
+   "Huden din bytter aldri ut seg selv med nye hudceller.",
+   "Svette hjelper kroppen å kjøle seg ned."
+  ],
+  "nx": "Huden lager hele tiden nye celler, og gamle celler flasser av.",
+  "img": [
+   "🖐️",
+   "🔄",
+   "💦"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Kids your age need only about three hours of sleep a night.",
+   "Children need more sleep than adults do.",
+   "Sleep helps your brain remember what you learned."
+  ],
+  "lie": 0,
+  "x": "Kids aged 7 to 9 need around 9 to 11 hours of sleep each night.",
+  "zh": [
+   "你这个年纪的孩子每晚只需要睡大约三小时。",
+   "小孩比大人需要更多睡眠。",
+   "睡觉能帮大脑记住学过的东西。"
+  ],
+  "zx": "七到九岁的孩子每晚大约需要睡九到十一小时。",
+  "nb": [
+   "Barn på din alder trenger bare omtrent tre timers søvn hver natt.",
+   "Barn trenger mer søvn enn voksne.",
+   "Søvn hjelper hjernen å huske det du har lært."
+  ],
+  "nx": "Barn på 7 til 9 år trenger omtrent 9 til 11 timers søvn hver natt.",
+  "img": [
+   "⏰",
+   "🛌",
+   "📚"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Water makes up a large part of your body.",
+   "You lose some water when you sweat.",
+   "Your body can work well without any water."
+  ],
+  "lie": 2,
+  "x": "Your body needs water to work. Without it, you could not live for long.",
+  "zh": [
+   "水占了你身体的很大一部分。",
+   "你出汗时会流失一些水分。",
+   "你的身体不需要水也能好好工作。"
+  ],
+  "zx": "身体需要水才能运转。没有水，你撑不了多久。",
+  "nb": [
+   "Vann utgjør en stor del av kroppen din.",
+   "Du mister litt vann når du svetter.",
+   "Kroppen din fungerer fint uten noe vann."
+  ],
+  "nx": "Kroppen trenger vann for å fungere. Uten vann klarer du deg ikke lenge.",
+  "img": [
+   "💧",
+   "🏃",
+   "🏜️"
+  ],
+  "cats": [
+   "beverages"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Milk and cheese contain calcium for strong bones.",
+   "Candy is the best source of calcium.",
+   "Oranges contain vitamin C."
+  ],
+  "lie": 1,
+  "x": "Calcium comes from foods like milk, cheese and yogurt, not from candy.",
+  "zh": [
+   "牛奶和奶酪含有钙，能让骨头强壮。",
+   "糖果是钙的最佳来源。",
+   "橙子含有维生素C。"
+  ],
+  "zx": "钙来自牛奶、奶酪和酸奶这样的食物，不是糖果。",
+  "nb": [
+   "Melk og ost inneholder kalsium som gir sterke bein.",
+   "Godteri er den beste kilden til kalsium.",
+   "Appelsiner inneholder C-vitamin."
+  ],
+  "nx": "Kalsium finnes i mat som melk, ost og yoghurt, ikke i godteri.",
+  "img": [
+   "🥛",
+   "🍬",
+   "🍊"
+  ],
+  "cats": [
+   "dairy",
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Food travels down your windpipe to reach your stomach.",
+   "Chewing and spit start breaking food down in your mouth.",
+   "Your stomach squeezes and churns your food."
+  ],
+  "lie": 0,
+  "x": "Food goes down the esophagus (food pipe). The windpipe is for air.",
+  "zh": [
+   "食物沿着气管走到胃里。",
+   "咀嚼和唾液在嘴里就开始分解食物。",
+   "你的胃会挤压和搅拌食物。"
+  ],
+  "zx": "食物走的是食管。气管是用来通空气的。",
+  "nb": [
+   "Maten går ned luftrøret for å komme til magesekken.",
+   "Tygging og spytt begynner å bryte ned maten i munnen.",
+   "Magesekken din klemmer og vrir på maten."
+  ],
+  "nx": "Maten går ned spiserøret. Luftrøret er til luft.",
+  "img": [
+   "🌬️",
+   "😋",
+   "🍔"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Soap and water wash germs off your hands.",
+   "Germs are too small to see without a microscope.",
+   "Washing your hands for one second is as good as washing for twenty."
+  ],
+  "lie": 2,
+  "x": "Washing for about 20 seconds with soap cleans much better than a quick rinse.",
+  "zh": [
+   "肥皂和水能把手上的细菌洗掉。",
+   "细菌太小了，不用显微镜看不见。",
+   "洗手一秒钟和洗二十秒一样干净。"
+  ],
+  "zx": "用肥皂洗大约二十秒，比匆匆冲一下干净得多。",
+  "nb": [
+   "Såpe og vann vasker bakterier av hendene dine.",
+   "Bakterier er for små til å se uten mikroskop.",
+   "Å vaske hendene i ett sekund er like bra som i tjue sekunder."
+  ],
+  "nx": "Å vaske med såpe i omtrent 20 sekunder gjør hendene mye renere enn en rask skylling.",
+  "img": [
+   "🧼",
+   "🔬",
+   "⏱️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Bread, rice and pasta give you energy.",
+   "Rice is a kind of meat.",
+   "Beans and eggs contain protein."
+  ],
+  "lie": 1,
+  "x": "Rice is a grain, which is the seed of a plant.",
+  "zh": [
+   "面包、米饭和面食给你能量。",
+   "大米是一种肉。",
+   "豆子和鸡蛋含有蛋白质。"
+  ],
+  "zx": "大米是一种谷物，是植物的种子。",
+  "nb": [
+   "Brød, ris og pasta gir deg energi.",
+   "Ris er en slags kjøtt.",
+   "Bønner og egg inneholder protein."
+  ],
+  "nx": "Ris er et korn, som er frøet til en plante.",
+  "img": [
+   "🍞",
+   "🍚",
+   "🥚"
+  ],
+  "cats": [
+   "grains-cereals",
+   "beans-legumes",
+   "eggs"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Your fingernails grow faster than your toenails.",
+   "Hair and nails are made mostly of a protein called keratin.",
+   "Cutting your hair makes it grow faster."
+  ],
+  "lie": 2,
+  "x": "Hair grows from under the skin, so cutting the ends does not change how fast it grows.",
+  "zh": [
+   "你的手指甲比脚趾甲长得快。",
+   "头发和指甲主要由一种叫角蛋白的蛋白质组成。",
+   "剪头发会让头发长得更快。"
+  ],
+  "zx": "头发是从皮肤下面长出来的，剪发梢不会改变它生长的速度。",
+  "nb": [
+   "Fingerneglene dine vokser raskere enn tånegler.",
+   "Hår og negler består mest av et protein som heter keratin.",
+   "Å klippe håret får det til å vokse raskere."
+  ],
+  "nx": "Håret vokser fra under huden, så å klippe tuppene endrer ikke hvor fort det vokser.",
+  "img": [
+   "💅",
+   "💇",
+   "✂️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Your heart takes a break and stops beating when you sleep.",
+   "Your heart is a strong muscle.",
+   "Your heart beats faster when you run."
+  ],
+  "lie": 0,
+  "x": "Your heart never stops. It beats all day and all night, just a bit slower when you sleep.",
+  "zh": [
+   "你睡觉时心脏会休息，不再跳动。",
+   "你的心脏是一块强壮的肌肉。",
+   "你跑步时心跳会变快。"
+  ],
+  "zx": "心脏从不停下。它日夜不停地跳，睡觉时只是跳得慢一点。",
+  "nb": [
+   "Hjertet ditt tar en pause og slutter å slå når du sover.",
+   "Hjertet ditt er en sterk muskel.",
+   "Hjertet ditt slår raskere når du løper."
+  ],
+  "nx": "Hjertet stopper aldri. Det slår dag og natt, bare litt saktere når du sover.",
+  "img": [
+   "😴",
+   "💪",
+   "🏃"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The diaphragm is a muscle that helps you breathe.",
+   "Your lungs are made of hard bone.",
+   "You breathe out carbon dioxide."
+  ],
+  "lie": 1,
+  "x": "Lungs are soft and spongy, a bit like balloons that fill with air.",
+  "zh": [
+   "膈肌是帮你呼吸的一块肌肉。",
+   "你的肺是坚硬的骨头做的。",
+   "你会呼出二氧化碳。"
+  ],
+  "zx": "肺又软又有弹性，有点像会充满空气的气球。",
+  "nb": [
+   "Mellomgulvet er en muskel som hjelper deg å puste.",
+   "Lungene dine er laget av hardt bein.",
+   "Du puster ut karbondioksid."
+  ],
+  "nx": "Lungene er myke og svampaktige, litt som ballonger som fylles med luft.",
+  "img": [
+   "💪",
+   "🎈",
+   "💨"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Exercise can make your muscles stronger.",
+   "Muscles move your bones by pulling on them.",
+   "Muscles move your bones by pushing on them."
+  ],
+  "lie": 2,
+  "x": "Muscles can only pull. Pairs of muscles pull in opposite directions to move a bone.",
+  "zh": [
+   "运动可以让你的肌肉变得更强壮。",
+   "肌肉通过拉动骨头来让骨头动起来。",
+   "肌肉通过推动骨头来让骨头动起来。"
+  ],
+  "zx": "肌肉只能拉，不能推。成对的肌肉向相反方向拉，骨头才会动。",
+  "nb": [
+   "Trening kan gjøre musklene dine sterkere.",
+   "Muskler flytter beina dine ved å trekke i dem.",
+   "Muskler flytter beina dine ved å skyve på dem."
+  ],
+  "nx": "Muskler kan bare trekke. Muskelpar trekker i hver sin retning for å flytte et bein.",
+  "img": [
+   "🏋️",
+   "💪",
+   "👉"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Your body gets energy from water alone.",
+   "Food gives your body energy to move and think.",
+   "Fruits and vegetables contain vitamins."
+  ],
+  "lie": 0,
+  "x": "Water is important, but your body gets energy from food.",
+  "zh": [
+   "你的身体只靠水就能获得能量。",
+   "食物给你的身体提供活动和思考的能量。",
+   "水果和蔬菜含有维生素。"
+  ],
+  "zx": "水很重要，但身体的能量来自食物。",
+  "nb": [
+   "Kroppen din får energi av vann alene.",
+   "Mat gir kroppen din energi til å bevege seg og tenke.",
+   "Frukt og grønnsaker inneholder vitaminer."
+  ],
+  "nx": "Vann er viktig, men kroppen får energi fra mat.",
+  "img": [
+   "💧",
+   "🍽️",
+   "🥕"
+  ],
+  "cats": [
+   "fruits",
+   "vegetables",
+   "beverages"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Blinking helps keep your eyes moist.",
+   "Eating carrots lets you see in total darkness.",
+   "Your eyes need light in order to see."
+  ],
+  "lie": 1,
+  "x": "Carrots have vitamin A, which is good for eyes, but nobody can see in total darkness.",
+  "zh": [
+   "眨眼能让眼睛保持湿润。",
+   "吃胡萝卜能让你在一片漆黑中看见东西。",
+   "眼睛需要有光才能看见东西。"
+  ],
+  "zx": "胡萝卜含有对眼睛有益的维生素A，但没有人能在全黑中看见东西。",
+  "nb": [
+   "Blunking hjelper øynene å holde seg fuktige.",
+   "Å spise gulrøtter gjør at du kan se i full mørke.",
+   "Øynene dine trenger lys for å kunne se."
+  ],
+  "nx": "Gulrøtter har A-vitamin, som er bra for øynene, men ingen kan se i full mørke.",
+  "img": [
+   "👁️",
+   "🥕",
+   "💡"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Sugary foods can lead to cavities if you do not brush.",
+   "Fluoride toothpaste helps protect your teeth.",
+   "Brushing your teeth causes cavities."
+  ],
+  "lie": 2,
+  "x": "Brushing removes the bits that cause cavities. It does not cause them.",
+  "zh": [
+   "如果不刷牙，吃很多含糖食物可能会蛀牙。",
+   "含氟牙膏能帮助保护牙齿。",
+   "刷牙会让牙齿蛀掉。"
+  ],
+  "zx": "刷牙是清除会造成蛀牙的东西，不会让牙齿蛀掉。",
+  "nb": [
+   "Sukkerholdig mat kan gi hull i tennene hvis du ikke pusser.",
+   "Tannkrem med fluor hjelper å beskytte tennene dine.",
+   "Å pusse tennene gir hull i tennene."
+  ],
+  "nx": "Tannpuss fjerner det som gir hull. Det er ikke tannpussen som gir hull.",
+  "img": [
+   "🍭",
+   "🪥",
+   "🦷"
+  ],
+  "cats": [
+   "sweeteners"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "You hear sounds through your nose.",
+   "Sound reaches your ears as vibrations in the air.",
+   "The three smallest bones in your body are inside your ears."
+  ],
+  "lie": 0,
+  "x": "You hear with your ears. Sound waves make tiny parts inside the ear vibrate.",
+  "zh": [
+   "你是通过鼻子听到声音的。",
+   "声音以空气振动的方式传到你的耳朵。",
+   "你身体里最小的三块骨头在耳朵里面。"
+  ],
+  "zx": "你用耳朵听声音。声波会让耳朵里的小部件振动。",
+  "nb": [
+   "Du hører lyd gjennom nesen.",
+   "Lyd når ørene dine som vibrasjoner i luften.",
+   "De tre minste beina i kroppen din er inni ørene."
+  ],
+  "nx": "Du hører med ørene. Lydbølger får små deler inni øret til å vibrere.",
+  "img": [
+   "👃",
+   "🔊",
+   "👂"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Fibre is found in fruits, vegetables and whole grains.",
+   "Fibre is found only in meat.",
+   "Beans contain protein and fibre."
+  ],
+  "lie": 1,
+  "x": "Fibre comes from plants. Meat has no fibre.",
+  "zh": [
+   "水果、蔬菜和全谷物里有膳食纤维。",
+   "膳食纤维只存在于肉里。",
+   "豆子含有蛋白质和膳食纤维。"
+  ],
+  "zx": "膳食纤维来自植物。肉里没有膳食纤维。",
+  "nb": [
+   "Fiber finnes i frukt, grønnsaker og fullkorn.",
+   "Fiber finnes bare i kjøtt.",
+   "Bønner inneholder protein og fiber."
+  ],
+  "nx": "Fiber kommer fra planter. Kjøtt har ingen fiber.",
+  "img": [
+   "🍎",
+   "🥩",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "vegetables",
+   "grains-cereals",
+   "meat",
+   "beans-legumes"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Your tongue can taste sweet, sour, salty and bitter.",
+   "Your tongue has tiny taste buds.",
+   "Your tongue can only taste sweet things."
+  ],
+  "lie": 2,
+  "x": "Your tongue can taste sweet, sour, salty, bitter and more.",
+  "zh": [
+   "你的舌头能尝出甜、酸、咸和苦。",
+   "你的舌头上有小小的味蕾。",
+   "你的舌头只能尝出甜味。"
+  ],
+  "zx": "舌头能尝出甜、酸、咸、苦等多种味道。",
+  "nb": [
+   "Tunga di kan smake søtt, surt, salt og bittert.",
+   "Tunga di har bittesmå smaksløker.",
+   "Tunga di kan bare smake søte ting."
+  ],
+  "nx": "Tunga kan smake søtt, surt, salt, bittert og mer.",
+  "img": [
+   "👅",
+   "🔬",
+   "🍬"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Keeping food in the fridge helps it stay fresh longer.",
+   "Milk left on a warm counter for days is still fresh to drink.",
+   "Washing fruit before eating helps remove dirt."
+  ],
+  "lie": 1,
+  "x": "Milk goes off if it is left out. It should be kept cold in the fridge.",
+  "zh": [
+   "把食物放进冰箱能让它保鲜更久。",
+   "放在温暖台面上好几天的牛奶还是新鲜的，能喝。",
+   "吃水果前先洗一洗，能洗掉脏东西。"
+  ],
+  "zx": "牛奶放在外面会变质，应该放在冰箱里冷藏。",
+  "nb": [
+   "Å ha mat i kjøleskapet hjelper den å holde seg fersk lenger.",
+   "Melk som står på en varm benk i flere dager er fortsatt fersk å drikke.",
+   "Å vaske frukt før du spiser den hjelper å fjerne skitt."
+  ],
+  "nx": "Melk blir dårlig hvis den står framme. Den skal holdes kald i kjøleskapet.",
+  "img": [
+   "🧊",
+   "🥛",
+   "🍎"
+  ],
+  "cats": [
+   "dairy",
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Blood has red cells, white cells, platelets and plasma.",
+   "White blood cells carry oxygen around your body.",
+   "White blood cells help your body fight germs."
+  ],
+  "lie": 1,
+  "x": "Red blood cells carry oxygen. White blood cells help fight germs.",
+  "zh": [
+   "血液里有红细胞、白细胞、血小板和血浆。",
+   "白细胞把氧气送到全身。",
+   "白细胞帮你的身体对抗细菌。"
+  ],
+  "zx": "红细胞负责运送氧气。白细胞帮助对抗细菌。",
+  "nb": [
+   "Blod har røde blodceller, hvite blodceller, blodplater og plasma.",
+   "Hvite blodceller frakter oksygen rundt i kroppen.",
+   "Hvite blodceller hjelper kroppen å bekjempe bakterier."
+  ],
+  "nx": "Røde blodceller frakter oksygen. Hvite blodceller hjelper til å bekjempe bakterier.",
+  "img": [
+   "🩸",
+   "🎈",
+   "🛡️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The human heart has seven chambers.",
+   "Arteries carry blood away from your heart.",
+   "The two upper chambers of the heart are called atria."
+  ],
+  "lie": 0,
+  "x": "The human heart has four chambers: two atria on top and two ventricles below.",
+  "zh": [
+   "人的心脏有七个腔。",
+   "动脉把血液从心脏带向身体各处。",
+   "心脏上面的两个腔叫心房。"
+  ],
+  "zx": "人的心脏有四个腔：上面两个心房，下面两个心室。",
+  "nb": [
+   "Menneskehjertet har sju kamre.",
+   "Arterier frakter blod bort fra hjertet.",
+   "De to øverste kamrene i hjertet heter forkamre."
+  ],
+  "nx": "Menneskehjertet har fire kamre: to forkamre øverst og to hjertekamre nederst.",
+  "img": [
+   "❤️",
+   "🩸",
+   "❤️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Tiny air sacs in your lungs, called alveoli, let oxygen pass into your blood.",
+   "Breathing out removes carbon dioxide, a waste gas made by your cells.",
+   "Your lungs have their own muscles that pull air in without help from the diaphragm."
+  ],
+  "lie": 2,
+  "x": "Lungs have no muscles of their own. The diaphragm and rib muscles do the work of breathing.",
+  "zh": [
+   "肺里的小气囊叫肺泡，氧气通过它们进入血液。",
+   "呼气能排出二氧化碳，这是细胞产生的废气。",
+   "肺有自己的肌肉，不需要膈肌帮忙就能把空气吸进来。"
+  ],
+  "zx": "肺本身没有肌肉。呼吸靠的是膈肌和肋骨之间的肌肉。",
+  "nb": [
+   "Bittesmå luftsekker i lungene, kalt lungeblærer, slipper oksygen over i blodet.",
+   "Når du puster ut, fjernes karbondioksid, en avfallsgass som cellene dine lager.",
+   "Lungene har egne muskler som drar inn luft uten hjelp fra mellomgulvet."
+  ],
+  "nx": "Lungene har ingen egne muskler. Mellomgulvet og musklene mellom ribbeina gjør jobben når du puster.",
+  "img": [
+   "🎈",
+   "💨",
+   "💪"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Stomach acid helps break down the food you eat.",
+   "Food stays in your stomach for about three days.",
+   "Most nutrients are absorbed through the walls of your small intestine."
+  ],
+  "lie": 1,
+  "x": "Food usually leaves the stomach after a few hours, not days.",
+  "zh": [
+   "胃酸帮助分解你吃下的食物。",
+   "食物会在胃里待上大约三天。",
+   "大部分营养是通过小肠壁被吸收的。"
+  ],
+  "zx": "食物通常几个小时后就离开胃了，不会待上好几天。",
+  "nb": [
+   "Magesyre hjelper til å bryte ned maten du spiser.",
+   "Maten blir værende i magesekken i omtrent tre døgn.",
+   "Det meste av næringsstoffene tas opp gjennom veggen i tynntarmen."
+  ],
+  "nx": "Maten forlater vanligvis magesekken etter noen timer, ikke etter flere dager.",
+  "img": [
+   "🍽️",
+   "📅",
+   "🌀"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Your body does not need any fat to work.",
+   "Carbohydrates are your body's main source of quick energy.",
+   "Proteins help your body build and repair tissues."
+  ],
+  "lie": 0,
+  "x": "Your body needs some fat for energy, for your brain and to absorb certain vitamins.",
+  "zh": [
+   "你的身体运转完全不需要脂肪。",
+   "碳水化合物是身体快速获得能量的主要来源。",
+   "蛋白质帮助身体构建和修复组织。"
+  ],
+  "zx": "身体需要一些脂肪来提供能量、帮助大脑工作，还能帮助吸收某些维生素。",
+  "nb": [
+   "Kroppen din trenger ikke fett i det hele tatt for å fungere.",
+   "Karbohydrater er kroppens viktigste kilde til rask energi.",
+   "Proteiner hjelper kroppen å bygge og reparere vev."
+  ],
+  "nx": "Kroppen trenger litt fett til energi, til hjernen og for å ta opp noen vitaminer.",
+  "img": [
+   "🧈",
+   "🍞",
+   "🍗"
+  ],
+  "cats": [
+   "oils-fats",
+   "grains-cereals",
+   "meat"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Iron helps your red blood cells carry oxygen.",
+   "Your skin makes vitamin D when sunlight shines on it.",
+   "Your skin makes vitamin C when sunlight shines on it."
+  ],
+  "lie": 2,
+  "x": "Skin makes vitamin D in sunlight. Vitamin C must come from food such as citrus fruit and peppers.",
+  "zh": [
+   "铁帮助红细胞运送氧气。",
+   "阳光照在皮肤上时，皮肤会合成维生素D。",
+   "阳光照在皮肤上时，皮肤会合成维生素C。"
+  ],
+  "zx": "皮肤在阳光下能合成维生素D。维生素C必须从食物中获得，比如柑橘类水果和甜椒。",
+  "nb": [
+   "Jern hjelper de røde blodcellene dine å frakte oksygen.",
+   "Huden din lager D-vitamin når sollys treffer den.",
+   "Huden din lager C-vitamin når sollys treffer den."
+  ],
+  "nx": "Huden lager D-vitamin i sollys. C-vitamin må komme fra mat, for eksempel sitrusfrukt og paprika.",
+  "img": [
+   "🩸",
+   "☀️",
+   "🍊"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Brain cells called neurons pass messages using tiny electrical signals.",
+   "Humans use only ten percent of their brain.",
+   "The brain uses about a fifth of the energy your body makes."
+  ],
+  "lie": 1,
+  "x": "This is a myth. Scans show we use all parts of the brain, just not all at once.",
+  "zh": [
+   "叫作神经元的脑细胞用微弱的电信号传递信息。",
+   "人类只使用了大脑的百分之十。",
+   "大脑用掉了身体所产生能量的大约五分之一。"
+  ],
+  "zx": "这是个误解。扫描显示我们会用到大脑的所有部分，只是不会同时全部使用。",
+  "nb": [
+   "Hjerneceller som kalles nevroner sender beskjeder med små elektriske signaler.",
+   "Mennesker bruker bare ti prosent av hjernen sin.",
+   "Hjernen bruker omtrent en femdel av energien kroppen lager."
+  ],
+  "nx": "Dette er en myte. Skanninger viser at vi bruker alle deler av hjernen, bare ikke alle på en gang.",
+  "img": [
+   "⚡",
+   "🔟",
+   "🧠"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Goosebumps are your skin's way of cooling you down in hot weather.",
+   "Melanin is the pigment that gives skin its colour.",
+   "Goosebumps happen when tiny muscles pull on your hairs, often when you feel cold."
+  ],
+  "lie": 0,
+  "x": "Goosebumps usually appear when you are cold or surprised, not hot. Tiny muscles raise the hairs.",
+  "zh": [
+   "起鸡皮疙瘩是皮肤在大热天帮你降温的方式。",
+   "黑色素是让皮肤有颜色的色素。",
+   "起鸡皮疙瘩是因为小肌肉拉动汗毛，常在你觉得冷的时候出现。"
+  ],
+  "zx": "鸡皮疙瘩通常在冷或受惊时出现，不是热的时候。是小肌肉把汗毛竖了起来。",
+  "nb": [
+   "Gåsehud er hudens måte å kjøle deg ned på i varmt vær.",
+   "Melanin er pigmentet som gir huden dens farge.",
+   "Gåsehud oppstår når små muskler trekker i hårene dine, ofte når du fryser."
+  ],
+  "nx": "Gåsehud kommer vanligvis når du fryser eller blir overrasket, ikke når du har det varmt. Små muskler reiser hårene.",
+  "img": [
+   "🥵",
+   "🎨",
+   "🥶"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Most kids aged 6 to 12 need about 9 to 12 hours of sleep a night.",
+   "During the night your brain cycles through light, deep and REM sleep.",
+   "Your body completely stops growing while you sleep."
+  ],
+  "lie": 2,
+  "x": "Growing continues during sleep. The body releases growth hormone, especially in deep sleep.",
+  "zh": [
+   "大多数6到12岁的孩子每晚需要睡9到12小时。",
+   "夜里你的大脑会在浅睡、深睡和快速眼动睡眠之间循环。",
+   "你睡觉时身体会完全停止生长。"
+  ],
+  "zx": "睡觉时身体仍在生长。身体会释放生长激素，尤其是在深睡的时候。",
+  "nb": [
+   "De fleste barn på 6 til 12 år trenger omtrent 9 til 12 timers søvn hver natt.",
+   "Gjennom natten går hjernen din gjennom lett søvn, dyp søvn og REM-søvn.",
+   "Kroppen din slutter helt å vokse mens du sover."
+  ],
+  "nx": "Kroppen vokser videre mens du sover. Den slipper ut veksthormon, særlig i dyp søvn.",
+  "img": [
+   "🛌",
+   "🌙",
+   "📏"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Adults normally have up to 32 permanent teeth, including wisdom teeth.",
+   "Dentin is the hardest substance in your body.",
+   "Saliva helps wash away food and fight tooth decay."
+  ],
+  "lie": 1,
+  "x": "Enamel, the outer layer, is the hardest substance in the body. Dentin lies underneath and is softer.",
+  "zh": [
+   "成年人通常最多有32颗恒牙，包括智齿。",
+   "牙本质是你身体里最硬的物质。",
+   "唾液能帮助冲走食物残渣，并防止蛀牙。"
+  ],
+  "zx": "外层的牙釉质才是身体里最硬的物质。牙本质在它下面，更软一些。",
+  "nb": [
+   "Voksne har vanligvis opptil 32 permanente tenner, inkludert visdomstenner.",
+   "Dentin er det hardeste stoffet i kroppen din.",
+   "Spytt hjelper til å skylle bort mat og motvirke hull i tennene."
+  ],
+  "nx": "Emaljen, ytterlaget, er det hardeste stoffet i kroppen. Dentinet ligger under og er mykere.",
+  "img": [
+   "🦷",
+   "🥇",
+   "💧"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The retina is the coloured part of your eye.",
+   "When your nose is blocked, food tastes duller because smell is part of flavour.",
+   "The image on your retina is upside down, and your brain flips it the right way up."
+  ],
+  "lie": 0,
+  "x": "The coloured part is the iris. The retina is at the back of the eye and detects light.",
+  "zh": [
+   "视网膜是眼睛带颜色的部分。",
+   "鼻子堵住时食物会变得没那么香，因为气味也是味道的一部分。",
+   "视网膜上的影像是倒过来的，大脑会把它翻转回正。"
+  ],
+  "zx": "眼睛带颜色的部分是虹膜。视网膜在眼睛后部，负责感受光。",
+  "nb": [
+   "Netthinnen er den fargede delen av øyet ditt.",
+   "Når nesen er tett, smaker mat svakere fordi lukt er en del av smaken.",
+   "Bildet på netthinnen står på hodet, og hjernen snur det riktig vei."
+  ],
+  "nx": "Den fargede delen er iris. Netthinnen sitter bak i øyet og registrerer lys.",
+  "img": [
+   "🌈",
+   "🤧",
+   "🙃"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Bone marrow inside some bones makes new blood cells.",
+   "Babies are born with more separate bones than adults have.",
+   "A broken bone can never heal on its own."
+  ],
+  "lie": 2,
+  "x": "Bones are living tissue and can mend themselves, though a doctor may need to hold them in place.",
+  "zh": [
+   "一些骨头里面的骨髓会制造新的血细胞。",
+   "宝宝出生时的骨头块数比成年人多。",
+   "断了的骨头永远不能自己愈合。"
+  ],
+  "zx": "骨头是活的组织，能自己愈合，不过医生可能需要帮忙把它固定好。",
+  "nb": [
+   "Beinmargen inni noen bein lager nye blodceller.",
+   "Babyer er født med flere separate bein enn voksne har.",
+   "Et brukket bein kan aldri gro av seg selv."
+  ],
+  "nx": "Bein er levende vev og kan gro selv, men en lege må kanskje holde dem på plass.",
+  "img": [
+   "🦴",
+   "👶",
+   "🩹"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Cardiac muscle in your heart works without you having to think about it.",
+   "You can control your heart muscle with your thoughts as easily as your biceps.",
+   "Smooth muscle in your intestines helps push food along."
+  ],
+  "lie": 1,
+  "x": "Your heart beats automatically. You cannot simply decide to stop or speed it up like an arm muscle.",
+  "zh": [
+   "心脏里的心肌不用你去想就会自己工作。",
+   "你可以像控制手臂肌肉一样，轻松用意念控制心肌。",
+   "肠道里的平滑肌帮助推动食物前进。"
+  ],
+  "zx": "心脏是自动跳动的。你不能像控制手臂肌肉那样，随意让它停下或加快。",
+  "nb": [
+   "Hjertemuskelen din jobber uten at du trenger å tenke på det.",
+   "Du kan styre hjertemuskelen med tankene like lett som overarmsmuskelen.",
+   "Glatt muskulatur i tarmene hjelper til med å skyve maten framover."
+  ],
+  "nx": "Hjertet slår av seg selv. Du kan ikke bare bestemme deg for å stoppe det eller få det til å gå fortere, slik du kan med en armmuskel.",
+  "img": [
+   "💓",
+   "🧠",
+   "🍝"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Antibiotics are the best medicine for curing a cold.",
+   "Antibiotics work against bacteria, but not against viruses.",
+   "Cold viruses can spread through tiny droplets when people cough or sneeze."
+  ],
+  "lie": 0,
+  "x": "Colds are caused by viruses, and antibiotics do not work on viruses. Rest and fluids help you recover.",
+  "zh": [
+   "抗生素是治疗感冒的最佳药物。",
+   "抗生素对细菌有效，对病毒无效。",
+   "人们咳嗽或打喷嚏时，感冒病毒会通过细小的飞沫传播。"
+  ],
+  "zx": "感冒是病毒引起的，抗生素对病毒没用。多休息、多喝水有助于恢复。",
+  "nb": [
+   "Antibiotika er den beste medisinen mot forkjølelse.",
+   "Antibiotika virker mot bakterier, men ikke mot virus.",
+   "Forkjølelsesvirus kan spre seg med bittesmå dråper når folk hoster eller nyser."
+  ],
+  "nx": "Forkjølelse skyldes virus, og antibiotika virker ikke mot virus. Hvile og drikke hjelper deg å bli frisk.",
+  "img": [
+   "💊",
+   "🔬",
+   "🤧"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Around half to two thirds of an adult's body is water.",
+   "Watermelon is mostly water.",
+   "Drinking sea water is a good way to quench your thirst."
+  ],
+  "lie": 2,
+  "x": "Sea water is very salty. Drinking it makes your body lose more water and leaves you thirstier.",
+  "zh": [
+   "成年人身体的一半到三分之二是水。",
+   "西瓜的大部分是水。",
+   "喝海水是解渴的好办法。"
+  ],
+  "zx": "海水非常咸。喝海水会让身体流失更多水分，反而更渴。",
+  "nb": [
+   "Omtrent halvparten til to tredeler av en voksen kropp er vann.",
+   "Vannmelon består for det meste av vann.",
+   "Å drikke sjøvann er en god måte å slukke tørsten på."
+  ],
+  "nx": "Sjøvann er veldig salt. Hvis du drikker det, mister kroppen mer vann, og du blir tørrere.",
+  "img": [
+   "🧍",
+   "🍉",
+   "🌊"
+  ],
+  "cats": [
+   "fruits",
+   "beverages"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The liver makes bile, which helps break down fats.",
+   "Most digestion happens in the large intestine.",
+   "Your small intestine is longer than your large intestine."
+  ],
+  "lie": 1,
+  "x": "Most digestion and absorption happen in the small intestine. The large intestine mostly absorbs water.",
+  "zh": [
+   "肝脏制造胆汁，帮助分解脂肪。",
+   "大部分消化发生在大肠里。",
+   "你的小肠比大肠更长。"
+  ],
+  "zx": "大部分消化和吸收发生在小肠里。大肠主要负责吸收水分。",
+  "nb": [
+   "Leveren lager galle, som hjelper til å bryte ned fett.",
+   "Det meste av fordøyelsen skjer i tykktarmen.",
+   "Tynntarmen din er lengre enn tykktarmen din."
+  ],
+  "nx": "Det meste av fordøyelsen og opptaket skjer i tynntarmen. Tykktarmen tar for det meste opp vann.",
+  "img": [
+   "❤️",
+   "🔄",
+   "🧵"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Whole grains are made from animal products.",
+   "Oats are a cereal grain.",
+   "Brown rice is a whole grain."
+  ],
+  "lie": 0,
+  "x": "Whole grains come from plants such as wheat, oats and rice.",
+  "zh": [
+   "全谷物是用动物产品做成的。",
+   "燕麦是一种谷物。",
+   "糙米是一种全谷物。"
+  ],
+  "zx": "全谷物来自小麦、燕麦和稻米这样的植物。",
+  "nb": [
+   "Fullkorn er laget av animalske produkter.",
+   "Havre er en kornsort.",
+   "Brun ris er et fullkorn."
+  ],
+  "nx": "Fullkorn kommer fra planter som hvete, havre og ris.",
+  "img": [
+   "🍞",
+   "🌾",
+   "🍚"
+  ],
+  "cats": [
+   "grains-cereals"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Lentils are a good source of protein and fibre.",
+   "Salmon provides protein for your body.",
+   "Cheese contains no protein at all."
+  ],
+  "lie": 2,
+  "x": "Cheese is made from milk and is a good source of protein and calcium.",
+  "zh": [
+   "小扁豆是蛋白质和膳食纤维的好来源。",
+   "三文鱼能给身体提供蛋白质。",
+   "奶酪里完全没有蛋白质。"
+  ],
+  "zx": "奶酪是用牛奶做的，是蛋白质和钙的好来源。",
+  "nb": [
+   "Linser er en god kilde til protein og fiber.",
+   "Laks gir kroppen din protein.",
+   "Ost inneholder ikke protein i det hele tatt."
+  ],
+  "nx": "Ost lages av melk og er en god kilde til protein og kalsium.",
+  "img": [
+   "🥣",
+   "🐟",
+   "🧀"
+  ],
+  "cats": [
+   "beans-legumes",
+   "fish-seafood",
+   "dairy"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Children are advised to get about an hour of physical activity a day.",
+   "Exercise weakens your heart over time.",
+   "Regular exercise helps keep your heart and bones strong."
+  ],
+  "lie": 1,
+  "x": "Exercise makes your heart stronger, and it helps your bones and muscles too.",
+  "zh": [
+   "建议孩子每天活动大约一小时。",
+   "运动会让你的心脏越来越虚弱。",
+   "经常运动能帮助心脏和骨骼保持强健。"
+  ],
+  "zx": "运动会让心脏更强壮，对骨骼和肌肉也有好处。",
+  "nb": [
+   "Barn anbefales å være i fysisk aktivitet omtrent en time hver dag.",
+   "Trening svekker hjertet ditt over tid.",
+   "Regelmessig trening hjelper hjertet og beina dine å holde seg sterke."
+  ],
+  "nx": "Trening gjør hjertet sterkere, og det hjelper bein og muskler også.",
+  "img": [
+   "⏱️",
+   "📉",
+   "🏃"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Normal body temperature is about 27 degrees Celsius.",
+   "Normal body temperature is about 37 degrees Celsius.",
+   "Shivering is your muscles making heat to warm you up."
+  ],
+  "lie": 0,
+  "x": "Normal body temperature is about 37 degrees Celsius (98.6 degrees Fahrenheit).",
+  "zh": [
+   "正常体温大约是27摄氏度。",
+   "正常体温大约是37摄氏度。",
+   "发抖是肌肉在产生热量让你暖和起来。"
+  ],
+  "zx": "正常体温大约是37摄氏度（华氏98.6度）。",
+  "nb": [
+   "Normal kroppstemperatur er omtrent 27 grader celsius.",
+   "Normal kroppstemperatur er omtrent 37 grader celsius.",
+   "Skjelving er musklene dine som lager varme for å varme deg opp."
+  ],
+  "nx": "Normal kroppstemperatur er omtrent 37 grader celsius (98,6 grader fahrenheit).",
+  "img": [
+   "🧒",
+   "🌡️",
+   "💪"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Growth plates near the ends of your bones let you grow taller.",
+   "Kids often grow in spurts rather than at a perfectly steady rate.",
+   "All children stop growing at exactly the same age."
+  ],
+  "lie": 2,
+  "x": "Everyone grows at their own pace, and the age they stop growing taller varies.",
+  "zh": [
+   "骨头两端附近的生长板让你长高。",
+   "孩子常常是一阵一阵地长，而不是匀速地长。",
+   "所有孩子都在完全相同的年龄停止生长。"
+  ],
+  "zx": "每个人长个子的节奏都不一样，停止长高的年龄也各不相同。",
+  "nb": [
+   "Vekstsonene nær endene av beina dine gjør at du vokser i høyden.",
+   "Barn vokser ofte i rykk og napp, ikke helt jevnt.",
+   "Alle barn slutter å vokse i nøyaktig samme alder."
+  ],
+  "nx": "Alle vokser i sitt eget tempo, og alderen de slutter å vokse i høyden varierer.",
+  "img": [
+   "🦴",
+   "📈",
+   "🎂"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Each hair grows from a tiny pocket in your skin called a follicle.",
+   "The part of a hair you can see is made of living cells that feel pain.",
+   "Your hair gets its colour from a pigment called melanin."
+  ],
+  "lie": 1,
+  "x": "The visible part of a hair is made of cells that are no longer alive. That is why a haircut does not hurt.",
+  "zh": [
+   "每根头发都从皮肤里一个叫毛囊的小窝里长出来。",
+   "你看得见的那部分头发由活细胞组成，会感到疼。",
+   "你的头发颜色来自一种叫黑色素的色素。"
+  ],
+  "zx": "能看见的那部分头发是由死细胞组成的，所以剪头发不会疼。",
+  "nb": [
+   "Hvert hår vokser fra en liten lomme i huden som kalles hårsekk.",
+   "Den delen av håret du ser, består av levende celler som kjenner smerte.",
+   "Hårfargen din kommer fra et pigment som heter melanin."
+  ],
+  "nx": "Den synlige delen av håret består av døde celler. Derfor gjør det ikke vondt å klippe håret.",
+  "img": [
+   "💇",
+   "😖",
+   "🎨"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Umami is the taste of lemon juice.",
+   "Umami is a savoury taste found in foods like mushrooms and cheese.",
+   "The five basic tastes are sweet, sour, salty, bitter and umami."
+  ],
+  "lie": 0,
+  "x": "Lemon juice tastes sour. Umami is a savoury, meaty taste.",
+  "zh": [
+   "鲜味是柠檬汁的味道。",
+   "鲜味是一种咸香的味道，蘑菇和奶酪里就有。",
+   "五种基本味道是甜、酸、咸、苦和鲜。"
+  ],
+  "zx": "柠檬汁是酸味。鲜味是一种咸香、有肉味的味道。",
+  "nb": [
+   "Umami er smaken av sitronsaft.",
+   "Umami er en velsmakende smak som finnes i mat som sopp og ost.",
+   "De fem grunnsmakene er søtt, surt, salt, bittert og umami."
+  ],
+  "nx": "Sitronsaft smaker surt. Umami er en fyldig, kjøttaktig smak.",
+  "img": [
+   "🍋",
+   "🍄",
+   "👅"
+  ],
+  "cats": [
+   "fruits",
+   "mushrooms-fungi",
+   "dairy"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Your brain controls breathing automatically, though you can also control it.",
+   "Hiccups are caused by your diaphragm suddenly tightening.",
+   "Hiccups happen when your heart skips a beat."
+  ],
+  "lie": 2,
+  "x": "Hiccups come from the diaphragm, the breathing muscle, twitching. They have nothing to do with the heart.",
+  "zh": [
+   "你的大脑会自动控制呼吸，不过你也可以自己控制。",
+   "打嗝是因为膈肌突然收紧。",
+   "打嗝是因为你的心脏漏跳了一拍。"
+  ],
+  "zx": "打嗝是呼吸用的膈肌抽动引起的，跟心脏没有关系。",
+  "nb": [
+   "Hjernen din styrer pusten automatisk, men du kan også styre den selv.",
+   "Hikke skyldes at mellomgulvet plutselig trekker seg sammen.",
+   "Hikke oppstår når hjertet ditt hopper over et slag."
+  ],
+  "nx": "Hikke kommer av at mellomgulvet, pustemuskelen, rykker til. Det har ikke noe med hjertet å gjøre.",
+  "img": [
+   "🧠",
+   "💪",
+   "💓"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Calcium is the mineral that carries oxygen in your blood.",
+   "Calcium helps build strong bones and teeth.",
+   "Iron is needed to make haemoglobin in red blood cells."
+  ],
+  "lie": 0,
+  "x": "Iron, in haemoglobin, helps carry oxygen. Calcium builds bones and teeth.",
+  "zh": [
+   "钙是在血液中运送氧气的矿物质。",
+   "钙帮助构建强壮的骨头和牙齿。",
+   "制造红细胞里的血红蛋白需要铁。"
+  ],
+  "zx": "血红蛋白里的铁帮助运送氧气。钙则用来构建骨头和牙齿。",
+  "nb": [
+   "Kalsium er mineralet som frakter oksygen i blodet ditt.",
+   "Kalsium hjelper til å bygge sterke bein og tenner.",
+   "Jern trengs for å lage hemoglobin i røde blodceller."
+  ],
+  "nx": "Jern i hemoglobinet hjelper til å frakte oksygen. Kalsium bygger bein og tenner.",
+  "img": [
+   "🩸",
+   "🦷",
+   "🥩"
+  ],
+  "cats": [
+   "dairy",
+   "meat"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Your body needs a small amount of salt to work properly.",
+   "Salt is a vitamin.",
+   "Eating a lot of salt regularly can be unhealthy."
+  ],
+  "lie": 1,
+  "x": "Salt is a mineral, not a vitamin. Vitamins are different nutrients, such as vitamin C.",
+  "zh": [
+   "你的身体需要少量的盐才能正常运转。",
+   "盐是一种维生素。",
+   "长期吃很多盐对健康不利。"
+  ],
+  "zx": "盐是矿物质，不是维生素。维生素是另一类营养素，比如维生素C。",
+  "nb": [
+   "Kroppen din trenger en liten mengde salt for å fungere som den skal.",
+   "Salt er et vitamin.",
+   "Å spise mye salt jevnlig kan være usunt."
+  ],
+  "nx": "Salt er et mineral, ikke et vitamin. Vitaminer er andre næringsstoffer, for eksempel C-vitamin.",
+  "img": [
+   "🧂",
+   "💊",
+   "⚖️"
+  ],
+  "cats": [
+   "seasonings-condiments"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Insulin is a hormone made by your kidneys.",
+   "Insulin helps your cells take up glucose from your blood.",
+   "Glucose is the main fuel your brain normally uses."
+  ],
+  "lie": 0,
+  "x": "Insulin is made by the pancreas, not the kidneys. The kidneys filter your blood.",
+  "zh": [
+   "胰岛素是肾脏制造的一种激素。",
+   "胰岛素帮助你的细胞从血液中吸收葡萄糖。",
+   "葡萄糖是大脑通常使用的主要燃料。"
+  ],
+  "zx": "胰岛素是胰腺制造的，不是肾脏。肾脏的工作是过滤血液。",
+  "nb": [
+   "Insulin er et hormon som lages av nyrene dine.",
+   "Insulin hjelper cellene dine å ta opp glukose fra blodet.",
+   "Glukose er det viktigste drivstoffet hjernen din vanligvis bruker."
+  ],
+  "nx": "Insulin lages i bukspyttkjertelen, ikke i nyrene. Nyrene filtrerer blodet.",
+  "img": [
+   "🧪",
+   "🩸",
+   "🧠"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Peristalsis is a wave of muscle contractions that pushes food through your digestive tract.",
+   "Because of peristalsis, you can swallow food even while standing on your head.",
+   "Amylase in saliva begins breaking down protein in your mouth."
+  ],
+  "lie": 2,
+  "x": "Amylase starts breaking down starch, not protein. Protein digestion begins mainly in the stomach.",
+  "zh": [
+   "蠕动是一波波的肌肉收缩，把食物推过你的消化道。",
+   "因为有蠕动，你即使倒立也能把食物咽下去。",
+   "唾液里的淀粉酶在嘴里就开始分解蛋白质。"
+  ],
+  "zx": "淀粉酶分解的是淀粉，不是蛋白质。蛋白质的消化主要从胃开始。",
+  "nb": [
+   "Peristaltikk er en bølge av muskelsammentrekninger som skyver maten gjennom fordøyelseskanalen.",
+   "På grunn av peristaltikk kan du svelge mat selv om du står på hodet.",
+   "Amylase i spyttet begynner å bryte ned protein i munnen."
+  ],
+  "nx": "Amylase begynner å bryte ned stivelse, ikke protein. Proteinfordøyelsen starter hovedsakelig i magesekken.",
+  "img": [
+   "🌊",
+   "🤸",
+   "👄"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Capillaries are the tiniest blood vessels, where oxygen and nutrients pass into tissues.",
+   "Arteries, rather than veins, contain valves that stop blood flowing backwards.",
+   "Pulmonary circulation carries blood between your heart and your lungs."
+  ],
+  "lie": 1,
+  "x": "It is veins that have valves, which help blood flow back to the heart against gravity. Arteries carry high-pressure blood and do not need them.",
+  "zh": [
+   "毛细血管是最细小的血管，氧气和营养物质在这里进入组织。",
+   "防止血液倒流的瓣膜长在动脉里，而不是静脉里。",
+   "肺循环让血液在心脏和肺之间流动。"
+  ],
+  "zx": "有瓣膜的是静脉，它们帮助血液克服重力流回心脏。动脉里的血压力大，不需要瓣膜。",
+  "nb": [
+   "Kapillærer er de minste blodårene, der oksygen og næringsstoffer går over til vevet.",
+   "Det er arterier, ikke vener, som har klaffer som hindrer blodet i å strømme baklengs.",
+   "Lungekretsløpet frakter blod mellom hjertet og lungene."
+  ],
+  "nx": "Det er venene som har klaffer, og de hjelper blodet tilbake til hjertet mot tyngdekraften. Arteriene har høyt trykk og trenger dem ikke.",
+  "img": [
+   "🧵",
+   "🚪",
+   "🎈"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Nerve signals travel along your nerves at the speed of light.",
+   "A fatty coating called myelin helps nerve signals travel faster.",
+   "In a reflex, such as pulling your hand from something hot, the signal is handled by the spinal cord without waiting for the brain."
+  ],
+  "lie": 0,
+  "x": "Nerve signals are much slower than light, from about 1 to 120 metres per second depending on the nerve.",
+  "zh": [
+   "神经信号以光速在神经里传播。",
+   "一层叫髓鞘的脂肪外膜能让神经信号传得更快。",
+   "在反射中，比如把手从烫的东西上缩回，信号由脊髓处理，不用等大脑。"
+  ],
+  "zx": "神经信号比光慢得多，根据神经的不同，速度大约是每秒1到120米。",
+  "nb": [
+   "Nervesignaler beveger seg langs nervene med lysets hastighet.",
+   "Et fettlag som kalles myelin hjelper nervesignalene å bevege seg raskere.",
+   "I en refleks, for eksempel når du trekker hånden bort fra noe varmt, håndteres signalet av ryggmargen uten å vente på hjernen."
+  ],
+  "nx": "Nervesignaler er mye tregere enn lys, fra omtrent 1 til 120 meter i sekundet avhengig av nerven.",
+  "img": [
+   "💡",
+   "🔌",
+   "🔥"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Adrenaline is a hormone that helps prepare your body for action.",
+   "Melatonin, which helps regulate sleep, is released more in darkness.",
+   "Melatonin is made by your pancreas."
+  ],
+  "lie": 2,
+  "x": "Melatonin is made mainly by the pineal gland in the brain. The pancreas makes digestive enzymes and insulin.",
+  "zh": [
+   "肾上腺素是一种帮助身体做好行动准备的激素。",
+   "帮助调节睡眠的褪黑素在黑暗中分泌得更多。",
+   "褪黑素是你的胰腺制造的。"
+  ],
+  "zx": "褪黑素主要由大脑里的松果体制造。胰腺制造的是消化酶和胰岛素。",
+  "nb": [
+   "Adrenalin er et hormon som hjelper kroppen å gjøre seg klar til handling.",
+   "Melatonin, som hjelper til å regulere søvnen, skilles ut mer i mørket.",
+   "Melatonin lages i bukspyttkjertelen din."
+  ],
+  "nx": "Melatonin lages hovedsakelig i koglekjertelen i hjernen. Bukspyttkjertelen lager fordøyelsesenzymer og insulin.",
+  "img": [
+   "⚡",
+   "🌙",
+   "🧪"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Your kidneys filter waste from your blood to make urine.",
+   "Your kidneys pump blood around your body.",
+   "Most people are born with two kidneys."
+  ],
+  "lie": 1,
+  "x": "The heart pumps blood. Kidneys filter the blood and balance water and salts.",
+  "zh": [
+   "你的肾脏过滤血液中的废物，形成尿液。",
+   "你的肾脏把血液泵送到全身。",
+   "大多数人生来有两个肾脏。"
+  ],
+  "zx": "泵送血液的是心脏。肾脏的工作是过滤血液，并平衡水分和盐分。",
+  "nb": [
+   "Nyrene dine filtrerer avfall fra blodet og lager urin.",
+   "Nyrene dine pumper blod rundt i kroppen.",
+   "De fleste mennesker blir født med to nyrer."
+  ],
+  "nx": "Det er hjertet som pumper blod. Nyrene filtrerer blodet og balanserer vann og salter.",
+  "img": [
+   "🧪",
+   "❤️",
+   "2️⃣"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Vaccines work by giving you a full-strength version of the disease.",
+   "Vaccines train your immune system to recognise a germ before you meet it.",
+   "Antibodies are proteins your body makes to target particular germs."
+  ],
+  "lie": 0,
+  "x": "Vaccines use weakened, inactive or partial pieces of a germ, so the immune system learns without causing the full illness.",
+  "zh": [
+   "疫苗的原理是让你感染一种全强度的疾病。",
+   "疫苗训练你的免疫系统，让它在遇到病菌之前就认识它。",
+   "抗体是身体制造的蛋白质，专门针对特定的病菌。"
+  ],
+  "zx": "疫苗用的是减弱的、灭活的或只是病菌的一部分，免疫系统学会了识别，却不会引起完整的疾病。",
+  "nb": [
+   "Vaksiner virker ved å gi deg en full versjon av sykdommen.",
+   "Vaksiner trener immunforsvaret ditt til å kjenne igjen et smittestoff før du møter det.",
+   "Antistoffer er proteiner kroppen din lager for å angripe bestemte smittestoffer."
+  ],
+  "nx": "Vaksiner bruker svekkede, inaktive eller delvise biter av et smittestoff, slik at immunforsvaret lærer uten at du blir fullt syk.",
+  "img": [
+   "💉",
+   "🛡️",
+   "🔬"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Vitamins A, D, E and K dissolve in fat and can be stored in the body.",
+   "Vitamin C dissolves in fat and is stored in body fat for months.",
+   "Essential amino acids must come from food because the body cannot make them."
+  ],
+  "lie": 1,
+  "x": "Vitamin C is water-soluble. The body stores little of it, so you need it regularly from food.",
+  "zh": [
+   "维生素A、D、E和K溶于脂肪，可以储存在体内。",
+   "维生素C溶于脂肪，会在体脂中储存好几个月。",
+   "必需氨基酸必须来自食物，因为身体自己制造不了。"
+  ],
+  "zx": "维生素C是水溶性的。身体几乎不储存它，所以需要经常从食物中获得。",
+  "nb": [
+   "Vitamin A, D, E og K løses i fett og kan lagres i kroppen.",
+   "C-vitamin løses i fett og lagres i kroppsfett i flere måneder.",
+   "Essensielle aminosyrer må komme fra maten fordi kroppen ikke kan lage dem selv."
+  ],
+  "nx": "C-vitamin er vannløselig. Kroppen lagrer lite av det, så du trenger det jevnlig fra maten.",
+  "img": [
+   "🧈",
+   "🍊",
+   "🥚"
+  ],
+  "cats": [
+   "fruits",
+   "oils-fats",
+   "eggs"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Your gut hosts trillions of microbes, many of which help with digestion.",
+   "Some gut bacteria ferment fibre into substances that nourish the cells lining the large intestine.",
+   "Every bacterium in your gut is harmful and your body tries to remove all of them."
+  ],
+  "lie": 2,
+  "x": "Many gut bacteria are helpful. A healthy gut depends on a diverse community of them.",
+  "zh": [
+   "你的肠道里住着数万亿微生物，其中许多帮助消化。",
+   "一些肠道细菌把膳食纤维发酵成物质，滋养大肠内壁的细胞。",
+   "你肠道里的每一种细菌都有害，身体想把它们全部清除掉。"
+  ],
+  "zx": "许多肠道细菌是有益的。健康的肠道需要种类丰富的细菌群落。",
+  "nb": [
+   "Tarmen din huser billioner av mikrober, og mange av dem hjelper til med fordøyelsen.",
+   "Noen tarmbakterier gjærer fiber til stoffer som gir næring til cellene i tykktarmens vegg.",
+   "Alle bakteriene i tarmen din er skadelige, og kroppen prøver å bli kvitt dem alle."
+  ],
+  "nx": "Mange tarmbakterier er til hjelp. En sunn tarm trenger et mangfoldig samfunn av dem.",
+  "img": [
+   "🔬",
+   "🌾",
+   "🦠"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Cellular respiration takes place in your lungs.",
+   "Cellular respiration releases energy from glucose, using oxygen.",
+   "Most of that energy is released inside cell parts called mitochondria."
+  ],
+  "lie": 0,
+  "x": "Your lungs bring in oxygen, but cellular respiration happens inside the cells of your whole body.",
+  "zh": [
+   "细胞呼吸发生在你的肺里。",
+   "细胞呼吸利用氧气，从葡萄糖中释放能量。",
+   "大部分能量是在叫线粒体的细胞结构里释放出来的。"
+  ],
+  "zx": "肺负责把氧气吸进来，但细胞呼吸发生在你全身的细胞内部。",
+  "nb": [
+   "Cellulær respirasjon foregår i lungene dine.",
+   "Cellulær respirasjon frigjør energi fra glukose ved hjelp av oksygen.",
+   "Mesteparten av denne energien frigjøres inni celledeler som kalles mitokondrier."
+  ],
+  "nx": "Lungene henter inn oksygen, men cellulær respirasjon skjer inni cellene i hele kroppen.",
+  "img": [
+   "🎈",
+   "⚡",
+   "🔋"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Blood pressure is written as two numbers: systolic over diastolic.",
+   "A healthy adult's resting heart rate is usually about 20 beats per minute.",
+   "The \"lub-dub\" sound of a heartbeat is made by the heart valves closing."
+  ],
+  "lie": 1,
+  "x": "A typical resting heart rate for adults is about 60 to 100 beats per minute.",
+  "zh": [
+   "血压用两个数字表示：收缩压和舒张压。",
+   "健康成年人的静息心率通常大约是每分钟20次。",
+   "心跳的“扑通”声是心脏瓣膜关闭时发出的。"
+  ],
+  "zx": "成年人典型的静息心率大约是每分钟60到100次。",
+  "nb": [
+   "Blodtrykk skrives med to tall: systolisk over diastolisk.",
+   "Pulsen i hvile hos en frisk voksen er vanligvis omtrent 20 slag i minuttet.",
+   "«Dunk-dunk»-lyden fra et hjerteslag kommer fra at hjerteklaffene lukker seg."
+  ],
+  "nx": "En vanlig hvilepuls hos voksne er omtrent 60 til 100 slag i minuttet.",
+  "img": [
+   "🩺",
+   "💓",
+   "🔊"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Teenagers' body clocks tend to shift later, so they often feel sleepy later at night.",
+   "Teenagers need about 8 to 10 hours of sleep a night.",
+   "Skipping sleep helps your brain store memories better."
+  ],
+  "lie": 2,
+  "x": "Sleep helps the brain store and organise memories, so skipping it makes learning harder.",
+  "zh": [
+   "青少年的生物钟往往会推后，所以晚上常常更晚才犯困。",
+   "青少年每晚大约需要8到10小时的睡眠。",
+   "不睡觉能让你的大脑更好地储存记忆。"
+  ],
+  "zx": "睡眠帮助大脑储存和整理记忆，所以不睡觉会让学习更困难。",
+  "nb": [
+   "Tenåringers kroppsklokke har en tendens til å flytte seg senere, så de blir ofte søvnige senere på kvelden.",
+   "Tenåringer trenger omtrent 8 til 10 timers søvn hver natt.",
+   "Å hoppe over søvn hjelper hjernen å lagre minner bedre."
+  ],
+  "nx": "Søvn hjelper hjernen å lagre og organisere minner, så å droppe søvn gjør det vanskeligere å lære.",
+  "img": [
+   "⏰",
+   "🛌",
+   "📚"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Bones are not affected by exercise or by what you eat.",
+   "Weight-bearing activity such as running or jumping helps strengthen bones.",
+   "Most people reach their peak bone mass in early adulthood."
+  ],
+  "lie": 0,
+  "x": "Bones respond to exercise and to nutrients such as calcium and vitamin D, especially during childhood and the teen years.",
+  "zh": [
+   "骨骼不受运动或饮食的影响。",
+   "跑步、跳跃这类需要承重的运动有助于增强骨骼。",
+   "大多数人在成年早期达到骨量的峰值。"
+  ],
+  "zx": "骨骼会对运动以及钙和维生素D等营养做出反应，在童年和青少年时期尤其如此。",
+  "nb": [
+   "Bein påvirkes ikke av trening eller av det du spiser.",
+   "Aktivitet som belaster skjelettet, som løping eller hopping, bidrar til å styrke beina.",
+   "De fleste når sin høyeste beinmasse tidlig i voksenlivet."
+  ],
+  "nx": "Bein reagerer på trening og på næringsstoffer som kalsium og D-vitamin, særlig i barne- og tenårene.",
+  "img": [
+   "🦴",
+   "🏃",
+   "📈"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Ligaments connect one bone to another.",
+   "Tendons are made mainly of keratin, the protein found in hair.",
+   "Muscles pull on your bones through tendons."
+  ],
+  "lie": 1,
+  "x": "Tendons are made mainly of collagen, a tough, rope-like protein. Keratin is the protein in hair and nails.",
+  "zh": [
+   "韧带把一块骨头和另一块骨头连在一起。",
+   "肌腱主要由角蛋白构成，头发里也有这种蛋白质。",
+   "肌肉通过肌腱拉动骨头。"
+  ],
+  "zx": "肌腱主要由胶原蛋白构成，这是一种坚韧的绳索状蛋白质。角蛋白才是头发和指甲里的蛋白质。",
+  "nb": [
+   "Leddbånd forbinder ett bein med et annet.",
+   "Sener er laget hovedsakelig av keratin, proteinet som finnes i hår.",
+   "Musklene trekker i beina dine gjennom sener."
+  ],
+  "nx": "Sener består hovedsakelig av kollagen, et sterkt, tauaktig protein. Keratin er proteinet i hår og negler.",
+  "img": [
+   "🦴",
+   "💇",
+   "💪"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Sweat itself is mostly odourless; the smell comes when skin bacteria break it down.",
+   "Sweat cools you down because it evaporates from your skin.",
+   "The epidermis, your outer skin layer, has its own network of blood vessels."
+  ],
+  "lie": 2,
+  "x": "The epidermis has no blood vessels. It gets nutrients from the layer beneath it, the dermis.",
+  "zh": [
+   "汗水本身大多没有气味，气味是皮肤上的细菌分解它时产生的。",
+   "汗水从皮肤上蒸发，所以能帮你降温。",
+   "表皮是皮肤的外层，里面有自己的血管网络。"
+  ],
+  "zx": "表皮里没有血管。它从下面的真皮层获得营养。",
+  "nb": [
+   "Selve svetten er for det meste luktfri; lukten oppstår når hudbakterier bryter den ned.",
+   "Svette kjøler deg ned fordi den fordamper fra huden din.",
+   "Overhuden, det ytterste hudlaget, har sitt eget nettverk av blodårer."
+  ],
+  "nx": "Overhuden har ingen blodårer. Den får næring fra laget under, lærhuden.",
+  "img": [
+   "💦",
+   "🌬️",
+   "🩸"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Rods in your retina are responsible for colour vision in bright light.",
+   "Cones in your retina let you see colour.",
+   "Rods help you see in dim light."
+  ],
+  "lie": 0,
+  "x": "Cones handle colour and bright-light vision. Rods work in dim light but do not detect colour.",
+  "zh": [
+   "视网膜里的视杆细胞负责在强光下看颜色。",
+   "视网膜里的视锥细胞让你能看见颜色。",
+   "视杆细胞帮你在昏暗的光线下看东西。"
+  ],
+  "zx": "视锥细胞负责颜色和强光下的视觉。视杆细胞在暗光中工作，但分辨不出颜色。",
+  "nb": [
+   "Stavene i netthinnen din er ansvarlige for fargesyn i sterkt lys.",
+   "Tappene i netthinnen din lar deg se farger.",
+   "Stavene hjelper deg å se i svakt lys."
+  ],
+  "nx": "Tappene tar seg av farger og syn i sterkt lys. Stavene virker i svakt lys, men oppfatter ikke farger.",
+  "img": [
+   "🌈",
+   "🎨",
+   "🌙"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The cochlea turns sound vibrations into nerve signals.",
+   "The semicircular canals in your inner ear help you hear high-pitched sounds.",
+   "Your inner ear also helps with your sense of balance."
+  ],
+  "lie": 1,
+  "x": "The semicircular canals help with balance. The cochlea is the part used for hearing.",
+  "zh": [
+   "耳蜗把声音的振动转变成神经信号。",
+   "内耳的半规管帮助你听到高音。",
+   "你的内耳还参与保持身体的平衡感。"
+  ],
+  "zx": "半规管负责平衡。耳蜗才是负责听觉的部分。",
+  "nb": [
+   "Sneglehuset gjør lydvibrasjoner om til nervesignaler.",
+   "Buegangene i det indre øret hjelper deg å høre høye toner.",
+   "Det indre øret ditt bidrar også til balansesansen."
+  ],
+  "nx": "Buegangene hjelper med balansen. Sneglehuset er delen som brukes til hørsel.",
+  "img": [
+   "🐚",
+   "🎵",
+   "⚖️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Heating egg white makes its proteins unfold and set, turning it from clear to white.",
+   "Some vitamin C is lost when vegetables are boiled for a long time.",
+   "Cooking vegetables destroys every vitamin in them."
+  ],
+  "lie": 2,
+  "x": "Cooking changes some vitamins, but vegetables keep plenty of nutrients, and steaming or short cooking keeps even more.",
+  "zh": [
+   "加热蛋清会让其中的蛋白质展开并凝固，使它从透明变成白色。",
+   "蔬菜煮很久会损失一部分维生素C。",
+   "烹饪会把蔬菜里的每一种维生素都破坏掉。"
+  ],
+  "zx": "烹饪会改变一些维生素，但蔬菜仍然保留很多营养，蒸或短时间烹饪保留得更多。",
+  "nb": [
+   "Når du varmer eggehvite, folder proteinene seg ut og stivner, slik at den går fra klar til hvit.",
+   "Noe C-vitamin går tapt når grønnsaker kokes lenge.",
+   "Matlaging ødelegger alle vitaminene i grønnsaker."
+  ],
+  "nx": "Matlaging endrer noen vitaminer, men grønnsaker beholder mye næring, og dampkoking eller kort koking bevarer enda mer.",
+  "img": [
+   "🍳",
+   "🥦",
+   "🔥"
+  ],
+  "cats": [
+   "eggs",
+   "vegetables"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Lactose intolerance is exactly the same thing as a milk allergy.",
+   "Lactose is a natural sugar found in milk.",
+   "Lactose intolerance is caused by too little of the enzyme lactase."
+  ],
+  "lie": 0,
+  "x": "A milk allergy is an immune reaction to milk proteins. Lactose intolerance is a digestive problem with milk sugar.",
+  "zh": [
+   "乳糖不耐受和牛奶过敏完全是一回事。",
+   "乳糖是牛奶里天然含有的一种糖。",
+   "乳糖不耐受是因为乳糖酶这种酶太少。"
+  ],
+  "zx": "牛奶过敏是免疫系统对牛奶蛋白的反应。乳糖不耐受则是消化牛奶中糖分的问题。",
+  "nb": [
+   "Laktoseintoleranse er akkurat det samme som melkeallergi.",
+   "Laktose er et naturlig sukker som finnes i melk.",
+   "Laktoseintoleranse skyldes for lite av enzymet laktase."
+  ],
+  "nx": "Melkeallergi er en immunreaksjon mot melkeprotein. Laktoseintoleranse er et fordøyelsesproblem med melkesukker.",
+  "img": [
+   "🥛",
+   "🍬",
+   "🧪"
+  ],
+  "cats": [
+   "dairy",
+   "sweeteners"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Olive oil is mostly unsaturated fat.",
+   "Olive oil is made from animal fat.",
+   "Oily fish such as salmon are a source of omega-3 fats."
+  ],
+  "lie": 1,
+  "x": "Olive oil is pressed from olives, which are the fruit of a tree.",
+  "zh": [
+   "橄榄油主要含不饱和脂肪。",
+   "橄榄油是用动物脂肪做的。",
+   "三文鱼这样的富含油脂的鱼是欧米伽-3脂肪的来源。"
+  ],
+  "zx": "橄榄油是用橄榄压榨出来的，橄榄是一种树上结的果实。",
+  "nb": [
+   "Olivenolje er for det meste umettet fett.",
+   "Olivenolje er laget av animalsk fett.",
+   "Fet fisk som laks er en kilde til omega-3-fett."
+  ],
+  "nx": "Olivenolje presses av oliven, som er frukten til et tre.",
+  "img": [
+   "🌳",
+   "🧴",
+   "🐟"
+  ],
+  "cats": [
+   "oils-fats",
+   "fish-seafood"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The human brain has roughly 86 billion neurons.",
+   "Learning strengthens connections between brain cells, so the brain keeps adapting.",
+   "The brain cannot form any new connections after the age of ten."
+  ],
+  "lie": 2,
+  "x": "The brain stays adaptable throughout life. This ability is called neuroplasticity.",
+  "zh": [
+   "人脑大约有860亿个神经元。",
+   "学习会加强脑细胞之间的连接，所以大脑会不断适应。",
+   "十岁以后，大脑就不能再形成任何新的连接了。"
+  ],
+  "zx": "大脑一生都保持着适应能力，这种能力叫作神经可塑性。",
+  "nb": [
+   "Menneskehjernen har omtrent 86 milliarder nevroner.",
+   "Læring styrker forbindelsene mellom hjerneceller, så hjernen fortsetter å tilpasse seg.",
+   "Hjernen kan ikke danne nye forbindelser etter ti års alder."
+  ],
+  "nx": "Hjernen forblir tilpasningsdyktig gjennom hele livet. Denne evnen kalles nevroplastisitet.",
+  "img": [
+   "🧠",
+   "📚",
+   "🔟"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Enamel can fully regrow on its own when it is damaged.",
+   "Plaque is a sticky film of bacteria on teeth.",
+   "Bacteria in plaque turn sugars into acids that can wear away enamel."
+  ],
+  "lie": 0,
+  "x": "Enamel contains no living cells, so it cannot regrow. Fluoride can help repair early damage, but lost enamel stays lost.",
+  "zh": [
+   "牙釉质受损后可以自己完全长回来。",
+   "牙菌斑是牙齿上一层黏黏的细菌薄膜。",
+   "牙菌斑里的细菌把糖变成酸，酸会侵蚀牙釉质。"
+  ],
+  "zx": "牙釉质里没有活细胞，所以不能再生。氟能帮助修复早期的损伤，但已经失去的釉质回不来了。",
+  "nb": [
+   "Emalje kan vokse helt ut igjen av seg selv når den er skadet.",
+   "Plakk er en klissete hinne av bakterier på tennene.",
+   "Bakterier i plakk gjør sukker om til syrer som kan tære på emaljen."
+  ],
+  "nx": "Emalje har ingen levende celler, så den kan ikke vokse ut igjen. Fluor kan hjelpe til å reparere tidlig skade, men tapt emalje er borte.",
+  "img": [
+   "🦷",
+   "🦠",
+   "🍬"
+  ],
+  "cats": [
+   "sweeteners"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Your body uses energy even when you are resting, which is called basal metabolic rate.",
+   "Your body uses no energy at all while you sleep.",
+   "Calories are a way of measuring the energy in food."
+  ],
+  "lie": 1,
+  "x": "Your heart, brain and breathing keep working during sleep, so your body keeps using energy.",
+  "zh": [
+   "你即使在休息时身体也在消耗能量，这叫基础代谢率。",
+   "你睡觉时身体完全不消耗能量。",
+   "卡路里是衡量食物中能量的一种方式。"
+  ],
+  "zx": "睡觉时心脏、大脑和呼吸仍在工作，所以身体还是在消耗能量。",
+  "nb": [
+   "Kroppen din bruker energi selv når du hviler, og dette kalles grunnomsetning.",
+   "Kroppen din bruker ingen energi i det hele tatt mens du sover.",
+   "Kalorier er en måte å måle energien i mat på."
+  ],
+  "nx": "Hjertet, hjernen og pusten fortsetter å jobbe mens du sover, så kroppen bruker fortsatt energi.",
+  "img": [
+   "🔋",
+   "😴",
+   "🍎"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Your fingertips have many touch receptors, so they are very sensitive.",
+   "Receptors in your skin detect touch, pressure, temperature and pain.",
+   "Touch receptors are found only in your fingertips."
+  ],
+  "lie": 2,
+  "x": "Touch receptors are spread all over your skin, though some areas have more than others.",
+  "zh": [
+   "你的指尖有很多触觉感受器，所以非常敏感。",
+   "皮肤里的感受器能感知触摸、压力、温度和疼痛。",
+   "触觉感受器只存在于你的指尖。"
+  ],
+  "zx": "触觉感受器遍布全身的皮肤，只是有些地方比别处更多。",
+  "nb": [
+   "Fingertuppene dine har mange berøringsreseptorer, så de er veldig følsomme.",
+   "Reseptorer i huden din registrerer berøring, trykk, temperatur og smerte.",
+   "Berøringsreseptorer finnes bare i fingertuppene."
+  ],
+  "nx": "Berøringsreseptorer er spredt over hele huden, men noen steder har flere enn andre.",
+  "img": [
+   "☝️",
+   "🌡️",
+   "🖐️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The urge to breathe is triggered mainly by falling oxygen levels in your blood.",
+   "The urge to breathe is triggered mainly by rising carbon dioxide levels in your blood.",
+   "Your breathing rate rises when you exercise."
+  ],
+  "lie": 0,
+  "x": "Your brain mainly monitors carbon dioxide. A rise in it makes you want to breathe, well before oxygen gets low.",
+  "zh": [
+   "想呼吸的冲动主要是由血液里氧气水平下降引起的。",
+   "想呼吸的冲动主要是由血液里二氧化碳水平上升引起的。",
+   "你运动时呼吸频率会升高。"
+  ],
+  "zx": "大脑主要监测的是二氧化碳。二氧化碳一升高，你就想呼吸，远在氧气变低之前。",
+  "nb": [
+   "Pustetrangen utløses hovedsakelig av at oksygennivået i blodet synker.",
+   "Pustetrangen utløses hovedsakelig av at karbondioksidnivået i blodet stiger.",
+   "Pustefrekvensen din øker når du trener."
+  ],
+  "nx": "Hjernen overvåker hovedsakelig karbondioksid. Når det stiger, får du lyst til å puste, lenge før oksygenet blir lavt.",
+  "img": [
+   "🎈",
+   "💨",
+   "🏃"
+  ]
+ }
+]

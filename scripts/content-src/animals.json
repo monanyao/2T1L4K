@@ -1,0 +1,2354 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A pig has feathers.",
+   "A hen lays eggs.",
+   "A cow gives us milk."
+  ],
+  "lie": 0,
+  "x": "Birds have feathers. Pigs have skin with a little hair.",
+  "zh": [
+   "小猪有羽毛。",
+   "母鸡会下蛋。",
+   "奶牛能产牛奶。"
+  ],
+  "zx": "鸟才有羽毛。小猪的身上只有一点点毛。",
+  "nb": [
+   "En gris har fjær.",
+   "En høne legger egg.",
+   "En ku gir oss melk."
+  ],
+  "nx": "Fugler har fjær. Griser har hud med litt hår.",
+  "img": [
+   "🐷",
+   "🐔",
+   "🐄"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Bunnies hop.",
+   "Turtles can fly like birds.",
+   "Ducks can swim."
+  ],
+  "lie": 1,
+  "x": "Turtles cannot fly. They walk slowly or swim.",
+  "zh": [
+   "兔子会蹦蹦跳。",
+   "乌龟能像鸟一样飞。",
+   "鸭子会游泳。"
+  ],
+  "zx": "乌龟不会飞。它们慢慢爬，或者游泳。",
+  "nb": [
+   "Kaniner hopper.",
+   "Skilpadder kan fly som fugler.",
+   "Ender kan svømme."
+  ],
+  "nx": "Skilpadder kan ikke fly. De går sakte eller svømmer.",
+  "img": [
+   "🐰",
+   "🐢",
+   "🦆"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A bird builds a nest.",
+   "A bee has wings.",
+   "A fish has fur."
+  ],
+  "lie": 2,
+  "x": "Fish have scales, not fur.",
+  "zh": [
+   "鸟会搭鸟巢。",
+   "蜜蜂有翅膀。",
+   "鱼有毛。"
+  ],
+  "zx": "鱼身上是鳞片，不是毛。",
+  "nb": [
+   "En fugl bygger rede.",
+   "En bie har vinger.",
+   "En fisk har pels."
+  ],
+  "nx": "Fisk har skjell, ikke pels.",
+  "img": [
+   "🐦",
+   "🐝",
+   "🐟"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A baby cow is a puppy.",
+   "A baby cat is a kitten.",
+   "A baby dog is a puppy."
+  ],
+  "lie": 0,
+  "x": "A baby cow is a calf. A puppy is a baby dog.",
+  "zh": [
+   "牛的宝宝叫小狗。",
+   "猫的宝宝叫小猫。",
+   "狗的宝宝叫小狗。"
+  ],
+  "zx": "小牛是奶牛的宝宝。小狗宝宝才叫小狗。",
+  "nb": [
+   "En baby-ku kalles valp.",
+   "En baby-katt kalles kattunge.",
+   "En baby-hund kalles valp."
+  ],
+  "nx": "En kalv er en baby-ku. En valp er en baby-hund.",
+  "img": [
+   "🐮",
+   "🐱",
+   "🐶"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Ants are very small.",
+   "Whales are very big.",
+   "A mouse is bigger than an elephant."
+  ],
+  "lie": 2,
+  "x": "An elephant is much bigger than a mouse.",
+  "zh": [
+   "蚂蚁非常小。",
+   "鲸鱼非常大。",
+   "老鼠比大象大。"
+  ],
+  "zx": "大象比老鼠大得多。",
+  "nb": [
+   "Maur er veldig små.",
+   "Hvaler er veldig store.",
+   "En mus er større enn en elefant."
+  ],
+  "nx": "En elefant er mye større enn en mus.",
+  "img": [
+   "🐜",
+   "🐳",
+   "🐭"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Butterflies have wings.",
+   "Ladybugs live in the sea.",
+   "Ladybugs are little bugs."
+  ],
+  "lie": 1,
+  "x": "Ladybugs live on land, often on plants and flowers.",
+  "zh": [
+   "蝴蝶有翅膀。",
+   "瓢虫住在海里。",
+   "瓢虫是小昆虫。"
+  ],
+  "zx": "瓢虫生活在陆地上，常在植物和花朵上。",
+  "nb": [
+   "Sommerfugler har vinger.",
+   "Marihøner bor i havet.",
+   "Marihøner er små insekter."
+  ],
+  "nx": "Marihøner bor på land, ofte på planter og blomster.",
+  "img": [
+   "🦋",
+   "🐞",
+   "🐞"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Rabbits lay eggs.",
+   "Sheep give us wool.",
+   "A horse can run fast."
+  ],
+  "lie": 0,
+  "x": "Rabbits do not lay eggs. They have live babies.",
+  "zh": [
+   "兔子会下蛋。",
+   "绵羊能给我们羊毛。",
+   "马能跑得很快。"
+  ],
+  "zx": "兔子不下蛋，它们直接生小兔子。",
+  "nb": [
+   "Kaniner legger egg.",
+   "Sauer gir oss ull.",
+   "En hest kan løpe fort."
+  ],
+  "nx": "Kaniner legger ikke egg. De får levende unger.",
+  "img": [
+   "🐰",
+   "🐑",
+   "🐴"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Polar bears live in hot deserts.",
+   "Whales swim in the sea.",
+   "Fish breathe with gills."
+  ],
+  "lie": 0,
+  "x": "Polar bears live in the cold Arctic, on ice and snow.",
+  "zh": [
+   "北极熊住在炎热的沙漠里。",
+   "鲸鱼在海里游。",
+   "鱼用鳃呼吸。"
+  ],
+  "zx": "北极熊住在寒冷的北极，那里有冰和雪。",
+  "nb": [
+   "Isbjørner bor i varme ørkener.",
+   "Hvaler svømmer i havet.",
+   "Fisk puster med gjeller."
+  ],
+  "nx": "Isbjørner bor i den kalde Arktis, på is og snø.",
+  "img": [
+   "🐻",
+   "🐋",
+   "🐟"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Cows eat grass.",
+   "Lions eat leaves and grass.",
+   "Caterpillars become butterflies."
+  ],
+  "lie": 1,
+  "x": "Lions eat meat. Cows and giraffes eat plants.",
+  "zh": [
+   "奶牛吃草。",
+   "狮子吃树叶和青草。",
+   "毛毛虫会变成蝴蝶。"
+  ],
+  "zx": "狮子吃肉。奶牛和长颈鹿才吃植物。",
+  "nb": [
+   "Kuer spiser gress.",
+   "Løver spiser blader og gress.",
+   "Larver blir til sommerfugler."
+  ],
+  "nx": "Løver spiser kjøtt. Kuer og sjiraffer spiser planter.",
+  "img": [
+   "🐄",
+   "🦁",
+   "🐛"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A pig says oink.",
+   "A sheep says baa.",
+   "A duck says roar."
+  ],
+  "lie": 2,
+  "x": "Ducks say quack. Lions say roar.",
+  "zh": [
+   "猪会哼哼叫。",
+   "绵羊会咩咩叫。",
+   "鸭子会吼叫。"
+  ],
+  "zx": "鸭子是嘎嘎叫。狮子才吼叫。",
+  "nb": [
+   "Griser sier grynt.",
+   "Sauer sier bæ.",
+   "Ender brøler."
+  ],
+  "nx": "Ender sier kvakk. Løver brøler.",
+  "img": [
+   "🐷",
+   "🐑",
+   "🦆"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Zebras have stripes.",
+   "Cheetahs have stripes like tigers.",
+   "Giraffes have spots."
+  ],
+  "lie": 1,
+  "x": "Cheetahs have black spots, not stripes.",
+  "zh": [
+   "斑马有条纹。",
+   "猎豹像老虎一样有条纹。",
+   "长颈鹿有斑点。"
+  ],
+  "zx": "猎豹身上是黑色斑点，不是条纹。",
+  "nb": [
+   "Sebraer har striper.",
+   "Geparder har striper som tigre.",
+   "Sjiraffer har flekker."
+  ],
+  "nx": "Geparder har svarte flekker, ikke striper.",
+  "img": [
+   "🦓",
+   "🐆",
+   "🦒"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A snail carries its home on its back.",
+   "A turtle has a shell.",
+   "A rabbit has a shell."
+  ],
+  "lie": 2,
+  "x": "Rabbits have soft fur. Turtles and snails have shells.",
+  "zh": [
+   "蜗牛把家背在背上。",
+   "乌龟有壳。",
+   "兔子有壳。"
+  ],
+  "zx": "兔子有柔软的毛。乌龟和蜗牛才有壳。",
+  "nb": [
+   "En snegl bærer huset sitt på ryggen.",
+   "En skilpadde har skall.",
+   "En kanin har skall."
+  ],
+  "nx": "Kaniner har myk pels. Skilpadder og snegler har skall.",
+  "img": [
+   "🐌",
+   "🐢",
+   "🐰"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Fish can bark.",
+   "Bees visit flowers.",
+   "Cats can purr."
+  ],
+  "lie": 0,
+  "x": "Fish cannot bark. Dogs bark.",
+  "zh": [
+   "鱼会汪汪叫。",
+   "蜜蜂会采花。",
+   "猫会发出呼噜声。"
+  ],
+  "zx": "鱼不会汪汪叫，汪汪叫的是小狗。",
+  "nb": [
+   "Fisk kan bjeffe.",
+   "Bier besøker blomster.",
+   "Katter kan spinne."
+  ],
+  "nx": "Fisk kan ikke bjeffe. Det er hunder som bjeffer.",
+  "img": [
+   "🐟",
+   "🐝",
+   "🐱"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A dog has four legs.",
+   "A cat has six legs.",
+   "A bird has two legs."
+  ],
+  "lie": 1,
+  "x": "A cat has four legs. Insects have six legs.",
+  "zh": [
+   "狗有四条腿。",
+   "猫有六条腿。",
+   "鸟有两条腿。"
+  ],
+  "zx": "猫有四条腿。昆虫才有六条腿。",
+  "nb": [
+   "En hund har fire bein.",
+   "En katt har seks bein.",
+   "En fugl har to bein."
+  ],
+  "nx": "En katt har fire bein. Insekter har seks bein.",
+  "img": [
+   "🐕",
+   "🐈",
+   "🐦"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Squirrels live under the sea.",
+   "Seahorses live in the sea.",
+   "Squirrels like to eat nuts."
+  ],
+  "lie": 0,
+  "x": "Squirrels live in trees and on land, not under the sea.",
+  "zh": [
+   "松鼠住在海底。",
+   "海马生活在海里。",
+   "松鼠爱吃坚果。"
+  ],
+  "zx": "松鼠住在树上和陆地上，不住在海底。",
+  "nb": [
+   "Ekorn bor under havet.",
+   "Sjøhester bor i havet.",
+   "Ekorn liker å spise nøtter."
+  ],
+  "nx": "Ekorn bor i trær og på land, ikke under havet.",
+  "img": [
+   "🐿️",
+   "🐟",
+   "🌰"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Bees live in a hive.",
+   "Dogs hatch from eggs.",
+   "Birds hatch from eggs."
+  ],
+  "lie": 1,
+  "x": "Dogs are born as puppies. Birds hatch from eggs.",
+  "zh": [
+   "蜜蜂住在蜂巢里。",
+   "小狗从蛋里孵出来。",
+   "小鸟从蛋里孵出来。"
+  ],
+  "zx": "小狗是妈妈生出来的。小鸟才从蛋里孵出来。",
+  "nb": [
+   "Bier bor i en bikube.",
+   "Hunder klekkes fra egg.",
+   "Fugler klekkes fra egg."
+  ],
+  "nx": "Hunder blir født som valper. Fugler klekkes fra egg.",
+  "img": [
+   "🐝",
+   "🐶",
+   "🐦"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "An octopus has eight arms.",
+   "A crab has claws.",
+   "A starfish has a long tail."
+  ],
+  "lie": 2,
+  "x": "Starfish have arms but no tail.",
+  "zh": [
+   "章鱼有八条触手。",
+   "螃蟹有大钳子。",
+   "海星有一条长尾巴。"
+  ],
+  "zx": "海星有腕，但没有尾巴。",
+  "nb": [
+   "En blekksprut har åtte armer.",
+   "En krabbe har klør.",
+   "En sjøstjerne har en lang hale."
+  ],
+  "nx": "Sjøstjerner har armer, men ingen hale.",
+  "img": [
+   "🐙",
+   "🦀",
+   "⭐"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Kangaroos hop.",
+   "A mother kangaroo has a pouch.",
+   "Kangaroos have wings."
+  ],
+  "lie": 2,
+  "x": "Kangaroos have no wings. They hop on strong back legs.",
+  "zh": [
+   "袋鼠会蹦跳。",
+   "袋鼠妈妈有育儿袋。",
+   "袋鼠有翅膀。"
+  ],
+  "zx": "袋鼠没有翅膀，它们用有力的后腿蹦跳。",
+  "nb": [
+   "Kenguruer hopper.",
+   "En kengurumor har en pose på magen.",
+   "Kenguruer har vinger."
+  ],
+  "nx": "Kenguruer har ikke vinger. De hopper på sterke bakbein.",
+  "img": [
+   "🦘",
+   "👜",
+   "🦘"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Owls say hoot.",
+   "Frogs say moo.",
+   "Horses say neigh."
+  ],
+  "lie": 1,
+  "x": "Frogs say ribbit or croak. Cows say moo.",
+  "zh": [
+   "猫头鹰会咕咕叫。",
+   "青蛙会哞哞叫。",
+   "马会嘶鸣。"
+  ],
+  "zx": "青蛙呱呱叫。奶牛才哞哞叫。",
+  "nb": [
+   "Ugler sier uhu.",
+   "Frosker sier mø.",
+   "Hester knegger."
+  ],
+  "nx": "Frosker sier kvekk. Kuer sier mø.",
+  "img": [
+   "🦉",
+   "🐸",
+   "🐴"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A baby sheep is a lamb.",
+   "A baby chicken is a chick.",
+   "A baby duck is a foal."
+  ],
+  "lie": 2,
+  "x": "A baby duck is a duckling. A foal is a baby horse.",
+  "zh": [
+   "小羊叫羊羔。",
+   "鸡的宝宝叫小鸡。",
+   "鸭子的宝宝叫小马驹。"
+  ],
+  "zx": "鸭子的宝宝叫小鸭。小马驹是马的宝宝。",
+  "nb": [
+   "En baby-sau kalles lam.",
+   "En baby-høne kalles kylling.",
+   "En baby-and kalles føll."
+  ],
+  "nx": "En andunge er en baby-and. Et føll er en baby-hest.",
+  "img": [
+   "🐑",
+   "🐥",
+   "🦆"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Snails run faster than cheetahs.",
+   "Worms live in the soil.",
+   "Snails move slowly."
+  ],
+  "lie": 0,
+  "x": "Snails are very slow. Cheetahs are the fastest land animal.",
+  "zh": [
+   "蜗牛比猎豹跑得快。",
+   "蚯蚓生活在泥土里。",
+   "蜗牛爬得很慢。"
+  ],
+  "zx": "蜗牛非常慢。猎豹是跑得最快的陆地动物。",
+  "nb": [
+   "Snegler løper fortere enn geparder.",
+   "Meitemark bor i jorda.",
+   "Snegler beveger seg sakte."
+  ],
+  "nx": "Snegler er veldig trege. Geparder er de raskeste landdyrene.",
+  "img": [
+   "🐆",
+   "🐛",
+   "🐌"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Jellyfish have strong bones.",
+   "A group of fish swimming together is called a school.",
+   "Male seahorses carry their babies in a pouch."
+  ],
+  "lie": 0,
+  "x": "Jellyfish have no bones. Their bodies are soft and mostly water.",
+  "zh": [
+   "水母有坚硬的骨头。",
+   "一群一起游的鱼叫做鱼群。",
+   "雄海马会把宝宝装在育儿袋里。"
+  ],
+  "zx": "水母没有骨头，身体柔软，大部分是水。",
+  "nb": [
+   "Maneter har sterke bein.",
+   "En gruppe fisk som svømmer sammen kalles en stim.",
+   "Hannlige sjøhester bærer ungene i en pose på magen."
+  ],
+  "nx": "Maneter har ingen bein. Kroppen er myk og for det meste vann.",
+  "img": [
+   "🌊",
+   "🐟",
+   "🐟"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A caterpillar turns into a butterfly inside a chrysalis.",
+   "Butterflies come out of their eggs with big wings.",
+   "Ants can carry things much heavier than themselves."
+  ],
+  "lie": 1,
+  "x": "Butterflies hatch as tiny caterpillars and grow wings later.",
+  "zh": [
+   "毛毛虫在蛹里变成蝴蝶。",
+   "蝴蝶从卵里出来时就有大翅膀。",
+   "蚂蚁能搬动比自己重得多的东西。"
+  ],
+  "zx": "蝴蝶从卵里孵出来时是小毛毛虫，后来才长出翅膀。",
+  "nb": [
+   "En larve blir til en sommerfugl inne i en puppe.",
+   "Sommerfugler kommer ut av eggene med store vinger.",
+   "Maur kan bære ting som er mye tyngre enn dem selv."
+  ],
+  "nx": "Sommerfugler klekkes som bitte små larver og får vinger senere.",
+  "img": [
+   "🐛",
+   "🦋",
+   "🐜"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "An elephant uses its trunk to smell and to pick things up.",
+   "A rhino's horn is made of the same material as human fingernails.",
+   "Elephants have bones in their trunks."
+  ],
+  "lie": 2,
+  "x": "An elephant's trunk has no bones. It is made of many muscles.",
+  "zh": [
+   "大象用鼻子闻气味，也用它拿东西。",
+   "犀牛的角和人的指甲是同一种物质做成的。",
+   "大象的鼻子里有骨头。"
+  ],
+  "zx": "大象的鼻子里没有骨头，它由许多肌肉组成。",
+  "nb": [
+   "En elefant bruker snabelen til å lukte og plukke opp ting.",
+   "Neshornets horn er laget av samme stoff som negler.",
+   "Elefanter har bein i snabelen."
+  ],
+  "nx": "Elefantens snabel har ingen bein. Den består av mange muskler.",
+  "img": [
+   "🐘",
+   "🦏",
+   "🐘"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "An owl can spin its head in a full circle.",
+   "Many owls hunt at night.",
+   "An owl can turn its head about three quarters of the way around."
+  ],
+  "lie": 0,
+  "x": "Owls can turn their heads about 270 degrees. That is far, but not a full circle.",
+  "zh": [
+   "猫头鹰的头能转满一整圈。",
+   "很多猫头鹰在夜里捕猎。",
+   "猫头鹰的头能转大约四分之三圈。"
+  ],
+  "zx": "猫头鹰的头能转约270度，已经很厉害，但转不了整整一圈。",
+  "nb": [
+   "En ugle kan snurre hodet en hel runde.",
+   "Mange ugler jakter om natten.",
+   "En ugle kan snu hodet omtrent tre fjerdedeler av en runde."
+  ],
+  "nx": "Ugler kan snu hodet omtrent 270 grader. Det er langt, men ikke en hel runde.",
+  "img": [
+   "🦉",
+   "🌙",
+   "🦉"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Honeybees do a waggle dance to show where flowers are.",
+   "Honeybees make honey from leaves they chew.",
+   "A honeybee hive usually has one queen."
+  ],
+  "lie": 1,
+  "x": "Bees make honey from flower nectar, not from leaves.",
+  "zh": [
+   "蜜蜂用摇摆舞告诉同伴花在哪里。",
+   "蜜蜂用嚼碎的树叶来酿蜂蜜。",
+   "一个蜂群通常只有一只蜂后。"
+  ],
+  "zx": "蜜蜂用花蜜酿蜂蜜，不是用树叶。",
+  "nb": [
+   "Honningbier danser for å vise hvor blomstene er.",
+   "Honningbier lager honning av tyggede blader.",
+   "En bikube har vanligvis én dronning."
+  ],
+  "nx": "Bier lager honning av nektar fra blomster, ikke av blader.",
+  "img": [
+   "🐝",
+   "🍃",
+   "👑"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Dolphins talk to each other with clicks and whistles.",
+   "Whales breathe air through blowholes.",
+   "Whales breathe through gills."
+  ],
+  "lie": 2,
+  "x": "Whales are mammals. They breathe air with lungs, not gills.",
+  "zh": [
+   "海豚用咔哒声和哨声互相交流。",
+   "鲸通过喷气孔呼吸空气。",
+   "鲸用鳃呼吸。"
+  ],
+  "zx": "鲸是哺乳动物，用肺呼吸空气，不用鳃。",
+  "nb": [
+   "Delfiner snakker sammen med klikk og plystring.",
+   "Hvaler puster luft gjennom blåsehull.",
+   "Hvaler puster med gjeller."
+  ],
+  "nx": "Hvaler er pattedyr. De puster luft med lunger, ikke gjeller.",
+  "img": [
+   "🐬",
+   "🐋",
+   "🐳"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Frogs have dry, scaly skin like lizards.",
+   "Frogs are amphibians.",
+   "Many frogs can take in water through their skin."
+  ],
+  "lie": 0,
+  "x": "Frogs have smooth, moist skin with no scales.",
+  "zh": [
+   "青蛙有干燥的鳞片，像蜥蜴。",
+   "青蛙是两栖动物。",
+   "很多青蛙能通过皮肤吸收水分。"
+  ],
+  "zx": "青蛙的皮肤光滑湿润，没有鳞片。",
+  "nb": [
+   "Frosker har tørr, skjellete hud som øgler.",
+   "Frosker er amfibier.",
+   "Mange frosker kan ta opp vann gjennom huden."
+  ],
+  "nx": "Frosker har glatt, fuktig hud uten skjell.",
+  "img": [
+   "🦎",
+   "🐸",
+   "💧"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Hummingbirds can hover in one spot while they drink nectar.",
+   "Hummingbirds are the biggest birds in the world.",
+   "Woodpeckers peck trees to find insects to eat."
+  ],
+  "lie": 1,
+  "x": "Hummingbirds are among the smallest birds. Ostriches are the biggest.",
+  "zh": [
+   "蜂鸟能停在空中吸花蜜。",
+   "蜂鸟是世界上最大的鸟。",
+   "啄木鸟啄树来找昆虫吃。"
+  ],
+  "zx": "蜂鸟是最小的鸟之一，最大的鸟是鸵鸟。",
+  "nb": [
+   "Kolibrier kan sveve på stedet mens de drikker nektar.",
+   "Kolibrier er verdens største fugler.",
+   "Hakkespetter hakker i trær for å finne insekter."
+  ],
+  "nx": "Kolibrier er blant de minste fuglene. Strutsen er den største.",
+  "img": [
+   "🌸",
+   "🐦",
+   "🌳"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A cow has a stomach with four parts.",
+   "A hen can lay eggs without a rooster.",
+   "Male cows give us milk."
+  ],
+  "lie": 2,
+  "x": "Only female cows make milk, after they have had a calf.",
+  "zh": [
+   "牛的胃有四个部分。",
+   "母鸡没有公鸡也能下蛋。",
+   "公牛给我们提供牛奶。"
+  ],
+  "zx": "只有母牛生了小牛后才会产奶。",
+  "nb": [
+   "En ku har en mage med fire deler.",
+   "En høne kan legge egg uten hane.",
+   "Tyrer gir oss melk."
+  ],
+  "nx": "Bare kuer lager melk, etter at de har fått en kalv.",
+  "img": [
+   "🐄",
+   "🐔",
+   "🐂"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Crocodiles are warm-blooded, just like people.",
+   "Crocodiles are reptiles.",
+   "Crocodiles lay eggs on land."
+  ],
+  "lie": 0,
+  "x": "Crocodiles are cold-blooded. Their body temperature follows their surroundings.",
+  "zh": [
+   "鳄鱼和人一样是恒温动物。",
+   "鳄鱼是爬行动物。",
+   "鳄鱼在陆地上产卵。"
+  ],
+  "zx": "鳄鱼是冷血动物，体温会随环境变化。",
+  "nb": [
+   "Krokodiller er varmblodige, akkurat som mennesker.",
+   "Krokodiller er krypdyr.",
+   "Krokodiller legger egg på land."
+  ],
+  "nx": "Krokodiller er vekselvarme. Kroppstemperaturen følger omgivelsene.",
+  "img": [
+   "🐊",
+   "🐊",
+   "🥚"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Spiders make silk inside their own bodies.",
+   "Spiders weave webs from plant fibers.",
+   "A snail leaves a trail of slime as it moves."
+  ],
+  "lie": 1,
+  "x": "Spiders make silk in special glands inside their own bodies.",
+  "zh": [
+   "蜘蛛在自己身体里制造蛛丝。",
+   "蜘蛛用植物纤维织网。",
+   "蜗牛爬行时会留下一道黏液。"
+  ],
+  "zx": "蜘蛛的蛛丝来自体内的特殊腺体。",
+  "nb": [
+   "Edderkopper lager silke inne i kroppen sin.",
+   "Edderkopper vever nett av plantefibre.",
+   "En snegl etterlater et spor av slim når den beveger seg."
+  ],
+  "nx": "Edderkopper lager silke i spesielle kjertler inne i kroppen.",
+  "img": [
+   "🕸️",
+   "🌿",
+   "🐌"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Arctic terns fly from the Arctic to the Antarctic and back each year.",
+   "Monarch butterflies travel thousands of kilometers to warmer places in winter.",
+   "Birds migrate to find places with more snow."
+  ],
+  "lie": 2,
+  "x": "Many birds migrate to find warmer weather and more food.",
+  "zh": [
+   "北极燕鸥每年从北极飞到南极再飞回来。",
+   "帝王蝶冬天会飞几千公里到温暖的地方。",
+   "鸟类迁徙是为了寻找下雪更多的地方。"
+  ],
+  "zx": "很多鸟类迁徙是为了寻找更温暖的天气和更多食物。",
+  "nb": [
+   "Rødnebbterner flyr fra Arktis til Antarktis og tilbake hvert år.",
+   "Monarksommerfugler reiser tusenvis av kilometer til varmere steder om vinteren.",
+   "Fugler trekker for å finne steder med mer snø."
+  ],
+  "nx": "Mange fugler trekker for å finne varmere vær og mer mat.",
+  "img": [
+   "🐦",
+   "🦋",
+   "❄️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Sharks have hard bone skeletons like most fish.",
+   "Sharks keep growing new teeth all their lives.",
+   "A whale shark is the largest fish in the sea."
+  ],
+  "lie": 0,
+  "x": "A shark's skeleton is made of cartilage, the same bendy stuff as your ears.",
+  "zh": [
+   "鲨鱼的骨架和大多数鱼一样是硬骨头。",
+   "鲨鱼一生都会长出新牙齿。",
+   "鲸鲨是海里最大的鱼。"
+  ],
+  "zx": "鲨鱼的骨架是软骨，像你的耳朵一样柔软可弯。",
+  "nb": [
+   "Haier har harde beinskjeletter som de fleste fisker.",
+   "Haier får nye tenner hele livet.",
+   "Hvalhaien er den største fisken i havet."
+  ],
+  "nx": "Haiens skjelett er av brusk, det samme bøyelige stoffet som i ørene dine.",
+  "img": [
+   "🦴",
+   "🦷",
+   "🦈"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Emperor penguin dads keep the egg warm on their feet.",
+   "Polar bears live at the South Pole with the penguins.",
+   "Polar bears have black skin under their fur."
+  ],
+  "lie": 1,
+  "x": "Polar bears live in the Arctic, in the north. There are none at the South Pole.",
+  "zh": [
+   "帝企鹅爸爸用脚把蛋保暖。",
+   "北极熊住在南极，和企鹅做邻居。",
+   "北极熊的毛下面是黑色的皮肤。"
+  ],
+  "zx": "北极熊住在北边的北极，南极没有北极熊。",
+  "nb": [
+   "Keiserpingvinpappaer holder egget varmt på føttene.",
+   "Isbjørner bor på Sydpolen sammen med pingvinene.",
+   "Isbjørner har svart hud under pelsen."
+  ],
+  "nx": "Isbjørner bor i Arktis i nord. Det finnes ingen ved Sydpolen.",
+  "img": [
+   "🐧",
+   "🐻",
+   "🐻"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Dogs have a much better sense of smell than people.",
+   "A rabbit's front teeth keep growing all its life.",
+   "Dogs can only see in black and white."
+  ],
+  "lie": 2,
+  "x": "Dogs can see some colors, mostly blues and yellows.",
+  "zh": [
+   "狗的嗅觉比人好得多。",
+   "兔子的门牙一辈子都在长。",
+   "狗只能看到黑白两种颜色。"
+  ],
+  "zx": "狗能看到一些颜色，主要是蓝色和黄色。",
+  "nb": [
+   "Hunder har mye bedre luktesans enn mennesker.",
+   "Fortennene til en kanin vokser hele livet.",
+   "Hunder kan bare se svart og hvitt."
+  ],
+  "nx": "Hunder ser noen farger, mest blått og gult.",
+  "img": [
+   "🐕",
+   "🐰",
+   "🐶"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Sloths are the fastest climbers in the rainforest.",
+   "Sloths spend much of their time hanging in trees.",
+   "Toucans live in tropical rainforests."
+  ],
+  "lie": 0,
+  "x": "Sloths are among the slowest mammals in the world.",
+  "zh": [
+   "树懒是雨林里爬得最快的动物。",
+   "树懒大部分时间都挂在树上。",
+   "巨嘴鸟生活在热带雨林里。"
+  ],
+  "zx": "树懒是动作最慢的哺乳动物之一。",
+  "nb": [
+   "Dovendyr er de raskeste klatrerne i regnskogen.",
+   "Dovendyr henger i trær mesteparten av tiden.",
+   "Tukaner bor i tropiske regnskoger."
+  ],
+  "nx": "Dovendyr er blant de tregeste pattedyrene i verden.",
+  "img": [
+   "🦥",
+   "🌳",
+   "🦜"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Beavers build dams with logs, sticks, and mud.",
+   "Beavers build their homes high in the tops of trees.",
+   "Beavers have wide, flat tails."
+  ],
+  "lie": 1,
+  "x": "Beavers build lodges in ponds and rivers, using sticks and mud.",
+  "zh": [
+   "河狸用木头、树枝和泥巴筑坝。",
+   "河狸把家建在高高的树顶上。",
+   "河狸有又宽又扁的尾巴。"
+  ],
+  "zx": "河狸在池塘和河里用树枝和泥巴建房子。",
+  "nb": [
+   "Bevere bygger demninger av stokker, kvister og leire.",
+   "Bevere bygger hjemmene sine høyt oppe i trær.",
+   "Bevere har brede, flate haler."
+  ],
+  "nx": "Bevere bygger bol i dammer og elver av kvister og leire.",
+  "img": [
+   "🏞️",
+   "🌳",
+   "🐾"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A herbivore eats plants.",
+   "A predator hunts other animals for food.",
+   "An omnivore eats only meat."
+  ],
+  "lie": 2,
+  "x": "Omnivores eat both plants and animals.",
+  "zh": [
+   "食草动物吃植物。",
+   "捕食者会捕猎其他动物当食物。",
+   "杂食动物只吃肉。"
+  ],
+  "zx": "杂食动物既吃植物也吃动物。",
+  "nb": [
+   "En planteeter spiser planter.",
+   "Et rovdyr jakter på andre dyr for å få mat.",
+   "En altetende spiser bare kjøtt."
+  ],
+  "nx": "Altetere spiser både planter og dyr.",
+  "img": [
+   "🐇",
+   "🦊",
+   "🐻"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A hedgehog can shoot its spines at enemies.",
+   "Hedgehogs roll into a ball when scared.",
+   "Skunks spray a smelly liquid to defend themselves."
+  ],
+  "lie": 0,
+  "x": "Hedgehogs cannot shoot their spines. They curl into a ball to stay safe.",
+  "zh": [
+   "刺猬能把刺射向敌人。",
+   "刺猬害怕时会缩成一团。",
+   "臭鼬会喷出臭臭的液体来保护自己。"
+  ],
+  "zx": "刺猬不能射刺，它们靠缩成一团来保护自己。",
+  "nb": [
+   "Pinnsvin kan skyte piggene sine mot fiender.",
+   "Pinnsvin ruller seg sammen til en ball når de er redde.",
+   "Skunker spruter en illeluktende væske for å forsvare seg."
+  ],
+  "nx": "Pinnsvin kan ikke skyte piggene. De ruller seg sammen for å beskytte seg.",
+  "img": [
+   "🦔",
+   "🦔",
+   "🦨"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Clownfish live safely among the tentacles of sea anemones.",
+   "Starfish are a type of fish.",
+   "Sea turtles lay their eggs in holes on sandy beaches."
+  ],
+  "lie": 1,
+  "x": "Starfish are not fish. They are related to sea urchins.",
+  "zh": [
+   "小丑鱼安全地住在海葵的触手之间。",
+   "海星是一种鱼。",
+   "海龟在沙滩上挖洞产卵。"
+  ],
+  "zx": "海星不是鱼，它们和海胆是亲戚。",
+  "nb": [
+   "Klovnefisk bor trygt blant tentaklene til sjøanemoner.",
+   "Sjøstjerner er en slags fisk.",
+   "Havskilpadder legger eggene sine i hull på sandstrender."
+  ],
+  "nx": "Sjøstjerner er ikke fisk. De er i slekt med sjøpiggsvin.",
+  "img": [
+   "🐠",
+   "⭐",
+   "🐢"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Wolves live and hunt in groups called packs.",
+   "Elephants live in family groups led by an older female.",
+   "A group of cows is called a pride."
+  ],
+  "lie": 2,
+  "x": "A group of cows is called a herd. A pride is a group of lions.",
+  "zh": [
+   "狼生活和捕猎都成群，叫狼群。",
+   "象群由一头年长的雌象带领。",
+   "一群奶牛叫做狮群。"
+  ],
+  "zx": "一群奶牛叫牛群，狮群才是一群狮子。",
+  "nb": [
+   "Ulver lever og jakter i grupper som kalles flokker.",
+   "Elefanter lever i familieflokker ledet av en eldre hunn.",
+   "En gruppe kuer kalles en løveflokk."
+  ],
+  "nx": "En gruppe kuer kalles en besetning. En løveflokk er en gruppe løver.",
+  "img": [
+   "🐺",
+   "🐘",
+   "🐄"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Chameleons change color only to hide from predators.",
+   "Chameleons can move each eye on its own.",
+   "A chameleon catches insects with a very fast, sticky tongue."
+  ],
+  "lie": 0,
+  "x": "They also change color to show mood, talk to each other, and control their body temperature.",
+  "zh": [
+   "变色龙只会为了躲避敌人而变色。",
+   "变色龙的两只眼睛可以各自转动。",
+   "变色龙用又快又黏的舌头捕捉昆虫。"
+  ],
+  "zx": "它们还会用变色来表达情绪、互相交流和调节体温。",
+  "nb": [
+   "Kameleoner skifter farge bare for å gjemme seg for fiender.",
+   "En kameleon kan bevege hvert øye for seg.",
+   "En kameleon fanger insekter med en veldig rask, klissete tunge."
+  ],
+  "nx": "De skifter også farge for å vise følelser, kommunisere og regulere kroppstemperaturen.",
+  "img": [
+   "🦎",
+   "👀",
+   "🐛"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "In East Africa, huge herds of wildebeest travel in search of fresh grass and water.",
+   "Salmon are born in the sea and never visit rivers.",
+   "Humpback whales swim thousands of kilometers between cold feeding areas and warm breeding waters."
+  ],
+  "lie": 1,
+  "x": "Salmon hatch in rivers, grow up in the sea, then return to rivers to lay eggs.",
+  "zh": [
+   "在东非，成群的角马为了寻找新鲜的青草和水而长途迁徙。",
+   "鲑鱼在海里出生，从不进入河流。",
+   "座头鲸会在寒冷的觅食海域和温暖的繁殖海域之间游几千公里。"
+  ],
+  "zx": "鲑鱼在河里孵化，在海里长大，之后回到河里产卵。",
+  "nb": [
+   "I Øst-Afrika vandrer store flokker av gnuer for å finne ferskt gress og vann.",
+   "Laks blir født i havet og kommer aldri inn i elver.",
+   "Knølhvaler svømmer tusenvis av kilometer mellom kalde beiteområder og varme yngleområder."
+  ],
+  "nx": "Laks klekkes i elver, vokser i havet og vender tilbake til elver for å gyte.",
+  "img": [
+   "🐂",
+   "🐟",
+   "🐋"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Snakes smell by collecting scent particles with their tongues.",
+   "Sharks can sense weak electric signals made by other animals.",
+   "Snakes have big ears and hear very well."
+  ],
+  "lie": 2,
+  "x": "Snakes have no outer ears. They mostly feel vibrations through their bodies.",
+  "zh": [
+   "蛇用舌头收集空气中的气味分子来“闻”东西。",
+   "鲨鱼能感觉到其他动物发出的微弱电信号。",
+   "蛇有大耳朵，听力非常好。"
+  ],
+  "zx": "蛇没有外耳，主要靠身体感受地面的震动。",
+  "nb": [
+   "Slanger lukter ved å samle duftpartikler med tungen.",
+   "Haier kan oppdage svake elektriske signaler fra andre dyr.",
+   "Slanger har store ører og hører veldig godt."
+  ],
+  "nx": "Slanger har ikke ytre ører. De kjenner mest vibrasjoner gjennom kroppen.",
+  "img": [
+   "🐍",
+   "🦈",
+   "👂"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Insects have bones inside their bodies, just like us.",
+   "An insect's body has three main parts: head, thorax, and abdomen.",
+   "Insects have a hard outer skeleton called an exoskeleton."
+  ],
+  "lie": 0,
+  "x": "Insects have no bones inside. Their skeleton is on the outside of their bodies.",
+  "zh": [
+   "昆虫体内有骨头，和我们一样。",
+   "昆虫的身体有三个主要部分：头、胸和腹。",
+   "昆虫外面有一层硬的外骨骼。"
+  ],
+  "zx": "昆虫体内没有骨头，它们的“骨架”长在身体外面。",
+  "nb": [
+   "Insekter har bein inni kroppen, akkurat som oss.",
+   "Kroppen til et insekt har tre hoveddeler: hode, bryst og bakkropp.",
+   "Insekter har et hardt ytre skjelett som kalles eksoskjelett."
+  ],
+  "nx": "Insekter har ikke bein inni kroppen. Skjelettet sitter utenpå.",
+  "img": [
+   "🦴",
+   "🐞",
+   "🦗"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Many birds have hollow, light bones that help them fly.",
+   "A bird's feathers are made of bone.",
+   "Owls have special feathers that let them fly almost silently."
+  ],
+  "lie": 1,
+  "x": "Feathers are made of keratin, the same material as hair and nails.",
+  "zh": [
+   "很多鸟的骨头是空心的、很轻，帮助它们飞行。",
+   "鸟的羽毛是用骨头做成的。",
+   "猫头鹰的羽毛能让它们几乎无声地飞行。"
+  ],
+  "zx": "羽毛是角蛋白做的，和头发、指甲的成分相同。",
+  "nb": [
+   "Mange fugler har hule, lette bein som hjelper dem å fly.",
+   "Fjærene til fugler er laget av bein.",
+   "Ugler har spesielle fjær som lar dem fly nesten lydløst."
+  ],
+  "nx": "Fjær er laget av keratin, samme stoff som hår og negler.",
+  "img": [
+   "🦴",
+   "🐦",
+   "🦉"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Sea otters use rocks to crack open shellfish.",
+   "Sea otters sometimes hold paws while they sleep so they do not drift apart.",
+   "Sea otters keep warm with a thick layer of blubber, like whales."
+  ],
+  "lie": 2,
+  "x": "Sea otters stay warm with extremely thick fur, not with blubber.",
+  "zh": [
+   "海獭会用石头敲开贝类。",
+   "海獭睡觉时有时会牵着爪子，这样就不会漂散。",
+   "海獭靠一层厚厚的鲸脂来保暖，就像鲸鱼一样。"
+  ],
+  "zx": "海獭靠极其浓密的毛保暖，不靠脂肪层。",
+  "nb": [
+   "Sjøoter bruker steiner til å knekke skalldyr.",
+   "Sjøoter holder av og til labbene sammen når de sover, så de ikke driver fra hverandre.",
+   "Sjøoter holder seg varme med et tykt lag spekk, som hvaler."
+  ],
+  "nx": "Sjøoter holder seg varme med ekstremt tett pels, ikke med spekk.",
+  "img": [
+   "🐚",
+   "🦦",
+   "🦦"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A snake's skin is wet and slimy.",
+   "Snakes shed their old skin as they grow.",
+   "A snake's jaws can stretch to swallow food bigger than its head."
+  ],
+  "lie": 0,
+  "x": "Snake skin is dry and covered in scales.",
+  "zh": [
+   "蛇的皮肤又湿又黏。",
+   "蛇会随着长大蜕掉旧皮。",
+   "蛇的下颌能张得很大，吞下比头还大的食物。"
+  ],
+  "zx": "蛇的皮肤是干燥的，上面覆盖着鳞片。",
+  "nb": [
+   "Huden til en slange er våt og slimete.",
+   "Slanger kaster den gamle huden når de vokser.",
+   "Kjevene til en slange kan strekke seg så den svelger mat som er større enn hodet."
+  ],
+  "nx": "Slangehud er tørr og dekket av skjell.",
+  "img": [
+   "💧",
+   "🐍",
+   "😮"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The platypus is a mammal that lays eggs.",
+   "Koalas lay eggs and keep them in a pouch.",
+   "All mammals feed their babies milk."
+  ],
+  "lie": 1,
+  "x": "Koalas give birth to tiny babies that crawl into the pouch.",
+  "zh": [
+   "鸭嘴兽是会下蛋的哺乳动物。",
+   "考拉会下蛋，并把蛋放在育儿袋里。",
+   "所有哺乳动物都会用乳汁喂养宝宝。"
+  ],
+  "zx": "考拉生下的是很小的宝宝，它们会爬进育儿袋。",
+  "nb": [
+   "Nebbdyr er et pattedyr som legger egg.",
+   "Koalaer legger egg og beholder dem i pungen.",
+   "Alle pattedyr gir ungene sine melk."
+  ],
+  "nx": "Koalaer føder bitte små unger som kryper inn i pungen.",
+  "img": [
+   "🥚",
+   "🐨",
+   "🍼"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Horses can sleep while standing up.",
+   "Cats can turn their ears in different directions to listen.",
+   "Hamsters are mostly active during the day."
+  ],
+  "lie": 2,
+  "x": "Hamsters are mostly active at night.",
+  "zh": [
+   "马可以站着睡觉。",
+   "猫的耳朵能转向不同方向来听声音。",
+   "仓鼠大多在白天活动。"
+  ],
+  "zx": "仓鼠大多在夜里活动。",
+  "nb": [
+   "Hester kan sove stående.",
+   "Katter kan snu ørene i ulike retninger for å lytte.",
+   "Hamstere er mest aktive om dagen."
+  ],
+  "nx": "Hamstere er mest aktive om natten.",
+  "img": [
+   "🐴",
+   "🐱",
+   "🐹"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Dolphins sleep with their whole brain switched off at once.",
+   "Coral reefs are built by tiny animals called polyps.",
+   "A sea sponge is an animal, not a plant."
+  ],
+  "lie": 0,
+  "x": "Dolphins rest one half of the brain at a time so they can keep breathing.",
+  "zh": [
+   "海豚睡觉时整个大脑会同时关闭。",
+   "珊瑚礁是由叫做珊瑚虫的微小动物建造的。",
+   "海绵是动物，不是植物。"
+  ],
+  "zx": "海豚一次只让一半大脑休息，这样它们才能继续浮出水面呼吸。",
+  "nb": [
+   "Delfiner sover med hele hjernen avslått på én gang.",
+   "Korallrev bygges av bittesmå dyr som kalles korallpolypper.",
+   "En svamp i havet er et dyr, ikke en plante."
+  ],
+  "nx": "Delfiner hviler én halvdel av hjernen om gangen, så de kan fortsette å puste.",
+  "img": [
+   "🐬",
+   "🐠",
+   "🧽"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Ants follow scent trails left by other ants.",
+   "Chimpanzees are monkeys with tails.",
+   "Squirrels forget some of the nuts they bury, which helps trees grow."
+  ],
+  "lie": 1,
+  "x": "Chimpanzees are apes, and apes have no tails.",
+  "zh": [
+   "蚂蚁会沿着其他蚂蚁留下的气味路线前进。",
+   "黑猩猩是有尾巴的猴子。",
+   "松鼠会忘记自己埋的一些坚果，这有助于树木生长。"
+  ],
+  "zx": "黑猩猩是猿，猿没有尾巴。",
+  "nb": [
+   "Maur følger duftspor som andre maur har lagt igjen.",
+   "Sjimpanser er apekatter med hale.",
+   "Ekorn glemmer noen av nøttene de gjemmer, og det hjelper trær å vokse."
+  ],
+  "nx": "Sjimpanser er aper, og aper har ikke hale.",
+  "img": [
+   "🐜",
+   "🐒",
+   "🐿️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Arctic foxes grow thicker, whiter fur in winter.",
+   "Fennec foxes have big ears that help them lose heat.",
+   "Wild kangaroos live on the grasslands of Africa."
+  ],
+  "lie": 2,
+  "x": "Wild kangaroos live in Australia and near New Guinea.",
+  "zh": [
+   "北极狐在冬天会长出更厚、更白的毛。",
+   "耳廓狐的大耳朵能帮助它们散热。",
+   "野生袋鼠生活在非洲的草原上。"
+  ],
+  "zx": "野生袋鼠生活在澳大利亚和附近的新几内亚。",
+  "nb": [
+   "Fjellrever får tykkere og hvitere pels om vinteren.",
+   "Ørkenrever har store ører som hjelper dem å bli kvitt varme.",
+   "Ville kenguruer lever på gressletter i Afrika."
+  ],
+  "nx": "Ville kenguruer lever i Australia og i nærheten av Ny-Guinea.",
+  "img": [
+   "🦊",
+   "🦊",
+   "🦘"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Wolves howl because they are angry at the moon.",
+   "Elephants can call to each other with sounds too low for people to hear.",
+   "Whale song can travel a long way underwater."
+  ],
+  "lie": 0,
+  "x": "Wolves howl to find each other and mark their territory, not because of the moon.",
+  "zh": [
+   "狼嚎叫是因为生月亮的气。",
+   "大象能发出人耳听不到的低频声音互相交流。",
+   "鲸的歌声能在水下传得很远。"
+  ],
+  "zx": "狼嚎叫是为了找到同伴、宣告地盘，和月亮无关。",
+  "nb": [
+   "Ulver ulyr fordi de er sinte på månen.",
+   "Elefanter kan rope til hverandre med lyder som er for lave til at mennesker kan høre dem.",
+   "Hvalesang kan høres langt under vann."
+  ],
+  "nx": "Ulver ulyr for å finne hverandre og markere revir, ikke på grunn av månen.",
+  "img": [
+   "🐺",
+   "🐘",
+   "🐋"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "In a food chain, plants are called producers because they make their own food.",
+   "A hawk is a herbivore that eats only seeds.",
+   "Decomposers, like fungi and earthworms, break down fallen leaves and old plants."
+  ],
+  "lie": 1,
+  "x": "Hawks are carnivores that hunt animals such as mice.",
+  "zh": [
+   "在食物链中，植物叫生产者，因为它们能自己制造食物。",
+   "鹰是只吃种子的食草动物。",
+   "分解者，比如真菌和蚯蚓，会分解落叶和枯萎的植物。"
+  ],
+  "zx": "鹰是肉食动物，会捕捉老鼠等小动物。",
+  "nb": [
+   "I en næringskjede kalles planter produsenter, fordi de lager sin egen mat.",
+   "En hauk er en planteeter som bare spiser frø.",
+   "Nedbrytere, som sopp og meitemark, bryter ned løv og gamle planter."
+  ],
+  "nx": "Hauker er kjøttetere som jakter på dyr som mus.",
+  "img": [
+   "🌱",
+   "🦅",
+   "🍄"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A newborn kangaroo is only about the size of a jelly bean.",
+   "A newborn foal can stand and walk within hours of birth.",
+   "A newborn kitten has wide-open eyes and can run right away."
+  ],
+  "lie": 2,
+  "x": "Kittens are born with their eyes closed. They open after about a week.",
+  "zh": [
+   "刚出生的袋鼠宝宝只有软糖豆那么大。",
+   "小马出生后几个小时就能站起来走路。",
+   "小猫出生时眼睛睁得大大的，马上就能跑。"
+  ],
+  "zx": "小猫出生时眼睛是闭着的，大约一周后才睁开。",
+  "nb": [
+   "En nyfødt kenguruunge er bare på størrelse med en gelébønne.",
+   "Et nyfødt føll kan stå og gå i løpet av noen timer etter fødselen.",
+   "En nyfødt kattunge har store åpne øyne og kan løpe med en gang."
+  ],
+  "nx": "Kattunger blir født med lukkede øyne. De åpner seg etter omtrent en uke.",
+  "img": [
+   "🦘",
+   "🐴",
+   "🐱"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "An octopus has a hard outer shell like a crab.",
+   "Some octopuses can change both their color and the texture of their skin.",
+   "Octopuses can squeeze through tiny gaps because they have no bones."
+  ],
+  "lie": 0,
+  "x": "Octopuses have soft bodies with no shell, only a hard beak.",
+  "zh": [
+   "章鱼有硬壳，像螃蟹一样。",
+   "有些章鱼能同时改变身体的颜色和皮肤的质感。",
+   "章鱼没有骨头，所以能挤过很小的缝隙。"
+  ],
+  "zx": "章鱼身体柔软，没有外壳，只有一个坚硬的喙。",
+  "nb": [
+   "En blekksprut har et hardt ytre skall som en krabbe.",
+   "Noen blekkspruter kan endre både farge og hudens struktur.",
+   "Blekkspruter kan presse seg gjennom små åpninger fordi de ikke har bein."
+  ],
+  "nx": "Blekkspruter har en myk kropp uten skall, bare et hardt nebb.",
+  "img": [
+   "🦀",
+   "🎨",
+   "🐙"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Elephant tusks are very long teeth.",
+   "Rabbits have eyes at the front of their faces and can only see ahead.",
+   "A cow has no upper front teeth."
+  ],
+  "lie": 1,
+  "x": "Rabbit eyes sit on the sides of the head, so they see almost all the way around.",
+  "zh": [
+   "象牙其实是非常长的牙齿。",
+   "兔子的眼睛长在脸的正面，只能看到前方。",
+   "奶牛没有上门牙。"
+  ],
+  "zx": "兔子的眼睛长在头的两侧，几乎能看到四周。",
+  "nb": [
+   "Støttennene til en elefant er veldig lange tenner.",
+   "Kaniner har øynene foran og kan bare se rett fram.",
+   "En ku har ingen fortenner i overkjeven."
+  ],
+  "nx": "Kaninøyne sitter på sidene av hodet, så de ser nesten hele veien rundt.",
+  "img": [
+   "🐘",
+   "🐰",
+   "🐄"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Geckos can climb walls thanks to millions of tiny hairs on their toes.",
+   "Many sea turtles return to the beaches where they hatched to lay their own eggs.",
+   "A turtle can crawl out of its shell whenever it wants."
+  ],
+  "lie": 2,
+  "x": "A turtle's shell is part of its skeleton, so it cannot take it off.",
+  "zh": [
+   "壁虎能爬墙，靠的是脚趾上数百万根细小的绒毛。",
+   "很多海龟会回到自己出生的沙滩上产卵。",
+   "乌龟想爬出壳的时候随时可以爬出来。"
+  ],
+  "zx": "乌龟的壳是骨架的一部分，不能脱下来。",
+  "nb": [
+   "Gekkoer kan klatre opp vegger takket være millioner av bittesmå hår på tærne.",
+   "Mange havskilpadder vender tilbake til stranden de klekket på for å legge egg.",
+   "En skilpadde kan krype ut av skallet når den vil."
+  ],
+  "nx": "Skallet til en skilpadde er en del av skjelettet, så den kan ikke ta det av.",
+  "img": [
+   "🦎",
+   "🏖️",
+   "🐢"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Fireflies glow because they soak up sunlight during the day.",
+   "Fireflies make light with a chemical reaction in their bodies.",
+   "Young dragonflies live underwater before they grow wings."
+  ],
+  "lie": 0,
+  "x": "Fireflies make their own light with a chemical reaction. They do not store sunlight.",
+  "zh": [
+   "萤火虫发光是因为白天吸收了阳光。",
+   "萤火虫靠体内的化学反应发光。",
+   "蜻蜓的幼虫在长出翅膀前生活在水里。"
+  ],
+  "zx": "萤火虫是靠体内的化学反应自己发光，不是储存阳光。",
+  "nb": [
+   "Ildfluer lyser fordi de suger opp sollys om dagen.",
+   "Ildfluer lager lys med en kjemisk reaksjon i kroppen.",
+   "Unge øyenstikkere lever under vann før de får vinger."
+  ],
+  "nx": "Ildfluer lager sitt eget lys med en kjemisk reaksjon. De lagrer ikke sollys.",
+  "img": [
+   "☀️",
+   "✨",
+   "🌊"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The color of an eggshell depends on the breed of the hen.",
+   "Goats like to eat metal cans because they can digest metal.",
+   "Goats have rectangular pupils."
+  ],
+  "lie": 1,
+  "x": "Goats are curious and nibble things, but they eat plants and cannot digest metal.",
+  "zh": [
+   "鸡蛋壳的颜色取决于母鸡的品种。",
+   "山羊爱吃铁罐头，因为它们能消化金属。",
+   "山羊的瞳孔是横着的长方形。"
+  ],
+  "zx": "山羊很好奇，爱啃东西，但它们吃的是植物，不能消化金属。",
+  "nb": [
+   "Fargen på eggeskallet avhenger av hønseracen.",
+   "Geiter liker å spise bokser fordi de kan fordøye metall.",
+   "Geiter har rektangulære, vannrette pupiller."
+  ],
+  "nx": "Geiter er nysgjerrige og tygger på ting, men de lever av planter og kan ikke fordøye metall.",
+  "img": [
+   "🥚",
+   "🐐",
+   "👁️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Hamsters store food in stretchy cheek pouches.",
+   "A cat's tongue is covered in tiny backward-pointing barbs.",
+   "Dogs sweat all over their bodies like people do."
+  ],
+  "lie": 2,
+  "x": "Dogs sweat only a little through their paw pads and cool down mostly by panting.",
+  "zh": [
+   "仓鼠把食物储存在有弹性的颊囊里。",
+   "猫的舌头上布满了向后的小倒刺。",
+   "狗像人一样全身出汗来降温。"
+  ],
+  "zx": "狗只有脚垫会出一点汗，主要靠喘气来降温。",
+  "nb": [
+   "Hamstere lagrer mat i tøyelige kinnposer.",
+   "Tungen til en katt er dekket av bittesmå pigger som peker bakover.",
+   "Hunder svetter over hele kroppen som mennesker."
+  ],
+  "nx": "Hunder svetter bare litt gjennom potene og kjøler seg mest ned ved å pese.",
+  "img": [
+   "🐹",
+   "🐱",
+   "🐕"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "A mother bird will abandon her chick if a human has touched it.",
+   "Cuckoos lay their eggs in the nests of other birds.",
+   "Peregrine falcons can dive at more than 300 kilometers per hour."
+  ],
+  "lie": 0,
+  "x": "Most birds have a poor sense of smell and will not abandon a chick because of human scent.",
+  "zh": [
+   "如果人摸过小鸟，鸟妈妈就会抛弃它。",
+   "杜鹃会把蛋产在别的鸟的巢里。",
+   "游隼俯冲时的速度能超过每小时300公里。"
+  ],
+  "zx": "大多数鸟的嗅觉很弱，不会因为人的气味而抛弃雏鸟。",
+  "nb": [
+   "En fuglemor forlater ungen sin hvis et menneske har rørt den.",
+   "Gjøker legger eggene sine i reir som tilhører andre fugler.",
+   "Vandrefalker kan stupe med mer enn 300 kilometer i timen."
+  ],
+  "nx": "De fleste fugler har dårlig luktesans og forlater ikke ungene sine på grunn av menneskelukt.",
+  "img": [
+   "🐦",
+   "🥚",
+   "🦅"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "A mantis shrimp can punch so fast that it makes tiny bubbles in the water.",
+   "All fish reproduce by laying eggs.",
+   "Corals live together with tiny algae that give them food and color."
+  ],
+  "lie": 1,
+  "x": "Some fish, such as guppies and many sharks, give birth to live young.",
+  "zh": [
+   "螳螂虾出拳极快，能在水中产生微小的气泡。",
+   "所有的鱼都是产卵繁殖的。",
+   "珊瑚和体内的微小藻类生活在一起，藻类给它们提供食物和颜色。"
+  ],
+  "zx": "有些鱼，比如孔雀鱼和许多鲨鱼，会直接生出活的小鱼。",
+  "nb": [
+   "En mantisreke kan slå så fort at den lager små bobler i vannet.",
+   "Alle fisker får unger ved å legge egg.",
+   "Koraller lever sammen med bittesmå alger som gir dem mat og farge."
+  ],
+  "nx": "Noen fisker, som guppy og mange haier, føder levende unger.",
+  "img": [
+   "🦐",
+   "🐟",
+   "🐠 🌿"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Birds are considered living descendants of dinosaurs.",
+   "Crocodiles are more closely related to birds than to lizards.",
+   "Humans evolved from today's chimpanzees."
+  ],
+  "lie": 2,
+  "x": "Humans and chimpanzees share a common ancestor, but we did not descend from today's chimpanzees.",
+  "zh": [
+   "鸟类被认为是恐龙的后代。",
+   "鳄鱼与鸟类的亲缘关系比与蜥蜴的更近。",
+   "人类是由现代黑猩猩进化而来的。"
+  ],
+  "zx": "人类和黑猩猩有共同的祖先，但人类不是由现在的黑猩猩进化来的。",
+  "nb": [
+   "Fugler regnes som levende etterkommere av dinosaurene.",
+   "Krokodiller er nærmere i slekt med fugler enn med øgler.",
+   "Mennesker utviklet seg fra dagens sjimpanser."
+  ],
+  "nx": "Mennesker og sjimpanser har en felles stamfar, men vi stammer ikke fra dagens sjimpanser.",
+  "img": [
+   "🦖",
+   "🐊",
+   "🐒"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Electric eels are close relatives of true eels.",
+   "An electric eel can give an electric shock of several hundred volts.",
+   "Pufferfish inflate their bodies by swallowing water."
+  ],
+  "lie": 0,
+  "x": "Electric eels are actually a kind of knifefish, not true eels.",
+  "zh": [
+   "电鳗和真正的鳗鱼亲缘关系很近。",
+   "电鳗能放出几百伏的电击。",
+   "河豚会吞水让身体膨胀。"
+  ],
+  "zx": "电鳗其实是一种裸背鱼，不是真正的鳗鱼。",
+  "nb": [
+   "Elektriske ål er nære slektninger av ekte ål.",
+   "En elektrisk ål kan gi elektriske støt på flere hundre volt.",
+   "Kulefisk blåser seg opp ved å svelge vann."
+  ],
+  "nx": "Elektriske ål er egentlig en type knivfisk, ikke ekte ål.",
+  "img": [
+   "🐟",
+   "⚡",
+   "🐡"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Bees can see ultraviolet light that humans cannot see.",
+   "The echolocation calls of most bats are low enough for people to hear.",
+   "Dogs can hear higher-pitched sounds than humans can."
+  ],
+  "lie": 1,
+  "x": "Most bat calls are ultrasound, far too high-pitched for human ears.",
+  "zh": [
+   "蜜蜂能看到人类看不见的紫外线。",
+   "大多数蝙蝠的回声定位叫声低到人类也能听见。",
+   "狗能听到比人类更高音调的声音。"
+  ],
+  "zx": "大多数蝙蝠的叫声是超声波，音调太高，人耳听不到。",
+  "nb": [
+   "Bier kan se ultrafiolett lys som mennesker ikke kan se.",
+   "Ekkolokaliseringslydene til de fleste flaggermus er lave nok til at mennesker kan høre dem.",
+   "Hunder kan høre lyder med høyere tone enn mennesker."
+  ],
+  "nx": "De fleste flaggermuslydene er ultralyd, altfor høye for menneskeører.",
+  "img": [
+   "🐝",
+   "🦇",
+   "🐕"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Clownfish can change from male to female.",
+   "Mother crocodiles carry their newly hatched babies to the water in their mouths.",
+   "An elephant pregnancy lasts about nine months, just like in humans."
+  ],
+  "lie": 2,
+  "x": "An elephant pregnancy lasts about 22 months, the longest of any land animal.",
+  "zh": [
+   "小丑鱼可以由雄性变成雌性。",
+   "鳄鱼妈妈会用嘴把刚孵出的宝宝叼到水里。",
+   "大象的怀孕期大约九个月，和人类一样。"
+  ],
+  "zx": "大象怀孕约22个月，是陆地动物中最长的。",
+  "nb": [
+   "Klovnefisk kan skifte fra hann til hunn.",
+   "Krokodillemødre bærer de nyklekte ungene sine til vannet i munnen.",
+   "Elefanter er drektige i omtrent ni måneder, akkurat som mennesker."
+  ],
+  "nx": "Elefanter er drektige i omtrent 22 måneder, lengst av alle landdyr.",
+  "img": [
+   "🐠",
+   "🐊",
+   "🐘"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "A cheetah can hold its top speed for many kilometers.",
+   "A cheetah can speed up from standing still to about 100 kilometers per hour in just a few seconds.",
+   "A cheetah's long tail helps it balance and steer while running."
+  ],
+  "lie": 0,
+  "x": "Cheetahs can only sprint in short bursts, usually a few hundred meters.",
+  "zh": [
+   "猎豹能以最高速度连续跑好几公里。",
+   "猎豹能在几秒内从静止加速到大约每小时100公里。",
+   "猎豹长长的尾巴能帮助它在奔跑时保持平衡和转向。"
+  ],
+  "zx": "猎豹只能短距离冲刺，通常只有几百米。",
+  "nb": [
+   "En gepard kan holde toppfarten i mange kilometer.",
+   "En gepard kan akselerere fra stillestående til omtrent 100 kilometer i timen på noen få sekunder.",
+   "Den lange halen til en gepard hjelper den å balansere og styre når den løper."
+  ],
+  "nx": "Geparder kan bare spurte korte strekninger, vanligvis noen hundre meter.",
+  "img": [
+   "💨",
+   "🐆",
+   "⚖️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Only female mosquitoes bite, because they need blood to make their eggs.",
+   "A dragonfly can sting you with its tail.",
+   "Termites rely on tiny microbes in their guts to digest wood."
+  ],
+  "lie": 1,
+  "x": "Dragonflies have no stinger and are harmless to people.",
+  "zh": [
+   "只有雌蚊子会叮人，因为它们需要血液来产卵。",
+   "蜻蜓会用尾巴蜇人。",
+   "白蚁依靠肠道里的微生物来消化木头。"
+  ],
+  "zx": "蜻蜓没有毒刺，对人无害。",
+  "nb": [
+   "Bare hunnmygg stikker, fordi de trenger blod for å lage egg.",
+   "En øyenstikker kan stikke deg med halen.",
+   "Termitter er avhengige av bittesmå mikrober i tarmen for å fordøye tre."
+  ],
+  "nx": "Øyenstikkere har ingen brodd og er ufarlige for mennesker.",
+  "img": [
+   "🦟",
+   "🌿",
+   "🐜"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Sea otters help protect kelp forests by eating sea urchins.",
+   "Many bats pollinate flowers and spread seeds.",
+   "Earthworms harm garden soil because they eat plant roots."
+  ],
+  "lie": 2,
+  "x": "Earthworms improve soil by mixing it and adding nutrients.",
+  "zh": [
+   "海獭吃海胆，帮助保护海带森林。",
+   "很多蝙蝠会为花朵授粉并传播种子。",
+   "蚯蚓会吃植物的根，所以对花园的土壤有害。"
+  ],
+  "zx": "蚯蚓能翻松土壤、增加养分，对土壤有益。",
+  "nb": [
+   "Sjøoter hjelper til med å beskytte tareskoger ved å spise sjøpiggsvin.",
+   "Mange flaggermus pollinerer blomster og sprer frø.",
+   "Meitemark er skadelige for hagejord fordi de spiser røttene til plantene."
+  ],
+  "nx": "Meitemark gjør jorda bedre ved å blande den og tilføre næring.",
+  "img": [
+   "🦦",
+   "🦇",
+   "🐛"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Hippos are excellent swimmers that float easily.",
+   "A hippo's closest living relatives are whales and dolphins.",
+   "Hippos spend most of the day in water and graze at night."
+  ],
+  "lie": 0,
+  "x": "Hippos are too dense to float. They walk or bounce along the bottom.",
+  "zh": [
+   "河马游泳很棒，很容易浮在水面上。",
+   "河马现存最近的亲戚是鲸和海豚。",
+   "河马白天大部分时间泡在水里，晚上出来吃草。"
+  ],
+  "zx": "河马太重，浮不起来，它们在水底行走或弹跳。",
+  "nb": [
+   "Flodhester er fantastiske svømmere som flyter lett.",
+   "Flodhestens nærmeste levende slektninger er hvaler og delfiner.",
+   "Flodhester tilbringer det meste av dagen i vann og beiter om natten."
+  ],
+  "nx": "Flodhester er for tunge til å flyte. De går eller hopper langs bunnen.",
+  "img": [
+   "🦛",
+   "🐋",
+   "🌙"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Pangolins are mammals covered in hard scales.",
+   "Porcupines can shoot their quills at enemies.",
+   "Sperm whales can dive more than a kilometer deep."
+  ],
+  "lie": 1,
+  "x": "Porcupines cannot shoot quills. The quills just come loose easily and stick in whatever touches them.",
+  "zh": [
+   "穿山甲是身上覆盖着坚硬鳞片的哺乳动物。",
+   "豪猪能把刺射向敌人。",
+   "抹香鲸能潜到超过一公里深的海里。"
+  ],
+  "zx": "豪猪不能射刺，只是刺很容易在被碰到时脱落并扎进对方身上。",
+  "nb": [
+   "Skjelldyr er pattedyr dekket av harde skjell.",
+   "Piggsvin kan skyte piggene sine mot fiender.",
+   "Spermhvaler kan dykke mer enn en kilometer ned."
+  ],
+  "nx": "Piggsvin kan ikke skyte piggene. De løsner lett og setter seg fast i det som rører dem.",
+  "img": [
+   "🐾",
+   "🦔",
+   "🐋"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The wandering albatross has the longest wingspan of any living bird.",
+   "Kiwis are flightless birds.",
+   "Kiwis are native to Australia."
+  ],
+  "lie": 2,
+  "x": "Kiwis are native only to New Zealand.",
+  "zh": [
+   "漂泊信天翁是现存鸟类中翅膀展开最宽的。",
+   "几维鸟是不会飞的鸟。",
+   "几维鸟原产于澳大利亚。"
+  ],
+  "zx": "几维鸟只原产于新西兰。",
+  "nb": [
+   "Vandrealbatrossen har det lengste vingespennet av alle levende fugler.",
+   "Kiwier er fugler som ikke kan fly.",
+   "Kiwier kommer opprinnelig fra Australia."
+  ],
+  "nx": "Kiwier er opprinnelig bare fra New Zealand.",
+  "img": [
+   "🦅",
+   "🐦",
+   "🌏"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "All snakes are venomous.",
+   "The Komodo dragon is the largest living lizard.",
+   "Some snakes can sense the body heat of their prey with special pits."
+  ],
+  "lie": 0,
+  "x": "Many snakes, such as pythons, have no venom at all.",
+  "zh": [
+   "所有的蛇都有毒。",
+   "科莫多巨蜥是现存最大的蜥蜴。",
+   "有些蛇有特殊的颊窝，能感知猎物的体温。"
+  ],
+  "zx": "很多蛇，比如蟒蛇，根本没有毒。",
+  "nb": [
+   "Alle slanger er giftige.",
+   "Komodovaranen er den største levende øglen.",
+   "Noen slanger kan registrere varmen fra byttet med spesielle groper."
+  ],
+  "nx": "Mange slanger, som pytonslanger, har ikke gift i det hele tatt.",
+  "img": [
+   "🐍",
+   "🦎",
+   "🌡️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Wild giant pandas live in the mountains of China.",
+   "A small population of wild lions lives in the Gir Forest in India.",
+   "Wild tigers live on the savannas of Africa."
+  ],
+  "lie": 1,
+  "x": "Wild tigers live in Asia, not in Africa.",
+  "zh": [
+   "野生大熊猫生活在中国的山区。",
+   "印度的吉尔森林里生活着一小群野生狮子。",
+   "野生老虎生活在非洲的稀树草原上。"
+  ],
+  "zx": "野生老虎生活在亚洲，不在非洲。",
+  "nb": [
+   "Ville pandaer lever i fjellene i Kina.",
+   "En liten bestand av ville løver lever i Gir-skogen i India.",
+   "Ville tigre lever på savannene i Afrika."
+  ],
+  "nx": "Ville tigre lever i Asia, ikke i Afrika.",
+  "img": [
+   "🐼",
+   "🦁",
+   "🐅"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Many lizards can drop their tails to escape and then grow new ones.",
+   "Earthworms have no lungs and breathe through their skin.",
+   "A starfish has a brain in the middle of its body."
+  ],
+  "lie": 2,
+  "x": "Starfish have no brain, only a nerve ring and nerves along each arm.",
+  "zh": [
+   "很多蜥蜴能断掉尾巴逃脱，之后再长出新的。",
+   "蚯蚓没有肺，用皮肤呼吸。",
+   "海星的身体中央有一个大脑。"
+  ],
+  "zx": "海星没有大脑，它们只有神经环和每条腕上的神经。",
+  "nb": [
+   "Mange øgler kan kaste halen for å rømme og får en ny.",
+   "Meitemark har ingen lunger og puster gjennom huden.",
+   "En sjøstjerne har en hjerne midt i kroppen."
+  ],
+  "nx": "Sjøstjerner har ingen hjerne, bare en nervering og nerver i hver arm.",
+  "img": [
+   "🦎",
+   "🐛",
+   "⭐"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Orcas are the biggest kind of shark.",
+   "Orcas are the largest members of the dolphin family.",
+   "Orcas live in close family groups called pods."
+  ],
+  "lie": 0,
+  "x": "Orcas are mammals and the largest dolphins, not sharks.",
+  "zh": [
+   "虎鲸是最大的鲨鱼。",
+   "虎鲸是海豚家族中体型最大的成员。",
+   "虎鲸生活在叫做鲸群的紧密家庭群体里。"
+  ],
+  "zx": "虎鲸是哺乳动物，也是最大的海豚，不是鲨鱼。",
+  "nb": [
+   "Spekkhoggere er den største typen hai.",
+   "Spekkhoggere er de største medlemmene av delfinfamilien.",
+   "Spekkhoggere lever i nære familiegrupper som kalles flokker."
+  ],
+  "nx": "Spekkhoggere er pattedyr og de største delfinene, ikke haier.",
+  "img": [
+   "🦈",
+   "🐬",
+   "🐋"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Cleaner wrasses eat parasites off larger fish.",
+   "Some ants herd aphids and collect the sweet honeydew they make.",
+   "Sea anemone stings hurt clownfish just as much as other fish."
+  ],
+  "lie": 1,
+  "x": "Clownfish are protected by a special layer of mucus, so anemone stings do not hurt them.",
+  "zh": [
+   "裂唇鱼会吃掉大鱼身上的寄生虫。",
+   "有些蚂蚁会放牧蚜虫，收集它们产生的甜蜜露。",
+   "海葵的刺对小丑鱼的伤害和对其他鱼一样大。"
+  ],
+  "zx": "小丑鱼身上有特殊的黏液层保护它们，所以不受海葵刺伤。",
+  "nb": [
+   "Rensefisker spiser parasitter fra større fisker.",
+   "Noen maur gjeter bladlus og samler den søte honningduggen de lager.",
+   "Stikkene fra sjøanemoner skader klovnefisk like mye som andre fisker."
+  ],
+  "nx": "Klovnefisk har et spesielt slimlag som beskytter dem mot stikkene.",
+  "img": [
+   "🐟",
+   "🐜",
+   "🐠"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Domestic chickens descend mostly from the red junglefowl of Southeast Asia.",
+   "Dogs are thought to be the first animals that humans domesticated.",
+   "Cats were domesticated before dogs."
+  ],
+  "lie": 2,
+  "x": "Dogs were domesticated thousands of years before cats.",
+  "zh": [
+   "家鸡主要是东南亚红原鸡的后代。",
+   "人们认为狗是人类最早驯化的动物。",
+   "猫比狗更早被人类驯化。"
+  ],
+  "zx": "狗被驯化的时间比猫早了几千年。",
+  "nb": [
+   "Tamhøns stammer hovedsakelig fra det røde junglehønset i Sørøst-Asia.",
+   "Hunder antas å være det første dyret mennesker temmet.",
+   "Katter ble tamme før hunder."
+  ],
+  "nx": "Hunder ble temmet flere tusen år før katter.",
+  "img": [
+   "🐔",
+   "🐕",
+   "🐈"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Deer keep the same antlers for their whole lives.",
+   "Both male and female reindeer grow antlers.",
+   "Antlers are made of bone."
+  ],
+  "lie": 0,
+  "x": "Deer shed their antlers and grow new ones every year, while cattle horns are permanent.",
+  "zh": [
+   "鹿一生都保留着同一对鹿角。",
+   "驯鹿的雄性和雌性都会长角。",
+   "鹿角是由骨头构成的。"
+  ],
+  "zx": "鹿每年都会脱落并重新长出鹿角，牛的角才是永久的。",
+  "nb": [
+   "Hjorter beholder de samme gevirene hele livet.",
+   "Både hanner og hunner av reinsdyr får gevir.",
+   "Gevir er laget av bein."
+  ],
+  "nx": "Hjorter feller og får nye gevir hvert år, mens kuhorn er permanente.",
+  "img": [
+   "🦌",
+   "🦌",
+   "🦴"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Every tiger has its own unique pattern of stripes.",
+   "Black panthers are their own separate species of big cat.",
+   "A black panther is usually a leopard or jaguar with dark fur."
+  ],
+  "lie": 1,
+  "x": "A black panther is a dark color form of a leopard or jaguar, not a species of its own.",
+  "zh": [
+   "每只老虎都有自己独一无二的条纹图案。",
+   "黑豹是一种独立的大型猫科动物物种。",
+   "黑豹通常是黑色毛发的豹或美洲豹。"
+  ],
+  "zx": "黑豹是豹或美洲豹的深色毛色变种，不是独立物种。",
+  "nb": [
+   "Hver tiger har sitt eget unike stripemønster.",
+   "Svarte pantere er en egen art av store katter.",
+   "En svart panter er vanligvis en leopard eller jaguar med mørk pels."
+  ],
+  "nx": "En svart panter er en mørk fargevariant av leopard eller jaguar, ikke en egen art.",
+  "img": [
+   "🐅",
+   "🐆",
+   "🐆"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Some African mole-rats live in underground colonies led by a queen.",
+   "Bar-headed geese can fly over the Himalayas.",
+   "No frog can survive being partly frozen."
+  ],
+  "lie": 2,
+  "x": "Wood frogs partly freeze in winter and thaw out again in spring.",
+  "zh": [
+   "有些非洲的鼹形鼠生活在地下群体里，由一只“女王”领导。",
+   "斑头雁能飞越喜马拉雅山。",
+   "没有任何青蛙能在被冻住的情况下存活。"
+  ],
+  "zx": "林蛙（木蛙）冬天身体会部分冻结，春天解冻后恢复。",
+  "nb": [
+   "Noen afrikanske føflekkrotter lever i underjordiske kolonier ledet av en dronning.",
+   "Stripegjess kan fly over Himalaya.",
+   "Ingen frosker kan overleve å bli delvis frosset."
+  ],
+  "nx": "Skogfrosken fryser delvis om vinteren og tiner opp om våren.",
+  "img": [
+   "🐀",
+   "🦆",
+   "🐸"
+  ]
+ }
+]

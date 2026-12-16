@@ -23,7 +23,7 @@ node --test
 ```
 
 ## Add questions
-Edit `scripts/author-content.mjs` (general topics) or `scripts/content-food.mjs` (food topics) and run `node scripts/author-content.mjs` (regenerates `data/questions/*.json`), or edit the JSON directly. Each question needs English text, a Chinese translation (inline), a Norwegian translation (`scripts/translations-nb.mjs`, keyed by question id), and `reviewStatus: "approved"` after review. A new topic needs an entry in `data/topics.json` with its `file`. See [docs/content-guidelines.md](docs/content-guidelines.md).
+Bulk questions live in `scripts/content-src/<topic>.json` (format in docs/content-authoring-brief.md; check one with `node scripts/check-src.mjs <topic>`). The older hand-written rows are in `scripts/author-content.mjs`, `scripts/content-food.mjs` and `scripts/content-minecraft.mjs`. Run `node scripts/author-content.mjs` to merge everything into `data/questions/*.json` (each topic has 100 questions), then `node scripts/validate-content.mjs` and `node scripts/build-offline.mjs`. You can also edit the JSON directly. Each question needs English text, a Chinese translation (inline), a Norwegian translation (`scripts/translations-nb.mjs`, keyed by question id), and `reviewStatus: "approved"` after review. A new topic needs an entry in `data/topics.json` with its `file`. See [docs/content-guidelines.md](docs/content-guidelines.md).
 
 Every statement needs a picture (`images`: emoji, `flag:xx` and/or `cube:name`). Flags live in `js/flags.js`. Food questions also need `categories` from `data/categories.json`.
 

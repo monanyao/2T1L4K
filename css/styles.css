@@ -198,3 +198,81 @@ body.mc .logo { border-radius: 0; filter: drop-shadow(0 3px 0 #1c1c1c); }
 body.mc .logo-btn:hover .logo { filter: drop-shadow(0 3px 0 #1c1c1c) brightness(1.12); }
 body.mc .confirm { background: #3a3a3a; color: #f5f5f5; border: 3px solid #9be564; border-radius: 0; }
 body.mc .confirm::backdrop { background: rgba(0,0,0,.7); }
+
+/* ======================================================================
+   No-scroll phone layout: every screen fits the viewport.
+   Sizes inside .app use em so app.js (fit) can shrink text via --fs when needed.
+   ====================================================================== */
+html, body { height: 100%; }
+body { height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+.top { flex: none; width: 100%; box-sizing: border-box; padding: .375rem 1rem 0; margin: 0 auto; }
+.logo-btn { width: 2.75rem; height: 2.75rem; }
+.lang-btn, .mode-btn { min-height: 2.75rem; }
+.lang-btn { min-width: 3rem; padding: 0 .75rem; }
+.mode-btn { padding: 0 .75rem 0 .5rem; font-size: .95rem; }
+.mode-btn .cube { height: 1.5rem; }
+
+.app {
+  flex: 1 1 auto; min-height: 0; width: 100%; box-sizing: border-box; margin: 0 auto;
+  display: flex; flex-direction: column; gap: .5em;
+  padding: .25rem 1rem .75rem; overflow-y: auto; /* scroll only as a last resort */
+  font-size: var(--fs, 1.125rem);
+}
+.app > * { flex: none; margin-top: 0; margin-bottom: 0; }
+.app h1 { font-size: 1.4em; margin: .1em 0 0; }
+.app h2 { font-size: 1.05em; margin: 0 0 .35em; }
+.app .lead, .app .hint { font-size: .95em; margin: 0; }
+.app p { margin: 0; }
+.app .round-no { font-size: .85em; }
+.app .footer { margin-top: auto; padding-top: .25em; }
+.app .link { min-height: 2.75rem; }
+.app > .grow, .app > .statements { flex: 1 1 auto; }
+
+/* choices (age and topic buttons) */
+.choice { min-height: 2.75rem; font-size: 1em; padding: .25em .75em; gap: .4em; }
+.choice .emoji { font-size: 1.3em; }
+.choices.ages { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: .625em; max-height: 20em; }
+.app > .grow { display: flex; flex-direction: column; }
+.choices.ages .choice { flex-direction: column; justify-content: center; text-align: center; font-size: 1.1em; min-height: 4.5rem; }
+.choices.topics { display: grid; grid-template-columns: 1fr 1fr; gap: .5em; }
+.choices.topics .choice { justify-content: flex-start; text-align: left; font-size: .95em; }
+.choices.topics .choice:first-child { grid-column: 1 / -1; }
+.choice[aria-pressed="true"]::after { margin-left: auto; }
+.age-bar { display: flex; align-items: center; justify-content: space-between; gap: .5em; }
+.age-chip { font-weight: 800; font-size: 1.05em; }
+
+/* buttons */
+.primary { margin-top: 0; min-height: 3rem; font-size: 1.05em; width: 100%; padding: .25em 1em; }
+.app > .primary:last-child, .app > .primary:nth-last-child(2) { margin-top: auto; }
+.secondary { min-height: 2.75rem; font-size: .95em; padding: .25em .5em; }
+.actions { grid-template-columns: 1fr 1fr; gap: .5em; margin: 0; }
+.actions .primary { grid-column: 1 / -1; margin-top: 0; }
+.confirm .actions { grid-template-columns: 1fr; }
+.confirm .actions .primary { margin-top: 0; }
+
+/* statements */
+.statements { display: flex; flex-direction: column; gap: .5em; margin: .125em 0; }
+.statements li { flex: 1 1 auto; display: flex; max-height: 9rem; }
+.statement { flex: 1; min-height: 3.25rem; padding: .4em .7em; gap: .6em; border-width: 2px; font-size: 1em; }
+.statement .letter { width: 1.75em; height: 1.75em; font-size: .9em; }
+.pic { min-width: 2.25rem; }
+.pic-emoji { font-size: 1.75em; }
+.flag { height: 1.2em; }
+.cube { height: 1.75em; }
+.tags { gap: .25em; }
+.tag { font-size: .8em; padding: 0 .5em; }
+.result { font-size: 1.15em; padding: .35em .6em; margin: 0; }
+.why { padding: .125em .75em .5em; }
+.why h2 { margin: .35em 0 .15em; }
+
+/* shrink steps applied by fit() */
+.app.tight .optional, .app.tighter .optional { display: none; }
+.app.tighter .pic { display: none; }
+.app.tighter .disclaimer { display: none; } /* notice stays in Credits and on other screens */
+
+@media (min-width: 40rem) { .actions { grid-template-columns: 1fr 1fr; } .primary { width: 100%; } }
+@media (max-width: 24rem) { .statement .letter { display: none; } }
+
+/* Minecraft theme for the new pieces */
+body.mc .age-chip { color: #fff; }
+body.mc .choices.ages .choice[aria-pressed="false"] { box-shadow: 0 4px 0 #1c1c1c; }

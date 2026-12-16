@@ -16,7 +16,8 @@ If these documents conflict, intent > specs > plan. Flag the conflict rather tha
 ## Pictures and Food Content
 - Every statement has a picture in `images` (emoji, `flag:xx` and/or `cube:name`). Flags are SVG in js/flags.js because emoji flags do not render on Windows. Add a flag there before using its code. Never use external image files.
 - Questions can carry `categories` from data/categories.json (fruits, vegetables, grains-cereals, beans-legumes, nuts-seeds, meat, fish-seafood, dairy, eggs, herbs-spices, mushrooms-fungi, oils-fats, sweeteners, seasonings-condiments, beverages, cuisines, dishes, plants). Food questions must have them.
-- Questions are authored in scripts/author-content.mjs and scripts/content-food.mjs; run `node scripts/author-content.mjs` to regenerate data/questions/*.json.
+- Questions: bulk files in scripts/content-src/<topic>.json (rules in docs/content-authoring-brief.md; validate with `node scripts/check-src.mjs <topic>`), older rows in scripts/author-content.mjs, content-food.mjs, content-minecraft.mjs. Run `node scripts/author-content.mjs` to regenerate data/questions/*.json (target: 100 per active topic), then validate and rebuild the offline bundle.
+- All content is AI-written and not human fact-checked: never describe it as reviewed.
 
 ## Offline bundle
 index.html works from file:// via offline/bundle.js (generated, do not edit). After any change to js/ or data/ run `node scripts/build-offline.mjs` and commit the result; CI fails if it is stale. Keep modules bundle-safe: single-line imports, unique top-level names across js/*.js, load JSON only through js/data.js (never raw fetch).
@@ -83,6 +84,7 @@ Keep `game.js` free of DOM and storage access so it stays unit-testable.
 - Announce reveal results via an `aria-live` region; manage focus after answering and on Next Round.
 - Respect `prefers-reduced-motion`; gameplay must work without audio.
 - Design portrait-first from 320 px width; no horizontal scroll; usable at 200% zoom.
+- **No scrolling on phones** (specs 5.2): screens must fit the viewport; keep sizes in em and keep fit() in js/app.js working when you add UI. Question files load lazily per mode (ensureQuestions).
 
 ## Tone of UI Copy
 Positive and curious. Wrong answers get encouragement ("Good guess! The sneaky one was..."), never shaming or harsh penalties.

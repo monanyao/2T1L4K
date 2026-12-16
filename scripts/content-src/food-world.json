@@ -1,0 +1,3050 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Sushi is a famous food from Brazil.",
+   "Croissants are a famous pastry in France.",
+   "Tacos are a famous food in Mexico."
+  ],
+  "lie": 0,
+  "x": "Sushi is famous in Japan, not Brazil.",
+  "zh": [
+   "寿司是巴西有名的食物。",
+   "羊角面包是法国有名的点心。",
+   "塔可饼是墨西哥有名的食物。"
+  ],
+  "zx": "寿司在日本很有名，不是巴西。",
+  "nb": [
+   "Sushi er en kjent mat fra Brasil.",
+   "Croissanter er et kjent bakverk i Frankrike.",
+   "Tacos er en kjent mat i Mexico."
+  ],
+  "nx": "Sushi er kjent i Japan, ikke i Brasil.",
+  "img": [
+   "🍣",
+   "🥐 flag:fr",
+   "🌮"
+  ],
+  "cats": [
+   "dishes",
+   "cuisines",
+   "grains-cereals"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Salmon is a popular fish in Norway.",
+   "Kimchi is a famous food from Italy.",
+   "Lasagna is a famous dish from Italy."
+  ],
+  "lie": 1,
+  "x": "Kimchi is famous in Korea. It is spicy cabbage.",
+  "zh": [
+   "三文鱼是挪威很受欢迎的鱼。",
+   "泡菜是意大利有名的食物。",
+   "千层面是意大利有名的菜。"
+  ],
+  "zx": "泡菜在韩国很有名，是辣辣的白菜。",
+  "nb": [
+   "Laks er en populær fisk i Norge.",
+   "Kimchi er en kjent mat fra Italia.",
+   "Lasagne er en kjent rett fra Italia."
+  ],
+  "nx": "Kimchi er kjent i Korea. Det er sterk kål.",
+  "img": [
+   "🐟 flag:no",
+   "🥬 flag:it",
+   "🍝 flag:it"
+  ],
+  "cats": [
+   "cuisines",
+   "fish-seafood",
+   "vegetables",
+   "dishes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Fondue is a famous cheese dish in Switzerland.",
+   "Dumplings are a popular food in China.",
+   "Ramen is a famous noodle soup from Norway."
+  ],
+  "lie": 2,
+  "x": "Ramen is a noodle soup from Japan.",
+  "zh": [
+   "奶酪火锅是瑞士有名的奶酪菜。",
+   "饺子是中国很受欢迎的食物。",
+   "拉面是挪威有名的汤面。"
+  ],
+  "zx": "拉面是日本的汤面。",
+  "nb": [
+   "Fondue er en kjent osterett i Sveits.",
+   "Dumplings er en populær mat i Kina.",
+   "Ramen er en kjent nudelsuppe fra Norge."
+  ],
+  "nx": "Ramen er en nudelsuppe fra Japan.",
+  "img": [
+   "🧀 flag:ch",
+   "🥟 flag:cn",
+   "🍜 flag:no"
+  ],
+  "cats": [
+   "dairy",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Chapati is a famous bread from Iceland.",
+   "Tortillas are a flat bread eaten in Mexico.",
+   "Naan is a famous flat bread in India."
+  ],
+  "lie": 0,
+  "x": "Chapati is a flat bread from India, not Iceland.",
+  "zh": [
+   "恰巴提是冰岛有名的面包。",
+   "玉米饼是墨西哥人吃的薄饼。",
+   "馕是印度有名的扁面包。"
+  ],
+  "zx": "恰巴提是印度的扁面包，不是冰岛的。",
+  "nb": [
+   "Chapati er et kjent brød fra Island.",
+   "Tortillas er et flatbrød man spiser i Mexico.",
+   "Naan er et kjent flatbrød i India."
+  ],
+  "nx": "Chapati er et flatbrød fra India, ikke fra Island.",
+  "img": [
+   "🍞 flag:is",
+   "🌮",
+   "🍞 flag:in"
+  ],
+  "cats": [
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Switzerland is famous for its chocolate.",
+   "Chocolate is made from a fish.",
+   "Belgium is famous for its chocolate too."
+  ],
+  "lie": 1,
+  "x": "Chocolate is made from cacao beans.",
+  "zh": [
+   "瑞士以巧克力闻名。",
+   "巧克力是用鱼做的。",
+   "比利时也以巧克力闻名。"
+  ],
+  "zx": "巧克力是用可可豆做的。",
+  "nb": [
+   "Sveits er kjent for sjokoladen sin.",
+   "Sjokolade lages av en fisk.",
+   "Belgia er også kjent for sjokolade."
+  ],
+  "nx": "Sjokolade lages av kakaobønner.",
+  "img": [
+   "🍫 flag:ch",
+   "🐟",
+   "🍫 flag:be"
+  ],
+  "cats": [
+   "sweeteners",
+   "cuisines",
+   "nuts-seeds"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Meatballs are a famous food in Sweden.",
+   "Fish and chips is a famous dish in the UK.",
+   "Fish and chips is a famous dish in Thailand."
+  ],
+  "lie": 2,
+  "x": "Fish and chips is a famous dish in the UK, not Thailand.",
+  "zh": [
+   "肉丸是瑞典有名的食物。",
+   "炸鱼薯条是英国有名的菜。",
+   "炸鱼薯条是泰国有名的菜。"
+  ],
+  "zx": "炸鱼薯条是英国有名的菜，不是泰国的。",
+  "nb": [
+   "Kjøttboller er en kjent mat i Sverige.",
+   "Fish and chips er en kjent rett i Storbritannia.",
+   "Fish and chips er en kjent rett i Thailand."
+  ],
+  "nx": "Fish and chips er en kjent rett i Storbritannia, ikke i Thailand.",
+  "img": [
+   "🍝 flag:se",
+   "🐟",
+   "🍟 flag:th"
+  ],
+  "cats": [
+   "meat",
+   "fish-seafood",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Pho is a famous noodle soup in Germany.",
+   "Pho is a famous noodle soup in Vietnam.",
+   "Chopsticks are often used in Japan."
+  ],
+  "lie": 0,
+  "x": "Pho is a noodle soup from Vietnam.",
+  "zh": [
+   "河粉汤是德国有名的汤面。",
+   "河粉汤是越南有名的汤面。",
+   "日本人常用筷子吃饭。"
+  ],
+  "zx": "河粉汤是越南的汤面。",
+  "nb": [
+   "Pho er en kjent nudelsuppe i Tyskland.",
+   "Pho er en kjent nudelsuppe i Vietnam.",
+   "Spisepinner brukes ofte i Japan."
+  ],
+  "nx": "Pho er en nudelsuppe fra Vietnam.",
+  "img": [
+   "🍜 flag:de",
+   "🍜 flag:vn",
+   "🥢 flag:jp"
+  ],
+  "cats": [
+   "cuisines",
+   "dishes",
+   "grains-cereals"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Gouda is a famous cheese from the Netherlands.",
+   "Brie is a famous cheese from Japan.",
+   "Parmesan is a famous cheese from Italy."
+  ],
+  "lie": 1,
+  "x": "Brie is a famous cheese from France.",
+  "zh": [
+   "高达奶酪是荷兰有名的奶酪。",
+   "布里奶酪是日本有名的奶酪。",
+   "帕尔马干酪是意大利有名的奶酪。"
+  ],
+  "zx": "布里奶酪是法国有名的奶酪。",
+  "nb": [
+   "Gouda er en kjent ost fra Nederland.",
+   "Brie er en kjent ost fra Japan.",
+   "Parmesan er en kjent ost fra Italia."
+  ],
+  "nx": "Brie er en kjent ost fra Frankrike.",
+  "img": [
+   "🧀 flag:nl",
+   "🧀 flag:jp",
+   "🧀 flag:it"
+  ],
+  "cats": [
+   "dairy",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Risotto is a creamy rice dish from Italy.",
+   "Paella is a famous rice dish in Spain.",
+   "Paella is a famous rice dish from Finland."
+  ],
+  "lie": 2,
+  "x": "Paella is a rice dish from Spain.",
+  "zh": [
+   "烩饭是意大利的奶油米饭。",
+   "西班牙海鲜饭是西班牙有名的米饭菜。",
+   "西班牙海鲜饭是芬兰有名的米饭菜。"
+  ],
+  "zx": "西班牙海鲜饭来自西班牙。",
+  "nb": [
+   "Risotto er en kremet riskrett fra Italia.",
+   "Paella er en kjent riskrett i Spania.",
+   "Paella er en kjent riskrett fra Finland."
+  ],
+  "nx": "Paella er en riskrett fra Spania.",
+  "img": [
+   "🍚 flag:it",
+   "🥘",
+   "🥘 flag:fi"
+  ],
+  "cats": [
+   "grains-cereals",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Schnitzel is a famous dish from Peru.",
+   "Pretzels are a famous baked snack in Germany.",
+   "Apple strudel is a famous pastry in Austria."
+  ],
+  "lie": 0,
+  "x": "Schnitzel is famous in Austria and Germany, not Peru.",
+  "zh": [
+   "炸肉排是秘鲁有名的菜。",
+   "椒盐卷饼是德国有名的烘焙小吃。",
+   "苹果卷是奥地利有名的点心。"
+  ],
+  "zx": "炸肉排在奥地利和德国有名，不是秘鲁。",
+  "nb": [
+   "Schnitzel er en kjent rett fra Peru.",
+   "Kringler er en kjent bakt snack i Tyskland.",
+   "Eplestrudel er et kjent bakverk i Østerrike."
+  ],
+  "nx": "Schnitzel er kjent i Østerrike og Tyskland, ikke i Peru.",
+  "img": [
+   "🍖 flag:pe",
+   "🥨 flag:de",
+   "🥧 flag:at"
+  ],
+  "cats": [
+   "grains-cereals",
+   "meat",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Gyros are a popular street food in Greece.",
+   "Greek salad is a famous dish from Japan.",
+   "Greek salad has tomatoes and feta cheese."
+  ],
+  "lie": 1,
+  "x": "Greek salad is from Greece.",
+  "zh": [
+   "旋转烤肉卷是希腊很受欢迎的街头小吃。",
+   "希腊沙拉是日本有名的菜。",
+   "希腊沙拉里有番茄和菲达奶酪。"
+  ],
+  "zx": "希腊沙拉来自希腊。",
+  "nb": [
+   "Gyros er en populær gatemat i Hellas.",
+   "Gresk salat er en kjent rett fra Japan.",
+   "Gresk salat har tomater og fetaost."
+  ],
+  "nx": "Gresk salat kommer fra Hellas.",
+  "img": [
+   "🌯 flag:gr",
+   "🥗 flag:jp",
+   "🥗"
+  ],
+  "cats": [
+   "dishes",
+   "vegetables",
+   "dairy",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Rice grows in wet fields.",
+   "Noodles can be made from rice.",
+   "Rice grows on tall trees."
+  ],
+  "lie": 2,
+  "x": "Rice grows as a grass in wet fields, not on trees.",
+  "zh": [
+   "水稻长在水田里。",
+   "面条可以用米做。",
+   "水稻长在高高的树上。"
+  ],
+  "zx": "水稻是长在水田里的草，不是长在树上。",
+  "nb": [
+   "Ris vokser i våte åkre.",
+   "Nudler kan lages av ris.",
+   "Ris vokser på høye trær."
+  ],
+  "nx": "Ris vokser som gress i våte åkre, ikke på trær.",
+  "img": [
+   "🌾",
+   "🍜",
+   "🌳"
+  ],
+  "cats": [
+   "grains-cereals",
+   "dishes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Cinnamon buns are a famous treat in Vietnam.",
+   "Heart-shaped waffles are a favorite treat in Norway.",
+   "Cinnamon buns are a favorite treat in Sweden."
+  ],
+  "lie": 0,
+  "x": "Cinnamon buns are loved in Sweden, not Vietnam.",
+  "zh": [
+   "肉桂卷是越南有名的点心。",
+   "心形华夫饼是挪威人爱吃的点心。",
+   "肉桂卷是瑞典人爱吃的点心。"
+  ],
+  "zx": "肉桂卷在瑞典很受喜爱，不是越南。",
+  "nb": [
+   "Kanelboller er en kjent godbit i Vietnam.",
+   "Hjerteformede vafler er en favoritt i Norge.",
+   "Kanelboller er en favoritt i Sverige."
+  ],
+  "nx": "Kanelboller er elsket i Sverige, ikke i Vietnam.",
+  "img": [
+   "🍞 flag:vn",
+   "🧇 flag:no",
+   "🍞 flag:se"
+  ],
+  "cats": [
+   "cuisines",
+   "grains-cereals",
+   "herbs-spices"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Green tea is a popular drink in Japan.",
+   "Lassi is a yogurt drink from Ireland.",
+   "Lassi is a yogurt drink from India."
+  ],
+  "lie": 1,
+  "x": "Lassi comes from India.",
+  "zh": [
+   "绿茶是日本很受欢迎的饮料。",
+   "拉西是爱尔兰的酸奶饮料。",
+   "拉西是印度的酸奶饮料。"
+  ],
+  "zx": "拉西来自印度。",
+  "nb": [
+   "Grønn te er en populær drikk i Japan.",
+   "Lassi er en yoghurtdrikk fra Irland.",
+   "Lassi er en yoghurtdrikk fra India."
+  ],
+  "nx": "Lassi kommer fra India.",
+  "img": [
+   "🍵 flag:jp",
+   "🥛 flag:ie",
+   "🥛 flag:in"
+  ],
+  "cats": [
+   "beverages",
+   "dairy"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Soda bread is a traditional bread in Ireland.",
+   "Potatoes are an important food in Ireland.",
+   "Soda bread is a famous bread from Thailand."
+  ],
+  "lie": 2,
+  "x": "Soda bread is a bread from Ireland.",
+  "zh": [
+   "苏打面包是爱尔兰的传统面包。",
+   "土豆是爱尔兰重要的食物。",
+   "苏打面包是泰国有名的面包。"
+  ],
+  "zx": "苏打面包来自爱尔兰。",
+  "nb": [
+   "Sodabrød er et tradisjonelt brød i Irland.",
+   "Poteter er en viktig mat i Irland.",
+   "Sodabrød er et kjent brød fra Thailand."
+  ],
+  "nx": "Sodabrød er et brød fra Irland.",
+  "img": [
+   "🍞 flag:ie",
+   "🥔 flag:ie",
+   "🍞 flag:th"
+  ],
+  "cats": [
+   "grains-cereals",
+   "vegetables",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Baklava is a sweet pastry famous in Iceland.",
+   "Baklava is a sweet pastry famous in Turkey.",
+   "Kebabs are a famous food in Turkey."
+  ],
+  "lie": 0,
+  "x": "Baklava is a sweet pastry famous in Turkey and nearby countries, not in Iceland.",
+  "zh": [
+   "果仁蜜饼是冰岛有名的甜点心。",
+   "果仁蜜饼是土耳其有名的甜点心。",
+   "烤肉串是土耳其有名的食物。"
+  ],
+  "zx": "果仁蜜饼在土耳其和附近的国家很有名，不是冰岛。",
+  "nb": [
+   "Baklava er et søtt bakverk som er kjent på Island.",
+   "Baklava er et søtt bakverk som er kjent i Tyrkia.",
+   "Kebab er en kjent mat i Tyrkia."
+  ],
+  "nx": "Baklava er et søtt bakverk som er kjent i Tyrkia og landene rundt, ikke på Island.",
+  "img": [
+   "🥮 flag:is",
+   "🥮 flag:tr",
+   "🍢 flag:tr"
+  ],
+  "cats": [
+   "dishes",
+   "nuts-seeds",
+   "sweeteners",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Goulash is a famous soup in Hungary.",
+   "Goulash is a famous soup in Peru.",
+   "Borscht is a famous red soup in Ukraine."
+  ],
+  "lie": 1,
+  "x": "Goulash is a soup from Hungary.",
+  "zh": [
+   "古拉什是匈牙利有名的汤。",
+   "古拉什是秘鲁有名的汤。",
+   "罗宋汤是乌克兰有名的红汤。"
+  ],
+  "zx": "古拉什是匈牙利的汤。",
+  "nb": [
+   "Gulasj er en kjent suppe i Ungarn.",
+   "Gulasj er en kjent suppe i Peru.",
+   "Borsjtsj er en kjent rød suppe i Ukraina."
+  ],
+  "nx": "Gulasj er en suppe fra Ungarn.",
+  "img": [
+   "🍲 flag:hu",
+   "🍲 flag:pe",
+   "🍲 flag:ua"
+  ],
+  "cats": [
+   "dishes",
+   "vegetables",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Dim sum are small bites that are famous in China.",
+   "Spring rolls are a popular food in Vietnam.",
+   "Dim sum are small bites from Norway."
+  ],
+  "lie": 2,
+  "x": "Dim sum are famous in China, not Norway.",
+  "zh": [
+   "点心是中国有名的小份美食。",
+   "春卷是越南很受欢迎的食物。",
+   "点心是挪威的小吃。"
+  ],
+  "zx": "点心在中国有名，不是挪威。",
+  "nb": [
+   "Dim sum er små biter som er kjent i Kina.",
+   "Vårruller er en populær mat i Vietnam.",
+   "Dim sum er små biter fra Norge."
+  ],
+  "nx": "Dim sum er kjent i Kina, ikke i Norge.",
+  "img": [
+   "🥟 flag:cn",
+   "🌯 flag:vn",
+   "🥟 flag:no"
+  ],
+  "cats": [
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Arepas are a famous food from Finland.",
+   "Arepas are corn cakes eaten in Colombia.",
+   "Colombia is famous for growing coffee."
+  ],
+  "lie": 0,
+  "x": "Arepas are corn cakes from South America, not Finland.",
+  "zh": [
+   "阿雷帕玉米饼是芬兰有名的食物。",
+   "阿雷帕玉米饼是哥伦比亚人吃的玉米小饼。",
+   "哥伦比亚以种咖啡闻名。"
+  ],
+  "zx": "这种玉米饼来自南美洲，不是芬兰。",
+  "nb": [
+   "Arepas er en kjent mat fra Finland.",
+   "Arepas er maiskaker som spises i Colombia.",
+   "Colombia er kjent for å dyrke kaffe."
+  ],
+  "nx": "Arepas er maiskaker fra Sør-Amerika, ikke fra Finland.",
+  "img": [
+   "🌽 flag:fi",
+   "🌽 flag:co",
+   "🌱 flag:co"
+  ],
+  "cats": [
+   "beverages",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Jollof rice is a famous dish in Nigeria.",
+   "Jollof rice is a famous dish from Denmark.",
+   "Plantains are a banana-like fruit cooked in West Africa."
+  ],
+  "lie": 1,
+  "x": "Jollof rice is a famous dish in West Africa.",
+  "zh": [
+   "焦洛夫饭是尼日利亚有名的菜。",
+   "焦洛夫饭是丹麦有名的菜。",
+   "大蕉是像香蕉的水果，西非人会煮着吃。"
+  ],
+  "zx": "焦洛夫饭在西非很有名。",
+  "nb": [
+   "Jollof-ris er en kjent rett i Nigeria.",
+   "Jollof-ris er en kjent rett fra Danmark.",
+   "Plantain er en bananlignende frukt som tilberedes i Vest-Afrika."
+  ],
+  "nx": "Jollof-ris er en kjent rett i Vest-Afrika.",
+  "img": [
+   "🍚 flag:ng",
+   "🍚 flag:dk",
+   "🍌"
+  ],
+  "cats": [
+   "grains-cereals",
+   "fruits",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Open sandwiches are famous in Denmark.",
+   "Skyr is a thick, creamy dairy food from Iceland.",
+   "Skyr is a famous food from Vietnam."
+  ],
+  "lie": 2,
+  "x": "Skyr is a thick dairy food from Iceland.",
+  "zh": [
+   "开放式三明治在丹麦很有名。",
+   "斯凯尔是冰岛的一种浓稠奶制品。",
+   "斯凯尔是越南有名的食物。"
+  ],
+  "zx": "斯凯尔是冰岛的浓稠奶制品。",
+  "nb": [
+   "Åpne smørbrød er kjent i Danmark.",
+   "Skyr er et tykt, kremet meieriprodukt fra Island.",
+   "Skyr er en kjent mat fra Vietnam."
+  ],
+  "nx": "Skyr er et tykt meieriprodukt fra Island.",
+  "img": [
+   "🥪 flag:dk",
+   "🥛 flag:is",
+   "🥛 flag:vn"
+  ],
+  "cats": [
+   "dairy",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Ceviche is a famous fish dish from Austria.",
+   "Sushi is made with rice.",
+   "Ceviche is a famous fish dish in Peru."
+  ],
+  "lie": 0,
+  "x": "Ceviche is a famous fish dish in Peru, not Austria.",
+  "zh": [
+   "酸橘汁腌鱼是奥地利有名的鱼肉菜。",
+   "寿司是用米饭做的。",
+   "酸橘汁腌鱼是秘鲁有名的鱼肉菜。"
+  ],
+  "zx": "酸橘汁腌鱼在秘鲁很有名，不是奥地利。",
+  "nb": [
+   "Ceviche er en kjent fiskerett fra Østerrike.",
+   "Sushi lages med ris.",
+   "Ceviche er en kjent fiskerett i Peru."
+  ],
+  "nx": "Ceviche er en kjent fiskerett i Peru, ikke i Østerrike.",
+  "img": [
+   "🐟 flag:at",
+   "🍣",
+   "🐟 flag:pe"
+  ],
+  "cats": [
+   "fish-seafood",
+   "dishes",
+   "grains-cereals"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Pita is a flat bread eaten in Greece.",
+   "Bagels are a flat bread with no hole.",
+   "Bagels are round bread with a hole."
+  ],
+  "lie": 1,
+  "x": "Bagels are round bread with a hole in the middle.",
+  "zh": [
+   "皮塔饼是希腊人吃的扁面包。",
+   "百吉圈是没有洞的扁面包。",
+   "百吉圈是中间有洞的圆面包。"
+  ],
+  "zx": "百吉圈是中间有洞的圆面包。",
+  "nb": [
+   "Pitabrød er et flatbrød man spiser i Hellas.",
+   "Bagels er et flatbrød uten hull.",
+   "Bagels er runde brød med hull."
+  ],
+  "nx": "Bagels er runde brød med hull i midten.",
+  "img": [
+   "🥙 flag:gr",
+   "🥯",
+   "🥯"
+  ],
+  "cats": [
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Brunost is a sweet brown cheese that is famous in Greece.",
+   "Rye bread is a very common bread in Finland.",
+   "Brunost is a sweet brown cheese that is famous in Norway."
+  ],
+  "lie": 0,
+  "x": "Brunost is a Norwegian cheese. Greece is famous for feta.",
+  "zh": [
+   "布鲁诺斯特是希腊有名的甜味棕色奶酪。",
+   "黑麦面包是芬兰非常常见的面包。",
+   "布鲁诺斯特是挪威有名的甜味棕色奶酪。"
+  ],
+  "zx": "布鲁诺斯特是挪威的奶酪。希腊以菲达奶酪闻名。",
+  "nb": [
+   "Brunost er en søt, brun ost som er kjent i Hellas.",
+   "Rugbrød er et veldig vanlig brød i Finland.",
+   "Brunost er en søt, brun ost som er kjent i Norge."
+  ],
+  "nx": "Brunost er en norsk ost. Hellas er kjent for feta.",
+  "img": [
+   "🧀 flag:gr",
+   "🍞 flag:fi",
+   "🧀 flag:no"
+  ],
+  "cats": [
+   "dairy",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Swedish meatballs are often served with lingonberry jam.",
+   "In Sweden, meatballs are traditionally served with chocolate sauce.",
+   "Danes call their pastries wienerbrød, which means Vienna bread."
+  ],
+  "lie": 1,
+  "x": "Swedish meatballs go with tart lingonberry jam, not chocolate sauce.",
+  "zh": [
+   "瑞典肉丸常配越橘果酱。",
+   "在瑞典，肉丸传统上配巧克力酱。",
+   "丹麦人把他们的酥皮点心叫作“维也纳面包”。"
+  ],
+  "zx": "瑞典肉丸配酸酸的越橘果酱，不是巧克力酱。",
+  "nb": [
+   "Svenske kjøttboller serveres ofte med tyttebærsyltetøy.",
+   "I Sverige serveres kjøttboller tradisjonelt med sjokoladesaus.",
+   "Danskene kaller bakverkene sine wienerbrød, som betyr Wien-brød."
+  ],
+  "nx": "Svenske kjøttboller spises med syrlig tyttebærsyltetøy, ikke sjokoladesaus.",
+  "img": [
+   "🍝 flag:se",
+   "🍝 flag:se",
+   "🥐 flag:dk"
+  ],
+  "cats": [
+   "meat",
+   "dishes",
+   "cuisines",
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Darjeeling and Assam in India are famous places where tea is grown.",
+   "Matcha is powdered green tea from Japan.",
+   "Matcha is a type of cheese from Japan."
+  ],
+  "lie": 2,
+  "x": "Matcha is a bright green powder made from tea leaves, not cheese.",
+  "zh": [
+   "印度的大吉岭和阿萨姆是有名的产茶地。",
+   "抹茶是日本的绿茶粉。",
+   "抹茶是日本的一种奶酪。"
+  ],
+  "zx": "抹茶是用茶叶磨成的亮绿色粉末，不是奶酪。",
+  "nb": [
+   "Darjeeling og Assam i India er kjente steder der det dyrkes te.",
+   "Matcha er grønt tepulver fra Japan.",
+   "Matcha er en type ost fra Japan."
+  ],
+  "nx": "Matcha er et lysegrønt pulver laget av teblader, ikke ost.",
+  "img": [
+   "🍵 flag:in",
+   "🍵 flag:jp",
+   "🍵 flag:jp"
+  ],
+  "cats": [
+   "beverages",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Most of the world's rice is grown in Iceland.",
+   "Sticky rice is a favorite food in Thailand.",
+   "Basmati is a long-grain rice grown in India."
+  ],
+  "lie": 0,
+  "x": "Rice needs warm, wet fields. Most of it grows in Asia, not cold Iceland.",
+  "zh": [
+   "世界上大部分的大米都种在冰岛。",
+   "糯米饭是泰国人爱吃的食物。",
+   "印度香米是印度种植的长粒米。"
+  ],
+  "zx": "水稻需要温暖潮湿的田地，大部分种在亚洲，不是寒冷的冰岛。",
+  "nb": [
+   "Det meste av verdens ris dyrkes på Island.",
+   "Klissris er en favorittmat i Thailand.",
+   "Basmati er en langkornet ris som dyrkes i India."
+  ],
+  "nx": "Ris trenger varme, våte åkre. Mest dyrkes i Asia, ikke på kalde Island.",
+  "img": [
+   "🌾 flag:is",
+   "🍚 flag:th",
+   "🍚 flag:in"
+  ],
+  "cats": [
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Sourdough bread rises with the help of wild yeast.",
+   "Injera is a spongy flatbread from Poland.",
+   "Injera is a spongy flatbread eaten in Ethiopia."
+  ],
+  "lie": 1,
+  "x": "Injera is a spongy flatbread from Ethiopia and Eritrea, not Poland.",
+  "zh": [
+   "酸面包靠野生酵母发起来。",
+   "英吉拉是波兰的海绵状扁面包。",
+   "英吉拉是埃塞俄比亚人吃的海绵状扁面包。"
+  ],
+  "zx": "英吉拉是埃塞俄比亚和厄立特里亚的扁面包，不是波兰的。",
+  "nb": [
+   "Surdeigsbrød hever ved hjelp av vill gjær.",
+   "Injera er et svampet flatbrød fra Polen.",
+   "Injera er et svampet flatbrød som spises i Etiopia."
+  ],
+  "nx": "Injera er et svampet flatbrød fra Etiopia og Eritrea, ikke fra Polen.",
+  "img": [
+   "🍞",
+   "🍞 flag:pl",
+   "🍞"
+  ],
+  "cats": [
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Gruyère is a famous cheese from Switzerland.",
+   "Mozzarella is a soft cheese famous in Italy.",
+   "Camembert is a famous cheese from Greece."
+  ],
+  "lie": 2,
+  "x": "Camembert is a famous cheese from France.",
+  "zh": [
+   "格鲁耶尔干酪是瑞士有名的奶酪。",
+   "马苏里拉是意大利有名的软奶酪。",
+   "卡芒贝尔是希腊有名的奶酪。"
+  ],
+  "zx": "卡芒贝尔是法国有名的奶酪。",
+  "nb": [
+   "Gruyère er en kjent ost fra Sveits.",
+   "Mozzarella er en myk ost som er kjent i Italia.",
+   "Camembert er en kjent ost fra Hellas."
+  ],
+  "nx": "Camembert er en kjent ost fra Frankrike.",
+  "img": [
+   "🧀 flag:ch",
+   "🧀 flag:it",
+   "🧀 flag:gr"
+  ],
+  "cats": [
+   "dairy",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Chopsticks were first used in Italy.",
+   "Chopsticks are often used for meals in Vietnam.",
+   "In Japan, people often say itadakimasu before they eat."
+  ],
+  "lie": 0,
+  "x": "Chopsticks were first used in China, thousands of years ago.",
+  "zh": [
+   "筷子最早是在意大利使用的。",
+   "越南人吃饭常用筷子。",
+   "在日本，人们吃饭前常说“我开动了”。"
+  ],
+  "zx": "筷子几千年前最早在中国使用。",
+  "nb": [
+   "Spisepinner ble først brukt i Italia.",
+   "Spisepinner brukes ofte til måltider i Vietnam.",
+   "I Japan sier folk ofte itadakimasu før de spiser."
+  ],
+  "nx": "Spisepinner ble først brukt i Kina for tusenvis av år siden.",
+  "img": [
+   "🥢 flag:it",
+   "🥢 flag:vn",
+   "🍚 flag:jp"
+  ],
+  "cats": [
+   "cuisines",
+   "grains-cereals"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Hummus is made from chickpeas.",
+   "Hummus is mostly made from oranges.",
+   "Falafel are fried balls made from chickpeas or beans."
+  ],
+  "lie": 1,
+  "x": "Hummus is a smooth dip made from mashed chickpeas.",
+  "zh": [
+   "鹰嘴豆泥是用鹰嘴豆做的。",
+   "鹰嘴豆泥主要是用橙子做的。",
+   "炸豆丸子是用鹰嘴豆或豆子做的油炸小球。"
+  ],
+  "zx": "鹰嘴豆泥是用鹰嘴豆捣成的细腻蘸酱。",
+  "nb": [
+   "Hummus lages av kikerter.",
+   "Hummus lages for det meste av appelsiner.",
+   "Falafel er friterte kuler laget av kikerter eller bønner."
+  ],
+  "nx": "Hummus er en myk dipp laget av most kikerter.",
+  "img": [
+   "🥣",
+   "🍊",
+   "🧆"
+  ],
+  "cats": [
+   "beans-legumes",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Chili peppers are an important ingredient in Mexican cooking.",
+   "Tortillas in Mexico are often made from corn.",
+   "Guacamole is made mostly from mashed bananas."
+  ],
+  "lie": 2,
+  "x": "Guacamole is made mostly from mashed avocados.",
+  "zh": [
+   "辣椒是墨西哥烹饪中的重要食材。",
+   "墨西哥的玉米饼常用玉米做成。",
+   "鳄梨酱主要是用香蕉捣成的。"
+  ],
+  "zx": "鳄梨酱主要是用牛油果捣成的。",
+  "nb": [
+   "Chilipepper er en viktig ingrediens i meksikansk mat.",
+   "Tortillaer i Mexico lages ofte av mais.",
+   "Guacamole lages for det meste av most banan."
+  ],
+  "nx": "Guacamole lages for det meste av most avokado.",
+  "img": [
+   "🌶️",
+   "🌽",
+   "🥑"
+  ],
+  "cats": [
+   "fruits",
+   "grains-cereals",
+   "herbs-spices",
+   "dishes"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Gelato is a hot soup from Italy.",
+   "Parmesan is a hard cheese that is often grated onto pasta.",
+   "Gelato is a creamy frozen dessert famous in Italy."
+  ],
+  "lie": 0,
+  "x": "Gelato is a cold, creamy treat like ice cream.",
+  "zh": [
+   "意式冰淇淋是意大利的一种热汤。",
+   "帕尔马干酪是一种硬奶酪，常被磨碎撒在意大利面上。",
+   "意式冰淇淋是意大利有名的奶油冷冻甜点。"
+  ],
+  "zx": "意式冰淇淋是像冰淇淋一样冰凉的奶油甜点。",
+  "nb": [
+   "Gelato er en varm suppe fra Italia.",
+   "Parmesan er en hard ost som ofte rives over pasta.",
+   "Gelato er en kremet, frossen dessert som er kjent i Italia."
+  ],
+  "nx": "Gelato er en kald, kremet godbit som likner på iskrem.",
+  "img": [
+   "🍲 flag:it",
+   "🧀",
+   "🍨 flag:it"
+  ],
+  "cats": [
+   "dairy",
+   "cuisines",
+   "dishes"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Stroopwafels are thin, sweet waffle cookies with caramel syrup from the Netherlands.",
+   "Stroopwafels are a famous cold soup from Italy.",
+   "Edam is a famous cheese from the Netherlands."
+  ],
+  "lie": 1,
+  "x": "Stroopwafels are sweet waffle cookies from the Netherlands.",
+  "zh": [
+   "焦糖华夫饼是荷兰的薄薄的甜华夫饼干，中间有焦糖糖浆。",
+   "焦糖华夫饼是意大利有名的冷汤。",
+   "埃丹奶酪是荷兰有名的奶酪。"
+  ],
+  "zx": "焦糖华夫饼是荷兰的甜华夫饼干。",
+  "nb": [
+   "Stroopwafels er tynne, søte vaffelkjeks med karamellsirup fra Nederland.",
+   "Stroopwafels er en kjent kald suppe fra Italia.",
+   "Edamer er en kjent ost fra Nederland."
+  ],
+  "nx": "Stroopwafels er søte vaffelkjeks fra Nederland.",
+  "img": [
+   "🧇 flag:nl",
+   "🍲 flag:it",
+   "🧀 flag:nl"
+  ],
+  "cats": [
+   "sweeteners",
+   "dairy",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Paprika is a famous spice in Hungary.",
+   "Quinoa is a grain-like seed that grows high in the Andes of Peru.",
+   "Paprika is made from ground fish bones."
+  ],
+  "lie": 2,
+  "x": "Paprika is made from dried, ground red peppers.",
+  "zh": [
+   "红辣椒粉是匈牙利有名的香料。",
+   "藜麦是一种像谷物的种子，生长在秘鲁高高的安第斯山。",
+   "红辣椒粉是用磨碎的鱼骨做的。"
+  ],
+  "zx": "红辣椒粉是用晒干磨碎的红辣椒做的。",
+  "nb": [
+   "Paprika er et kjent krydder i Ungarn.",
+   "Quinoa er et kornlignende frø som vokser høyt oppe i Andesfjellene i Peru.",
+   "Paprika lages av malte fiskebein."
+  ],
+  "nx": "Paprika lages av tørkede, malte røde paprikaer.",
+  "img": [
+   "🌶️ flag:hu",
+   "🌾 flag:pe",
+   "🐟"
+  ],
+  "cats": [
+   "herbs-spices",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Banh mi is a Vietnamese noodle soup.",
+   "Vietnamese spring rolls are often wrapped in rice paper.",
+   "Banh mi is a Vietnamese sandwich in a crusty roll."
+  ],
+  "lie": 0,
+  "x": "Banh mi is a sandwich in a crusty roll. Pho is the noodle soup.",
+  "zh": [
+   "越南面包是一种越南汤面。",
+   "越南春卷常用米纸包起来。",
+   "越南面包是用脆皮小面包做的越南三明治。"
+  ],
+  "zx": "越南面包是脆皮面包三明治。河粉才是汤面。",
+  "nb": [
+   "Banh mi er en vietnamesisk nudelsuppe.",
+   "Vietnamesiske vårruller pakkes ofte inn i rispapir.",
+   "Banh mi er en vietnamesisk sandwich i et sprøtt rundstykke."
+  ],
+  "nx": "Banh mi er en sandwich i et sprøtt rundstykke. Pho er nudelsuppen.",
+  "img": [
+   "🍜 flag:vn",
+   "🌯 flag:vn",
+   "🥖 flag:vn"
+  ],
+  "cats": [
+   "dishes",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Nasi goreng is fried rice, and it is famous in Indonesia.",
+   "Nasi goreng is a cold salad from Finland.",
+   "Satay is grilled meat on sticks and is popular in Indonesia."
+  ],
+  "lie": 1,
+  "x": "Nasi goreng is a hot fried rice dish from Indonesia.",
+  "zh": [
+   "印尼炒饭是炒米饭，在印度尼西亚很有名。",
+   "印尼炒饭是芬兰的一种凉拌沙拉。",
+   "沙爹是串在小棍上烤的肉，在印度尼西亚很受欢迎。"
+  ],
+  "zx": "印尼炒饭是印度尼西亚的热炒米饭。",
+  "nb": [
+   "Nasi goreng er stekt ris og er kjent i Indonesia.",
+   "Nasi goreng er en kald salat fra Finland.",
+   "Satay er grillet kjøtt på pinner og er populært i Indonesia."
+  ],
+  "nx": "Nasi goreng er en varm stekt riskrett fra Indonesia.",
+  "img": [
+   "🍚 flag:id",
+   "🥗 flag:fi",
+   "🍢 flag:id"
+  ],
+  "cats": [
+   "grains-cereals",
+   "meat",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Souvlaki are meat skewers that are popular in Greece.",
+   "Olive oil is very important in Greek cooking.",
+   "Greece is the world's biggest maker of maple syrup."
+  ],
+  "lie": 2,
+  "x": "Most maple syrup comes from Canada, where maple trees grow.",
+  "zh": [
+   "烤肉串是希腊很受欢迎的串烤肉。",
+   "橄榄油在希腊烹饪中非常重要。",
+   "希腊是世界上最大的枫糖浆生产国。"
+  ],
+  "zx": "大部分枫糖浆来自生长枫树的加拿大。",
+  "nb": [
+   "Souvlaki er kjøttspyd som er populære i Hellas.",
+   "Olivenolje er veldig viktig i gresk matlaging.",
+   "Hellas er verdens største produsent av lønnesirup."
+  ],
+  "nx": "Det meste av lønnesirupen kommer fra Canada, der lønnetrær vokser.",
+  "img": [
+   "🍢 flag:gr",
+   "🌿 flag:gr",
+   "🍁 flag:gr"
+  ],
+  "cats": [
+   "meat",
+   "oils-fats",
+   "sweeteners",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Mooncakes are a special Midsummer treat in Sweden.",
+   "Many families in China eat dumplings at Lunar New Year.",
+   "Chinese families eat mooncakes to celebrate the Mid-Autumn Festival."
+  ],
+  "lie": 0,
+  "x": "Mooncakes are for the Mid-Autumn Festival in China, not Midsummer in Sweden.",
+  "zh": [
+   "月饼是瑞典夏至节的特别点心。",
+   "中国许多家庭在春节吃饺子。",
+   "中国人家庭吃月饼来庆祝中秋节。"
+  ],
+  "zx": "月饼是中国中秋节的点心，不是瑞典夏至节的。",
+  "nb": [
+   "Månekaker er en spesiell godbit til sankthans i Sverige.",
+   "Mange familier i Kina spiser dumplings til kinesisk nyttår.",
+   "Kinesiske familier spiser månekaker for å feire midthøstfestivalen."
+  ],
+  "nx": "Månekaker hører til midthøstfestivalen i Kina, ikke til midtsommer i Sverige.",
+  "img": [
+   "🥮 flag:se",
+   "🥟 flag:cn",
+   "🥮 flag:cn"
+  ],
+  "cats": [
+   "cuisines",
+   "dishes",
+   "sweeteners"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Pão de queijo is a small cheese bread loved in Brazil.",
+   "Feijoada is a Brazilian dessert made of ice cream.",
+   "Açaí is a purple berry that grows on palm trees in Brazil."
+  ],
+  "lie": 1,
+  "x": "Feijoada is a hearty stew of black beans and meat, not a dessert.",
+  "zh": [
+   "奶酪面包球是巴西人喜爱的小奶酪面包。",
+   "黑豆炖肉是用冰淇淋做的巴西甜点。",
+   "阿萨伊是长在巴西棕榈树上的紫色浆果。"
+  ],
+  "zx": "黑豆炖肉是用黑豆和肉做的丰盛炖菜，不是甜点。",
+  "nb": [
+   "Pão de queijo er et lite ostebrød som er elsket i Brasil.",
+   "Feijoada er en brasiliansk dessert laget av iskrem.",
+   "Açaí er et lilla bær som vokser på palmetrær i Brasil."
+  ],
+  "nx": "Feijoada er en mettende gryte med svarte bønner og kjøtt, ikke en dessert.",
+  "img": [
+   "🧀",
+   "🍨",
+   "🍇"
+  ],
+  "cats": [
+   "dairy",
+   "fruits",
+   "beans-legumes",
+   "dishes"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Maple syrup is a famous treat from Canada.",
+   "Maple syrup is made by boiling down the sap of maple trees.",
+   "Maple syrup is made by boiling down milk."
+  ],
+  "lie": 2,
+  "x": "Maple syrup comes from the sap of maple trees, not milk.",
+  "zh": [
+   "枫糖浆是加拿大有名的甜食。",
+   "枫糖浆是把枫树的树汁熬浓做成的。",
+   "枫糖浆是把牛奶熬浓做成的。"
+  ],
+  "zx": "枫糖浆来自枫树的树汁，不是牛奶。",
+  "nb": [
+   "Lønnesirup er en kjent godbit fra Canada.",
+   "Lønnesirup lages ved å koke inn saften fra lønnetrær.",
+   "Lønnesirup lages ved å koke inn melk."
+  ],
+  "nx": "Lønnesirup kommer fra saften i lønnetrær, ikke fra melk.",
+  "img": [
+   "🍁",
+   "🌳",
+   "🥛"
+  ],
+  "cats": [
+   "sweeteners",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Cepelinai are potato dumplings that are famous in Nigeria.",
+   "Dark rye bread is very popular in Estonia.",
+   "Cepelinai are big potato dumplings that are famous in Lithuania."
+  ],
+  "lie": 0,
+  "x": "Cepelinai are potato dumplings from Lithuania.",
+  "zh": [
+   "齐柏林土豆团是尼日利亚有名的土豆团子。",
+   "黑麦面包在爱沙尼亚非常受欢迎。",
+   "齐柏林土豆团是立陶宛有名的大土豆团子。"
+  ],
+  "zx": "齐柏林土豆团来自立陶宛。",
+  "nb": [
+   "Cepelinai er potetboller som er kjent i Nigeria.",
+   "Mørkt rugbrød er veldig populært i Estland.",
+   "Cepelinai er store potetboller som er kjent i Litauen."
+  ],
+  "nx": "Cepelinai er potetboller fra Litauen.",
+  "img": [
+   "🥔 flag:ng",
+   "🍞 flag:ee",
+   "🥔 flag:lt"
+  ],
+  "cats": [
+   "vegetables",
+   "grains-cereals",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Banitsa is a flaky cheese pastry popular in Bulgaria.",
+   "Banitsa is a flaky pastry that is famous in Japan.",
+   "Bulgarian yogurt is famous around the world."
+  ],
+  "lie": 1,
+  "x": "Banitsa is a cheese pastry from Bulgaria, not Japan.",
+  "zh": [
+   "班尼察是保加利亚很受欢迎的酥皮奶酪点心。",
+   "班尼察是日本有名的酥皮点心。",
+   "保加利亚酸奶闻名全世界。"
+  ],
+  "zx": "班尼察是保加利亚的奶酪酥饼，不是日本的。",
+  "nb": [
+   "Banitsa er et flaket ostebakverk som er populært i Bulgaria.",
+   "Banitsa er et flakete bakverk som er kjent i Japan.",
+   "Bulgarsk yoghurt er kjent over hele verden."
+  ],
+  "nx": "Banitsa er et ostebakverk fra Bulgaria, ikke fra Japan.",
+  "img": [
+   "🥐 flag:bg",
+   "🥐 flag:jp",
+   "🥛 flag:bg"
+  ],
+  "cats": [
+   "dairy",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Sachertorte is a famous chocolate cake from Austria.",
+   "Wiener schnitzel is a thin breaded cutlet famous in Austria.",
+   "Sachertorte is a famous chocolate cake from Peru."
+  ],
+  "lie": 2,
+  "x": "Sachertorte is a chocolate cake from Vienna, Austria.",
+  "zh": [
+   "萨赫蛋糕是奥地利有名的巧克力蛋糕。",
+   "维也纳炸肉排是奥地利有名的裹面包屑薄肉排。",
+   "萨赫蛋糕是秘鲁有名的巧克力蛋糕。"
+  ],
+  "zx": "萨赫蛋糕是奥地利维也纳的巧克力蛋糕。",
+  "nb": [
+   "Sachertorte er en kjent sjokoladekake fra Østerrike.",
+   "Wienerschnitzel er en tynn panert kotelett som er kjent i Østerrike.",
+   "Sachertorte er en kjent sjokoladekake fra Peru."
+  ],
+  "nx": "Sachertorte er en sjokoladekake fra Wien i Østerrike.",
+  "img": [
+   "🍰 flag:at",
+   "🍖 flag:at",
+   "🍰 flag:pe"
+  ],
+  "cats": [
+   "sweeteners",
+   "meat",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Blini are thick cold soups from Russia.",
+   "Pelmeni are small dumplings that are popular in Russia.",
+   "Blini are thin pancakes eaten in Russia."
+  ],
+  "lie": 0,
+  "x": "Blini are thin pancakes, not soups.",
+  "zh": [
+   "布利尼是俄罗斯的浓稠冷汤。",
+   "佩梅尼是俄罗斯很受欢迎的小饺子。",
+   "布利尼是俄罗斯人吃的薄煎饼。"
+  ],
+  "zx": "布利尼是薄煎饼，不是汤。",
+  "nb": [
+   "Blinier er tykke kalde supper fra Russland.",
+   "Pelmeni er små dumplings som er populære i Russland.",
+   "Blinier er tynne pannekaker som spises i Russland."
+  ],
+  "nx": "Blinier er tynne pannekaker, ikke supper.",
+  "img": [
+   "🍲 flag:ru",
+   "🥟 flag:ru",
+   "🥞 flag:ru"
+  ],
+  "cats": [
+   "dishes",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Turkish delight is a soft, sweet treat that is famous in Turkey.",
+   "Simit is an ice cream sold on the streets of Turkey.",
+   "Simit is a ring of bread covered in sesame seeds, sold in Turkey."
+  ],
+  "lie": 1,
+  "x": "Simit is a ring of bread covered in sesame seeds, not ice cream.",
+  "zh": [
+   "土耳其软糖是土耳其有名的软软甜食。",
+   "西米特是土耳其街头卖的冰淇淋。",
+   "西米特是裹着芝麻的面包圈，在土耳其有售。"
+  ],
+  "zx": "西米特是裹着芝麻的面包圈，不是冰淇淋。",
+  "nb": [
+   "Turkish delight er en myk, søt godbit som er kjent i Tyrkia.",
+   "Simit er en iskrem som selges på gatene i Tyrkia.",
+   "Simit er en brødring dekket med sesamfrø som selges i Tyrkia."
+  ],
+  "nx": "Simit er en brødring med sesamfrø, ikke iskrem.",
+  "img": [
+   "🍬 flag:tr",
+   "🍦 flag:tr",
+   "🥯 flag:tr"
+  ],
+  "cats": [
+   "sweeteners",
+   "grains-cereals",
+   "nuts-seeds",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Coffee plants first grew wild in Brazil.",
+   "Bananas were first farmed in Southeast Asia and nearby islands.",
+   "Maize (corn) was first farmed in what is now Mexico."
+  ],
+  "lie": 0,
+  "x": "Coffee plants first grew wild in Ethiopia. Brazil became a big grower later.",
+  "zh": [
+   "咖啡树最早野生在巴西。",
+   "香蕉最早是在东南亚和附近的岛屿种植的。",
+   "玉米最早是在今天的墨西哥一带种植的。"
+  ],
+  "zx": "咖啡树最早野生在埃塞俄比亚，巴西是后来才成为大产地的。",
+  "nb": [
+   "Kaffeplanter vokste først vilt i Brasil.",
+   "Bananer ble først dyrket i Sørøst-Asia og på øyene i nærheten.",
+   "Mais ble først dyrket i det som i dag er Mexico."
+  ],
+  "nx": "Kaffeplanter vokste først vilt i Etiopia. Brasil ble en stor produsent senere.",
+  "img": [
+   "☕",
+   "🍌",
+   "🌽"
+  ],
+  "cats": [
+   "grains-cereals",
+   "fruits",
+   "beverages",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Norway sells a huge amount of farmed salmon to other countries.",
+   "Norway is the world's biggest grower of bananas.",
+   "Lefse is a soft, thin flatbread from Norway that is often made with potato."
+  ],
+  "lie": 1,
+  "x": "Norway is too cold for bananas. It is famous for its salmon and other seafood.",
+  "zh": [
+   "挪威向其他国家出口大量养殖三文鱼。",
+   "挪威是世界上最大的香蕉种植国。",
+   "莱夫瑟是挪威的一种柔软的薄饼，常用土豆做成。"
+  ],
+  "zx": "挪威太冷，种不了香蕉。它以三文鱼和其他海鲜闻名。",
+  "nb": [
+   "Norge selger store mengder oppdrettslaks til andre land.",
+   "Norge er verdens største bananprodusent.",
+   "Lefse er et mykt, tynt flatbrød fra Norge som ofte lages med potet."
+  ],
+  "nx": "Norge er for kaldt for bananer. Landet er kjent for laks og annen sjømat.",
+  "img": [
+   "🐟 flag:no",
+   "🍌 flag:no",
+   "🍞 flag:no"
+  ],
+  "cats": [
+   "fish-seafood",
+   "grains-cereals",
+   "vegetables",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Karelian pies are rice-filled pastries from Finland.",
+   "People in Finland are among the biggest coffee drinkers per person in the world.",
+   "Karelian pies are Finnish pastries filled with chocolate cream."
+  ],
+  "lie": 2,
+  "x": "Karelian pies have a rye crust and a filling of rice porridge, not chocolate.",
+  "zh": [
+   "卡累利阿馅饼是芬兰的米饭馅点心。",
+   "按人均计算，芬兰人是世界上喝咖啡最多的人群之一。",
+   "卡累利阿馅饼是芬兰的巧克力奶油馅点心。"
+  ],
+  "zx": "卡累利阿馅饼是黑麦皮包着米粥馅，不是巧克力。",
+  "nb": [
+   "Karjalapiirakka er risfylte bakverk fra Finland.",
+   "Folk i Finland er blant de største kaffedrikkerne per innbygger i verden.",
+   "Karjalapiirakka er finske bakverk fylt med sjokoladekrem."
+  ],
+  "nx": "Karjalapiirakka har en rugskorpe og et fyll av risgrøt, ikke sjokolade.",
+  "img": [
+   "🥧 flag:fi",
+   "☕ flag:fi",
+   "🍫 flag:fi"
+  ],
+  "cats": [
+   "grains-cereals",
+   "beverages",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Swedish crispbread is made to be soft and fluffy like cake.",
+   "Danish pastries are made by folding butter into dough many times.",
+   "Crispbread (knäckebröd) is a famous dry, crunchy bread from Sweden."
+  ],
+  "lie": 0,
+  "x": "Crispbread is baked thin and dry on purpose so it stays crunchy.",
+  "zh": [
+   "瑞典脆面包被做成像蛋糕一样柔软蓬松。",
+   "丹麦酥皮点心是把黄油一层层折进面团里做成的。",
+   "脆面包是瑞典有名的又干又脆的面包。"
+  ],
+  "zx": "脆面包故意烤得又薄又干，所以保持酥脆。",
+  "nb": [
+   "Svenskt knekkebrød lages for å være mykt og luftig som kake.",
+   "Wienerbrød lages ved å brette smør inn i deigen mange ganger.",
+   "Knekkebrød er et kjent tørt, sprøtt brød fra Sverige."
+  ],
+  "nx": "Knekkebrød bakes tynt og tørt med vilje, så det holder seg sprøtt.",
+  "img": [
+   "🍰 flag:se",
+   "🥐 flag:dk",
+   "🍞 flag:se"
+  ],
+  "cats": [
+   "grains-cereals",
+   "dairy",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "In Iceland, some bread is baked in a pot buried near hot springs.",
+   "In Iceland, bread is traditionally baked inside ice caves.",
+   "Cod is an important fish in Iceland."
+  ],
+  "lie": 1,
+  "x": "Icelandic hot-spring bread is baked using warm, volcano-heated ground, not ice.",
+  "zh": [
+   "在冰岛，有些面包是放在埋入温泉附近地下的锅里烤的。",
+   "在冰岛，人们传统上在冰洞里烤面包。",
+   "鳕鱼是冰岛的重要鱼类。"
+  ],
+  "zx": "冰岛的温泉面包是用火山加热的温暖地面烤的，不是用冰。",
+  "nb": [
+   "På Island bakes noe brød i en gryte som er gravd ned nær varme kilder.",
+   "På Island bakes brød tradisjonelt inne i ishuler.",
+   "Torsk er en viktig fisk på Island."
+  ],
+  "nx": "Islandsk hverabrød bakes i varm, vulkanoppvarmet jord, ikke i is.",
+  "img": [
+   "🍞 flag:is",
+   "🧊 flag:is",
+   "🐟 flag:is"
+  ],
+  "cats": [
+   "grains-cereals",
+   "fish-seafood",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Italy has hundreds of different pasta shapes.",
+   "True Parmigiano Reggiano can only be made in certain parts of Italy.",
+   "All Italian pasta shapes are made from rice."
+  ],
+  "lie": 2,
+  "x": "Traditional Italian pasta is made from wheat flour, not rice.",
+  "zh": [
+   "意大利有几百种不同形状的意大利面。",
+   "正宗的帕尔马干酪只能在意大利的某些地区生产。",
+   "所有意大利面的形状都是用大米做的。"
+  ],
+  "zx": "传统的意大利面是用小麦粉做的，不是大米。",
+  "nb": [
+   "Italia har hundrevis av ulike pastaformer.",
+   "Ekte Parmigiano Reggiano kan bare lages i visse deler av Italia.",
+   "Alle italienske pastaformer lages av ris."
+  ],
+  "nx": "Tradisjonell italiensk pasta lages av hvetemel, ikke ris.",
+  "img": [
+   "🍝 flag:it",
+   "🧀 flag:it",
+   "🍚 flag:it"
+  ],
+  "cats": [
+   "grains-cereals",
+   "dairy",
+   "cuisines",
+   "dishes"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The nori sheets around sushi are made from dried fish skin.",
+   "Wasabi is made from a plant stem called a rhizome.",
+   "Miso is a paste made from fermented soybeans and is used in Japanese cooking."
+  ],
+  "lie": 0,
+  "x": "Nori is made from seaweed that is pressed and dried into thin sheets.",
+  "zh": [
+   "寿司外面的海苔片是用干鱼皮做的。",
+   "芥末是用一种叫根茎的植物茎做成的。",
+   "味噌是用发酵大豆做成的酱，用于日本料理。"
+  ],
+  "zx": "海苔是用海藻压制晒干成的薄片。",
+  "nb": [
+   "Nori-arkene rundt sushi lages av tørket fiskeskinn.",
+   "Wasabi lages av en plantestengel som kalles en jordstengel.",
+   "Miso er en pasta av fermenterte soyabønner som brukes i japansk mat."
+  ],
+  "nx": "Nori lages av tang som presses og tørkes til tynne ark.",
+  "img": [
+   "🍣 flag:jp",
+   "🌿 flag:jp",
+   "🍲 flag:jp"
+  ],
+  "cats": [
+   "beans-legumes",
+   "seasonings-condiments",
+   "plants",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Tofu is made from soybean milk that has been curdled.",
+   "Tofu is made by curdling cow's milk.",
+   "People in China have been making tofu for many hundreds of years."
+  ],
+  "lie": 1,
+  "x": "Tofu is made from soybeans, so it has no cow's milk.",
+  "zh": [
+   "豆腐是用凝固的豆浆做成的。",
+   "豆腐是用牛奶凝固做成的。",
+   "中国人做豆腐已经有好几百年了。"
+  ],
+  "zx": "豆腐是用大豆做的，里面没有牛奶。",
+  "nb": [
+   "Tofu lages av soyamelk som er stivnet.",
+   "Tofu lages ved å stivne kumelk.",
+   "Folk i Kina har laget tofu i mange hundre år."
+  ],
+  "nx": "Tofu lages av soyabønner, så det er ingen kumelk i det.",
+  "img": [
+   "🥢",
+   "🥛",
+   "🥢 flag:cn"
+  ],
+  "cats": [
+   "beans-legumes",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Samosas are triangle-shaped pastries often filled with spiced potatoes in India.",
+   "Turmeric is a yellow spice that is ground from a root.",
+   "Turmeric is a yellow spice made from the bark of a tree."
+  ],
+  "lie": 2,
+  "x": "Turmeric comes from an underground stem, called a rhizome. Cinnamon is the one from bark.",
+  "zh": [
+   "萨莫萨是三角形的点心，在印度常填入加香料的土豆。",
+   "姜黄是一种黄色香料，是由根茎磨成的。",
+   "姜黄是一种黄色香料，是用树皮做的。"
+  ],
+  "zx": "姜黄来自地下的根茎。肉桂才是来自树皮的。",
+  "nb": [
+   "Samosa er trekantede bakverk som i India ofte er fylt med krydret potet.",
+   "Gurkemeie er et gult krydder som males av en rot.",
+   "Gurkemeie er et gult krydder laget av bark fra et tre."
+  ],
+  "nx": "Gurkemeie kommer fra en underjordisk stengel. Kanel er den som kommer fra bark.",
+  "img": [
+   "🥟 flag:in",
+   "🌿 flag:in",
+   "🌳"
+  ],
+  "cats": [
+   "herbs-spices",
+   "vegetables",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Rösti is mainly made from grated pumpkin.",
+   "Muesli was first made in Switzerland as a healthy breakfast.",
+   "Rösti is a Swiss dish made from grated, fried potatoes."
+  ],
+  "lie": 0,
+  "x": "Rösti is made mainly from grated potatoes.",
+  "zh": [
+   "瑞士土豆饼主要是用磨碎的南瓜做的。",
+   "穆斯里最早是在瑞士作为健康早餐做出来的。",
+   "瑞士土豆饼是瑞士用磨碎的土豆煎成的菜。"
+  ],
+  "zx": "瑞士土豆饼主要是用磨碎的土豆做的。",
+  "nb": [
+   "Rösti lages hovedsakelig av revet gresskar.",
+   "Müsli ble først laget i Sveits som en sunn frokost.",
+   "Rösti er en sveitsisk rett laget av revet, stekt potet."
+  ],
+  "nx": "Rösti lages hovedsakelig av revet potet.",
+  "img": [
+   "🎃 flag:ch",
+   "🥣 flag:ch",
+   "🥔 flag:ch"
+  ],
+  "cats": [
+   "vegetables",
+   "grains-cereals",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Andean people make chuño, which is potatoes dried by freezing.",
+   "Chuño is made by freeze-drying fish in the Alps.",
+   "Chicha morada is a sweet purple drink made from purple corn in Peru."
+  ],
+  "lie": 1,
+  "x": "Chuño is made from potatoes in the cold Andes mountains of South America.",
+  "zh": [
+   "安第斯山区的人用冷冻的方法把土豆晒干，做成“楚尼奥”。",
+   "“楚尼奥”是在阿尔卑斯山把鱼冷冻干燥做成的。",
+   "紫玉米汁是秘鲁用紫玉米做的甜甜的紫色饮料。"
+  ],
+  "zx": "“楚尼奥”是在南美洲寒冷的安第斯山用土豆做的。",
+  "nb": [
+   "Folk i Andesfjellene lager chuño, som er poteter som er tørket ved frysing.",
+   "Chuño lages ved å fryseføre fisk i Alpene.",
+   "Chicha morada er en søt, lilla drikk laget av lilla mais i Peru."
+  ],
+  "nx": "Chuño lages av poteter i de kalde Andesfjellene i Sør-Amerika.",
+  "img": [
+   "🥔 flag:pe",
+   "🐟",
+   "🌽 flag:pe"
+  ],
+  "cats": [
+   "vegetables",
+   "beverages",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Pączki are filled doughnuts eaten on Fat Thursday in Poland.",
+   "Żurek is a Polish soup made with soured rye flour.",
+   "Żurek is a sweet cold dessert from Poland."
+  ],
+  "lie": 2,
+  "x": "Żurek is a warm, sour soup, not a sweet cold dessert.",
+  "zh": [
+   "波兰人在“肥胖星期四”吃有馅的炸面包圈。",
+   "酸黑麦汤是用发酸的黑麦粉做的波兰汤。",
+   "酸黑麦汤是波兰的甜凉点心。"
+  ],
+  "zx": "酸黑麦汤是热热的酸汤，不是甜甜的凉点心。",
+  "nb": [
+   "Pączki er fylte smultringer som spises på fettorsdag i Polen.",
+   "Żurek er en polsk suppe laget med syrnet rugmel.",
+   "Żurek er en søt, kald dessert fra Polen."
+  ],
+  "nx": "Żurek er en varm, sur suppe, ikke en søt, kald dessert.",
+  "img": [
+   "🍩 flag:pl",
+   "🍲 flag:pl",
+   "🍨 flag:pl"
+  ],
+  "cats": [
+   "grains-cereals",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Belgium is the world's biggest producer of tea.",
+   "Moules-frites, mussels with fries, is a famous dish in Belgium.",
+   "In Belgium, frites are usually fried twice to make them crisp."
+  ],
+  "lie": 0,
+  "x": "Belgium is famous for chocolate, waffles and fries. Tea mostly comes from places like China and India.",
+  "zh": [
+   "比利时是世界上最大的茶叶生产国。",
+   "蒸青口配薯条是比利时有名的菜。",
+   "在比利时，薯条通常炸两次来让它变脆。"
+  ],
+  "zx": "比利时以巧克力、华夫饼和薯条闻名。茶叶主要来自中国和印度等地。",
+  "nb": [
+   "Belgia er verdens største teprodusent.",
+   "Moules-frites, blåskjell med pommes frites, er en kjent rett i Belgia.",
+   "I Belgia blir pommes frites vanligvis stekt to ganger for å bli sprø."
+  ],
+  "nx": "Belgia er kjent for sjokolade, vafler og pommes frites. Te kommer mest fra land som Kina og India.",
+  "img": [
+   "🍵 flag:be",
+   "🍟 flag:be",
+   "🍟 flag:be"
+  ],
+  "cats": [
+   "vegetables",
+   "fish-seafood",
+   "dishes",
+   "beverages"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Germany is famous for many kinds of bread, including dark rye pumpernickel.",
+   "Sauerkraut is made by fermenting fish.",
+   "Sauerkraut is cabbage that has been fermented."
+  ],
+  "lie": 1,
+  "x": "Sauerkraut is made from finely cut cabbage and salt, not fish.",
+  "zh": [
+   "德国以种类繁多的面包闻名，比如深色的黑麦面包“蓬珀尼克尔”。",
+   "酸菜是用鱼发酵做的。",
+   "酸菜是发酵过的卷心菜。"
+  ],
+  "zx": "酸菜是用切细的卷心菜和盐做的，不是鱼。",
+  "nb": [
+   "Tyskland er kjent for mange slags brød, blant annet det mørke rugbrødet pumpernickel.",
+   "Surkål lages ved å fermentere fisk.",
+   "Surkål er kål som er fermentert."
+  ],
+  "nx": "Surkål lages av finkuttet kål og salt, ikke fisk.",
+  "img": [
+   "🍞 flag:de",
+   "🐟 flag:de",
+   "🥬 flag:de"
+  ],
+  "cats": [
+   "grains-cereals",
+   "vegetables",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "France makes hundreds of different cheeses.",
+   "A croissant gets its flaky layers from folding butter into dough.",
+   "A traditional French baguette is made with only butter and sugar."
+  ],
+  "lie": 2,
+  "x": "A baguette is made of flour, water, yeast and salt.",
+  "zh": [
+   "法国生产几百种不同的奶酪。",
+   "羊角面包的酥脆层次来自把黄油折进面团里。",
+   "传统的法国长棍面包只用黄油和糖做成。"
+  ],
+  "zx": "法棍是用面粉、水、酵母和盐做的。",
+  "nb": [
+   "Frankrike lager hundrevis av ulike oster.",
+   "En croissant får de luftige lagene sine av smør som er brettet inn i deigen.",
+   "Et tradisjonelt fransk baguettebrød lages av bare smør og sukker."
+  ],
+  "nx": "Baguetter lages av mel, vann, gjær og salt.",
+  "img": [
+   "🧀 flag:fr",
+   "🥐 flag:fr",
+   "🥖 flag:fr"
+  ],
+  "cats": [
+   "dairy",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Hagelslag is a Dutch sauce that people pour on fish.",
+   "Dutch people often eat chocolate sprinkles, called hagelslag, on bread.",
+   "Gouda cheese is named after a town in the Netherlands."
+  ],
+  "lie": 0,
+  "x": "Hagelslag are chocolate sprinkles that people shake onto buttered bread.",
+  "zh": [
+   "“hagelslag”是荷兰人浇在鱼上的酱。",
+   "荷兰人常在面包上撒巧克力米，叫作“hagelslag”。",
+   "高达奶酪是以荷兰的一个小镇命名的。"
+  ],
+  "zx": "“hagelslag”是撒在涂了黄油的面包上的巧克力米。",
+  "nb": [
+   "Hagelslag er en nederlandsk saus som folk heller over fisk.",
+   "Nederlendere spiser ofte sjokoladedryss, som kalles hagelslag, på brødet.",
+   "Goudaost er oppkalt etter en by i Nederland."
+  ],
+  "nx": "Hagelslag er sjokoladedryss som strøs på brød med smør.",
+  "img": [
+   "🐟 flag:nl",
+   "🍫 flag:nl",
+   "🧀 flag:nl"
+  ],
+  "cats": [
+   "dairy",
+   "sweeteners",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The word yogurt comes from Turkish.",
+   "Ayran is a hot chocolate drink from Turkey.",
+   "Ayran is a salty yogurt drink popular in Turkey."
+  ],
+  "lie": 1,
+  "x": "Ayran is a cool, salty drink made from yogurt and water.",
+  "zh": [
+   "“酸奶”这个英文词yogurt来自土耳其语。",
+   "艾兰是土耳其的热巧克力饮料。",
+   "艾兰是土耳其很受欢迎的咸酸奶饮料。"
+  ],
+  "zx": "艾兰是用酸奶和水做的清凉咸味饮料。",
+  "nb": [
+   "Ordet yoghurt kommer fra tyrkisk.",
+   "Ayran er en varm sjokoladedrikk fra Tyrkia.",
+   "Ayran er en salt yoghurtdrikk som er populær i Tyrkia."
+  ],
+  "nx": "Ayran er en kjølig, salt drikk laget av yoghurt og vann.",
+  "img": [
+   "🥛 flag:tr",
+   "☕ flag:tr",
+   "🥛 flag:tr"
+  ],
+  "cats": [
+   "dairy",
+   "beverages",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Vietnam is one of the biggest coffee growers in the world.",
+   "Fish sauce is a common seasoning in Vietnamese cooking.",
+   "Fish sauce is made by fermenting sweet fruit."
+  ],
+  "lie": 2,
+  "x": "Fish sauce is made by fermenting fish with salt.",
+  "zh": [
+   "越南是世界上最大的咖啡种植国之一。",
+   "鱼露是越南烹饪中常用的调味料。",
+   "鱼露是用甜水果发酵做的。"
+  ],
+  "zx": "鱼露是用鱼加盐发酵做的。",
+  "nb": [
+   "Vietnam er en av verdens største kaffeprodusenter.",
+   "Fiskesaus er en vanlig smaksgiver i vietnamesisk matlaging.",
+   "Fiskesaus lages ved å fermentere søt frukt."
+  ],
+  "nx": "Fiskesaus lages ved å fermentere fisk med salt.",
+  "img": [
+   "☕ flag:vn",
+   "🥢 flag:vn",
+   "🍎"
+  ],
+  "cats": [
+   "beverages",
+   "seasonings-condiments",
+   "fish-seafood",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Tom yum is a cold, sweet soup from Thailand.",
+   "Thai green curry gets its green color from green chilies and herbs.",
+   "Thai cooking often balances sweet, sour, salty and spicy flavors."
+  ],
+  "lie": 0,
+  "x": "Tom yum is a hot and sour soup, usually served warm.",
+  "zh": [
+   "冬阴功是泰国的一种甜甜的冷汤。",
+   "泰式绿咖喱的绿色来自青辣椒和香草。",
+   "泰国菜常常让甜、酸、咸、辣的味道保持平衡。"
+  ],
+  "zx": "冬阴功是又酸又辣的汤，通常是热的。",
+  "nb": [
+   "Tom yum er en kald, søt suppe fra Thailand.",
+   "Thailandsk grønn curry får den grønne fargen fra grønn chili og urter.",
+   "Thaimat balanserer ofte søte, sure, salte og sterke smaker."
+  ],
+  "nx": "Tom yum er en varm og sur suppe som vanligvis serveres varm.",
+  "img": [
+   "🍲 flag:th",
+   "🍛 flag:th",
+   "🌶️ flag:th"
+  ],
+  "cats": [
+   "cuisines",
+   "herbs-spices",
+   "dishes"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Garri is a food made from cassava roots in Nigeria.",
+   "Cassava is a fruit that grows on tall trees.",
+   "Cassava is a root crop that is eaten in many warm countries."
+  ],
+  "lie": 1,
+  "x": "Cassava is a starchy root that grows underground on a shrub.",
+  "zh": [
+   "加里是尼日利亚用木薯根做的食物。",
+   "木薯是长在高大树上的水果。",
+   "木薯是许多温暖国家食用的块根作物。"
+  ],
+  "zx": "木薯是长在灌木下面土里的淀粉块根。",
+  "nb": [
+   "Garri er en mat laget av kassavarøtter i Nigeria.",
+   "Kassava er en frukt som vokser på høye trær.",
+   "Kassava er en rotvekst som spises i mange varme land."
+  ],
+  "nx": "Kassava er en stivelsesrik rot som vokser under bakken på en busk.",
+  "img": [
+   "🥔 flag:ng",
+   "🌴",
+   "🍠"
+  ],
+  "cats": [
+   "vegetables",
+   "cuisines",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Ajiaco is a chicken and potato soup from Bogotá in Colombia.",
+   "Colombia grows many fruits that are rare in other countries, like lulo.",
+   "Ajiaco is a famous Colombian dessert made from ice."
+  ],
+  "lie": 2,
+  "x": "Ajiaco is a warm soup with chicken and potatoes, not a dessert.",
+  "zh": [
+   "阿希亚科是哥伦比亚波哥大的鸡肉土豆汤。",
+   "哥伦比亚出产许多在别国少见的水果，比如卢洛果。",
+   "阿希亚科是哥伦比亚用冰做的有名甜点。"
+  ],
+  "zx": "阿希亚科是热的鸡肉土豆汤，不是甜点。",
+  "nb": [
+   "Ajiaco er en kylling- og potetsuppe fra Bogotá i Colombia.",
+   "Colombia dyrker mange frukter som er sjeldne i andre land, som lulo.",
+   "Ajiaco er en kjent colombiansk dessert laget av is."
+  ],
+  "nx": "Ajiaco er en varm suppe med kylling og poteter, ikke en dessert.",
+  "img": [
+   "🍲 flag:co",
+   "🍊 flag:co",
+   "🍧 flag:co"
+  ],
+  "cats": [
+   "dishes",
+   "vegetables",
+   "fruits",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Chocolate was first made in Switzerland.",
+   "Ancient peoples of Mexico and Central America drank cacao as a bitter drink.",
+   "Mole is a rich Mexican sauce that can contain chili and chocolate."
+  ],
+  "lie": 0,
+  "x": "Chocolate started with cacao in the Americas. Switzerland became famous for it much later.",
+  "zh": [
+   "巧克力最早是在瑞士做出来的。",
+   "墨西哥和中美洲的古代人把可可当作苦味饮料来喝。",
+   "莫莱酱是浓郁的墨西哥酱汁，里面可以有辣椒和巧克力。"
+  ],
+  "zx": "巧克力起源于美洲的可可，瑞士是很久以后才出名的。",
+  "nb": [
+   "Sjokolade ble først laget i Sveits.",
+   "Folk i det gamle Mexico og Mellom-Amerika drakk kakao som en bitter drikk.",
+   "Mole er en rik meksikansk saus som kan inneholde chili og sjokolade."
+  ],
+  "nx": "Sjokolade startet med kakao i Amerika. Sveits ble kjent for den mye senere.",
+  "img": [
+   "🍫 flag:ch",
+   "🍫",
+   "🌶️"
+  ],
+  "cats": [
+   "seasonings-condiments",
+   "sweeteners",
+   "beverages",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Gazpacho is a cold tomato soup from Spain.",
+   "Gazpacho is a hot pumpkin stew from Spain.",
+   "Paella is a rice dish that is closely linked with Valencia in Spain."
+  ],
+  "lie": 1,
+  "x": "Gazpacho is a cold soup made mostly from raw tomatoes and other vegetables.",
+  "zh": [
+   "西班牙冷汤是西班牙的冷番茄汤。",
+   "西班牙冷汤是西班牙的热南瓜炖菜。",
+   "海鲜饭是一种米饭菜，与西班牙的巴伦西亚关系密切。"
+  ],
+  "zx": "西班牙冷汤是主要用生番茄和其他蔬菜做的冷汤。",
+  "nb": [
+   "Gazpacho er en kald tomatsuppe fra Spania.",
+   "Gazpacho er en varm gresskargryte fra Spania.",
+   "Paella er en riskrett som er nært knyttet til Valencia i Spania."
+  ],
+  "nx": "Gazpacho er en kald suppe laget mest av rå tomater og andre grønnsaker.",
+  "img": [
+   "🍅",
+   "🎃",
+   "🥘"
+  ],
+  "cats": [
+   "vegetables",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Black pepper first grew in South America and was brought to India by Spanish sailors.",
+   "Black pepper first grew in India, long before it was traded to Europe.",
+   "Tomatoes and chili peppers reached Europe and Asia only after ships crossed the Atlantic from the Americas."
+  ],
+  "lie": 0,
+  "x": "Black pepper is native to India. Chilies, not pepper, were the spice that came from the Americas.",
+  "zh": [
+   "黑胡椒最早生长在南美洲，是西班牙水手带到印度的。",
+   "黑胡椒最早生长在印度，很久以后才被贩卖到欧洲。",
+   "番茄和辣椒是在船只横渡大西洋、从美洲带来之后，才传到欧洲和亚洲的。"
+  ],
+  "zx": "黑胡椒原产于印度。来自美洲的香料是辣椒，不是胡椒。",
+  "nb": [
+   "Svart pepper vokste først i Sør-Amerika og ble brakt til India av spanske sjøfolk.",
+   "Svart pepper vokste først i India, lenge før den ble handlet til Europa.",
+   "Tomater og chilipepper kom til Europa og Asia først etter at skip krysset Atlanterhavet fra Amerika."
+  ],
+  "nx": "Svart pepper kommer opprinnelig fra India. Det var chili, ikke pepper, som kom fra Amerika.",
+  "img": [
+   "🌶️ flag:in",
+   "🌶️ flag:in",
+   "🍅"
+  ],
+  "cats": [
+   "vegetables",
+   "herbs-spices",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Norwegian stockfish, which is cod dried on wooden racks, has been exported from northern Norway for centuries.",
+   "Brunost gets its brown color from added chocolate.",
+   "Brunost gets its brown color and sweet taste from milk sugar that is slowly cooked."
+  ],
+  "lie": 1,
+  "x": "Brunost is brown because the milk sugar in whey caramelizes as it is cooked. There is no chocolate in it.",
+  "zh": [
+   "挪威的鱼干是挂在木架上风干的鳕鱼，几百年来一直从挪威北部出口。",
+   "布鲁诺斯特的棕色来自添加的巧克力。",
+   "布鲁诺斯特的棕色和甜味来自慢慢熬煮的乳糖。"
+  ],
+  "zx": "布鲁诺斯特呈棕色，是因为乳清里的乳糖在熬煮时焦糖化了，里面没有巧克力。",
+  "nb": [
+   "Norsk tørrfisk, som er torsk tørket på trestativ, har blitt eksportert fra Nord-Norge i århundrer.",
+   "Brunost får den brune fargen fra tilsatt sjokolade.",
+   "Brunost får den brune fargen og den søte smaken fra melkesukker som koker sakte."
+  ],
+  "nx": "Brunost er brun fordi melkesukkeret i mysen karamelliseres under koking. Det er ingen sjokolade i den.",
+  "img": [
+   "🐟 flag:no",
+   "🍫 flag:no",
+   "🧀 flag:no"
+  ],
+  "cats": [
+   "fish-seafood",
+   "dairy",
+   "sweeteners",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "In Finland, Runeberg's tarts are eaten around early February in honor of the poet Runeberg.",
+   "In Sweden, lussekatter buns are eaten in December and get their yellow color from saffron.",
+   "Danish rugbrød is a light white bread made from rice flour."
+  ],
+  "lie": 2,
+  "x": "Danish rugbrød is a dense, dark rye bread.",
+  "zh": [
+   "在芬兰，人们在二月初吃鲁内贝里蛋糕，纪念诗人鲁内贝里。",
+   "在瑞典，十二月人们吃露西亚面包，它的黄色来自藏红花。",
+   "丹麦黑麦面包是用米粉做的白色轻软面包。"
+  ],
+  "zx": "丹麦黑麦面包是又厚实又深色的黑麦面包。",
+  "nb": [
+   "I Finland spises Runebergstorte rundt begynnelsen av februar til ære for dikteren Runeberg.",
+   "I Sverige spises lussekatter i desember, og de får den gule fargen fra safran.",
+   "Dansk rugbrød er et lyst, hvitt brød laget av rismel."
+  ],
+  "nx": "Dansk rugbrød er et tett, mørkt rugbrød.",
+  "img": [
+   "🥧 flag:fi",
+   "🍞 flag:se",
+   "🍞 flag:dk"
+  ],
+  "cats": [
+   "grains-cereals",
+   "herbs-spices",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Traditional Tuscan bread is made with large amounts of salt.",
+   "Traditional Tuscan bread is baked without salt.",
+   "UNESCO has recognized the art of Neapolitan pizza making as part of the world's cultural heritage."
+  ],
+  "lie": 0,
+  "x": "Traditional Tuscan bread, called pane sciocco, is baked without salt.",
+  "zh": [
+   "传统的托斯卡纳面包加了大量的盐。",
+   "传统的托斯卡纳面包不加盐烘烤。",
+   "联合国教科文组织把那不勒斯披萨制作技艺认定为世界文化遗产的一部分。"
+  ],
+  "zx": "传统托斯卡纳面包叫“pane sciocco”，是不加盐烘烤的。",
+  "nb": [
+   "Tradisjonelt toskansk brød lages med store mengder salt.",
+   "Tradisjonelt toskansk brød bakes uten salt.",
+   "UNESCO har anerkjent kunsten å lage napolitansk pizza som en del av verdens kulturarv."
+  ],
+  "nx": "Tradisjonelt toskansk brød, kalt pane sciocco, bakes uten salt.",
+  "img": [
+   "🧂 flag:it",
+   "🍞 flag:it",
+   "🍕 flag:it"
+  ],
+  "cats": [
+   "grains-cereals",
+   "cuisines",
+   "dishes"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "UNESCO has recognized the French gastronomic meal as part of the world's cultural heritage.",
+   "Roquefort is a blue cheese that is made in Japan.",
+   "Roquefort is a blue cheese that ripens in natural caves in France."
+  ],
+  "lie": 1,
+  "x": "Roquefort is a French blue cheese that ripens in the caves near the village of Roquefort-sur-Soulzon.",
+  "zh": [
+   "联合国教科文组织把法国美食大餐认定为世界文化遗产的一部分。",
+   "罗克福尔是一种在日本制作的蓝纹奶酪。",
+   "罗克福尔是一种蓝纹奶酪，在法国的天然洞穴里成熟。"
+  ],
+  "zx": "罗克福尔是法国的蓝纹奶酪，在罗克福尔村附近的洞穴里成熟。",
+  "nb": [
+   "UNESCO har anerkjent det franske gastronomiske måltidet som en del av verdens kulturarv.",
+   "Roquefort er en blåmuggost som lages i Japan.",
+   "Roquefort er en blåmuggost som modnes i naturlige grotter i Frankrike."
+  ],
+  "nx": "Roquefort er en fransk blåmuggost som modnes i grottene nær landsbyen Roquefort-sur-Soulzon.",
+  "img": [
+   "🍽️ flag:fr",
+   "🧀 flag:jp",
+   "🧀 flag:fr"
+  ],
+  "cats": [
+   "dairy",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Umami, the savory taste, was identified in 1908 by Japanese scientist Kikunae Ikeda.",
+   "UNESCO has recognized washoku, traditional Japanese cuisine, as part of the world's cultural heritage.",
+   "Umami was first identified by a Brazilian farmer in the 1700s."
+  ],
+  "lie": 2,
+  "x": "Umami was identified by Kikunae Ikeda in Japan, who studied the taste of kombu seaweed broth.",
+  "zh": [
+   "鲜味这种咸香的味道，是日本科学家池田菊苗在1908年发现的。",
+   "联合国教科文组织把日本传统饮食“和食”认定为世界文化遗产的一部分。",
+   "鲜味最早是一位巴西农民在18世纪发现的。"
+  ],
+  "zx": "鲜味是日本的池田菊苗发现的，他研究的是海带汤的味道。",
+  "nb": [
+   "Umami, den velsmakende smaken, ble identifisert i 1908 av den japanske forskeren Kikunae Ikeda.",
+   "UNESCO har anerkjent washoku, tradisjonell japansk mat, som en del av verdens kulturarv.",
+   "Umami ble først identifisert av en brasiliansk bonde på 1700-tallet."
+  ],
+  "nx": "Umami ble identifisert av Kikunae Ikeda i Japan, som studerte smaken av kombu-tangbuljong.",
+  "img": [
+   "🧪 flag:jp",
+   "🍱 flag:jp",
+   "🌾"
+  ],
+  "cats": [
+   "seasonings-condiments",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Kimchi is usually served as a sweet dessert at the end of a Korean meal.",
+   "The Korean tradition of making kimchi together, called kimjang, is on UNESCO's cultural heritage list.",
+   "Kimchi is made from vegetables that are salted and fermented, and it is a staple of Korean meals."
+  ],
+  "lie": 0,
+  "x": "Kimchi is a salty, spicy, sour side dish and is eaten with the main meal, not as a dessert.",
+  "zh": [
+   "泡菜通常是韩国饭后吃的甜点。",
+   "韩国人一起腌制泡菜的传统（称为kimjang）被列入联合国教科文组织的文化遗产名录。",
+   "泡菜是用盐腌过再发酵的蔬菜做成的，是韩国饭桌上的主食配菜。"
+  ],
+  "zx": "泡菜是咸、辣、酸的小菜，和主餐一起吃，不是甜点。",
+  "nb": [
+   "Kimchi serveres vanligvis som en søt dessert på slutten av et koreansk måltid.",
+   "Den koreanske tradisjonen med å lage kimchi sammen, kalt kimjang, står på UNESCOs kulturarvliste.",
+   "Kimchi lages av grønnsaker som er saltet og fermentert, og er en fast del av koreanske måltider."
+  ],
+  "nx": "Kimchi er en salt, sterk og sur tilbehørsrett og spises sammen med hovedmåltidet, ikke som dessert.",
+  "img": [
+   "🍰",
+   "🥬",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Garam masala is a spice blend whose recipe changes from region to region and family to family in India.",
+   "Chili peppers have grown wild in India since ancient times.",
+   "Chili peppers arrived in India with Portuguese traders in the 1500s."
+  ],
+  "lie": 1,
+  "x": "Chilies come from the Americas and reached India in the 1500s. Before that, Indian cooks used black pepper for heat.",
+  "zh": [
+   "葛拉姆马萨拉（garam masala）是一种香料混合物，在印度，不同地区、不同家庭的配方各不相同。",
+   "辣椒自古以来就在印度野生生长。",
+   "辣椒是16世纪由葡萄牙商人带到印度的。"
+  ],
+  "zx": "辣椒来自美洲，16世纪才传到印度。在那之前印度厨师用黑胡椒来增加辣味。",
+  "nb": [
+   "Garam masala er en krydderblanding som har ulik oppskrift fra region til region og familie til familie i India.",
+   "Chilipepper har vokst vilt i India siden oldtiden.",
+   "Chilipepper kom til India med portugisiske handelsmenn på 1500-tallet."
+  ],
+  "nx": "Chili kommer fra Amerika og kom til India på 1500-tallet. Før det brukte indiske kokker svart pepper for å gi styrke.",
+  "img": [
+   "🍛 flag:in",
+   "🌶️ flag:in",
+   "🌶️ flag:in"
+  ],
+  "cats": [
+   "herbs-spices",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Sichuan peppercorns cause a tingling, numbing feeling in the mouth.",
+   "Chili peppers only became common in Chinese cooking after they arrived from the Americas.",
+   "Sichuan peppercorns come from the same plant that gives us chili peppers."
+  ],
+  "lie": 2,
+  "x": "Sichuan peppercorns are the dried husks of a different plant, a relative of citrus. Chili peppers are from a different plant.",
+  "zh": [
+   "花椒会让嘴里有发麻的刺痛感。",
+   "辣椒是从美洲传来之后，才在中国菜里普遍使用的。",
+   "花椒和辣椒来自同一种植物。"
+  ],
+  "zx": "花椒是另一种植物的干果皮，和柑橘是亲戚。辣椒是另一种植物。",
+  "nb": [
+   "Sichuanpepper gir en prikkende, nummen følelse i munnen.",
+   "Chilipepper ble først vanlig i kinesisk matlaging etter at den kom fra Amerika.",
+   "Sichuanpepper kommer fra den samme planten som chilipepper."
+  ],
+  "nx": "Sichuanpepper er de tørkede skallene fra en annen plante, i slekt med sitrus. Chili er en annen plante.",
+  "img": [
+   "🌿 flag:cn",
+   "🌶️ flag:cn",
+   "🌶️"
+  ],
+  "cats": [
+   "herbs-spices",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Nixtamalization is a way of preserving corn by freezing it with ice.",
+   "UNESCO has recognized traditional Mexican cuisine as part of the world's cultural heritage.",
+   "Nixtamalization means soaking corn in an alkaline solution, and it was developed in ancient Mesoamerica."
+  ],
+  "lie": 0,
+  "x": "Nixtamalization soaks corn in limewater. This makes it easier to grind and more nutritious.",
+  "zh": [
+   "碱化处理是用冰把玉米冷冻保存的方法。",
+   "联合国教科文组织把墨西哥传统饮食认定为世界文化遗产的一部分。",
+   "碱化处理是把玉米浸在碱性溶液里，起源于古代中美洲。"
+  ],
+  "zx": "碱化处理是把玉米浸在石灰水里，这样更容易磨碎，也更有营养。",
+  "nb": [
+   "Nixtamalisering er en måte å konservere mais på ved å fryse den med is.",
+   "UNESCO har anerkjent tradisjonell meksikansk mat som en del av verdens kulturarv.",
+   "Nixtamalisering betyr å bløtlegge mais i en alkalisk løsning, og det ble utviklet i det gamle Mesoamerika."
+  ],
+  "nx": "Nixtamalisering legger mais i kalkvann. Det gjør den lettere å male og mer næringsrik.",
+  "img": [
+   "🧊",
+   "🌮",
+   "🌽"
+  ],
+  "cats": [
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Nikkei cuisine in Peru blends Japanese cooking with Peruvian ingredients.",
+   "Nikkei cuisine in Peru blends Russian cooking with Peruvian ingredients.",
+   "Quinoa was first farmed in the Andes thousands of years ago."
+  ],
+  "lie": 1,
+  "x": "Nikkei cooking grew from Japanese immigrants to Peru, so it blends Japanese and Peruvian food.",
+  "zh": [
+   "秘鲁的日裔料理把日本烹饪和秘鲁食材结合起来。",
+   "秘鲁的日裔料理把俄罗斯烹饪和秘鲁食材结合起来。",
+   "藜麦最早是几千年前在安第斯山区种植的。"
+  ],
+  "zx": "日裔料理来自移居秘鲁的日本人，所以是日本和秘鲁美食的结合。",
+  "nb": [
+   "Nikkei-mat i Peru blander japansk matlaging med peruanske råvarer.",
+   "Nikkei-mat i Peru blander russisk matlaging med peruanske råvarer.",
+   "Quinoa ble først dyrket i Andesfjellene for tusenvis av år siden."
+  ],
+  "nx": "Nikkei-mat vokste frem fra japanske innvandrere til Peru, så den blander japansk og peruansk mat.",
+  "img": [
+   "🍣 flag:pe",
+   "🍣 flag:ru",
+   "🌾"
+  ],
+  "cats": [
+   "fish-seafood",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "UNESCO has recognized Turkish coffee culture and tradition as part of the world's cultural heritage.",
+   "The Mediterranean diet, which UNESCO also lists, is built around olive oil, vegetables, grains and fish.",
+   "The Mediterranean diet is built mostly around butter and red meat."
+  ],
+  "lie": 2,
+  "x": "The traditional Mediterranean diet is built around olive oil, vegetables, grains, beans and fish, not butter and red meat.",
+  "zh": [
+   "联合国教科文组织把土耳其咖啡文化和传统认定为世界文化遗产的一部分。",
+   "同样被联合国教科文组织列入名录的地中海饮食，以橄榄油、蔬菜、谷物和鱼为基础。",
+   "地中海饮食主要以黄油和红肉为基础。"
+  ],
+  "zx": "传统地中海饮食以橄榄油、蔬菜、谷物、豆类和鱼为基础，不是黄油和红肉。",
+  "nb": [
+   "UNESCO har anerkjent tyrkisk kaffekultur og -tradisjon som en del av verdens kulturarv.",
+   "Middelhavskostholdet, som UNESCO også har på listen, bygger på olivenolje, grønnsaker, korn og fisk.",
+   "Middelhavskostholdet bygger mest på smør og rødt kjøtt."
+  ],
+  "nx": "Det tradisjonelle middelhavskostholdet bygger på olivenolje, grønnsaker, korn, bønner og fisk, ikke smør og rødt kjøtt.",
+  "img": [
+   "☕ flag:tr",
+   "🥗",
+   "🥩"
+  ],
+  "cats": [
+   "beverages",
+   "oils-fats",
+   "vegetables",
+   "fish-seafood",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Yams and potatoes are the same plant.",
+   "Egusi soup is made from ground melon seeds.",
+   "Pounded yam is a soft dough that is eaten with soups such as egusi in Nigeria."
+  ],
+  "lie": 0,
+  "x": "Yams and potatoes are different plants from different plant families.",
+  "zh": [
+   "山药和土豆是同一种植物。",
+   "埃古西汤是用磨碎的瓜子做的。",
+   "捣山药泥是一种软面团，在尼日利亚和埃古西等汤一起吃。"
+  ],
+  "zx": "山药和土豆是不同科的不同植物。",
+  "nb": [
+   "Yams og poteter er den samme planten.",
+   "Egusi-suppe lages av malte melonfrø.",
+   "Stampet yams er en myk deig som spises med supper som egusi i Nigeria."
+  ],
+  "nx": "Yams og poteter er ulike planter fra ulike plantefamilier.",
+  "img": [
+   "🥔",
+   "🍲 flag:ng",
+   "🍠 flag:ng"
+  ],
+  "cats": [
+   "vegetables",
+   "nuts-seeds",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Šaltibarščiai is a cold, bright pink beet soup that is popular in Lithuania.",
+   "Šaltibarščiai is a hot soup made from red meat.",
+   "Kama is a flour from roasted grains that Estonians eat mixed with milk or kefir."
+  ],
+  "lie": 1,
+  "x": "Šaltibarščiai is a cold soup made from beets and kefir, not a hot meat soup.",
+  "zh": [
+   "冷甜菜汤是立陶宛很受欢迎的冷的亮粉色甜菜汤。",
+   "冷甜菜汤是用红肉做的热汤。",
+   "卡马是用烤过的谷物磨成的粉，爱沙尼亚人把它和牛奶或开菲尔混着吃。"
+  ],
+  "zx": "冷甜菜汤是用甜菜和开菲尔做的冷汤，不是热的肉汤。",
+  "nb": [
+   "Šaltibarščiai er en kald, knallrosa rødbetsuppe som er populær i Litauen.",
+   "Šaltibarščiai er en varm suppe laget av rødt kjøtt.",
+   "Kama er et mel av ristet korn som esterne spiser blandet med melk eller kefir."
+  ],
+  "nx": "Šaltibarščiai er en kald suppe laget av rødbeter og kefir, ikke en varm kjøttsuppe.",
+  "img": [
+   "🍲 flag:lt",
+   "🍲 flag:lt",
+   "🥣 flag:ee"
+  ],
+  "cats": [
+   "vegetables",
+   "dairy",
+   "grains-cereals",
+   "dishes"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The bacterium Lactobacillus bulgaricus, used to make yogurt, is named after Bulgaria.",
+   "Bulgaria's Rose Valley is famous for roses that are used in perfumes and sweets.",
+   "Bulgarian yogurt gets its tang from added lemon juice."
+  ],
+  "lie": 2,
+  "x": "Yogurt gets its tang from bacteria that turn milk sugar into lactic acid, not from lemon juice.",
+  "zh": [
+   "用来做酸奶的保加利亚乳杆菌是以保加利亚命名的。",
+   "保加利亚的玫瑰谷以玫瑰闻名，玫瑰被用于香水和甜点。",
+   "保加利亚酸奶的酸味来自添加的柠檬汁。"
+  ],
+  "zx": "酸奶的酸味来自把乳糖变成乳酸的细菌，不是柠檬汁。",
+  "nb": [
+   "Bakterien Lactobacillus bulgaricus, som brukes til å lage yoghurt, er oppkalt etter Bulgaria.",
+   "Rosedalen i Bulgaria er kjent for roser som brukes i parfyme og søtsaker.",
+   "Bulgarsk yoghurt får syrligheten fra tilsatt sitronsaft."
+  ],
+  "nx": "Yoghurt får syrligheten fra bakterier som gjør melkesukker om til melkesyre, ikke fra sitronsaft.",
+  "img": [
+   "🥛 flag:bg",
+   "🌹 flag:bg",
+   "🍋"
+  ],
+  "cats": [
+   "dairy",
+   "herbs-spices",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Bouneschlupp is a traditional seafood soup from Luxembourg's coast.",
+   "Bouneschlupp is a traditional green bean soup from Luxembourg.",
+   "Luxembourg is a small country between Belgium, France and Germany."
+  ],
+  "lie": 0,
+  "x": "Luxembourg is landlocked, so it has no coast. Bouneschlupp is a green bean soup.",
+  "zh": [
+   "豆汤是卢森堡海岸的传统海鲜汤。",
+   "豆汤是卢森堡的传统青豆汤。",
+   "卢森堡是夹在比利时、法国和德国之间的小国家。"
+  ],
+  "zx": "卢森堡是内陆国家，没有海岸。豆汤是青豆汤。",
+  "nb": [
+   "Bouneschlupp er en tradisjonell sjømatsuppe fra kysten i Luxembourg.",
+   "Bouneschlupp er en tradisjonell grønn bønnesuppe fra Luxembourg.",
+   "Luxembourg er et lite land mellom Belgia, Frankrike og Tyskland."
+  ],
+  "nx": "Luxembourg er et innlandsland og har ingen kyst. Bouneschlupp er en grønn bønnesuppe.",
+  "img": [
+   "🦐 flag:lu",
+   "🍲 flag:lu",
+   "🗺️ flag:lu"
+  ],
+  "cats": [
+   "fish-seafood",
+   "vegetables",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The word gulyás in Hungarian means cattle herdsman, and goulash was once a herdsmen's stew.",
+   "The Hungarian word gulyás means baker.",
+   "Lángos is a fried flatbread that is a popular street food in Hungary."
+  ],
+  "lie": 1,
+  "x": "Gulyás means herdsman, because the stew was cooked by cattle herders.",
+  "zh": [
+   "匈牙利语里的“gulyás”意思是牧牛人，古拉什最初是牧牛人的炖菜。",
+   "匈牙利语的“gulyás”意思是面包师。",
+   "兰戈什是一种油炸扁面饼，是匈牙利很受欢迎的街头小吃。"
+  ],
+  "zx": "“gulyás”的意思是牧人，因为这种炖菜是牧牛人煮的。",
+  "nb": [
+   "Det ungarske ordet gulyás betyr storfegjeter, og gulasj var en gang gjeternes gryterett.",
+   "Det ungarske ordet gulyás betyr baker.",
+   "Lángos er et friturestekt flatbrød som er populær gatemat i Ungarn."
+  ],
+  "nx": "Gulyás betyr gjeter, fordi gryteretten ble laget av storfegjetere.",
+  "img": [
+   "🍲 flag:hu",
+   "🥖 flag:hu",
+   "🍞 flag:hu"
+  ],
+  "cats": [
+   "meat",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "UNESCO has recognized the culture of cooking Ukrainian borscht as part of the world's cultural heritage.",
+   "Beets give borscht its deep red color.",
+   "Borscht is traditionally a cold, sweet dessert."
+  ],
+  "lie": 2,
+  "x": "Borscht is a hearty vegetable soup, often served hot.",
+  "zh": [
+   "联合国教科文组织把乌克兰罗宋汤烹饪文化认定为世界文化遗产的一部分。",
+   "甜菜让罗宋汤呈深红色。",
+   "罗宋汤传统上是一种冷的甜点。"
+  ],
+  "zx": "罗宋汤是丰盛的蔬菜汤，常常热着吃。",
+  "nb": [
+   "UNESCO har anerkjent kulturen rundt å lage ukrainsk borsjtsj som en del av verdens kulturarv.",
+   "Rødbeter gir borsjtsj den dype røde fargen.",
+   "Borsjtsj er tradisjonelt en kald, søt dessert."
+  ],
+  "nx": "Borsjtsj er en mettende grønnsakssuppe som ofte serveres varm.",
+  "img": [
+   "🍲 flag:ua",
+   "🥬",
+   "🍨"
+  ],
+  "cats": [
+   "vegetables",
+   "dishes",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Milk chocolate was first developed in Peru in the 1800s.",
+   "Emmental is a Swiss cheese that is made in very large wheels.",
+   "Daniel Peter, a Swiss chocolatier, is famous for developing milk chocolate with condensed milk in the 1870s."
+  ],
+  "lie": 0,
+  "x": "Swiss chocolate makers developed milk chocolate in the 1800s, even though cacao comes from the Americas.",
+  "zh": [
+   "牛奶巧克力最早是19世纪在秘鲁发明的。",
+   "埃曼塔尔是瑞士的奶酪，做成非常大的圆轮。",
+   "瑞士巧克力师丹尼尔·彼得因在19世纪70年代用炼乳研制牛奶巧克力而闻名。"
+  ],
+  "zx": "瑞士的巧克力师在19世纪研制出牛奶巧克力，尽管可可来自美洲。",
+  "nb": [
+   "Melkesjokolade ble først utviklet i Peru på 1800-tallet.",
+   "Emmentaler er en sveitsisk ost som lages i svært store hjul.",
+   "Den sveitsiske sjokoladeprodusenten Daniel Peter er kjent for å ha utviklet melkesjokolade med kondensert melk på 1870-tallet."
+  ],
+  "nx": "Sveitsiske sjokoladeprodusenter utviklet melkesjokolade på 1800-tallet, selv om kakao kommer fra Amerika.",
+  "img": [
+   "🍫 flag:pe",
+   "🧀 flag:ch",
+   "🍫 flag:ch"
+  ],
+  "cats": [
+   "dairy",
+   "sweeteners",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Coffee plants first grew wild in Ethiopia, and drinking coffee later spread across the Arabian Peninsula.",
+   "Coffee plants first grew wild in Colombia.",
+   "Coffee became one of the most important crops in Colombia in the 1800s."
+  ],
+  "lie": 1,
+  "x": "Coffee plants first grew wild in Ethiopia. Colombia's farmers began growing coffee much later.",
+  "zh": [
+   "咖啡树最早野生在埃塞俄比亚，喝咖啡的习惯后来传遍了阿拉伯半岛。",
+   "咖啡树最早野生在哥伦比亚。",
+   "咖啡在19世纪成为哥伦比亚最重要的作物之一。"
+  ],
+  "zx": "咖啡树最早野生在埃塞俄比亚。哥伦比亚的农民很晚才开始种咖啡。",
+  "nb": [
+   "Kaffeplanter vokste først vilt i Etiopia, og kaffedrikking spredte seg senere over Den arabiske halvøy.",
+   "Kaffeplanter vokste først vilt i Colombia.",
+   "Kaffe ble en av de viktigste avlingene i Colombia på 1800-tallet."
+  ],
+  "nx": "Kaffeplanter vokste først vilt i Etiopia. Bøndene i Colombia begynte å dyrke kaffe mye senere.",
+  "img": [
+   "☕",
+   "🌱 flag:co",
+   "☕ flag:co"
+  ],
+  "cats": [
+   "beverages",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Irish soda bread rises because baking soda reacts with sour buttermilk.",
+   "Potatoes only reached Ireland after they came from South America in the 1500s.",
+   "Irish soda bread needs yeast and a whole day to rise."
+  ],
+  "lie": 2,
+  "x": "Soda bread uses baking soda instead of yeast, so it can be baked within an hour or so.",
+  "zh": [
+   "爱尔兰苏打面包能发起来，是因为小苏打和酸酸的酪乳发生了反应。",
+   "土豆是在16世纪从南美洲传来之后，才到爱尔兰的。",
+   "爱尔兰苏打面包需要酵母和整整一天的时间来发酵。"
+  ],
+  "zx": "苏打面包用小苏打代替酵母，所以大约一个小时内就能烤好。",
+  "nb": [
+   "Irsk sodabrød hever fordi natron reagerer med sur kjernemelk.",
+   "Poteter kom først til Irland etter at de kom fra Sør-Amerika på 1500-tallet.",
+   "Irsk sodabrød trenger gjær og en hel dag for å heve."
+  ],
+  "nx": "Sodabrød bruker natron i stedet for gjær, så det kan bakes på rundt en time.",
+  "img": [
+   "🍞 flag:ie",
+   "🥔 flag:ie",
+   "⏰"
+  ],
+  "cats": [
+   "grains-cereals",
+   "dairy",
+   "vegetables",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "In Belgium, a praline is a salty snack made of dried fish.",
+   "Liège waffles are denser and sweeter than Brussels waffles, with pearl sugar baked in.",
+   "The Belgian chocolatier Jean Neuhaus is credited with creating the filled chocolate called the praline in 1912."
+  ],
+  "lie": 0,
+  "x": "A Belgian praline is a filled chocolate, not a fish snack.",
+  "zh": [
+   "在比利时，普拉林是用干鱼做的咸味小吃。",
+   "列日华夫饼比布鲁塞尔华夫饼更厚实、更甜，里面烤进了珍珠糖。",
+   "比利时巧克力师让·诺豪斯被认为在1912年创造了叫作普拉林的夹心巧克力。"
+  ],
+  "zx": "比利时的普拉林是夹心巧克力，不是鱼干小吃。",
+  "nb": [
+   "I Belgia er en praline en salt snack laget av tørket fisk.",
+   "Liège-vafler er tettere og søtere enn Brussel-vafler, med perlesukker bakt inn.",
+   "Den belgiske sjokoladeprodusenten Jean Neuhaus får æren for å ha skapt den fylte sjokoladen praline i 1912."
+  ],
+  "nx": "En belgisk praline er en fylt sjokolade, ikke en fisk-snack.",
+  "img": [
+   "🐟 flag:be",
+   "🧇 flag:be",
+   "🍫 flag:be"
+  ],
+  "cats": [
+   "sweeteners",
+   "grains-cereals",
+   "cuisines"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Feta has European protection, so only cheese made in Greece in the traditional way can use the name.",
+   "Traditional feta is made from camel milk.",
+   "Halloumi is a firm cheese from Cyprus that can be grilled without melting away."
+  ],
+  "lie": 1,
+  "x": "Traditional feta is made from sheep's milk, sometimes mixed with goat's milk.",
+  "zh": [
+   "菲达奶酪受到欧洲的保护，只有在希腊按传统方式做的奶酪才能用这个名字。",
+   "传统的菲达奶酪是用骆驼奶做的。",
+   "哈罗米是塞浦路斯的一种硬奶酪，烤的时候不会化掉。"
+  ],
+  "zx": "传统菲达奶酪是用羊奶做的，有时会混入山羊奶。",
+  "nb": [
+   "Feta har europeisk beskyttelse, så bare ost laget i Hellas på tradisjonell måte kan bruke navnet.",
+   "Tradisjonell feta lages av kamelmelk.",
+   "Halloumi er en fast ost fra Kypros som kan grilles uten å smelte bort."
+  ],
+  "nx": "Tradisjonell feta lages av saumelk, noen ganger blandet med geitemelk.",
+  "img": [
+   "🧀 flag:gr",
+   "🐪",
+   "🧀"
+  ],
+  "cats": [
+   "dairy",
+   "cuisines"
+  ]
+ }
+]

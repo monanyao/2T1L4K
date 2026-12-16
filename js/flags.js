@@ -76,6 +76,40 @@ export const FLAGS = {
     ['rect', { x: 4, width: 2, height: 10, fill: '#ffffff' }],
     ['rect', { y: 4, width: 10, height: 2, fill: '#ffffff' }],
   ] },
+
+  // Nordic and other additions (simple geometry; crosses use the real proportions, colors are the official ones).
+  no: { name: 'Norway', w: 22, h: 16, shapes: [
+    ['rect', { width: 22, height: 16, fill: '#ba0c2f' }],
+    ['rect', { x: 6, width: 4, height: 16, fill: '#ffffff' }], ['rect', { y: 6, width: 22, height: 4, fill: '#ffffff' }],
+    ['rect', { x: 7, width: 2, height: 16, fill: '#00205b' }], ['rect', { y: 7, width: 22, height: 2, fill: '#00205b' }],
+  ] },
+  dk: { name: 'Denmark', w: 37, h: 28, shapes: [
+    ['rect', { width: 37, height: 28, fill: '#c8102e' }],
+    ['rect', { x: 12, width: 4, height: 28, fill: '#ffffff' }], ['rect', { y: 12, width: 37, height: 4, fill: '#ffffff' }],
+  ] },
+  fi: { name: 'Finland', w: 18, h: 11, shapes: [
+    ['rect', { width: 18, height: 11, fill: '#ffffff' }],
+    ['rect', { x: 5, width: 3, height: 11, fill: '#003580' }], ['rect', { y: 4, width: 18, height: 3, fill: '#003580' }],
+  ] },
+  is: { name: 'Iceland', w: 25, h: 18, shapes: [
+    ['rect', { width: 25, height: 18, fill: '#02529c' }],
+    ['rect', { x: 7, width: 4, height: 18, fill: '#ffffff' }], ['rect', { y: 7, width: 25, height: 4, fill: '#ffffff' }],
+    ['rect', { x: 8, width: 2, height: 18, fill: '#dc1e35' }], ['rect', { y: 8, width: 25, height: 2, fill: '#dc1e35' }],
+  ] },
+  at: { name: 'Austria', ...stripesH('#ed2939', '#ffffff', '#ed2939') },
+  hu: { name: 'Hungary', ...stripesH('#ce2939', '#ffffff', '#477050') },
+  ru: { name: 'Russia', ...stripesH('#ffffff', '#0039a6', '#d52b1e') },
+  ua: { name: 'Ukraine', ...stripesH('#0057b8', '#ffd700') },
+  id: { name: 'Indonesia', ...stripesH('#ff0000', '#ffffff') },
+  ee: { name: 'Estonia', ...stripesH('#0072ce', '#000000', '#ffffff') },
+  lt: { name: 'Lithuania', ...stripesH('#fdb913', '#006a44', '#c1272d') },
+  bg: { name: 'Bulgaria', ...stripesH('#ffffff', '#00966e', '#d62612') },
+  lu: { name: 'Luxembourg', ...stripesH('#ed2939', '#ffffff', '#00a1de') },
+  ng: { name: 'Nigeria', ...stripesV('#008751', '#ffffff', '#008751') },
+  co: { name: 'Colombia', w: 30, h: 20, shapes: [
+    ['rect', { width: 30, height: 10, fill: '#fcd116' }], ['rect', { y: 10, width: 30, height: 5, fill: '#003893' }], ['rect', { y: 15, width: 30, height: 5, fill: '#ce1126' }],
+  ] },
+  vn: { name: 'Vietnam', w: 30, h: 20, shapes: [['rect', { width: 30, height: 20, fill: '#da251d' }], star(15, 10.6, 6, '#ffff00')] },
 };
 
 export function flagElement(code) {

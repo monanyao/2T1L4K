@@ -1,0 +1,2936 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Carrots grow on tall trees.",
+   "Lettuce is a leafy vegetable.",
+   "Radishes grow under the ground."
+  ],
+  "lie": 0,
+  "x": "Carrots are roots that grow in the soil.",
+  "zh": [
+   "胡萝卜长在高高的树上。",
+   "生菜是叶菜。",
+   "小萝卜长在地下。"
+  ],
+  "zx": "胡萝卜是根，长在土壤里。",
+  "nb": [
+   "Gulrøtter vokser på høye trær.",
+   "Salat er en bladgrønnsak.",
+   "Reddiker vokser under jorda."
+  ],
+  "nx": "Gulrøtter er røtter som vokser i jorda.",
+  "img": [
+   "🥕",
+   "🥬",
+   "🌱"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Tomatoes are often red.",
+   "Corn grows under the ground like carrots.",
+   "Beans grow inside pods."
+  ],
+  "lie": 1,
+  "x": "Corn grows on tall stalks above the ground.",
+  "zh": [
+   "番茄常常是红色的。",
+   "玉米像胡萝卜一样长在地下。",
+   "豆子长在豆荚里。"
+  ],
+  "zx": "玉米长在地面上高高的茎上。",
+  "nb": [
+   "Tomater er ofte røde.",
+   "Mais vokser under jorda som gulrøtter.",
+   "Bønner vokser inni belger."
+  ],
+  "nx": "Mais vokser på høye stengler over bakken.",
+  "img": [
+   "🍅",
+   "🌽",
+   "🌱"
+  ],
+  "cats": [
+   "vegetables",
+   "beans-legumes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Spinach has green leaves.",
+   "Garlic grows under the ground.",
+   "Cabbage grows in the sea."
+  ],
+  "lie": 2,
+  "x": "Cabbage grows in a field, not in the sea.",
+  "zh": [
+   "菠菜有绿色的叶子。",
+   "大蒜长在地下。",
+   "卷心菜长在海里。"
+  ],
+  "zx": "卷心菜长在田里，不是长在海里。",
+  "nb": [
+   "Spinat har grønne blader.",
+   "Hvitløk vokser under jorda.",
+   "Kål vokser i havet."
+  ],
+  "nx": "Kål vokser på en åker, ikke i havet.",
+  "img": [
+   "🥬",
+   "🧄",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Spinach leaves are bright pink.",
+   "Cucumbers are green.",
+   "Many pumpkins are orange."
+  ],
+  "lie": 0,
+  "x": "Spinach leaves are green.",
+  "zh": [
+   "菠菜叶子是亮粉色的。",
+   "黄瓜是绿色的。",
+   "很多南瓜是橙色的。"
+  ],
+  "zx": "菠菜的叶子是绿色的。",
+  "nb": [
+   "Spinatblader er knallrosa.",
+   "Agurker er grønne.",
+   "Mange gresskar er oransje."
+  ],
+  "nx": "Spinatblader er grønne.",
+  "img": [
+   "🥬",
+   "🥒",
+   "🎃"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Celery is crunchy.",
+   "Lettuce grows on a tall tree.",
+   "Sweet potatoes grow under the ground."
+  ],
+  "lie": 1,
+  "x": "Lettuce grows low in the soil, not on a tree.",
+  "zh": [
+   "芹菜脆脆的。",
+   "生菜长在高高的树上。",
+   "红薯长在地下。"
+  ],
+  "zx": "生菜长在靠近地面的土里，不长在树上。",
+  "nb": [
+   "Selleri er sprø.",
+   "Salat vokser på et høyt tre.",
+   "Søtpoteter vokser under jorda."
+  ],
+  "nx": "Salat vokser lavt i jorda, ikke på et tre.",
+  "img": [
+   "🥬",
+   "🥗",
+   "🍠"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Seeds can grow into new plants.",
+   "Plants need water to grow.",
+   "Plants grow best with no light at all."
+  ],
+  "lie": 2,
+  "x": "Plants need light from the sun to grow well.",
+  "zh": [
+   "种子能长成新的植物。",
+   "植物需要水才能生长。",
+   "植物在完全没有光的地方长得最好。"
+  ],
+  "zx": "植物需要阳光才能长得好。",
+  "nb": [
+   "Frø kan vokse til nye planter.",
+   "Planter trenger vann for å vokse.",
+   "Planter vokser best uten lys i det hele tatt."
+  ],
+  "nx": "Planter trenger sollys for å vokse godt.",
+  "img": [
+   "🌱",
+   "💧",
+   "🌑"
+  ],
+  "cats": [
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 2,
+  "s": [
+   "Popcorn comes from potatoes.",
+   "Corn kernels can be yellow.",
+   "Popcorn pops when it gets hot."
+  ],
+  "lie": 0,
+  "x": "Popcorn comes from a special kind of corn.",
+  "zh": [
+   "爆米花来自土豆。",
+   "玉米粒可以是黄色的。",
+   "爆米花受热就会爆开。"
+  ],
+  "zx": "爆米花来自一种特别的玉米。",
+  "nb": [
+   "Popcorn kommer fra poteter.",
+   "Maiskorn kan være gule.",
+   "Popcorn spretter når det blir varmt."
+  ],
+  "nx": "Popcorn kommer fra en spesiell type mais.",
+  "img": [
+   "🥔",
+   "🌽",
+   "🍿"
+  ],
+  "cats": [
+   "grains-cereals",
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Cauliflower is often white.",
+   "Cauliflower is usually bright blue.",
+   "Broccoli is green."
+  ],
+  "lie": 1,
+  "x": "Cauliflower is usually white, not blue.",
+  "zh": [
+   "花椰菜常常是白色的。",
+   "花椰菜通常是亮蓝色的。",
+   "西兰花是绿色的。"
+  ],
+  "zx": "花椰菜通常是白色的，不是蓝色的。",
+  "nb": [
+   "Blomkål er ofte hvit.",
+   "Blomkål er vanligvis knallblå.",
+   "Brokkoli er grønn."
+  ],
+  "nx": "Blomkål er vanligvis hvit, ikke blå.",
+  "img": [
+   "🥬",
+   "🥦",
+   "🥦"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Carrot tops are green leaves.",
+   "Beets can turn your fingers red.",
+   "Peas grow on very tall trees."
+  ],
+  "lie": 2,
+  "x": "Pea plants are small vines, not tall trees.",
+  "zh": [
+   "胡萝卜顶上是绿色的叶子。",
+   "甜菜会把手指染红。",
+   "豌豆长在很高的树上。"
+  ],
+  "zx": "豌豆是小藤蔓植物，不是高大的树。",
+  "nb": [
+   "Gulrottoppen er grønne blader.",
+   "Rødbeter kan farge fingrene røde.",
+   "Erter vokser på veldig høye trær."
+  ],
+  "nx": "Erteplanter er små klatreplanter, ikke høye trær.",
+  "img": [
+   "🥕",
+   "🟥",
+   "🌱"
+  ],
+  "cats": [
+   "vegetables",
+   "beans-legumes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Mint leaves smell sour like lemons.",
+   "Basil leaves are used on pizza.",
+   "Parsley is a green herb."
+  ],
+  "lie": 0,
+  "x": "Mint leaves smell fresh and cool, not sour.",
+  "zh": [
+   "薄荷叶闻起来像柠檬一样酸。",
+   "罗勒叶可以放在披萨上。",
+   "欧芹是一种绿色的香草。"
+  ],
+  "zx": "薄荷叶闻起来清凉清新，不是酸的。",
+  "nb": [
+   "Mynteblader lukter surt som sitron.",
+   "Basilikumblader brukes på pizza.",
+   "Persille er en grønn urt."
+  ],
+  "nx": "Mynteblader lukter frisk og kjølig, ikke surt.",
+  "img": [
+   "🌿",
+   "🍕",
+   "🌿"
+  ],
+  "cats": [
+   "herbs-spices",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Green beans are long and thin.",
+   "Tofu is made from potatoes.",
+   "Tofu is made from soybeans."
+  ],
+  "lie": 1,
+  "x": "Tofu is made from soybeans, not potatoes.",
+  "zh": [
+   "四季豆又长又细。",
+   "豆腐是用土豆做的。",
+   "豆腐是用大豆做的。"
+  ],
+  "zx": "豆腐是用大豆做的，不是用土豆做的。",
+  "nb": [
+   "Grønne bønner er lange og tynne.",
+   "Tofu lages av poteter.",
+   "Tofu lages av soyabønner."
+  ],
+  "nx": "Tofu lages av soyabønner, ikke poteter.",
+  "img": [
+   "🌱",
+   "🥔",
+   "🌱"
+  ],
+  "cats": [
+   "beans-legumes",
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Some mushrooms grow in the forest.",
+   "Mushrooms have a cap and a stem.",
+   "Mushrooms are a kind of fish."
+  ],
+  "lie": 2,
+  "x": "Mushrooms are fungi. They are not fish.",
+  "zh": [
+   "有些蘑菇长在森林里。",
+   "蘑菇有菌盖和菌柄。",
+   "蘑菇是一种鱼。"
+  ],
+  "zx": "蘑菇是真菌，不是鱼。",
+  "nb": [
+   "Noen sopper vokser i skogen.",
+   "Sopp har hatt og stilk.",
+   "Sopp er en slags fisk."
+  ],
+  "nx": "Sopp hører til soppriket. De er ikke fisk.",
+  "img": [
+   "🌲",
+   "🍄",
+   "🐟"
+  ],
+  "cats": [
+   "mushrooms-fungi"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Gardens do not need any sunshine.",
+   "Worms are good for garden soil.",
+   "Plants drink water through their roots."
+  ],
+  "lie": 0,
+  "x": "Most garden plants need sunshine to grow.",
+  "zh": [
+   "花园完全不需要阳光。",
+   "蚯蚓对花园的土壤有好处。",
+   "植物用根来喝水。"
+  ],
+  "zx": "大多数花园里的植物需要阳光才能生长。",
+  "nb": [
+   "Hager trenger ikke sollys.",
+   "Meitemark er bra for hagejord.",
+   "Planter drikker vann med røttene."
+  ],
+  "nx": "De fleste hageplanter trenger sollys for å vokse.",
+  "img": [
+   "🌑",
+   "🌱",
+   "💧"
+  ],
+  "cats": [
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Cucumbers are long and green.",
+   "Pickles are made from strawberries.",
+   "Pickles are made from cucumbers."
+  ],
+  "lie": 1,
+  "x": "Pickles are made from cucumbers, not strawberries.",
+  "zh": [
+   "黄瓜又长又绿。",
+   "酸黄瓜是用草莓做的。",
+   "酸黄瓜是用黄瓜做的。"
+  ],
+  "zx": "酸黄瓜是用黄瓜做的，不是用草莓做的。",
+  "nb": [
+   "Agurker er lange og grønne.",
+   "Sylteagurk lages av jordbær.",
+   "Sylteagurk lages av agurk."
+  ],
+  "nx": "Sylteagurk lages av agurk, ikke jordbær.",
+  "img": [
+   "🥒",
+   "🍓",
+   "🥒"
+  ],
+  "cats": [
+   "vegetables",
+   "dishes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Potatoes can be mashed.",
+   "French fries are made from potatoes.",
+   "Potato chips are made from carrots."
+  ],
+  "lie": 2,
+  "x": "Potato chips are made from thin slices of potato.",
+  "zh": [
+   "土豆可以做成土豆泥。",
+   "薯条是用土豆做的。",
+   "薯片是用胡萝卜做的。"
+  ],
+  "zx": "薯片是用土豆薄片做的。",
+  "nb": [
+   "Poteter kan moses.",
+   "Pommes frites lages av poteter.",
+   "Potetgull lages av gulrøtter."
+  ],
+  "nx": "Potetgull lages av tynne skiver av potet.",
+  "img": [
+   "🥔",
+   "🍟",
+   "🥔"
+  ],
+  "cats": [
+   "vegetables",
+   "dishes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Onions taste like sweet candy when raw.",
+   "Onions can make your eyes water.",
+   "Garlic has a strong smell."
+  ],
+  "lie": 0,
+  "x": "Raw onions taste sharp, not like candy.",
+  "zh": [
+   "生洋葱尝起来像甜糖果。",
+   "洋葱会让你流眼泪。",
+   "大蒜有很浓的气味。"
+  ],
+  "zx": "生洋葱味道很冲，不像糖果。",
+  "nb": [
+   "Rå løk smaker som søtt godteri.",
+   "Løk kan få øynene dine til å renne.",
+   "Hvitløk har en sterk lukt."
+  ],
+  "nx": "Rå løk smaker skarpt, ikke som godteri.",
+  "img": [
+   "🍬",
+   "🧅",
+   "🧄"
+  ],
+  "cats": [
+   "vegetables",
+   "herbs-spices"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Pumpkins grow on vines.",
+   "Zucchini grows deep under the ground.",
+   "Zucchini is a green squash."
+  ],
+  "lie": 1,
+  "x": "Zucchini grows above the ground on a leafy plant.",
+  "zh": [
+   "南瓜长在藤上。",
+   "西葫芦长在很深的地下。",
+   "西葫芦是一种绿色的瓜。"
+  ],
+  "zx": "西葫芦长在地面上的叶子植物上。",
+  "nb": [
+   "Gresskar vokser på ranker.",
+   "Squash vokser dypt under jorda.",
+   "Squash er et grønt gresskar."
+  ],
+  "nx": "Squash vokser over bakken på en bladrik plante.",
+  "img": [
+   "🎃",
+   "🥒",
+   "🥒"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Wheat is used to make bread.",
+   "Rice grows in wet fields.",
+   "Bread grows on trees like apples."
+  ],
+  "lie": 2,
+  "x": "Bread is baked from flour, which is made from wheat.",
+  "zh": [
+   "小麦可以用来做面包。",
+   "水稻长在有水的田里。",
+   "面包像苹果一样长在树上。"
+  ],
+  "zx": "面包是用面粉烤出来的，面粉来自小麦。",
+  "nb": [
+   "Hvete brukes til å lage brød.",
+   "Ris vokser på våte jorder.",
+   "Brød vokser på trær som epler."
+  ],
+  "nx": "Brød bakes av mel, som lages av hvete.",
+  "img": [
+   "🌾",
+   "🍚",
+   "🍞"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Radishes live in the clouds.",
+   "Radish tops are leaves.",
+   "Radishes are small and crunchy."
+  ],
+  "lie": 0,
+  "x": "Radishes grow in the soil, not in the clouds.",
+  "zh": [
+   "小萝卜长在云里。",
+   "小萝卜的顶部是叶子。",
+   "小萝卜小小的，脆脆的。"
+  ],
+  "zx": "小萝卜长在土里，不长在云里。",
+  "nb": [
+   "Reddiker bor i skyene.",
+   "Toppen på reddiker er blader.",
+   "Reddiker er små og sprø."
+  ],
+  "nx": "Reddiker vokser i jorda, ikke i skyene.",
+  "img": [
+   "☁️",
+   "🥬",
+   "🌱"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Many vegetables are crunchy.",
+   "Vegetables are made of plastic.",
+   "Eating vegetables helps you grow strong."
+  ],
+  "lie": 1,
+  "x": "Vegetables are plants. They are not made of plastic.",
+  "zh": [
+   "很多蔬菜脆脆的。",
+   "蔬菜是用塑料做的。",
+   "吃蔬菜能帮你长得强壮。"
+  ],
+  "zx": "蔬菜是植物，不是塑料做的。",
+  "nb": [
+   "Mange grønnsaker er sprø.",
+   "Grønnsaker er laget av plast.",
+   "Å spise grønnsaker hjelper deg å bli sterk."
+  ],
+  "nx": "Grønnsaker er planter. De er ikke laget av plast.",
+  "img": [
+   "🥕",
+   "🥗",
+   "💪"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A tiny seed can grow into a big pumpkin.",
+   "Farmers plant seeds in soil.",
+   "Seeds grow best inside a freezer."
+  ],
+  "lie": 2,
+  "x": "Seeds need soil, water and warmth, not a freezer.",
+  "zh": [
+   "一粒小种子能长成大南瓜。",
+   "农民把种子种在土里。",
+   "种子在冰箱冷冻室里长得最好。"
+  ],
+  "zx": "种子需要土壤、水和温暖，不是冷冻室。",
+  "nb": [
+   "Et lite frø kan vokse til et stort gresskar.",
+   "Bønder sår frø i jorda.",
+   "Frø vokser best inni en fryser."
+  ],
+  "nx": "Frø trenger jord, vann og varme, ikke en fryser.",
+  "img": [
+   "🌱",
+   "🚜",
+   "🧊"
+  ],
+  "cats": [
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Carrots are the same color as a blueberry.",
+   "Carrots are orange.",
+   "Rabbits like to eat carrots."
+  ],
+  "lie": 0,
+  "x": "Most carrots are orange, not blue.",
+  "zh": [
+   "胡萝卜和蓝莓一样是蓝色的。",
+   "胡萝卜是橙色的。",
+   "兔子喜欢吃胡萝卜。"
+  ],
+  "zx": "大多数胡萝卜是橙色的，不是蓝色的。",
+  "nb": [
+   "Gulrøtter har samme farge som blåbær.",
+   "Gulrøtter er oransje.",
+   "Kaniner liker å spise gulrøtter."
+  ],
+  "nx": "De fleste gulrøtter er oransje, ikke blå.",
+  "img": [
+   "🔵",
+   "🥕",
+   "🐰"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Chili peppers can taste hot.",
+   "Peppers grow deep under the ground.",
+   "Peppers can be red, green or yellow."
+  ],
+  "lie": 1,
+  "x": "Peppers grow on plants above the ground.",
+  "zh": [
+   "辣椒可能很辣。",
+   "甜椒长在很深的地下。",
+   "甜椒可以是红色、绿色或黄色的。"
+  ],
+  "zx": "甜椒长在地面上的植物上。",
+  "nb": [
+   "Chilipepper kan smake sterkt.",
+   "Paprika vokser dypt under jorda.",
+   "Paprika kan være rød, grønn eller gul."
+  ],
+  "nx": "Paprika vokser på planter over bakken.",
+  "img": [
+   "🌶️",
+   "🌱",
+   "🌶️"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Celery stalks are crunchy and full of water.",
+   "Radishes are roots that we can eat.",
+   "Cabbage is the root of a plant."
+  ],
+  "lie": 2,
+  "x": "Cabbage is a bunch of leaves wrapped in tight layers, not a root.",
+  "zh": [
+   "芹菜茎脆脆的，水分很多。",
+   "小萝卜是可以吃的根。",
+   "卷心菜是植物的根。"
+  ],
+  "zx": "卷心菜是一层层紧紧包起来的叶子，不是根。",
+  "nb": [
+   "Selleristengler er sprø og fulle av vann.",
+   "Reddiker er røtter vi kan spise.",
+   "Kål er roten til en plante."
+  ],
+  "nx": "Kål er mange blader som ligger tett i lag, ikke en rot.",
+  "img": [
+   "🥬",
+   "🌱",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Asparagus spears grow in the ocean.",
+   "Asparagus spears are young shoots of a plant.",
+   "Asparagus can be steamed or roasted."
+  ],
+  "lie": 0,
+  "x": "Asparagus grows in garden soil. The spears are young shoots.",
+  "zh": [
+   "芦笋长在海里。",
+   "芦笋嫩茎是植物刚长出来的芽。",
+   "芦笋可以蒸着吃或烤着吃。"
+  ],
+  "zx": "芦笋长在园子的土里，嫩茎是植物的新芽。",
+  "nb": [
+   "Asparges vokser i havet.",
+   "Aspargesstenglene er unge skudd fra en plante.",
+   "Asparges kan dampes eller stekes i ovnen."
+  ],
+  "nx": "Asparges vokser i hagejord. Stenglene er unge skudd.",
+  "img": [
+   "🌊",
+   "🌱",
+   "🥗"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Artichokes are flower buds.",
+   "Artichokes are roots that grow deep underground.",
+   "Beans are seeds of a plant."
+  ],
+  "lie": 1,
+  "x": "An artichoke is a flower bud that grows above the ground.",
+  "zh": [
+   "洋蓟是花蕾。",
+   "洋蓟是长在地下深处的根。",
+   "豆子是植物的种子。"
+  ],
+  "zx": "洋蓟是长在地面上的花蕾。",
+  "nb": [
+   "Artisjokker er blomsterknopper.",
+   "Artisjokker er røtter som vokser dypt under jorda.",
+   "Bønner er frøene til en plante."
+  ],
+  "nx": "En artisjokk er en blomsterknopp som vokser over bakken.",
+  "img": [
+   "🌱",
+   "🥕",
+   "🌱"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Corn kernels can be planted to grow new corn plants.",
+   "Corn is a kind of grass.",
+   "Corn grows underground like carrots."
+  ],
+  "lie": 2,
+  "x": "Corn grows on tall stalks above the ground.",
+  "zh": [
+   "玉米粒可以种下去，长成新的玉米植株。",
+   "玉米是一种草。",
+   "玉米像胡萝卜一样长在地下。"
+  ],
+  "zx": "玉米长在地面上高高的茎上。",
+  "nb": [
+   "Maiskorn kan plantes og vokse til nye maisplanter.",
+   "Mais er en type gress.",
+   "Mais vokser under jorda som gulrøtter."
+  ],
+  "nx": "Mais vokser på høye stengler over bakken.",
+  "img": [
+   "🌽",
+   "🌾",
+   "🥕"
+  ],
+  "cats": [
+   "grains-cereals",
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Peanuts grow on tall trees like walnuts.",
+   "Peanut pods ripen under the soil.",
+   "Peanuts are related to peas and beans."
+  ],
+  "lie": 0,
+  "x": "Peanut plants are low plants. The pods ripen underground.",
+  "zh": [
+   "花生像核桃一样长在高大的树上。",
+   "花生长在地下。",
+   "花生和豌豆、豆子是亲戚。"
+  ],
+  "zx": "花生植株很矮，果荚在地下成熟。",
+  "nb": [
+   "Peanøtter vokser på høye trær som valnøtter.",
+   "Peanøtter vokser under jorda.",
+   "Peanøtter er i slekt med erter og bønner."
+  ],
+  "nx": "Peanøttplanten er lav. Belgene modnes under jorda.",
+  "img": [
+   "🌳",
+   "🥜",
+   "🌱"
+  ],
+  "cats": [
+   "beans-legumes",
+   "nuts-seeds",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Many rice plants grow in shallow water.",
+   "Rice grows deep underground like carrots.",
+   "Rice is the seed of a grass plant."
+  ],
+  "lie": 1,
+  "x": "Rice grows above the ground on a grass-like plant.",
+  "zh": [
+   "很多水稻长在浅水里。",
+   "水稻像胡萝卜一样长在很深的地下。",
+   "大米是一种草的种子。"
+  ],
+  "zx": "水稻长在地面上，像草一样。",
+  "nb": [
+   "Mange risplanter vokser i grunt vann.",
+   "Ris vokser dypt under jorda som gulrøtter.",
+   "Ris er frøet til en gressplante."
+  ],
+  "nx": "Ris vokser over bakken på en gresslignende plante.",
+  "img": [
+   "🌾",
+   "🌱",
+   "🍚"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Mushrooms belong to the fungus kingdom, not the plant kingdom.",
+   "Mushrooms can grow in dark places.",
+   "Mushrooms make food from sunlight like green leaves do."
+  ],
+  "lie": 2,
+  "x": "Mushrooms cannot use sunlight to make food. They get food from what they grow on.",
+  "zh": [
+   "蘑菇是真菌，不是植物。",
+   "蘑菇可以长在黑暗的地方。",
+   "蘑菇像绿叶一样用阳光制造养分。"
+  ],
+  "zx": "蘑菇不能用阳光制造养分，它们从生长的地方获取养分。",
+  "nb": [
+   "Sopp hører til soppriket, ikke planteriket.",
+   "Sopp kan vokse på mørke steder.",
+   "Sopp lager mat av sollys slik grønne blader gjør."
+  ],
+  "nx": "Sopp kan ikke bruke sollys til å lage mat. De får næring fra stedet de vokser.",
+  "img": [
+   "🍄",
+   "🌑",
+   "🌿"
+  ],
+  "cats": [
+   "mushrooms-fungi"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Tomatoes were first grown in Norway long ago.",
+   "Cucumbers have seeds inside.",
+   "Tomatoes first grew in the Americas."
+  ],
+  "lie": 0,
+  "x": "Tomatoes come from the Americas. They came to Europe much later.",
+  "zh": [
+   "番茄很久以前最早是在挪威种植的。",
+   "黄瓜里面有种子。",
+   "番茄最早生长在美洲。"
+  ],
+  "zx": "番茄来自美洲，很久以后才传到欧洲。",
+  "nb": [
+   "Tomater ble først dyrket i Norge for lenge siden.",
+   "Agurker har frø inni seg.",
+   "Tomater vokste først i Amerika."
+  ],
+  "nx": "Tomater kommer fra Amerika. De kom til Europa mye senere.",
+  "img": [
+   "🌍",
+   "🥒",
+   "🍅"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Beets are roots that we can eat.",
+   "Turnips grow on tall bushes in the air.",
+   "Turnips are roots that we can eat."
+  ],
+  "lie": 1,
+  "x": "Turnips grow in the soil as roots.",
+  "zh": [
+   "甜菜是可以吃的根。",
+   "芜菁长在空中高高的灌木上。",
+   "芜菁是可以吃的根。"
+  ],
+  "zx": "芜菁是长在土里的根。",
+  "nb": [
+   "Rødbeter er røtter vi kan spise.",
+   "Nepe vokser på høye busker i lufta.",
+   "Nepe er røtter vi kan spise."
+  ],
+  "nx": "Nepe vokser i jorda som røtter.",
+  "img": [
+   "🟥",
+   "🌳",
+   "🌱"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Parsley is a herb.",
+   "Dill has feathery green leaves.",
+   "Parsley is a kind of mushroom."
+  ],
+  "lie": 2,
+  "x": "Parsley is a leafy herb, not a mushroom.",
+  "zh": [
+   "欧芹是一种香草。",
+   "莳萝有羽毛一样的绿叶。",
+   "欧芹是一种蘑菇。"
+  ],
+  "zx": "欧芹是叶子型的香草，不是蘑菇。",
+  "nb": [
+   "Persille er en urt.",
+   "Dill har fjæraktige grønne blader.",
+   "Persille er en type sopp."
+  ],
+  "nx": "Persille er en bladurt, ikke en sopp.",
+  "img": [
+   "🌿",
+   "🌿",
+   "🍄"
+  ],
+  "cats": [
+   "herbs-spices",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Lentils grow on trees like apples.",
+   "Lentils belong to the bean family.",
+   "Soybeans can be made into tofu."
+  ],
+  "lie": 0,
+  "x": "Lentils grow on small bushy plants in pods, not on trees.",
+  "zh": [
+   "扁豆像苹果一样长在树上。",
+   "扁豆属于豆科。",
+   "大豆可以做成豆腐。"
+  ],
+  "zx": "扁豆长在矮小的灌木状植物的豆荚里，不长在树上。",
+  "nb": [
+   "Linser vokser på trær som epler.",
+   "Linser tilhører bønnefamilien.",
+   "Soyabønner kan lages til tofu."
+  ],
+  "nx": "Linser vokser i belger på små busker, ikke på trær.",
+  "img": [
+   "🍎",
+   "🌱",
+   "🌱"
+  ],
+  "cats": [
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Peas are seeds.",
+   "Pea plants grow on tall trees.",
+   "Pea plants have curly tendrils to help them climb."
+  ],
+  "lie": 1,
+  "x": "Pea plants are vines that climb with tendrils. They are not trees.",
+  "zh": [
+   "豌豆是种子。",
+   "豌豆长在高大的树上。",
+   "豌豆植株有卷须帮助它们攀爬。"
+  ],
+  "zx": "豌豆是用卷须攀爬的藤蔓，不是树。",
+  "nb": [
+   "Erter er frø.",
+   "Erteplanter vokser på høye trær.",
+   "Erteplanter har krøllete ranker som hjelper dem å klatre."
+  ],
+  "nx": "Erteplanter er klatreplanter som holder seg fast med ranker. De er ikke trær.",
+  "img": [
+   "🌱",
+   "🌳",
+   "🌱"
+  ],
+  "cats": [
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Carrots can be eaten raw or cooked.",
+   "Cooked spinach is a lot smaller than raw.",
+   "Spinach leaves get bigger when you cook them."
+  ],
+  "lie": 2,
+  "x": "Spinach leaves shrink when cooked because they lose water.",
+  "zh": [
+   "胡萝卜可以生吃也可以煮熟吃。",
+   "煮熟的菠菜比生的小很多。",
+   "菠菜叶煮熟后会变大。"
+  ],
+  "zx": "菠菜煮熟后会失水，所以会缩小。",
+  "nb": [
+   "Gulrøtter kan spises rå eller kokte.",
+   "Kokt spinat er mye mindre enn rå.",
+   "Spinatblader blir større når du koker dem."
+  ],
+  "nx": "Spinat krymper når den kokes, fordi den mister vann.",
+  "img": [
+   "🥕",
+   "🍲",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Garlic bulbs grow high up in trees.",
+   "Garlic bulbs are made of small parts called cloves.",
+   "Garlic is used to add flavor to food."
+  ],
+  "lie": 0,
+  "x": "Garlic bulbs grow underground.",
+  "zh": [
+   "蒜头长在树的高处。",
+   "大蒜头由叫做蒜瓣的小块组成。",
+   "大蒜用来给食物增添味道。"
+  ],
+  "zx": "蒜头长在地下。",
+  "nb": [
+   "Hvitløk vokser høyt oppe i trær.",
+   "Hvitløk består av små biter som heter fedd.",
+   "Hvitløk brukes for å gi mat smak."
+  ],
+  "nx": "Hvitløk vokser under jorda.",
+  "img": [
+   "🌳",
+   "🧄",
+   "🍲"
+  ],
+  "cats": [
+   "vegetables",
+   "herbs-spices"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Eggplants can be purple.",
+   "Eggplants are always bright orange.",
+   "Cauliflower can be white, green or purple."
+  ],
+  "lie": 1,
+  "x": "Eggplants are often deep purple, and some are white or green.",
+  "zh": [
+   "茄子可以是紫色的。",
+   "茄子总是亮橙色的。",
+   "花椰菜可以是白色、绿色或紫色的。"
+  ],
+  "zx": "茄子常常是深紫色的，也有白色和绿色的。",
+  "nb": [
+   "Aubergine kan være lilla.",
+   "Aubergine er alltid knallorange.",
+   "Blomkål kan være hvit, grønn eller lilla."
+  ],
+  "nx": "Aubergine er ofte dyplilla, og noen er hvite eller grønne.",
+  "img": [
+   "🍆",
+   "🟧",
+   "🥦"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Brussels sprouts look like tiny cabbages.",
+   "Brussels sprouts grow along a tall stalk.",
+   "Brussels sprouts grow underground."
+  ],
+  "lie": 2,
+  "x": "Brussels sprouts grow above the ground along a tall stalk.",
+  "zh": [
+   "抱子甘蓝看起来像迷你卷心菜。",
+   "抱子甘蓝长在高高的茎上。",
+   "抱子甘蓝长在地下。"
+  ],
+  "zx": "抱子甘蓝长在地面上，沿着高高的茎生长。",
+  "nb": [
+   "Rosenkål ser ut som bittesmå kålhoder.",
+   "Rosenkål vokser langs en høy stengel.",
+   "Rosenkål vokser under jorda."
+  ],
+  "nx": "Rosenkål vokser over bakken langs en høy stengel.",
+  "img": [
+   "🥬",
+   "🌱",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Oats grow underground like potatoes.",
+   "Oats are a cereal grain.",
+   "Porridge can be made from oats."
+  ],
+  "lie": 0,
+  "x": "Oats grow on grass-like plants above the ground.",
+  "zh": [
+   "燕麦像土豆一样长在地下。",
+   "燕麦是一种谷物。",
+   "燕麦可以煮成粥。"
+  ],
+  "zx": "燕麦长在地面上，像草一样。",
+  "nb": [
+   "Havre vokser under jorda som poteter.",
+   "Havre er et kornslag.",
+   "Grøt kan lages av havre."
+  ],
+  "nx": "Havre vokser over bakken på gresslignende planter.",
+  "img": [
+   "🥔",
+   "🌾",
+   "🥣"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Chickpeas can be roasted as a crunchy snack.",
+   "Hummus is made from potatoes.",
+   "Chickpeas are a kind of bean-family seed."
+  ],
+  "lie": 1,
+  "x": "Hummus is made from chickpeas.",
+  "zh": [
+   "鹰嘴豆可以烤成脆脆的零食。",
+   "鹰嘴豆泥是用土豆做的。",
+   "鹰嘴豆是豆科植物的种子。"
+  ],
+  "zx": "鹰嘴豆泥是用鹰嘴豆做的。",
+  "nb": [
+   "Kikerter kan ristes til en sprø snacks.",
+   "Hummus lages av poteter.",
+   "Kikerter er frø fra bønnefamilien."
+  ],
+  "nx": "Hummus lages av kikerter.",
+  "img": [
+   "🥜",
+   "🥔",
+   "🌱"
+  ],
+  "cats": [
+   "beans-legumes",
+   "dishes"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Pumpkins have many seeds inside.",
+   "Sunflower seeds grow in the center of the flower.",
+   "Sunflower seeds grow on the sunflower's roots."
+  ],
+  "lie": 2,
+  "x": "Sunflower seeds grow in the middle of the flower head, not on the roots.",
+  "zh": [
+   "南瓜里面有很多种子。",
+   "葵花籽长在花的中央。",
+   "葵花籽长在向日葵的根上。"
+  ],
+  "zx": "葵花籽长在花盘中央，不长在根上。",
+  "nb": [
+   "Gresskar har mange frø inni seg.",
+   "Solsikkefrø vokser midt i blomsten.",
+   "Solsikkefrø vokser på røttene til solsikka."
+  ],
+  "nx": "Solsikkefrø vokser midt i blomsterhodet, ikke på røttene.",
+  "img": [
+   "🎃",
+   "🌻",
+   "🌱"
+  ],
+  "cats": [
+   "nuts-seeds",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Sugar beets grow high up on trees.",
+   "A sugar beet is a root that can be made into sugar.",
+   "Sugar beets grow in the soil."
+  ],
+  "lie": 0,
+  "x": "Sugar beets are roots that grow in the soil.",
+  "zh": [
+   "糖用甜菜长在树的高处。",
+   "甜菜根可以用来制糖。",
+   "糖用甜菜长在土里。"
+  ],
+  "zx": "糖用甜菜是长在土里的根。",
+  "nb": [
+   "Sukkerroer vokser høyt oppe i trær.",
+   "Sukkerroer er røtter som kan lages til sukker.",
+   "Sukkerroer vokser i jorda."
+  ],
+  "nx": "Sukkerroer er røtter som vokser i jorda.",
+  "img": [
+   "🌳",
+   "🟥",
+   "🌱"
+  ],
+  "cats": [
+   "sweeteners",
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Pumpkins are a kind of squash.",
+   "Pumpkins always grow on tall trees.",
+   "Pumpkin seeds can be roasted and eaten."
+  ],
+  "lie": 1,
+  "x": "Pumpkins grow on vines along the ground.",
+  "zh": [
+   "南瓜是瓜类的一种。",
+   "南瓜总是长在高高的树上。",
+   "南瓜子可以烤了吃。"
+  ],
+  "zx": "南瓜长在贴近地面的藤上。",
+  "nb": [
+   "Gresskar er en type squash.",
+   "Gresskar vokser alltid på høye trær.",
+   "Gresskarfrø kan ristes og spises."
+  ],
+  "nx": "Gresskar vokser på ranker langs bakken.",
+  "img": [
+   "🎃",
+   "🌳",
+   "🎃"
+  ],
+  "cats": [
+   "vegetables",
+   "nuts-seeds"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Botanically, cucumbers are fruits because they hold seeds.",
+   "Lettuce is mostly water.",
+   "Carrots get their sweetness from salt."
+  ],
+  "lie": 2,
+  "x": "Carrots taste sweet because they contain natural sugars.",
+  "zh": [
+   "黄瓜有种子，所以从植物学上说是水果。",
+   "生菜大部分是水。",
+   "胡萝卜的甜味来自盐。"
+  ],
+  "zx": "胡萝卜的甜味来自它含有的天然糖分。",
+  "nb": [
+   "Botanisk sett er agurker frukt fordi de har frø.",
+   "Salat er for det meste vann.",
+   "Gulrøtter får sin søthet fra salt."
+  ],
+  "nx": "Gulrøtter smaker søtt fordi de inneholder naturlig sukker.",
+  "img": [
+   "🥒",
+   "🥬",
+   "🥕"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Wheat grains grow on the roots of the plant.",
+   "Flour is made by grinding grains such as wheat.",
+   "Wheat is a grass plant."
+  ],
+  "lie": 0,
+  "x": "Wheat grains grow in a spike at the top of the stalk, not on the roots.",
+  "zh": [
+   "麦粒长在植物的根上。",
+   "面粉是把小麦等谷物磨成粉做成的。",
+   "小麦是一种草本植物。"
+  ],
+  "zx": "麦粒长在茎顶端的麦穗上，不长在根上。",
+  "nb": [
+   "Hvetekorn vokser på røttene til planten.",
+   "Mel lages ved å male korn som hvete.",
+   "Hvete er en gressplante."
+  ],
+  "nx": "Hvetekorn vokser i et aks på toppen av strået, ikke på røttene.",
+  "img": [
+   "🌾",
+   "🌾",
+   "🌾"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Potato plants grow flowers above the ground.",
+   "Potatoes are roots, just like carrots are.",
+   "A potato is a swollen underground stem called a tuber."
+  ],
+  "lie": 1,
+  "x": "A potato is a tuber, which is a swollen underground stem. Carrots are true roots.",
+  "zh": [
+   "土豆植株在地面上开花。",
+   "土豆和胡萝卜一样都是根。",
+   "土豆是一种膨大的地下茎，叫做块茎。"
+  ],
+  "zx": "土豆是块茎，也就是膨大的地下茎。胡萝卜才是真正的根。",
+  "nb": [
+   "Potetplanter får blomster over bakken.",
+   "Poteter er røtter, akkurat som gulrøtter.",
+   "En potet er en oppsvulmet underjordisk stengel som kalles en knoll."
+  ],
+  "nx": "En potet er en knoll, altså en oppsvulmet underjordisk stengel. Gulrøtter er ekte røtter.",
+  "img": [
+   "🌱",
+   "🥕",
+   "🥔"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Farmers often rotate beans with other crops.",
+   "Bacteria on bean and pea roots help add nitrogen to the soil.",
+   "Bean and pea plants add salt to the soil that makes it unusable."
+  ],
+  "lie": 2,
+  "x": "Bacteria on legume roots add nitrogen, which helps soil, not salt that ruins it.",
+  "zh": [
+   "农民常常让豆类和其他作物轮流种植。",
+   "豆类和豌豆根上的细菌能帮助给土壤增加氮。",
+   "豆类和豌豆会给土壤增加盐，让土地无法使用。"
+  ],
+  "zx": "豆科植物根上的细菌给土壤增加氮，对土壤有益，不是加盐破坏土壤。",
+  "nb": [
+   "Bønder bytter ofte mellom bønner og andre vekster.",
+   "Bakterier på rota til bønner og erter hjelper med å tilføre nitrogen til jorda.",
+   "Bønner og erter tilfører jorda salt, slik at den blir ubrukelig."
+  ],
+  "nx": "Bakterier på rota til belgvekster tilfører nitrogen, som hjelper jorda. De tilfører ikke salt.",
+  "img": [
+   "🚜",
+   "🌱",
+   "🧂"
+  ],
+  "cats": [
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Chlorophyll is what makes carrots orange.",
+   "Leafy vegetables are green mainly because of chlorophyll.",
+   "Chlorophyll helps plants capture energy from sunlight."
+  ],
+  "lie": 0,
+  "x": "Carrots are orange because of carotenes. Chlorophyll makes leaves green.",
+  "zh": [
+   "叶绿素让胡萝卜变成橙色。",
+   "叶菜是绿色的，主要是因为叶绿素。",
+   "叶绿素帮助植物从阳光中获取能量。"
+  ],
+  "zx": "胡萝卜的橙色来自胡萝卜素，叶绿素让叶子变绿。",
+  "nb": [
+   "Klorofyll er det som gjør gulrøtter oransje.",
+   "Bladgrønnsaker er grønne hovedsakelig på grunn av klorofyll.",
+   "Klorofyll hjelper planter å fange energi fra sollys."
+  ],
+  "nx": "Gulrøtter er oransje på grunn av karoten. Klorofyll gjør blader grønne.",
+  "img": [
+   "🥕",
+   "🥬",
+   "☀️"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Rhubarb leaves contain a substance that can make you sick.",
+   "Rhubarb leaves are the safest and tastiest part to eat.",
+   "Rhubarb stalks are eaten, usually cooked with sugar."
+  ],
+  "lie": 1,
+  "x": "Rhubarb leaves contain oxalic acid and should not be eaten. We eat the stalks.",
+  "zh": [
+   "大黄的叶子含有会让人不舒服的物质。",
+   "大黄叶是最安全、最好吃的部分。",
+   "大黄的茎可以吃，通常加糖煮。"
+  ],
+  "zx": "大黄叶含有草酸，不应该吃。我们吃的是茎。",
+  "nb": [
+   "Rabarbrablader inneholder et stoff som kan gjøre deg syk.",
+   "Rabarbrablader er den tryggeste og beste delen å spise.",
+   "Rabarbrastilker spises, vanligvis kokt med sukker."
+  ],
+  "nx": "Rabarbrablader inneholder oksalsyre og skal ikke spises. Vi spiser stilkene.",
+  "img": [
+   "🍃",
+   "🥗",
+   "🌱"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Cucumbers, zucchini and pumpkins belong to the gourd family.",
+   "Melons are also in the gourd family.",
+   "Carrots belong to the gourd family too."
+  ],
+  "lie": 2,
+  "x": "Carrots belong to the carrot (parsley) family, not the gourd family.",
+  "zh": [
+   "黄瓜、西葫芦和南瓜都属于葫芦科。",
+   "甜瓜也属于葫芦科。",
+   "胡萝卜也属于葫芦科。"
+  ],
+  "zx": "胡萝卜属于伞形科（胡萝卜、欧芹的家族），不属于葫芦科。",
+  "nb": [
+   "Agurk, squash og gresskar tilhører gresskarfamilien.",
+   "Meloner tilhører også gresskarfamilien.",
+   "Gulrøtter tilhører også gresskarfamilien."
+  ],
+  "nx": "Gulrøtter tilhører skjermplantefamilien (gulrot, persille), ikke gresskarfamilien.",
+  "img": [
+   "🥒",
+   "🍈",
+   "🥕"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Tomatoes and carrots are in the same plant family.",
+   "Eggplants are in the nightshade family too.",
+   "Tomatoes and potatoes are both in the nightshade family."
+  ],
+  "lie": 0,
+  "x": "Tomatoes are nightshades. Carrots belong to a different family.",
+  "zh": [
+   "番茄和胡萝卜属于同一个植物家族。",
+   "茄子也属于茄科。",
+   "番茄和土豆都属于茄科。"
+  ],
+  "zx": "番茄属于茄科，胡萝卜属于另一个科。",
+  "nb": [
+   "Tomater og gulrøtter tilhører samme plantefamilie.",
+   "Aubergine tilhører også søtvierfamilien.",
+   "Tomater og poteter tilhører begge søtvierfamilien."
+  ],
+  "nx": "Tomater tilhører søtvierfamilien. Gulrøtter tilhører en annen familie.",
+  "img": [
+   "🥕",
+   "🍆",
+   "🍅"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Most of a fungus is hidden as thin threads in soil or wood.",
+   "Mushrooms grow from seeds, like peas do.",
+   "The mushroom we eat is the fruiting body of a fungus."
+  ],
+  "lie": 1,
+  "x": "Mushrooms spread by tiny spores, not seeds.",
+  "zh": [
+   "真菌的大部分以细丝的形式藏在土壤或木头里。",
+   "蘑菇像豌豆一样由种子长成。",
+   "我们吃的蘑菇是真菌的子实体。"
+  ],
+  "zx": "蘑菇靠微小的孢子繁殖，不是靠种子。",
+  "nb": [
+   "Det meste av en sopp er skjult som tynne tråder i jord eller tre.",
+   "Sopp vokser fra frø, slik erter gjør.",
+   "Soppen vi spiser er fruktlegemet til en sopp."
+  ],
+  "nx": "Sopp sprer seg med bittesmå sporer, ikke frø.",
+  "img": [
+   "🌲",
+   "🌱",
+   "🍄"
+  ],
+  "cats": [
+   "mushrooms-fungi"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Red bell peppers have more vitamin C than oranges, gram for gram.",
+   "Vitamin C is found in many vegetables.",
+   "Potatoes contain no vitamin C at all."
+  ],
+  "lie": 2,
+  "x": "Potatoes do contain some vitamin C.",
+  "zh": [
+   "同样重量下，红甜椒的维生素C比橙子多。",
+   "很多蔬菜里都含有维生素C。",
+   "土豆里完全不含维生素C。"
+  ],
+  "zx": "土豆里含有一些维生素C。",
+  "nb": [
+   "Rød paprika har mer C-vitamin enn appelsiner, gram for gram.",
+   "C-vitamin finnes i mange grønnsaker.",
+   "Poteter inneholder ikke C-vitamin i det hele tatt."
+  ],
+  "nx": "Poteter inneholder noe C-vitamin.",
+  "img": [
+   "🌶️",
+   "🥦",
+   "🥔"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Meat and cheese are the best sources of fiber.",
+   "Fiber is found in plant foods like vegetables and beans.",
+   "Fiber helps keep your digestion moving."
+  ],
+  "lie": 0,
+  "x": "Fiber comes only from plant foods. Meat and cheese have none.",
+  "zh": [
+   "肉和奶酪是膳食纤维的最佳来源。",
+   "膳食纤维存在于蔬菜和豆类等植物性食物中。",
+   "膳食纤维帮助消化顺畅。"
+  ],
+  "zx": "膳食纤维只来自植物性食物，肉和奶酪里没有。",
+  "nb": [
+   "Kjøtt og ost er de beste kildene til fiber.",
+   "Fiber finnes i plantemat som grønnsaker og bønner.",
+   "Fiber hjelper fordøyelsen i gang."
+  ],
+  "nx": "Fiber kommer bare fra planter. Kjøtt og ost har ingen.",
+  "img": [
+   "🧀",
+   "🥦",
+   "🥗"
+  ],
+  "cats": [
+   "vegetables",
+   "beans-legumes"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Sugar beets and sugarcane are the two main sources of table sugar.",
+   "Table sugar is mostly made from carrots.",
+   "Sugar beet is a root that stores sugar."
+  ],
+  "lie": 1,
+  "x": "Table sugar comes from sugar beets and sugarcane, not carrots.",
+  "zh": [
+   "糖用甜菜和甘蔗是食用糖的两大主要来源。",
+   "食用糖主要是用胡萝卜做的。",
+   "糖用甜菜是储存糖分的根。"
+  ],
+  "zx": "食用糖来自糖用甜菜和甘蔗，不是胡萝卜。",
+  "nb": [
+   "Sukkerroer og sukkerrør er de to viktigste kildene til bordsukker.",
+   "Bordsukker lages for det meste av gulrøtter.",
+   "Sukkerroe er en rot som lagrer sukker."
+  ],
+  "nx": "Bordsukker kommer fra sukkerroer og sukkerrør, ikke gulrøtter.",
+  "img": [
+   "🍬",
+   "🥕",
+   "🟥"
+  ],
+  "cats": [
+   "sweeteners",
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Quinoa comes from the Andes mountains.",
+   "Quinoa is a seed that is cooked like a grain.",
+   "Quinoa is the underground root of a plant."
+  ],
+  "lie": 2,
+  "x": "Quinoa is a seed from a plant above the ground, not a root.",
+  "zh": [
+   "藜麦来自安第斯山脉。",
+   "藜麦是一种种子，煮法像谷物。",
+   "藜麦是植物的地下根。"
+  ],
+  "zx": "藜麦是地面上植物的种子，不是根。",
+  "nb": [
+   "Quinoa kommer fra Andesfjellene.",
+   "Quinoa er et frø som tilberedes som korn.",
+   "Quinoa er den underjordiske roten til en plante."
+  ],
+  "nx": "Quinoa er et frø fra en plante over bakken, ikke en rot.",
+  "img": [
+   "🌾",
+   "🍚",
+   "🥕"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Garlic gets its smell from the sugar it stores.",
+   "Whole garlic cloves smell less than crushed ones.",
+   "Crushing garlic starts a chemical reaction that makes its sharp smell."
+  ],
+  "lie": 0,
+  "x": "Garlic's smell comes from sulfur compounds made when cells are crushed.",
+  "zh": [
+   "大蒜的气味来自它储存的糖。",
+   "整瓣大蒜比压碎的大蒜气味弱。",
+   "压碎大蒜会引发化学反应，产生它的刺激气味。"
+  ],
+  "zx": "大蒜的气味来自细胞被压碎时产生的含硫化合物。",
+  "nb": [
+   "Hvitløk får lukten fra sukkeret den lagrer.",
+   "Hele hvitløksfedd lukter mindre enn knuste.",
+   "Når hvitløk knuses, starter en kjemisk reaksjon som gir den skarpe lukten."
+  ],
+  "nx": "Lukten kommer fra svovelforbindelser som dannes når cellene knuses.",
+  "img": [
+   "🍬",
+   "🧄",
+   "🧄"
+  ],
+  "cats": [
+   "vegetables",
+   "herbs-spices"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Bees help carry pollen between squash flowers.",
+   "Squash plants make fruit without any flowers.",
+   "Squash plants have separate male and female flowers."
+  ],
+  "lie": 1,
+  "x": "Squash fruits grow from flowers after pollination.",
+  "zh": [
+   "蜜蜂帮助在南瓜花之间传递花粉。",
+   "南瓜类植物不用开花就能结果。",
+   "南瓜类植物有分开的雄花和雌花。"
+  ],
+  "zx": "南瓜类的果实是花授粉后长出来的。",
+  "nb": [
+   "Bier hjelper med å bære pollen mellom squashblomster.",
+   "Squashplanter lager frukt uten blomster.",
+   "Squashplanter har separate hannblomster og hunnblomster."
+  ],
+  "nx": "Squashfrukter vokser fra blomster etter pollinering.",
+  "img": [
+   "🐝",
+   "🌻",
+   "🎃"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Growing plants in water with nutrients instead of soil is called hydroponics.",
+   "Some lettuce and tomatoes are grown without any soil.",
+   "Plants can never grow without soil, however you help them."
+  ],
+  "lie": 2,
+  "x": "Hydroponic farms grow lettuce and tomatoes in water with nutrients, without soil.",
+  "zh": [
+   "不用土壤、改在含营养的水里种植物，这叫做水培。",
+   "有些生菜和番茄是完全不用土壤种出来的。",
+   "无论怎么帮忙，植物没有土壤就永远长不好。"
+  ],
+  "zx": "水培农场在含营养的水里种生菜和番茄，不用土壤。",
+  "nb": [
+   "Å dyrke planter i næringsrikt vann i stedet for jord kalles hydroponikk.",
+   "Noe salat og noen tomater dyrkes helt uten jord.",
+   "Planter kan aldri vokse uten jord, uansett hvordan du hjelper dem."
+  ],
+  "nx": "Hydroponiske gårder dyrker salat og tomater i næringsvann uten jord.",
+  "img": [
+   "🥬",
+   "💧",
+   "🌑"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Potatoes were already a common crop in Europe in Roman times.",
+   "Potatoes reached Europe in the 1500s from the Americas.",
+   "Spanish ships brought potatoes to Europe."
+  ],
+  "lie": 0,
+  "x": "Potatoes came from the Americas, which Europeans reached long after Roman times.",
+  "zh": [
+   "在罗马时代，土豆已经是欧洲常见的作物。",
+   "土豆在十六世纪从美洲传到欧洲。",
+   "西班牙的船把土豆带到了欧洲。"
+  ],
+  "zx": "土豆来自美洲，欧洲人在罗马时代之后很久才到达那里。",
+  "nb": [
+   "Poteter var allerede vanlig i Europa på romertiden.",
+   "Poteter kom til Europa på 1500-tallet fra Amerika.",
+   "Spanske skip tok med poteter til Europa."
+  ],
+  "nx": "Poteter kommer fra Amerika, som europeerne nådde lenge etter romertiden.",
+  "img": [
+   "🏛️",
+   "🥔",
+   "🚢"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Teosinte has tiny cobs compared with modern corn.",
+   "Corn was first grown in Europe and later brought to the Americas.",
+   "Corn was first grown in Mexico from a wild grass called teosinte."
+  ],
+  "lie": 1,
+  "x": "Corn was first grown in Mexico thousands of years ago. It reached Europe later.",
+  "zh": [
+   "与现代玉米相比，大刍草的玉米棒非常小。",
+   "玉米最早在欧洲种植，后来才被带到美洲。",
+   "玉米最早在墨西哥由一种叫大刍草的野草培育出来。"
+  ],
+  "zx": "玉米几千年前最早在墨西哥种植，后来才传到欧洲。",
+  "nb": [
+   "Teosinte har bitte små kolber sammenlignet med moderne mais.",
+   "Mais ble først dyrket i Europa og senere brakt til Amerika.",
+   "Mais ble først dyrket i Mexico fra et villgress som heter teosinte."
+  ],
+  "nx": "Mais ble dyrket i Mexico for tusenvis av år siden. Den kom til Europa senere.",
+  "img": [
+   "🌾",
+   "🌍",
+   "🌽"
+  ],
+  "cats": [
+   "grains-cereals",
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Gregor Mendel studied inheritance using pea plants.",
+   "Pea flowers can be purple or white.",
+   "Mendel did his famous experiments with carrots."
+  ],
+  "lie": 2,
+  "x": "Mendel crossed pea plants to learn how traits are passed on.",
+  "zh": [
+   "孟德尔用豌豆研究遗传。",
+   "豌豆花可以是紫色或白色的。",
+   "孟德尔用胡萝卜做了他著名的实验。"
+  ],
+  "zx": "孟德尔通过杂交豌豆来研究性状是如何遗传的。",
+  "nb": [
+   "Gregor Mendel studerte arv ved hjelp av erteplanter.",
+   "Ertblomster kan være lilla eller hvite.",
+   "Mendel gjorde sine berømte forsøk med gulrøtter."
+  ],
+  "nx": "Mendel krysset erteplanter for å lære hvordan egenskaper arves.",
+  "img": [
+   "🌱",
+   "🌸",
+   "🥕"
+  ],
+  "cats": [
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Mushrooms are not able to make vitamin D in sunlight.",
+   "Mushrooms left in sunlight can make vitamin D.",
+   "Some mushrooms are grown in dark rooms."
+  ],
+  "lie": 0,
+  "x": "Mushrooms can make vitamin D when exposed to ultraviolet light.",
+  "zh": [
+   "蘑菇在阳光下不能产生维生素D。",
+   "放在阳光下的蘑菇可以产生维生素D。",
+   "有些蘑菇在黑暗的房间里种植。"
+  ],
+  "zx": "蘑菇受到紫外线照射时可以产生维生素D。",
+  "nb": [
+   "Sopp kan ikke lage D-vitamin i sollys.",
+   "Sopp som står i sollys kan lage D-vitamin.",
+   "Noen sopper dyrkes i mørke rom."
+  ],
+  "nx": "Sopp kan lage D-vitamin når den får ultrafiolett lys.",
+  "img": [
+   "🍄",
+   "☀️",
+   "🌑"
+  ],
+  "cats": [
+   "mushrooms-fungi"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Red cabbage juice turns pinkish with lemon juice.",
+   "It stays exactly the same color with lemon juice and baking soda.",
+   "Red cabbage juice changes color when mixed with acids or bases."
+  ],
+  "lie": 1,
+  "x": "Red cabbage juice shifts color: pink with acid and green or blue with a base.",
+  "zh": [
+   "红卷心菜汁加入柠檬汁会变成粉红色。",
+   "加入柠檬汁和小苏打，颜色都完全不变。",
+   "红卷心菜汁遇到酸或碱会变色。"
+  ],
+  "zx": "红卷心菜汁会变色：遇酸变粉红，遇碱变绿或蓝。",
+  "nb": [
+   "Rødkålsaft blir rosa med sitronsaft.",
+   "Den beholder nøyaktig samme farge med sitronsaft og natron.",
+   "Rødkålsaft skifter farge når den blandes med syre eller base."
+  ],
+  "nx": "Rødkålsaft skifter farge: rosa med syre og grønn eller blå med base.",
+  "img": [
+   "🍋",
+   "🥬",
+   "🧪"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Peas, beans and lentils are all legumes.",
+   "Many legumes are rich in protein.",
+   "Legumes are a type of fruit with no seeds inside."
+  ],
+  "lie": 2,
+  "x": "Legumes are plants whose pods hold seeds, and the seeds are what we eat.",
+  "zh": [
+   "豌豆、豆子和扁豆都是豆科植物。",
+   "很多豆类富含蛋白质。",
+   "豆类是一种里面没有种子的果实。"
+  ],
+  "zx": "豆科植物的豆荚里有种子，我们吃的就是种子。",
+  "nb": [
+   "Erter, bønner og linser er alle belgvekster.",
+   "Mange belgvekster er rike på protein.",
+   "Belgvekster er en type frukt uten frø inni."
+  ],
+  "nx": "Belgvekster har belger med frø inni, og det er frøene vi spiser.",
+  "img": [
+   "🌱",
+   "💪",
+   "🌱"
+  ],
+  "cats": [
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Boiling vegetables for a long time keeps all their vitamins.",
+   "Steaming usually keeps more vitamins than long boiling.",
+   "Spinach leaves are tender after only a short time in a hot pan."
+  ],
+  "lie": 0,
+  "x": "Some vitamins dissolve into the cooking water, so long boiling loses vitamins.",
+  "zh": [
+   "长时间煮蔬菜能保留所有维生素。",
+   "蒸通常比长时间煮能保留更多维生素。",
+   "菠菜叶在热锅里只要很短时间就变软了。"
+  ],
+  "zx": "一些维生素会溶解到煮菜的水里，所以长时间煮会流失维生素。",
+  "nb": [
+   "Å koke grønnsaker lenge beholder alle vitaminene.",
+   "Damping beholder vanligvis flere vitaminer enn lang koking.",
+   "Spinatblader blir møre etter bare kort tid i en varm panne."
+  ],
+  "nx": "Noen vitaminer løses opp i kokevannet, så lang koking taper vitaminer.",
+  "img": [
+   "🍲",
+   "🥦",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Sprouting seeds need water to start growing.",
+   "Seeds sprout best when they are kept completely dry.",
+   "Bean sprouts grow from sprouting beans."
+  ],
+  "lie": 1,
+  "x": "Seeds need water to wake up and sprout.",
+  "zh": [
+   "发芽的种子需要水才能开始生长。",
+   "种子完全保持干燥时发芽最好。",
+   "豆芽是由发芽的豆子长出来的。"
+  ],
+  "zx": "种子需要水才能苏醒并发芽。",
+  "nb": [
+   "Spirende frø trenger vann for å begynne å vokse.",
+   "Frø spirer best når de holdes helt tørre.",
+   "Bønnespirer vokser fra bønner som spirer."
+  ],
+  "nx": "Frø trenger vann for å våkne og spire.",
+  "img": [
+   "💧",
+   "🏜️",
+   "🌱"
+  ],
+  "cats": [
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Wheat, rice and corn are among the world's most-grown cereal crops.",
+   "Cereals are grasses grown for their grains.",
+   "Potatoes are a cereal crop."
+  ],
+  "lie": 2,
+  "x": "Potatoes are tubers, not grasses. Cereals are grasses grown for their grains.",
+  "zh": [
+   "小麦、水稻和玉米是世界上种植最多的谷类作物。",
+   "谷类是为了收获谷粒而种植的草本植物。",
+   "土豆是一种谷类作物。"
+  ],
+  "zx": "土豆是块茎，不是草。谷类是为收获谷粒而种植的草。",
+  "nb": [
+   "Hvete, ris og mais er blant verdens mest dyrkede kornvekster.",
+   "Korn er gress som dyrkes for kornene sine.",
+   "Poteter er en kornvekst."
+  ],
+  "nx": "Poteter er knoller, ikke gress. Korn er gress som dyrkes for kornene.",
+  "img": [
+   "🌾",
+   "🌽",
+   "🥔"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Rhizobia bacteria turn soil minerals into the sugar that fills bean pods.",
+   "Rhizobia bacteria live in nodules on legume roots.",
+   "Rhizobia convert nitrogen from the air into a form plants can use."
+  ],
+  "lie": 0,
+  "x": "Rhizobia fix atmospheric nitrogen into compounds like ammonia. They do not make sugar from minerals.",
+  "zh": [
+   "根瘤菌把土壤矿物质变成充满豆荚的糖。",
+   "根瘤菌生活在豆科植物根部的根瘤里。",
+   "根瘤菌把空气中的氮转化成植物能利用的形式。"
+  ],
+  "zx": "根瘤菌把空气中的氮固定成氨等化合物，并不会把矿物质变成糖。",
+  "nb": [
+   "Rhizobium-bakterier gjør jordmineraler om til sukkeret som fyller bønnebelgene.",
+   "Rhizobium-bakterier lever i knoller på røttene til belgvekster.",
+   "Rhizobium gjør nitrogen fra lufta om til en form planter kan bruke."
+  ],
+  "nx": "Rhizobium binder nitrogen fra lufta til forbindelser som ammoniakk. De lager ikke sukker av mineraler.",
+  "img": [
+   "🧪",
+   "🌱",
+   "💨"
+  ],
+  "cats": [
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Cabbage-family vegetables contain sulfur compounds.",
+   "The sharp taste of broccoli and cabbage comes from capsaicin.",
+   "Glucosinolates give cabbage-family vegetables their sharp, sometimes bitter taste."
+  ],
+  "lie": 1,
+  "x": "The sharp taste of the cabbage family comes from glucosinolates. Capsaicin is the chemical in chili peppers.",
+  "zh": [
+   "十字花科蔬菜含有含硫化合物。",
+   "西兰花和卷心菜的刺激味道来自辣椒素。",
+   "芥子油苷让十字花科蔬菜有刺激、有时带苦的味道。"
+  ],
+  "zx": "十字花科蔬菜的刺激味道来自芥子油苷，辣椒素是辣椒里的化学物质。",
+  "nb": [
+   "Kålvekster inneholder svovelforbindelser.",
+   "Den skarpe smaken av brokkoli og kål kommer fra kapsaicin.",
+   "Glukosinolater gir kålvekster deres skarpe, noen ganger bitre smak."
+  ],
+  "nx": "Den skarpe smaken i kålfamilien kommer fra glukosinolater. Kapsaicin er stoffet i chilipepper.",
+  "img": [
+   "🥬",
+   "🥦",
+   "🧪"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Lycopene is the pigment that makes tomatoes red.",
+   "Cooking tomatoes can make lycopene easier for the body to absorb.",
+   "Cooking tomatoes destroys all of their lycopene."
+  ],
+  "lie": 2,
+  "x": "Heat breaks down tomato cell walls and releases lycopene, so cooked tomatoes can give you more lycopene.",
+  "zh": [
+   "番茄红素是让番茄变红的色素。",
+   "烹煮番茄能让人体更容易吸收番茄红素。",
+   "烹煮番茄会破坏它所有的番茄红素。"
+  ],
+  "zx": "加热会破坏番茄的细胞壁并释放番茄红素，所以煮熟的番茄能提供更多番茄红素。",
+  "nb": [
+   "Lykopen er pigmentet som gjør tomater røde.",
+   "Å koke tomater kan gjøre lykopen lettere å ta opp for kroppen.",
+   "Å koke tomater ødelegger all lykopenen deres."
+  ],
+  "nx": "Varme bryter ned cellevegger i tomater og frigjør lykopen, så kokte tomater kan gi mer lykopen.",
+  "img": [
+   "🧪",
+   "🍅",
+   "🔥"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Carrots get their orange color from anthocyanins, the pigments in purple cabbage.",
+   "The body can convert beta-carotene from carrots into vitamin A.",
+   "Eating very large amounts of carrots can tint the skin yellowish-orange."
+  ],
+  "lie": 0,
+  "x": "Orange carrots get their color from carotenes. Anthocyanins color purple carrots and red cabbage.",
+  "zh": [
+   "胡萝卜的橙色来自花青素，也就是紫甘蓝里的色素。",
+   "人体能把胡萝卜中的β-胡萝卜素转化成维生素A。",
+   "长期吃非常大量的胡萝卜会让皮肤略微发黄橙色。"
+  ],
+  "zx": "橙色胡萝卜的颜色来自胡萝卜素，花青素则让紫胡萝卜和紫甘蓝显色。",
+  "nb": [
+   "Gulrøtter får den oransje fargen fra antocyaner, pigmentene i rødkål.",
+   "Kroppen kan gjøre beta-karoten fra gulrøtter om til A-vitamin.",
+   "Å spise veldig store mengder gulrøtter kan gi huden et gulorange skjær."
+  ],
+  "nx": "Oransje gulrøtter får fargen fra karotener. Antocyaner farger lilla gulrøtter og rødkål.",
+  "img": [
+   "🥬",
+   "🥕",
+   "🧡"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Anthocyanin color shifts with acidity.",
+   "Red cabbage juice turns green in lemon juice and pink in a baking soda solution.",
+   "Anthocyanins are pigments that give red cabbage its color."
+  ],
+  "lie": 1,
+  "x": "Red cabbage juice turns pink or red in acid such as lemon juice and green or blue in a base.",
+  "zh": [
+   "花青素的颜色会随酸碱度改变。",
+   "红卷心菜汁在柠檬汁里变绿，在小苏打溶液里变粉红。",
+   "花青素是赋予红卷心菜颜色的色素。"
+  ],
+  "zx": "红卷心菜汁在柠檬汁等酸性物质中变粉红或红色，在碱性物质中变绿或蓝。",
+  "nb": [
+   "Antocyanfargen endrer seg med surhetsgrad.",
+   "Rødkålsaft blir grønn i sitronsaft og rosa i en natronløsning.",
+   "Antocyaner er pigmentene som gir rødkål fargen."
+  ],
+  "nx": "Rødkålsaft blir rosa eller rød i syre som sitronsaft, og grønn eller blå i en base.",
+  "img": [
+   "🧪",
+   "🍋",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Corn stalks can give beans something to climb.",
+   "Corn, beans and squash are called the Three Sisters in Indigenous farming of the Americas.",
+   "The Three Sisters are carrots, onions and radishes."
+  ],
+  "lie": 2,
+  "x": "The Three Sisters are corn, beans and squash, planted together to help each other grow.",
+  "zh": [
+   "玉米秆可以让豆子有东西可爬。",
+   "在美洲原住民的农耕中，玉米、豆子和南瓜被称为“三姐妹”。",
+   "“三姐妹”是胡萝卜、洋葱和小萝卜。"
+  ],
+  "zx": "“三姐妹”是玉米、豆子和南瓜，一起种植可以互相帮助生长。",
+  "nb": [
+   "Maisstengler kan gi bønnene noe å klatre på.",
+   "Mais, bønner og squash kalles De tre søstrene i urfolks landbruk i Amerika.",
+   "De tre søstrene er gulrøtter, løk og reddiker."
+  ],
+  "nx": "De tre søstrene er mais, bønner og squash, plantet sammen for å hjelpe hverandre å vokse.",
+  "img": [
+   "🌱",
+   "🌽",
+   "🥕"
+  ],
+  "cats": [
+   "vegetables",
+   "beans-legumes",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Nixtamalization means freezing corn kernels to remove their skins.",
+   "Soaking corn in an alkaline solution is called nixtamalization.",
+   "Nixtamalization has been used in Mesoamerica for thousands of years."
+  ],
+  "lie": 0,
+  "x": "Nixtamalization soaks corn in an alkaline solution such as limewater. It softens the kernels and makes nutrients easier to absorb.",
+  "zh": [
+   "尼克斯塔玛化是指冷冻玉米粒来去掉外皮。",
+   "把玉米浸泡在碱性溶液中叫做碱法处理（尼克斯塔玛化）。",
+   "这种方法在中美洲已经使用了数千年。"
+  ],
+  "zx": "尼克斯塔玛化是把玉米浸在石灰水等碱性溶液里，让玉米粒变软，也让营养更容易被吸收。",
+  "nb": [
+   "Nixtamalisering betyr å fryse maiskorn for å fjerne skallet.",
+   "Å bløtlegge mais i en alkalisk løsning kalles nixtamalisering.",
+   "Nixtamalisering har blitt brukt i Mesoamerika i tusenvis av år."
+  ],
+  "nx": "Nixtamalisering legger mais i en alkalisk løsning som kalkvann. Det gjør kornene myke og næringsstoffer lettere å ta opp.",
+  "img": [
+   "🧊",
+   "🌽",
+   "🏺"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "The cell walls of fungi contain chitin.",
+   "The cell walls of fungi are made of cellulose, like plants.",
+   "Fungi are more closely related to animals than to plants."
+  ],
+  "lie": 1,
+  "x": "Fungal cell walls contain chitin. Plant cell walls are made of cellulose.",
+  "zh": [
+   "真菌的细胞壁含有几丁质。",
+   "真菌的细胞壁和植物一样由纤维素构成。",
+   "真菌与动物的亲缘关系比与植物更近。"
+  ],
+  "zx": "真菌的细胞壁含有几丁质，植物的细胞壁才由纤维素构成。",
+  "nb": [
+   "Celleveggene hos sopp inneholder kitin.",
+   "Celleveggene hos sopp er laget av cellulose, som hos planter.",
+   "Sopp er nærmere i slekt med dyr enn med planter."
+  ],
+  "nx": "Celleveggene hos sopp inneholder kitin. Planteceller har vegger av cellulose.",
+  "img": [
+   "🧬",
+   "🌿",
+   "🍄"
+  ],
+  "cats": [
+   "mushrooms-fungi"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Spinach contains oxalates.",
+   "Oxalates reduce how much of spinach's calcium the body absorbs.",
+   "The calcium in spinach is absorbed better than the calcium in milk."
+  ],
+  "lie": 2,
+  "x": "Oxalates bind calcium in spinach, so the body absorbs little of it. Milk calcium is absorbed much better.",
+  "zh": [
+   "菠菜含有草酸盐。",
+   "草酸盐会降低人体对菠菜中钙的吸收。",
+   "人体对菠菜里钙的吸收比对牛奶里钙的吸收更好。"
+  ],
+  "zx": "草酸盐会与菠菜中的钙结合，人体吸收很少。牛奶里的钙吸收得好得多。",
+  "nb": [
+   "Spinat inneholder oksalater.",
+   "Oksalater reduserer hvor mye av kalsiumet i spinat kroppen tar opp.",
+   "Kalsiumet i spinat tas bedre opp enn kalsiumet i melk."
+  ],
+  "nx": "Oksalater binder kalsium i spinat, så kroppen tar opp lite. Kalsium i melk tas opp mye bedre.",
+  "img": [
+   "🥬",
+   "🧪",
+   "🥛"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Sauerkraut gets its sour taste from lemon juice added to the cabbage.",
+   "Sauerkraut is made by letting lactic acid bacteria ferment cabbage.",
+   "Salt is added to cabbage to help the right bacteria grow."
+  ],
+  "lie": 0,
+  "x": "The sour taste of sauerkraut comes from lactic acid made by bacteria during fermentation.",
+  "zh": [
+   "酸菜的酸味来自加入卷心菜中的柠檬汁。",
+   "酸菜是通过乳酸菌发酵卷心菜制成的。",
+   "往卷心菜里加盐能帮助合适的细菌生长。"
+  ],
+  "zx": "酸菜的酸味来自发酵时细菌产生的乳酸。",
+  "nb": [
+   "Surkål får den sure smaken fra sitronsaft som tilsettes kålen.",
+   "Surkål lages ved at melkesyrebakterier gjærer kål.",
+   "Det tilsettes salt i kålen for å hjelpe de riktige bakteriene å vokse."
+  ],
+  "nx": "Den sure smaken i surkål kommer fra melkesyre som bakterier lager under gjæringen.",
+  "img": [
+   "🍋",
+   "🥬",
+   "🧂"
+  ],
+  "cats": [
+   "vegetables",
+   "dishes"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Saffron is among the most expensive spices by weight.",
+   "Saffron threads are dried roots of a tropical tree.",
+   "Saffron threads are the dried stigmas of a crocus flower."
+  ],
+  "lie": 1,
+  "x": "Saffron comes from the stigmas of the saffron crocus flower, not from roots or trees.",
+  "zh": [
+   "藏红花是按重量计最贵的香料之一。",
+   "藏红花丝是一种热带树木晒干的根。",
+   "藏红花丝是番红花花朵晒干的柱头。"
+  ],
+  "zx": "藏红花来自番红花的柱头，不是来自树根或树木。",
+  "nb": [
+   "Safran er blant de dyreste krydderne regnet etter vekt.",
+   "Safrantråder er tørkede røtter fra et tropisk tre.",
+   "Safrantråder er de tørkede arrene fra en krokusblomst."
+  ],
+  "nx": "Safran kommer fra arrene på safrankrokus-blomsten, ikke fra røtter eller trær.",
+  "img": [
+   "💰",
+   "🌳",
+   "🌸"
+  ],
+  "cats": [
+   "herbs-spices",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Wasabi is made from the underground stem of a plant.",
+   "Real wasabi is often replaced by horseradish pastes.",
+   "The heat of wasabi comes from capsaicin, like chili peppers."
+  ],
+  "lie": 2,
+  "x": "Wasabi's sharp heat comes from isothiocyanates, not capsaicin.",
+  "zh": [
+   "山葵是用植物的地下茎做的。",
+   "真正的山葵常常被辣根酱代替。",
+   "山葵的辣来自辣椒素，和辣椒一样。"
+  ],
+  "zx": "山葵的辛辣来自异硫氰酸酯，不是辣椒素。",
+  "nb": [
+   "Wasabi lages av den underjordiske stengelen til en plante.",
+   "Ekte wasabi erstattes ofte av pastaer laget av pepperrot.",
+   "Varmen i wasabi kommer fra kapsaicin, som i chilipepper."
+  ],
+  "nx": "Wasabis skarphet kommer fra isotiocyanater, ikke kapsaicin.",
+  "img": [
+   "🌿",
+   "🍣",
+   "🌶️"
+  ],
+  "cats": [
+   "herbs-spices",
+   "seasonings-condiments",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Cilantro is the root vegetable of the coriander plant.",
+   "Cilantro leaves and coriander seeds come from the same plant.",
+   "For some people cilantro tastes soapy, partly because of genes."
+  ],
+  "lie": 0,
+  "x": "Cilantro is the leafy part of the coriander plant. Coriander seeds are a spice from the same plant.",
+  "zh": [
+   "香菜是芫荽植物的根茎类蔬菜。",
+   "香菜叶和芫荽籽来自同一种植物。",
+   "对一些人来说香菜尝起来像肥皂，部分原因是基因。"
+  ],
+  "zx": "香菜是芫荽植物的叶子部分，芫荽籽是同一种植物的香料。",
+  "nb": [
+   "Koriander er rotgrønnsaken til korianderplanten.",
+   "Korianderblader og korianderfrø kommer fra samme plante.",
+   "For noen smaker koriander såpeaktig, delvis på grunn av gener."
+  ],
+  "nx": "Koriander er bladene på korianderplanten. Korianderfrø er et krydder fra samme plante.",
+  "img": [
+   "🥕",
+   "🌿",
+   "🧼"
+  ],
+  "cats": [
+   "herbs-spices",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Corn pollen is carried mostly by wind.",
+   "Corn is pollinated mostly by hummingbirds.",
+   "Each strand of corn silk is linked to one potential kernel."
+  ],
+  "lie": 1,
+  "x": "Corn is wind-pollinated. Pollen lands on the silks, and each pollinated silk grows a kernel.",
+  "zh": [
+   "玉米的花粉主要靠风传播。",
+   "玉米主要靠蜂鸟授粉。",
+   "玉米须的每一根都连着一粒将来的玉米粒。"
+  ],
+  "zx": "玉米靠风授粉。花粉落在玉米须上，每根授粉的玉米须会长出一粒玉米。",
+  "nb": [
+   "Maispollen bæres for det meste av vinden.",
+   "Mais pollineres mest av kolibrier.",
+   "Hver tråd i maisskjegget er knyttet til ett mulig korn."
+  ],
+  "nx": "Mais pollineres av vinden. Pollen lander på skjegget, og hver pollinerte tråd gir ett korn.",
+  "img": [
+   "💨",
+   "🐦",
+   "🌽"
+  ],
+  "cats": [
+   "grains-cereals",
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Sweet potatoes belong to the morning glory family.",
+   "The edible part of a sweet potato is a storage root.",
+   "Sweet potatoes and ordinary potatoes belong to the same plant family."
+  ],
+  "lie": 2,
+  "x": "Sweet potatoes are in the morning glory family, while ordinary potatoes are nightshades.",
+  "zh": [
+   "红薯属于旋花科，也就是牵牛花所在的科。",
+   "红薯可以吃的部分是储藏根。",
+   "红薯和普通土豆属于同一个植物科。"
+  ],
+  "zx": "红薯属于旋花科（牵牛花一族），普通土豆属于茄科。",
+  "nb": [
+   "Søtpoteter tilhører vindelfamilien.",
+   "Den spiselige delen av en søtpotet er en lagringsrot.",
+   "Søtpoteter og vanlige poteter tilhører samme plantefamilie."
+  ],
+  "nx": "Søtpoteter tilhører vindelfamilien, mens vanlige poteter tilhører søtvierfamilien.",
+  "img": [
+   "🌸",
+   "🥔",
+   "🍠"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Blanching adds extra vitamins to the vegetables.",
+   "Vegetables are often blanched in hot water before freezing.",
+   "Blanching stops enzymes that would spoil the vegetable's taste and color."
+  ],
+  "lie": 0,
+  "x": "Blanching stops enzymes and cleans the surface. It does not add vitamins.",
+  "zh": [
+   "焯水会给蔬菜增加额外的维生素。",
+   "蔬菜在冷冻前常常先用热水焯一下。",
+   "焯水能阻止会破坏蔬菜味道和颜色的酶。"
+  ],
+  "zx": "焯水能让酶失去活性并清洁表面，不会增加维生素。",
+  "nb": [
+   "Blanchering tilfører grønnsakene ekstra vitaminer.",
+   "Grønnsaker blir ofte blanchert i varmt vann før frysing.",
+   "Blanchering stopper enzymer som ville ødelagt smaken og fargen."
+  ],
+  "nx": "Blanchering stopper enzymer og renser overflaten. Det tilfører ikke vitaminer.",
+  "img": [
+   "🔥",
+   "🥦",
+   "🧊"
+  ],
+  "cats": [
+   "vegetables"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Rice was first domesticated in Asia.",
+   "Rice was first domesticated in South America.",
+   "Wheat was first domesticated in the Fertile Crescent of the Middle East."
+  ],
+  "lie": 1,
+  "x": "Rice was domesticated in Asia, not South America.",
+  "zh": [
+   "水稻最早在亚洲被驯化。",
+   "水稻最早在南美洲被驯化。",
+   "小麦最早在中东的新月沃土被驯化。"
+  ],
+  "zx": "水稻是在亚洲被驯化的，不是在南美洲。",
+  "nb": [
+   "Ris ble først domestisert i Asia.",
+   "Ris ble først domestisert i Sør-Amerika.",
+   "Hvete ble først domestisert i Den fruktbare halvmåne i Midtøsten."
+  ],
+  "nx": "Ris ble domestisert i Asia, ikke i Sør-Amerika.",
+  "img": [
+   "🍚",
+   "🌎",
+   "🌾"
+  ],
+  "cats": [
+   "grains-cereals",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Carrot roots store energy that was made in the leaves.",
+   "Leaves make sugar by photosynthesis.",
+   "Carrot roots make sugar from sunlight underground."
+  ],
+  "lie": 2,
+  "x": "Roots have no sunlight to use. Leaves make the sugar and the carrot stores it.",
+  "zh": [
+   "胡萝卜的根储存的是叶子制造的能量。",
+   "叶子通过光合作用制造糖。",
+   "胡萝卜的根在地下利用阳光制造糖。"
+  ],
+  "zx": "根在地下得不到阳光。糖是叶子制造的，胡萝卜把它储存起来。",
+  "nb": [
+   "Gulrotrøtter lagrer energi som ble laget i bladene.",
+   "Blader lager sukker ved fotosyntese.",
+   "Gulrotrøtter lager sukker av sollys under jorda."
+  ],
+  "nx": "Røtter får ikke sollys. Bladene lager sukkeret, og gulroten lagrer det.",
+  "img": [
+   "☀️",
+   "🍃",
+   "🥕"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Edamame are young peanuts.",
+   "Edamame are young soybeans.",
+   "Edamame are often boiled or steamed in their pods."
+  ],
+  "lie": 0,
+  "x": "Edamame are young soybeans, not peanuts.",
+  "zh": [
+   "毛豆是年幼的花生。",
+   "毛豆是年幼的大豆。",
+   "毛豆常常连着豆荚一起煮或蒸。"
+  ],
+  "zx": "毛豆是年幼的大豆，不是花生。",
+  "nb": [
+   "Edamame er unge peanøtter.",
+   "Edamame er unge soyabønner.",
+   "Edamame blir ofte kokt eller dampet i belgen."
+  ],
+  "nx": "Edamame er unge soyabønner, ikke peanøtter.",
+  "img": [
+   "🥜",
+   "🌱",
+   "🍲"
+  ],
+  "cats": [
+   "beans-legumes",
+   "dishes"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Artichokes are a kind of thistle in the daisy family.",
+   "Lettuce belongs to the same plant family as cabbage and broccoli.",
+   "Lettuce and sunflowers belong to the same plant family, the daisy family."
+  ],
+  "lie": 1,
+  "x": "Lettuce is in the daisy family. Cabbage and broccoli belong to the mustard family.",
+  "zh": [
+   "洋蓟是菊科中的一种蓟。",
+   "生菜和卷心菜、西兰花属于同一个植物科。",
+   "生菜和向日葵属于同一个植物科，菊科。"
+  ],
+  "zx": "生菜属于菊科。卷心菜和西兰花属于十字花科。",
+  "nb": [
+   "Artisjokk er en type tistel i kurvblomstfamilien.",
+   "Salat tilhører samme plantefamilie som kål og brokkoli.",
+   "Salat og solsikker tilhører samme plantefamilie, kurvblomstfamilien."
+  ],
+  "nx": "Salat tilhører kurvblomstfamilien. Kål og brokkoli tilhører korsblomstfamilien.",
+  "img": [
+   "🌻",
+   "🥦",
+   "🥬"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The hottest part of a chili is the white pith that holds the seeds.",
+   "Capsaicin in chilies is made mostly in the white tissue the seeds are attached to.",
+   "Seeds of chili peppers are the hottest part of the pepper."
+  ],
+  "lie": 2,
+  "x": "Most capsaicin is made in the pith, not in the seeds themselves. The seeds only taste hot from touching it.",
+  "zh": [
+   "辣椒最辣的部分是包裹着种子的白色筋膜。",
+   "辣椒中的辣椒素主要在种子所附着的白色组织里产生。",
+   "辣椒籽是辣椒最辣的部分。"
+  ],
+  "zx": "辣椒素主要在白色筋膜里产生，不是在种子里。种子因为接触筋膜才变辣。",
+  "nb": [
+   "Den hotteste delen av en chili er den hvite hinnen som holder frøene.",
+   "Kapsaicin i chili lages mest i det hvite vevet frøene sitter fast i.",
+   "Frøene i chilipepper er den hotteste delen av pepperen."
+  ],
+  "nx": "Mesteparten av kapsaicinen lages i den hvite hinnen, ikke i selve frøene. Frøene blir sterke av å berøre den.",
+  "img": [
+   "🌶️",
+   "🧪",
+   "🌶️"
+  ],
+  "cats": [
+   "vegetables",
+   "herbs-spices",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Carrots and radishes are the fruits of their plants.",
+   "Bell peppers are botanically fruits.",
+   "Pumpkins, melons and cucumbers all have seeds, so they are botanical fruits."
+  ],
+  "lie": 0,
+  "x": "Carrots and radishes are roots. Fruits hold seeds.",
+  "zh": [
+   "胡萝卜和小萝卜是它们植物的果实。",
+   "甜椒从植物学上说是果实。",
+   "南瓜、甜瓜和黄瓜都有种子，所以从植物学上说是果实。"
+  ],
+  "zx": "胡萝卜和小萝卜是根，果实才含有种子。",
+  "nb": [
+   "Gulrøtter og reddiker er fruktene til plantene sine.",
+   "Paprika er botanisk sett frukt.",
+   "Gresskar, meloner og agurker har alle frø, så de er botaniske frukter."
+  ],
+  "nx": "Gulrøtter og reddiker er røtter. Frukter inneholder frø.",
+  "img": [
+   "🥕",
+   "🌶️",
+   "🎃"
+  ],
+  "cats": [
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Chives belong to the genus Allium.",
+   "Garlic belongs to the same genus as ginger.",
+   "Onions, garlic and leeks all belong to the genus Allium."
+  ],
+  "lie": 1,
+  "x": "Garlic is in the genus Allium. Ginger belongs to a different plant family entirely.",
+  "zh": [
+   "细香葱属于葱属。",
+   "大蒜和姜属于同一个属。",
+   "洋葱、大蒜和韭葱都属于葱属。"
+  ],
+  "zx": "大蒜属于葱属，姜属于完全不同的植物科。",
+  "nb": [
+   "Gressløk tilhører slekten Allium.",
+   "Hvitløk tilhører samme slekt som ingefær.",
+   "Løk, hvitløk og purre tilhører alle slekten Allium."
+  ],
+  "nx": "Hvitløk tilhører slekten Allium. Ingefær tilhører en helt annen plantefamilie.",
+  "img": [
+   "🌿",
+   "🌱",
+   "🧅"
+  ],
+  "cats": [
+   "vegetables",
+   "herbs-spices",
+   "plants"
+  ]
+ }
+]

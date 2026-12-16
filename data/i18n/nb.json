@@ -41,5 +41,6 @@
   "leaveTitle": "Forlate spillet?",
   "leaveBody": "Hvis du går tilbake til startsiden, avsluttes spillet du holder på med.",
   "leaveStay": "Fortsett å spille",
-  "leaveConfirm": "Gå til startsiden"
+  "leaveConfirm": "Gå til startsiden",
+  "changeAge": "Endre"
 }

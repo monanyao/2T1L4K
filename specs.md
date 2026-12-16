@@ -210,7 +210,9 @@ A build-time/CI script (e.g. Node) validates all question files: schema, three s
 ### 4.4 Starter Content
 Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved`, has a picture per statement, and is available in English and Chinese.
 
-Current state: 103 questions across 11 topics (3 to 8 per topic and age group, short of the 10 target; validation warns). Food topics have 8 questions each, two per age group.
+Current state: 1,100 questions, exactly 100 for each of the 11 active topics (including Minecraft, which is served only in Minecraft mode). Per age group a topic has roughly 21 to 26 questions, so every topic/age combination meets the 10 target. The topics geography, history, sports and technology are still empty and hidden. All questions were written by an AI assistant and passed one independent AI fact-check pass; they still need a human fact-check and native-speaker review of the Chinese and Norwegian text.
+
+Content is authored in bulk files under `scripts/content-src/<topic>.json` (see docs/content-authoring-brief.md) and merged by `scripts/author-content.mjs`.
 
 ## 5. Non-Functional Requirements
 
@@ -226,7 +228,8 @@ Current state: 103 questions across 11 topics (3 to 8 per topic and age group, s
 
 ### 5.2 Performance
 - Initial payload (HTML+CSS+JS, excluding question data) < 100 KB gzipped.
-- Load question data per topic lazily or as a single small file; first interactive < 2 s on a typical 4G mobile connection.
+- Load question data per topic lazily, per mode: normal mode never downloads the Minecraft file, and Minecraft mode downloads only it. Each topic file is about 90 to 105 KB (roughly 25 KB gzipped). First interactive < 2 s on a typical 4G mobile connection.
+- **No scrolling on phones.** Every screen (setup, round, reveal, end, credits excluded) must fit the viewport from 320x568 up without the page or the app area scrolling. Setup is two steps (age group, then topics). The layout is a flex column in `em` units, and `fit()` in js/app.js shrinks text, then hides optional hints, then pictures and the Minecraft notice (which stays on other screens and in Credits) as a last resort. Verified in headless Chrome at 320x568, 360x640, 375x667, 390x844 and 412x915 in English, Chinese and Norwegian.
 - No external fonts, CDNs, trackers, or third-party requests (system font stack incl. CJK fonts). The content source APIs are never called by the shipped app.
 
 ### 5.3 Compatibility and Responsiveness

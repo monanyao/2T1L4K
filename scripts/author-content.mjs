@@ -5,6 +5,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { existsSync, readFileSync } from 'node:fs';
 import { nb as nbBase } from './translations-nb.mjs';
 import { minecraftRows, minecraftNb } from './content-minecraft.mjs';
 const nb = { ...nbBase, ...minecraftNb };
@@ -176,7 +177,7 @@ const rows = [
 ];
 
 const byTopic = {};
-const add = (topic, ageGroup, difficulty, statements, lieIndex, explanation, zhStatements, zhExplanation, images, categories) => {
+const add = (topic, ageGroup, difficulty, statements, lieIndex, explanation, zhStatements, zhExplanation, images, categories, nbInline) => {
   const list = (byTopic[topic] ??= []);
   const id = `${topic}-${String(list.length + 1).padStart(4, '0')}`;
   const q = {
@@ -187,16 +188,27 @@ const add = (topic, ageGroup, difficulty, statements, lieIndex, explanation, zhS
     origin: 'original',
     translations: { 'zh-Hans': { statements: zhStatements, explanation: zhExplanation } },
   };
-  if (!nb[id]) throw new Error('No Norwegian translation for ' + id);
-  q.translations.nb = { statements: nb[id][0], explanation: nb[id][1] };
+  const nbText = nbInline ?? (nb[id] && { statements: nb[id][0], explanation: nb[id][1] });
+  if (!nbText) throw new Error('No Norwegian translation for ' + id);
+  q.translations.nb = nbText;
   if (!q.images) throw new Error('No pictures for ' + id);
   list.push(q);
 };
 for (const row of [...rows, ...foodRows, ...minecraftRows]) add(...row);
-const rowCount = rows.length + foodRows.length + minecraftRows.length;
+// Bulk questions written in scripts/content-src/<topic>.json (see docs/content-authoring-brief.md).
+let rowCount = rows.length + foodRows.length + minecraftRows.length;
+for (const topic of Object.keys(byTopic)) {
+  const src = join(root, 'scripts', 'content-src', topic + '.json');
+  if (!existsSync(src)) continue;
+  for (const q of JSON.parse(readFileSync(src, 'utf8'))) {
+    add(topic, q.age, q.d, q.s, q.lie, q.x, q.zh, q.zx, q.img, q.cats, { statements: q.nb, explanation: q.nx });
+    rowCount++;
+  }
+}
 
 mkdirSync(join(root, 'data', 'questions'), { recursive: true });
 for (const [topic, list] of Object.entries(byTopic)) {
-  writeFileSync(join(root, 'data', 'questions', `${topic}.json`), JSON.stringify(list, null, 2) + '\n');
+  // one question per line keeps files small and diffs readable
+  writeFileSync(join(root, 'data', 'questions', `${topic}.json`), '[\n' + list.map((q) => JSON.stringify(q)).join(',\n') + '\n]\n');
 }
 console.log(`Wrote ${rowCount} questions across ${Object.keys(byTopic).length} topics.`);

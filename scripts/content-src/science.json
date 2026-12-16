@@ -1,0 +1,2578 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Ice is hotter than a hot bath.",
+   "Snow is made of frozen water.",
+   "Ice melts into water when it gets warm."
+  ],
+  "lie": 0,
+  "x": "Ice is very cold. It is much colder than a hot bath.",
+  "zh": [
+   "冰比热水澡还要热。",
+   "雪是由结冰的水做成的。",
+   "冰变暖时会化成水。"
+  ],
+  "zx": "冰是非常冷的，比热水澡冷得多。",
+  "nb": [
+   "Is er varmere enn et varmt bad.",
+   "Snø er laget av frossent vann.",
+   "Is smelter til vann når det blir varmt."
+  ],
+  "nx": "Is er veldig kaldt. Det er mye kaldere enn et varmt bad.",
+  "img": [
+   "🔥",
+   "❄️",
+   "🧊"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A magnet can pick up a paper clip.",
+   "A magnet sticks to a wooden spoon.",
+   "A magnet has two ends called poles."
+  ],
+  "lie": 1,
+  "x": "Wood is not magnetic, so a magnet does not stick to it.",
+  "zh": [
+   "磁铁能吸起回形针。",
+   "磁铁能吸住木勺子。",
+   "磁铁有两个叫磁极的端。"
+  ],
+  "zx": "木头没有磁性，所以磁铁吸不住它。",
+  "nb": [
+   "En magnet kan løfte en binders.",
+   "En magnet fester seg til en tresleiv.",
+   "En magnet har to ender som kalles poler."
+  ],
+  "nx": "Tre er ikke magnetisk, så magneten fester seg ikke.",
+  "img": [
+   "🧲",
+   "🥄",
+   "🧭"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Rain falls from clouds.",
+   "Plants need water to grow.",
+   "Plants grow best in a dark cupboard."
+  ],
+  "lie": 2,
+  "x": "Plants need light to grow well. A dark cupboard is no good for them.",
+  "zh": [
+   "雨从云里落下来。",
+   "植物需要水才能长大。",
+   "植物在黑暗的柜子里长得最好。"
+  ],
+  "zx": "植物需要光才能长得好，黑柜子对它们不好。",
+  "nb": [
+   "Regn faller fra skyene.",
+   "Planter trenger vann for å vokse.",
+   "Planter vokser best i et mørkt skap."
+  ],
+  "nx": "Planter trenger lys for å vokse godt. Et mørkt skap er ikke bra.",
+  "img": [
+   "🌧️",
+   "🌱",
+   "🌑"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Wood is see-through like a window.",
+   "Glass is see-through.",
+   "A toy boat can float on water."
+  ],
+  "lie": 0,
+  "x": "You cannot see through wood. Glass is see-through, so we use it for windows.",
+  "zh": [
+   "木头像窗户一样透明。",
+   "玻璃是透明的。",
+   "玩具小船能浮在水上。"
+  ],
+  "zx": "你看不透木头。玻璃是透明的，所以用来做窗户。",
+  "nb": [
+   "Tre er gjennomsiktig som et vindu.",
+   "Glass er gjennomsiktig.",
+   "En lekebåt kan flyte på vann."
+  ],
+  "nx": "Du kan ikke se gjennom tre. Glass er gjennomsiktig, derfor bruker vi det i vinduer.",
+  "img": [
+   "🌳",
+   "🪟",
+   "⛵"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Bees help flowers make seeds.",
+   "Seeds grow into rocks.",
+   "Seeds can grow into plants."
+  ],
+  "lie": 1,
+  "x": "Seeds grow into plants, not rocks.",
+  "zh": [
+   "蜜蜂帮助花儿结出种子。",
+   "种子会长成石头。",
+   "种子能长成植物。"
+  ],
+  "zx": "种子长成的是植物，不是石头。",
+  "nb": [
+   "Bier hjelper blomster å lage frø.",
+   "Frø vokser til steiner.",
+   "Frø kan vokse til planter."
+  ],
+  "nx": "Frø vokser til planter, ikke steiner.",
+  "img": [
+   "🐝",
+   "⛰️",
+   "🌻"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A rainbow has many colors.",
+   "A rainbow can show up when sun shines through rain.",
+   "A rainbow is a solid bridge you can climb."
+  ],
+  "lie": 2,
+  "x": "A rainbow is made of light and water drops. You cannot touch it or climb it.",
+  "zh": [
+   "彩虹有很多种颜色。",
+   "阳光照过雨滴时会出现彩虹。",
+   "彩虹是一座能爬上去的实心桥。"
+  ],
+  "zx": "彩虹是光和小水滴形成的，你摸不到，也爬不上去。",
+  "nb": [
+   "En regnbue har mange farger.",
+   "En regnbue kan komme når sola skinner gjennom regn.",
+   "En regnbue er en fast bro du kan klatre på."
+  ],
+  "nx": "En regnbue er lys og vanndråper. Du kan ikke ta på den eller klatre på den.",
+  "img": [
+   "🌈",
+   "☔",
+   "🧗"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Thunder is a very soft whisper.",
+   "Lightning is very bright.",
+   "Thunder is a loud sound."
+  ],
+  "lie": 0,
+  "x": "Thunder is a loud boom, not a whisper.",
+  "zh": [
+   "雷声是很轻的悄悄话。",
+   "闪电非常明亮。",
+   "雷声是很响的声音。"
+  ],
+  "zx": "雷声是很响的轰隆声，不是悄悄话。",
+  "nb": [
+   "Torden er en veldig svak hvisking.",
+   "Lyn er veldig lyst.",
+   "Torden er en høy lyd."
+  ],
+  "nx": "Torden er et høyt drønn, ikke en hvisking.",
+  "img": [
+   "🤫",
+   "💡",
+   "⛈️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "The Sun gives us light.",
+   "The Sun is a cold ball of ice.",
+   "Plants use sunlight to grow."
+  ],
+  "lie": 1,
+  "x": "The Sun is a super hot ball of gas, not ice.",
+  "zh": [
+   "太阳给我们光。",
+   "太阳是一个冰冷的冰球。",
+   "植物利用阳光生长。"
+  ],
+  "zx": "太阳是一个超级热的大气团，不是冰球。",
+  "nb": [
+   "Sola gir oss lys.",
+   "Sola er en kald iskule.",
+   "Planter bruker sollys for å vokse."
+  ],
+  "nx": "Sola er en veldig varm gasskule, ikke is.",
+  "img": [
+   "☀️",
+   "🧊",
+   "🌳"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Light helps us see.",
+   "A shadow forms when something blocks light.",
+   "A shadow is a real thing you can pick up."
+  ],
+  "lie": 2,
+  "x": "A shadow is only a dark spot where light is blocked. You cannot hold it.",
+  "zh": [
+   "光帮助我们看见东西。",
+   "东西挡住光时就会有影子。",
+   "影子是能拿起来的真东西。"
+  ],
+  "zx": "影子只是光被挡住后的暗处，你拿不起来。",
+  "nb": [
+   "Lys hjelper oss å se.",
+   "En skygge oppstår når noe blokkerer lyset.",
+   "En skygge er en ekte ting du kan plukke opp."
+  ],
+  "nx": "En skygge er bare et mørkt sted der lyset er blokkert. Du kan ikke holde den.",
+  "img": [
+   "👀",
+   "🧍",
+   "🤲"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Water boils when it gets very cold.",
+   "Water freezes into ice when it is very cold.",
+   "Steam is hot."
+  ],
+  "lie": 0,
+  "x": "Water boils when it gets very hot, not cold.",
+  "zh": [
+   "水变得很冷时会沸腾。",
+   "水变得很冷时会结成冰。",
+   "水蒸气是热的。"
+  ],
+  "zx": "水是在很热的时候沸腾，不是很冷的时候。",
+  "nb": [
+   "Vann koker når det blir veldig kaldt.",
+   "Vann fryser til is når det er veldig kaldt.",
+   "Damp er varm."
+  ],
+  "nx": "Vann koker når det blir veldig varmt, ikke kaldt.",
+  "img": [
+   "🥶",
+   "🧊",
+   "♨️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A thermometer tells us how hot or cold it is.",
+   "A ruler tells us how hot something is.",
+   "A clock tells us the time."
+  ],
+  "lie": 1,
+  "x": "A ruler measures length. A thermometer measures temperature.",
+  "zh": [
+   "温度计告诉我们有多热或多冷。",
+   "尺子告诉我们东西有多热。",
+   "钟告诉我们时间。"
+  ],
+  "zx": "尺子量长度，温度计量温度。",
+  "nb": [
+   "Et termometer viser hvor varmt eller kaldt det er.",
+   "En linjal viser hvor varmt noe er.",
+   "En klokke viser hva tiden er."
+  ],
+  "nx": "En linjal måler lengde. Et termometer måler temperatur.",
+  "img": [
+   "🌡️",
+   "📏",
+   "⏰"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A lamp needs electricity to light up.",
+   "A battery can power a toy.",
+   "Electricity is a kind of water."
+  ],
+  "lie": 2,
+  "x": "Electricity is not water. It is a kind of energy that makes lights and toys work.",
+  "zh": [
+   "灯需要电才能亮。",
+   "电池可以让玩具动起来。",
+   "电是一种水。"
+  ],
+  "zx": "电不是水。电是一种能量，能让灯和玩具工作。",
+  "nb": [
+   "En lampe trenger strøm for å lyse.",
+   "Et batteri kan drive en leke.",
+   "Elektrisitet er en slags vann."
+  ],
+  "nx": "Elektrisitet er ikke vann. Det er en slags energi som får lamper og leker til å virke.",
+  "img": [
+   "💡",
+   "🔋",
+   "💧"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A helium balloon sinks like a stone.",
+   "A balloon can pop if it gets too full.",
+   "A helium balloon floats up in the air."
+  ],
+  "lie": 0,
+  "x": "Helium is lighter than air, so the balloon floats up.",
+  "zh": [
+   "氦气球会像石头一样沉下去。",
+   "气球太满会爆开。",
+   "氦气球会飘到空中。"
+  ],
+  "zx": "氦气比空气轻，所以气球会往上飘。",
+  "nb": [
+   "En heliumballong synker som en stein.",
+   "En ballong kan sprekke hvis den blir for full.",
+   "En heliumballong flyter opp i luften."
+  ],
+  "nx": "Helium er lettere enn luft, så ballongen flyter oppover.",
+  "img": [
+   "⚓",
+   "🎉",
+   "🎈"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Roots grow down into the soil.",
+   "Roots grow up into the sky.",
+   "A seed needs water to start growing."
+  ],
+  "lie": 1,
+  "x": "Roots grow down into the soil to drink water.",
+  "zh": [
+   "根往下长进泥土里。",
+   "根向上长到天空里。",
+   "种子需要水才能发芽。"
+  ],
+  "zx": "根向下长进泥土里去喝水。",
+  "nb": [
+   "Røtter vokser ned i jorda.",
+   "Røtter vokser opp mot himmelen.",
+   "Et frø trenger vann for å begynne å vokse."
+  ],
+  "nx": "Røtter vokser ned i jorda for å drikke vann.",
+  "img": [
+   "🌍",
+   "☁️",
+   "🌱"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A mirror shows your reflection.",
+   "A mirror can bounce light.",
+   "A mirror makes you invisible."
+  ],
+  "lie": 2,
+  "x": "A mirror shows you. It does not make you invisible.",
+  "zh": [
+   "镜子能照出你的样子。",
+   "镜子能反射光。",
+   "镜子能让你隐形。"
+  ],
+  "zx": "镜子照出你的样子，不会让你隐形。",
+  "nb": [
+   "Et speil viser bildet ditt.",
+   "Et speil kan sende lyset tilbake.",
+   "Et speil gjør deg usynlig."
+  ],
+  "nx": "Et speil viser deg. Det gjør deg ikke usynlig.",
+  "img": [
+   "🧍",
+   "✨",
+   "👻"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A magnifying glass makes things look tiny.",
+   "A microscope helps us see very tiny things.",
+   "A magnifying glass makes things look bigger."
+  ],
+  "lie": 0,
+  "x": "A magnifying glass makes small things look bigger.",
+  "zh": [
+   "放大镜让东西看起来很小。",
+   "显微镜帮我们看到很小的东西。",
+   "放大镜让东西看起来更大。"
+  ],
+  "zx": "放大镜让小东西看起来更大。",
+  "nb": [
+   "Et forstørrelsesglass får ting til å se bittesmå ut.",
+   "Et mikroskop hjelper oss å se veldig små ting.",
+   "Et forstørrelsesglass får ting til å se større ut."
+  ],
+  "nx": "Et forstørrelsesglass får små ting til å se større ut.",
+  "img": [
+   "🐜",
+   "🔬",
+   "🔍"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A drum makes a sound when you hit it.",
+   "We hear sounds with our knees.",
+   "Sounds can be loud or quiet."
+  ],
+  "lie": 1,
+  "x": "We hear with our ears, not our knees.",
+  "zh": [
+   "敲鼓时鼓会发出声音。",
+   "我们用膝盖听声音。",
+   "声音可以很响也可以很轻。"
+  ],
+  "zx": "我们用耳朵听声音，不是用膝盖。",
+  "nb": [
+   "En tromme lager lyd når du slår på den.",
+   "Vi hører lyd med knærne.",
+   "Lyder kan være høye eller svake."
+  ],
+  "nx": "Vi hører med ørene, ikke knærne.",
+  "img": [
+   "🥁",
+   "🦵",
+   "👂"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Wind is air that moves.",
+   "Clouds are made of tiny drops of water.",
+   "Clouds are made of cotton."
+  ],
+  "lie": 2,
+  "x": "Clouds are made of tiny water drops, not cotton.",
+  "zh": [
+   "风是流动的空气。",
+   "云是由很小的水滴组成的。",
+   "云是用棉花做的。"
+  ],
+  "zx": "云是由很小的水滴组成的，不是棉花。",
+  "nb": [
+   "Vind er luft som beveger seg.",
+   "Skyer er laget av bitte små vanndråper.",
+   "Skyer er laget av bomull."
+  ],
+  "nx": "Skyer er små vanndråper, ikke bomull.",
+  "img": [
+   "💨",
+   "☁️",
+   "🧶"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Puddles get bigger when the sun comes out.",
+   "Water can be ice, liquid or steam.",
+   "Puddles dry up when the sun warms them."
+  ],
+  "lie": 0,
+  "x": "The sun warms puddles and the water goes into the air, so they shrink.",
+  "zh": [
+   "太阳出来时水坑会变大。",
+   "水可以是冰、液体或蒸汽。",
+   "太阳晒暖水坑，水坑就会干。"
+  ],
+  "zx": "太阳晒暖水坑，水跑到空气里，水坑就变小了。",
+  "nb": [
+   "Sølepytter blir større når sola kommer fram.",
+   "Vann kan være is, væske eller damp.",
+   "Sølepytter tørker opp når sola varmer dem."
+  ],
+  "nx": "Sola varmer sølepyttene, og vannet går opp i luften, så de blir mindre.",
+  "img": [
+   "🌞",
+   "🧊",
+   "💦"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Metal is hard.",
+   "Glass is soft like a pillow.",
+   "Rubber can stretch."
+  ],
+  "lie": 1,
+  "x": "Glass is hard and can break. A pillow is soft.",
+  "zh": [
+   "金属是硬的。",
+   "玻璃像枕头一样软。",
+   "橡胶可以拉长。"
+  ],
+  "zx": "玻璃很硬，还会碎。枕头才是软的。",
+  "nb": [
+   "Metall er hardt.",
+   "Glass er mykt som en pute.",
+   "Gummi kan strekkes."
+  ],
+  "nx": "Glass er hardt og kan knuses. En pute er myk.",
+  "img": [
+   "🔩",
+   "🥛",
+   "🎈"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A caterpillar turns into a butterfly.",
+   "A tadpole turns into a frog.",
+   "A butterfly turns into a caterpillar."
+  ],
+  "lie": 2,
+  "x": "It goes the other way. A caterpillar turns into a butterfly.",
+  "zh": [
+   "毛毛虫会变成蝴蝶。",
+   "蝌蚪会变成青蛙。",
+   "蝴蝶会变成毛毛虫。"
+  ],
+  "zx": "顺序反了。是毛毛虫变成蝴蝶。",
+  "nb": [
+   "En larve blir til en sommerfugl.",
+   "En rumpetroll blir til en frosk.",
+   "En sommerfugl blir til en larve."
+  ],
+  "nx": "Det går motsatt vei. En larve blir til en sommerfugl.",
+  "img": [
+   "🐛",
+   "🐸",
+   "🦋"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "If you let go of a ball, it flies up to the sky.",
+   "Gravity pulls things down.",
+   "A ball rolls down a hill."
+  ],
+  "lie": 0,
+  "x": "Gravity pulls the ball down to the ground.",
+  "zh": [
+   "松手后，球会飞到天上去。",
+   "重力把东西往下拉。",
+   "球会滚下山坡。"
+  ],
+  "zx": "重力把球拉向地面。",
+  "nb": [
+   "Hvis du slipper en ball, flyr den opp mot himmelen.",
+   "Tyngdekraften trekker ting ned.",
+   "En ball ruller ned en bakke."
+  ],
+  "nx": "Tyngdekraften trekker ballen ned mot bakken.",
+  "img": [
+   "🎈",
+   "⚽",
+   "⛰️"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Ice is very slippery.",
+   "Rubbing your hands together makes them cold.",
+   "A warm coat helps you stay warm."
+  ],
+  "lie": 1,
+  "x": "Rubbing your hands together makes them warm, not cold.",
+  "zh": [
+   "冰非常滑。",
+   "两只手互相搓会变冷。",
+   "暖和的外套能帮你保暖。"
+  ],
+  "zx": "两只手互相搓会变暖，不会变冷。",
+  "nb": [
+   "Is er veldig glatt.",
+   "Å gni hendene mot hverandre gjør dem kalde.",
+   "En varm jakke hjelper deg å holde deg varm."
+  ],
+  "nx": "Å gni hendene mot hverandre gjør dem varme, ikke kalde.",
+  "img": [
+   "⛸️",
+   "🥶",
+   "🧥"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Our Sun is a giant glowing star.",
+   "Wind can push a sailboat.",
+   "Wind cannot move anything at all."
+  ],
+  "lie": 2,
+  "x": "Wind can push boats, spin windmills and blow leaves.",
+  "zh": [
+   "太阳是一颗恒星。",
+   "风能推动帆船。",
+   "风什么东西都推不动。"
+  ],
+  "zx": "风能推动船、转动风车，还能吹落叶。",
+  "nb": [
+   "Sola er en stjerne.",
+   "Vind kan dytte en seilbåt.",
+   "Vind kan ikke flytte noe som helst."
+  ],
+  "nx": "Vind kan dytte båter, snurre vindmøller og blåse løv.",
+  "img": [
+   "⭐",
+   "⛵",
+   "🍃"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A fridge is used to cook food.",
+   "A fridge keeps food cold.",
+   "An oven makes food hot."
+  ],
+  "lie": 0,
+  "x": "A fridge keeps food cold. An oven is for cooking.",
+  "zh": [
+   "冰箱是用来煮食物的。",
+   "冰箱能让食物保持冰凉。",
+   "烤箱能把食物变热。"
+  ],
+  "zx": "冰箱让食物保持冰凉，烤箱才是用来做熟食物的。",
+  "nb": [
+   "Et kjøleskap brukes til å lage mat.",
+   "Et kjøleskap holder maten kald.",
+   "En ovn gjør maten varm."
+  ],
+  "nx": "Et kjøleskap holder maten kald. En ovn brukes til å lage mat.",
+  "img": [
+   "🍳",
+   "🥶",
+   "♨️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Sound travels as vibrations through the air.",
+   "Sound can travel through empty space.",
+   "Bats use echoes to find their way in the dark."
+  ],
+  "lie": 1,
+  "x": "Sound needs something to travel through, like air or water. Space is almost empty, so there is no sound.",
+  "zh": [
+   "声音以振动的方式在空气中传播。",
+   "声音可以在真空的太空中传播。",
+   "蝙蝠用回声在黑暗中找路。"
+  ],
+  "zx": "声音需要空气或水这样的东西来传播。太空几乎是空的，所以没有声音传播。",
+  "nb": [
+   "Lyd beveger seg som vibrasjoner gjennom luften.",
+   "Lyd kan bevege seg gjennom tomt rom.",
+   "Flaggermus bruker ekko for å finne veien i mørket."
+  ],
+  "nx": "Lyd trenger noe å bevege seg gjennom, som luft eller vann. Verdensrommet er nesten tomt, så der er det ingen lyd.",
+  "img": [
+   "🔊",
+   "🌌",
+   "🦇"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Plants take in carbon dioxide and give out oxygen.",
+   "Roots take in water from the soil.",
+   "Plants get most of their food by eating soil."
+  ],
+  "lie": 2,
+  "x": "Plants make their own food using sunlight, water and carbon dioxide. They do not eat soil.",
+  "zh": [
+   "植物吸入二氧化碳，放出氧气。",
+   "根从土壤里吸收水分。",
+   "植物主要靠吃泥土来获得食物。"
+  ],
+  "zx": "植物用阳光、水和二氧化碳自己制造食物，并不是吃泥土。",
+  "nb": [
+   "Planter tar opp karbondioksid og gir fra seg oksygen.",
+   "Røtter tar opp vann fra jorda.",
+   "Planter får mesteparten av maten sin ved å spise jord."
+  ],
+  "nx": "Planter lager sin egen mat av sollys, vann og karbondioksid. De spiser ikke jord.",
+  "img": [
+   "🌿",
+   "💧",
+   "🌱"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Light needs air to travel.",
+   "A prism splits white light into a rainbow of colors.",
+   "Black objects soak up more light than white ones."
+  ],
+  "lie": 0,
+  "x": "Light can travel through empty space. Sunlight reaches us across space with no air.",
+  "zh": [
+   "光需要空气才能传播。",
+   "三棱镜能把白光分成彩虹般的颜色。",
+   "黑色物体比白色物体吸收更多光。"
+  ],
+  "zx": "光可以在真空中传播。阳光穿过没有空气的太空来到地球。",
+  "nb": [
+   "Lys trenger luft for å bevege seg.",
+   "Et prisme deler hvitt lys i regnbuens farger.",
+   "Svarte ting suger opp mer lys enn hvite ting."
+  ],
+  "nx": "Lys kan bevege seg gjennom tomt rom. Sollys når oss over rommet uten luft.",
+  "img": [
+   "🚀",
+   "🌈",
+   "⚫"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Opposite magnetic poles attract each other.",
+   "Two north poles pull toward each other.",
+   "Earth acts like a giant magnet."
+  ],
+  "lie": 1,
+  "x": "Two north poles push apart. Only a north and a south pole pull together.",
+  "zh": [
+   "相反的磁极会互相吸引。",
+   "两个北极会互相吸在一起。",
+   "地球就像一块巨大的磁铁。"
+  ],
+  "zx": "两个北极会互相推开。只有北极和南极才会互相吸引。",
+  "nb": [
+   "Motsatte poler på magneter tiltrekker hverandre.",
+   "To nordpoler trekker mot hverandre.",
+   "Jorda fungerer som en gigantisk magnet."
+  ],
+  "nx": "To nordpoler dytter hverandre bort. Bare en nordpol og en sydpol trekker mot hverandre.",
+  "img": [
+   "🧲",
+   "🧲",
+   "🌍"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Copper is a good conductor of electricity.",
+   "Rubber does not let electricity flow well.",
+   "Wood conducts electricity better than metal does."
+  ],
+  "lie": 2,
+  "x": "Metals like copper carry electricity well. Dry wood does not.",
+  "zh": [
+   "铜是很好的导电体。",
+   "橡胶不容易让电通过。",
+   "木头比金属更容易导电。"
+  ],
+  "zx": "铜这样的金属很容易导电，干木头则不行。",
+  "nb": [
+   "Kobber er en god leder av elektrisitet.",
+   "Gummi slipper ikke godt gjennom strøm.",
+   "Tre leder strøm bedre enn metall."
+  ],
+  "nx": "Metaller som kobber leder strøm godt. Tørt tre gjør det ikke.",
+  "img": [
+   "🔌",
+   "🧤",
+   "🌳"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A bulb stays lit when there is a gap in its circuit.",
+   "A switch can break a circuit to turn a lamp off.",
+   "Electricity needs a complete loop to flow."
+  ],
+  "lie": 0,
+  "x": "A gap stops the electricity, so the bulb goes out. The loop must be closed.",
+  "zh": [
+   "电路中有缺口时，灯泡还能一直亮着。",
+   "开关可以断开电路来关灯。",
+   "电需要一个完整的回路才能流动。"
+  ],
+  "zx": "有缺口电就流不动，灯泡会熄灭。回路必须是闭合的。",
+  "nb": [
+   "En pære lyser selv om kretsen har et gap.",
+   "En bryter kan bryte en krets og slå av en lampe.",
+   "Elektrisitet trenger en sammenhengende sløyfe for å flyte."
+  ],
+  "nx": "Et gap stopper strømmen, så pæren slukker. Sløyfen må være sluttet.",
+  "img": [
+   "💡",
+   "🔘",
+   "🔋"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Evaporation turns liquid water into water vapor.",
+   "Condensation is when a liquid turns into a solid.",
+   "Melting is when a solid turns into a liquid."
+  ],
+  "lie": 1,
+  "x": "Condensation is when water vapor turns into liquid drops, like dew on a cold glass.",
+  "zh": [
+   "蒸发是液态水变成水蒸气。",
+   "凝结是液体变成固体。",
+   "熔化是固体变成液体。"
+  ],
+  "zx": "凝结是水蒸气变成小水滴，比如冷杯子外面的水珠。",
+  "nb": [
+   "Fordamping gjør flytende vann til vanndamp.",
+   "Kondensering er når en væske blir til et fast stoff.",
+   "Smelting er når et fast stoff blir til væske."
+  ],
+  "nx": "Kondensering er når vanndamp blir til væskedråper, som dugg på et kaldt glass.",
+  "img": [
+   "💧",
+   "🌫️",
+   "🧊"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Rain, snow and hail are all kinds of precipitation.",
+   "The Sun's heat powers the water cycle.",
+   "Water that evaporates is lost from Earth forever."
+  ],
+  "lie": 2,
+  "x": "Evaporated water stays in the air and comes back down as rain or snow.",
+  "zh": [
+   "雨、雪和冰雹都是降水。",
+   "太阳的热量推动着水循环。",
+   "蒸发的水会永远从地球上消失。"
+  ],
+  "zx": "蒸发的水留在空气里，之后会以雨或雪的形式落回地面。",
+  "nb": [
+   "Regn, snø og hagl er alle former for nedbør.",
+   "Solas varme driver vannkretsløpet.",
+   "Vann som fordamper er borte fra jorda for alltid."
+  ],
+  "nx": "Vann som fordamper blir i luften og kommer ned igjen som regn eller snø.",
+  "img": [
+   "☀️",
+   "🌧️",
+   "♻️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A barometer measures how much rain has fallen.",
+   "An anemometer measures wind speed.",
+   "A rain gauge measures how much rain has fallen."
+  ],
+  "lie": 0,
+  "x": "A barometer measures air pressure. A rain gauge measures rain.",
+  "zh": [
+   "气压计测量下了多少雨。",
+   "风速计测量风的速度。",
+   "雨量计测量下了多少雨。"
+  ],
+  "zx": "气压计测量气压，雨量计才测量雨量。",
+  "nb": [
+   "Et barometer måler hvor mye regn som har falt.",
+   "En vindmåler måler vindhastighet.",
+   "En regnmåler måler hvor mye regn som har falt."
+  ],
+  "nx": "Et barometer måler lufttrykk. En regnmåler måler regn.",
+  "img": [
+   "📉",
+   "🌬️",
+   "🌧️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Baking soda and vinegar make bubbles of gas.",
+   "Gold rusts quickly when it gets wet.",
+   "Iron rusts when it meets water and oxygen."
+  ],
+  "lie": 1,
+  "x": "Gold does not rust. That is one reason it stays shiny for thousands of years.",
+  "zh": [
+   "小苏打和醋会产生气泡。",
+   "金子一沾水就很快生锈。",
+   "铁遇到水和氧气会生锈。"
+  ],
+  "zx": "金不会生锈，所以它能闪亮几千年。",
+  "nb": [
+   "Natron og eddik lager gassbobler.",
+   "Gull ruster fort når det blir vått.",
+   "Jern ruster når det møter vann og oksygen."
+  ],
+  "nx": "Gull ruster ikke. Det er én grunn til at det forblir blankt i tusenvis av år.",
+  "img": [
+   "🧪",
+   "🥇",
+   "🔩"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Paper is usually made from wood fibers.",
+   "Bricks are made from baked clay.",
+   "Steel is made from melted sand."
+  ],
+  "lie": 2,
+  "x": "Steel is mostly iron mixed with a little carbon. Glass is the thing made from sand.",
+  "zh": [
+   "纸通常是用木纤维做的。",
+   "砖是用烧过的黏土做的。",
+   "钢是用熔化的沙子做的。"
+  ],
+  "zx": "钢主要是铁加一点点碳。用沙子做的是玻璃。",
+  "nb": [
+   "Papir lages vanligvis av trefibre.",
+   "Murstein lages av brent leire.",
+   "Stål lages av smeltet sand."
+  ],
+  "nx": "Stål er mest jern blandet med litt karbon. Det er glass som lages av sand.",
+  "img": [
+   "📄",
+   "🧱",
+   "🏭"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Solar panels only work at night.",
+   "Wind turbines use wind to make electricity.",
+   "Solar panels turn sunlight into electricity."
+  ],
+  "lie": 0,
+  "x": "Solar panels need light, so they work in the daytime.",
+  "zh": [
+   "太阳能板只在夜里才能工作。",
+   "风力发电机用风来发电。",
+   "太阳能板把阳光变成电。"
+  ],
+  "zx": "太阳能板需要光，所以白天才工作。",
+  "nb": [
+   "Solcellepaneler virker bare om natten.",
+   "Vindturbiner bruker vind til å lage strøm.",
+   "Solcellepaneler gjør sollys om til strøm."
+  ],
+  "nx": "Solcellepaneler trenger lys, så de virker om dagen.",
+  "img": [
+   "🌙",
+   "💨",
+   "☀️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Friction slows down things that slide.",
+   "Gravity only works in space, not on Earth.",
+   "A parachute works because air pushes against it."
+  ],
+  "lie": 1,
+  "x": "Gravity works everywhere. On Earth it is what keeps us on the ground.",
+  "zh": [
+   "摩擦力会让滑动的东西慢下来。",
+   "重力只在太空里起作用，地球上没有。",
+   "降落伞起作用是因为空气推着它。"
+  ],
+  "zx": "重力无处不在。在地球上，是它让我们留在地面上。",
+  "nb": [
+   "Friksjon bremser ting som glir.",
+   "Tyngdekraften virker bare i verdensrommet, ikke på jorda.",
+   "En fallskjerm virker fordi luft dytter mot den."
+  ],
+  "nx": "Tyngdekraften virker overalt. På jorda holder den oss på bakken.",
+  "img": [
+   "🛑",
+   "🌍",
+   "🪂"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A seesaw is a lever.",
+   "A ramp is a simple machine.",
+   "A wheel is not a simple machine."
+  ],
+  "lie": 2,
+  "x": "A wheel and axle is one of the simple machines.",
+  "zh": [
+   "跷跷板是一种杠杆。",
+   "斜坡是一种简单机械。",
+   "轮子不是简单机械。"
+  ],
+  "zx": "轮轴是简单机械中的一种。",
+  "nb": [
+   "Ei vippe er en spak.",
+   "En rampe er en enkel maskin.",
+   "Et hjul er ikke en enkel maskin."
+  ],
+  "nx": "Hjul og aksel er en av de enkle maskinene.",
+  "img": [
+   "⚖️",
+   "📐",
+   "☸️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Mushrooms are plants that make food from sunlight.",
+   "Seeds can be spread by wind, water or animals.",
+   "Photosynthesis mostly happens in leaves."
+  ],
+  "lie": 0,
+  "x": "Mushrooms are fungi. They cannot use sunlight to make food.",
+  "zh": [
+   "蘑菇是靠阳光制造食物的植物。",
+   "种子可以靠风、水或动物传播。",
+   "光合作用主要发生在叶子里。"
+  ],
+  "zx": "蘑菇是真菌，不能用阳光制造食物。",
+  "nb": [
+   "Sopp er planter som lager mat av sollys.",
+   "Frø kan spres med vind, vann eller dyr.",
+   "Fotosyntesen skjer mest i bladene."
+  ],
+  "nx": "Sopp er ikke planter. De kan ikke lage mat av sollys.",
+  "img": [
+   "🍄",
+   "🌬️",
+   "🍃"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The Wright brothers flew an early airplane in 1903.",
+   "Albert Einstein invented the light bulb.",
+   "Marie Curie studied radioactivity."
+  ],
+  "lie": 1,
+  "x": "Thomas Edison and others made light bulbs. Einstein was famous for his ideas about space, time and gravity.",
+  "zh": [
+   "1903年，莱特兄弟驾驶早期的飞机飞上了天。",
+   "爱因斯坦发明了电灯泡。",
+   "玛丽·居里研究放射性。"
+  ],
+  "zx": "爱迪生等人改进了灯泡。爱因斯坦以关于空间、时间和引力的想法闻名。",
+  "nb": [
+   "Brødrene Wright fløy et tidlig fly i 1903.",
+   "Albert Einstein oppfant lyspæren.",
+   "Marie Curie forsket på radioaktivitet."
+  ],
+  "nx": "Thomas Edison og andre lagde lyspærer. Einstein er kjent for ideene sine om rom, tid og tyngdekraft.",
+  "img": [
+   "✈️",
+   "💡",
+   "🔬"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Many fridges move heat from inside to outside.",
+   "A microwave oven heats food using microwaves.",
+   "A microwave oven heats food with X-rays."
+  ],
+  "lie": 2,
+  "x": "Microwave ovens use microwaves, a kind of radio wave. They do not use X-rays.",
+  "zh": [
+   "许多冰箱把热量从里面转移到外面。",
+   "微波炉用微波加热食物。",
+   "微波炉用X光加热食物。"
+  ],
+  "zx": "微波炉用的是微波，一种无线电波，不是X光。",
+  "nb": [
+   "Mange kjøleskap flytter varme fra innsiden til utsiden.",
+   "En mikrobølgeovn varmer mat med mikrobølger.",
+   "En mikrobølgeovn varmer mat med røntgenstråler."
+  ],
+  "nx": "Mikrobølgeovner bruker mikrobølger, en slags radiobølger. De bruker ikke røntgenstråler.",
+  "img": [
+   "🧊",
+   "🍲",
+   "🦴"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Oil sinks to the bottom of a glass of water.",
+   "Salt water holds up objects better than fresh water.",
+   "A hot-air balloon floats because hot air rises."
+  ],
+  "lie": 0,
+  "x": "Oil is lighter than water, so it floats on top.",
+  "zh": [
+   "油会沉到一杯水的底部。",
+   "盐水比淡水更能托起物体。",
+   "热气球能飘起来，是因为热空气会上升。"
+  ],
+  "zx": "油比水轻，所以浮在水面上。",
+  "nb": [
+   "Olje synker til bunnen av et glass vann.",
+   "Saltvann bærer ting bedre enn ferskvann.",
+   "En luftballong flyter fordi varm luft stiger."
+  ],
+  "nx": "Olje er lettere enn vann, så den flyter oppå.",
+  "img": [
+   "🛢️",
+   "🥛",
+   "🎈"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Your tongue can sense sweet, salty, sour and bitter tastes.",
+   "Sweet can only be tasted at the tip of your tongue.",
+   "Your sense of smell helps you taste food."
+  ],
+  "lie": 1,
+  "x": "You can taste sweet on many parts of your tongue. The old tongue map is a myth.",
+  "zh": [
+   "你的舌头能尝出甜、咸、酸和苦。",
+   "甜味只能用舌尖尝到。",
+   "嗅觉能帮你尝出食物的味道。"
+  ],
+  "zx": "舌头的很多地方都能尝到甜味。旧的“味觉地图”是个误解。",
+  "nb": [
+   "Tunga di kan kjenne søtt, salt, surt og bittert.",
+   "Søtt kan bare smakes på tuppen av tunga.",
+   "Luktesansen hjelper deg å smake på mat."
+  ],
+  "nx": "Du kan smake søtt på mange deler av tunga. Det gamle tungekartet er en myte.",
+  "img": [
+   "👅",
+   "🍬",
+   "👃"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Faster vibrations make a higher sound.",
+   "Sound travels faster in water than in air.",
+   "Sound travels faster through air than through water."
+  ],
+  "lie": 2,
+  "x": "Sound moves about four times faster in water than in air.",
+  "zh": [
+   "振动越快，声音越高。",
+   "声音在水中比在空气中传播得快。",
+   "声音在空气中比在水中传播得快。"
+  ],
+  "zx": "声音在水里的速度大约是在空气里的四倍。",
+  "nb": [
+   "Raskere vibrasjoner gir en høyere lyd.",
+   "Lyd beveger seg raskere i vann enn i luft.",
+   "Lyd beveger seg raskere gjennom luft enn gjennom vann."
+  ],
+  "nx": "Lyd går omtrent fire ganger raskere i vann enn i luft.",
+  "img": [
+   "🔔",
+   "🌊",
+   "🌬️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "The Moon makes its own light like the Sun.",
+   "Light from the Sun needs about 8 minutes to get to Earth.",
+   "The Moon shines by reflecting sunlight."
+  ],
+  "lie": 0,
+  "x": "The Moon does not make light. It shines because it reflects sunlight.",
+  "zh": [
+   "月亮像太阳一样自己发光。",
+   "阳光大约要8分钟才能到达地球。",
+   "月亮是因为反射阳光才发亮的。"
+  ],
+  "zx": "月亮自己不发光，它是靠反射阳光才亮的。",
+  "nb": [
+   "Månen lager sitt eget lys som sola.",
+   "Sollys bruker omtrent 8 minutter på å nå jorda.",
+   "Månen skinner fordi den speiler sollys."
+  ],
+  "nx": "Månen lager ikke lys selv. Den skinner fordi den speiler sollys.",
+  "img": [
+   "🌙",
+   "☀️",
+   "🌍"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Hailstones are balls of ice.",
+   "Snowflakes are frozen raindrops.",
+   "Fog is a cloud close to the ground."
+  ],
+  "lie": 1,
+  "x": "Snowflakes are ice crystals that grow high up in clouds. They do not start as raindrops.",
+  "zh": [
+   "冰雹是冰球。",
+   "雪花是冻住的雨滴。",
+   "雾是靠近地面的云。"
+  ],
+  "zx": "雪花是在云里长成的冰晶，并不是由雨滴冻成的。",
+  "nb": [
+   "Haglkorn er iskuler.",
+   "Snøfnugg er frosne regndråper.",
+   "Tåke er en sky nær bakken."
+  ],
+  "nx": "Snøfnugg er iskrystaller som vokser høyt oppe i skyene. De begynner ikke som regndråper.",
+  "img": [
+   "🧊",
+   "❄️",
+   "🌫️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Insects have six legs.",
+   "Spiders have eight legs.",
+   "Spiders belong to the insect group."
+  ],
+  "lie": 2,
+  "x": "Spiders are arachnids, not insects. They have eight legs, and insects have six.",
+  "zh": [
+   "昆虫有六条腿。",
+   "蜘蛛有八条腿。",
+   "蜘蛛是昆虫。"
+  ],
+  "zx": "蜘蛛是蛛形动物，不是昆虫。它有八条腿，昆虫有六条。",
+  "nb": [
+   "Insekter har seks bein.",
+   "Edderkopper har åtte bein.",
+   "Edderkopper er insekter."
+  ],
+  "nx": "Edderkopper er edderkoppdyr, ikke insekter. De har åtte bein, insekter har seks.",
+  "img": [
+   "🐜",
+   "🐞",
+   "🕷️"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Water freezes at 10 degrees Celsius.",
+   "Water boils at 100 degrees Celsius at sea level.",
+   "Ice floats because it is less dense than liquid water."
+  ],
+  "lie": 0,
+  "x": "Water freezes at 0 degrees Celsius, not 10.",
+  "zh": [
+   "水在10摄氏度时结冰。",
+   "在海平面，水在100摄氏度时沸腾。",
+   "冰能浮起来，是因为它的密度比液态水小。"
+  ],
+  "zx": "水在0摄氏度结冰，不是10摄氏度。",
+  "nb": [
+   "Vann fryser ved 10 grader celsius.",
+   "Vann koker ved 100 grader celsius ved havnivå.",
+   "Is flyter fordi den er lettere enn flytende vann."
+  ],
+  "nx": "Vann fryser ved 0 grader celsius, ikke 10.",
+  "img": [
+   "🥶",
+   "♨️",
+   "🧊"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Your heart is a muscle that pumps blood.",
+   "Your stomach pumps blood around your body.",
+   "Your lungs bring oxygen into your body."
+  ],
+  "lie": 1,
+  "x": "Your heart pumps blood. Your stomach helps digest food.",
+  "zh": [
+   "你的心脏是一块泵血的肌肉。",
+   "你的胃把血液泵到全身。",
+   "你的肺把氧气带进身体。"
+  ],
+  "zx": "泵血的是心脏。胃的工作是帮助消化食物。",
+  "nb": [
+   "Hjertet ditt er en muskel som pumper blod.",
+   "Magen din pumper blod rundt i kroppen.",
+   "Lungene dine henter oksygen inn i kroppen."
+  ],
+  "nx": "Hjertet pumper blod. Magesekken hjelper til med å fordøye mat.",
+  "img": [
+   "❤️",
+   "🍽️",
+   "🌬️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Protons and neutrons are found in the nucleus of an atom.",
+   "Atoms are made of protons, neutrons and electrons.",
+   "Electrons carry a positive electric charge."
+  ],
+  "lie": 2,
+  "x": "Electrons carry a negative charge. Protons are the ones with a positive charge.",
+  "zh": [
+   "质子和中子位于原子核里。",
+   "原子由质子、中子和电子组成。",
+   "电子带正电荷。"
+  ],
+  "zx": "电子带负电荷，带正电荷的是质子。",
+  "nb": [
+   "Protoner og nøytroner finnes i atomkjernen.",
+   "Atomer består av protoner, nøytroner og elektroner.",
+   "Elektroner har positiv elektrisk ladning."
+  ],
+  "nx": "Elektroner har negativ ladning. Det er protonene som har positiv ladning.",
+  "img": [
+   "🔬",
+   "⚛️",
+   "⚡"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "In a vacuum, heavier objects fall faster than lighter ones.",
+   "Gravity keeps the planets in orbit around the Sun.",
+   "On the Moon, a feather and a hammer fall at the same rate."
+  ],
+  "lie": 0,
+  "x": "Without air, all objects fall at the same rate. Astronaut David Scott showed this on the Moon in 1971.",
+  "zh": [
+   "在真空中，重的物体比轻的物体落得快。",
+   "引力让行星沿轨道绕着太阳运行。",
+   "在月球上，羽毛和锤子下落的快慢一样。"
+  ],
+  "zx": "没有空气时，所有物体下落得一样快。宇航员大卫·斯科特1971年在月球上演示过。",
+  "nb": [
+   "I vakuum faller tunge ting raskere enn lette ting.",
+   "Tyngdekraften holder planetene i bane rundt sola.",
+   "På Månen faller en fjær og en hammer like fort."
+  ],
+  "nx": "Uten luft faller alle ting like fort. Astronaut David Scott viste dette på Månen i 1971.",
+  "img": [
+   "🔨",
+   "🪐",
+   "🐦"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Newton said every action has an equal and opposite reaction.",
+   "A moving object always stops by itself, even in empty space.",
+   "A force is needed to change how an object moves."
+  ],
+  "lie": 1,
+  "x": "In empty space nothing slows a moving object down, so it keeps going. That is Newton's first law.",
+  "zh": [
+   "牛顿说，每个作用力都有大小相等、方向相反的反作用力。",
+   "运动的物体总会自己停下来，即使在太空中。",
+   "需要力才能改变物体的运动状态。"
+  ],
+  "zx": "在太空中没有东西使物体减速，它会一直运动下去。这就是牛顿第一定律。",
+  "nb": [
+   "Newton sa at enhver kraft har en like stor og motsatt rettet motkraft.",
+   "Et objekt i bevegelse stopper alltid av seg selv, selv i tomt rom.",
+   "Det trengs en kraft for å endre hvordan et objekt beveger seg."
+  ],
+  "nx": "I tomt rom er det ingenting som bremser et objekt, så det fortsetter. Det er Newtons første lov.",
+  "img": [
+   "🏒",
+   "🚀",
+   "💪"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Plants use carbon dioxide, water and light to make sugar.",
+   "Chlorophyll is the green substance in leaves that catches light.",
+   "During photosynthesis, plants mainly release nitrogen."
+  ],
+  "lie": 2,
+  "x": "Plants mainly release oxygen during photosynthesis. Nitrogen is not a product of it.",
+  "zh": [
+   "植物用二氧化碳、水和光来制造糖。",
+   "叶绿素是叶子里捕捉光的绿色物质。",
+   "光合作用时，植物主要释放氮气。"
+  ],
+  "zx": "光合作用中植物主要释放的是氧气，氮气不是它的产物。",
+  "nb": [
+   "Planter bruker karbondioksid, vann og lys til å lage sukker.",
+   "Klorofyll er det grønne stoffet i blader som fanger lys.",
+   "Under fotosyntesen slipper planter hovedsakelig ut nitrogen."
+  ],
+  "nx": "Under fotosyntesen slipper planter hovedsakelig ut oksygen. Nitrogen er ikke et produkt av den.",
+  "img": [
+   "🌿",
+   "🍃",
+   "💨"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Vinegar is a strong base.",
+   "Pure water is close to neutral on the pH scale.",
+   "Lemon juice is an acid."
+  ],
+  "lie": 0,
+  "x": "Vinegar is an acid, which is why it smells and tastes sour. Bases, like soap, feel slippery.",
+  "zh": [
+   "醋是一种强碱。",
+   "纯水在pH标度上接近中性。",
+   "柠檬汁是一种酸。"
+  ],
+  "zx": "醋是酸，所以闻起来、尝起来都是酸的。碱，比如肥皂，摸起来滑滑的。",
+  "nb": [
+   "Eddik er en sterk base.",
+   "Rent vann er nesten nøytralt på pH-skalaen.",
+   "Sitronsaft er en syre."
+  ],
+  "nx": "Eddik er en syre, derfor smaker og lukter den surt. Baser, som såpe, føles glatte.",
+  "img": [
+   "🧪",
+   "💧",
+   "🍋"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "An echo is a sound wave that bounces back.",
+   "Loud sounds always have a high pitch.",
+   "In air at room temperature, sound travels about 343 meters per second."
+  ],
+  "lie": 1,
+  "x": "Loudness and pitch are different. A loud drum can have a low pitch, and a quiet whistle can be high.",
+  "zh": [
+   "回声是被反射回来的声波。",
+   "响亮的声音音调总是很高。",
+   "在室温的空气中，声音每秒大约传播343米。"
+  ],
+  "zx": "响度和音调是两回事。响的鼓声音调可以很低，轻轻的哨声音调可以很高。",
+  "nb": [
+   "Et ekko er en lydbølge som blir kastet tilbake.",
+   "Høye lyder har alltid en høy tonehøyde.",
+   "I luft ved romtemperatur beveger lyd seg omtrent 343 meter per sekund."
+  ],
+  "nx": "Lydstyrke og tonehøyde er to ulike ting. En høy tromme kan ha lav tone, og en svak fløyte kan ha høy tone.",
+  "img": [
+   "🏔️",
+   "🎶",
+   "🔔"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Electric current is measured in amperes.",
+   "Electrical resistance is measured in ohms.",
+   "Power is measured in newtons."
+  ],
+  "lie": 2,
+  "x": "Newtons measure force. Power is measured in watts.",
+  "zh": [
+   "电流用安培来测量。",
+   "电阻用欧姆来测量。",
+   "功率用牛顿来测量。"
+  ],
+  "zx": "牛顿是力的单位，功率的单位是瓦特。",
+  "nb": [
+   "Elektrisk strøm måles i ampere.",
+   "Elektrisk motstand måles i ohm.",
+   "Effekt måles i newton."
+  ],
+  "nx": "Newton måler kraft. Effekt måles i watt.",
+  "img": [
+   "🔌",
+   "⚡",
+   "🏋️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Cutting a magnet in half gives one north-only and one south-only piece.",
+   "An electric current creates a magnetic field.",
+   "Earth's magnetic field is why compass needles point north."
+  ],
+  "lie": 0,
+  "x": "Each half of a cut magnet has its own north and south pole. Poles always come in pairs.",
+  "zh": [
+   "把磁铁切成两半，会得到一块只有北极、一块只有南极的磁铁。",
+   "电流会产生磁场。",
+   "地球的磁场使指南针的指针指向北方。"
+  ],
+  "zx": "切开的每一半都有自己的南北两极。磁极总是成对出现。",
+  "nb": [
+   "Å kutte en magnet i to gir ett stykke med bare nordpol og ett med bare sydpol.",
+   "En elektrisk strøm skaper et magnetfelt.",
+   "Jordas magnetfelt er grunnen til at kompassnåler peker mot nord."
+  ],
+  "nx": "Hver halvdel av en kuttet magnet får sin egen nordpol og sydpol. Poler kommer alltid i par.",
+  "img": [
+   "🧲",
+   "🧲",
+   "🧭"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A moving car has kinetic energy.",
+   "A stretched rubber band has no stored energy.",
+   "Energy cannot be created or destroyed, only changed from one form to another."
+  ],
+  "lie": 1,
+  "x": "A stretched rubber band stores elastic energy, which is released when you let go.",
+  "zh": [
+   "行驶的汽车具有动能。",
+   "被拉长的橡皮筋没有储存任何能量。",
+   "能量不会凭空产生或消失，只会从一种形式变成另一种。"
+  ],
+  "zx": "被拉长的橡皮筋储存着弹性势能，松手时就会释放出来。",
+  "nb": [
+   "En bil i fart har bevegelsesenergi.",
+   "Et utstrukket strikk har ingen lagret energi.",
+   "Energi kan ikke skapes eller ødelegges, bare omformes."
+  ],
+  "nx": "Et utstrukket strikk lagrer elastisk energi, som frigjøres når du slipper.",
+  "img": [
+   "🚗",
+   "🪀",
+   "🎢"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Plasma is a state of matter found in stars.",
+   "Dry ice turns straight from a solid into a gas.",
+   "Dry ice is made from frozen water."
+  ],
+  "lie": 2,
+  "x": "Dry ice is frozen carbon dioxide, not frozen water.",
+  "zh": [
+   "等离子体是存在于恒星中的一种物质状态。",
+   "干冰直接从固体变成气体。",
+   "干冰是用冻结的水做的。"
+  ],
+  "zx": "干冰是冻结的二氧化碳，不是冻结的水。",
+  "nb": [
+   "Plasma er en tilstand av materie som finnes i stjerner.",
+   "Tørris går rett fra fast stoff til gass.",
+   "Tørris er laget av frosset vann."
+  ],
+  "nx": "Tørris er frossen karbondioksid, ikke frosset vann.",
+  "img": [
+   "⭐",
+   "🧊",
+   "💧"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Oxygen is the most common gas in Earth's air, at about 78 percent.",
+   "Nitrogen is the most common gas in Earth's air.",
+   "Table salt is made of sodium and chlorine."
+  ],
+  "lie": 0,
+  "x": "Nitrogen makes up about 78 percent of air. Oxygen is about 21 percent.",
+  "zh": [
+   "氧气是地球空气中最多的气体，约占78%。",
+   "氮气是地球空气中最多的气体。",
+   "食盐由钠和氯组成。"
+  ],
+  "zx": "空气中约78%是氮气，氧气约占21%。",
+  "nb": [
+   "Oksygen er den vanligste gassen i jordas luft, rundt 78 prosent.",
+   "Nitrogen er den vanligste gassen i jordas luft.",
+   "Bordsalt består av natrium og klor."
+  ],
+  "nx": "Rundt 78 prosent av luften er nitrogen. Oksygen er omtrent 21 prosent.",
+  "img": [
+   "🎈",
+   "💨",
+   "🧂"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Warm air can hold more water vapor than cold air.",
+   "Dew forms on grass when the ground gets very hot.",
+   "Hurricanes form over warm ocean water."
+  ],
+  "lie": 1,
+  "x": "Dew forms when air touches cool grass and the water vapor turns into drops.",
+  "zh": [
+   "暖空气比冷空气能容纳更多水蒸气。",
+   "地面变得很热时，草上会形成露水。",
+   "飓风在温暖的海水上形成。"
+  ],
+  "zx": "空气碰到凉凉的草，水蒸气凝结成小水珠，就形成了露水。",
+  "nb": [
+   "Varm luft kan holde mer vanndamp enn kald luft.",
+   "Dugg dannes på gresset når bakken blir veldig varm.",
+   "Orkaner dannes over varmt havvann."
+  ],
+  "nx": "Dugg dannes når luft møter kaldt gress og vanndampen blir til dråper.",
+  "img": [
+   "🌊",
+   "🌱",
+   "🌀"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Marie Curie won Nobel Prizes in both physics and chemistry.",
+   "Alexander Fleming discovered penicillin.",
+   "Charles Darwin invented the telescope."
+  ],
+  "lie": 2,
+  "x": "Darwin is famous for his theory of evolution. The telescope was invented long before his time.",
+  "zh": [
+   "玛丽·居里获得过物理学和化学两项诺贝尔奖。",
+   "亚历山大·弗莱明发现了青霉素。",
+   "查尔斯·达尔文发明了望远镜。"
+  ],
+  "zx": "达尔文以进化论闻名，望远镜在他出生很久以前就发明了。",
+  "nb": [
+   "Marie Curie vant Nobelpriser i både fysikk og kjemi.",
+   "Alexander Fleming oppdaget penicillin.",
+   "Charles Darwin oppfant teleskopet."
+  ],
+  "nx": "Darwin er kjent for evolusjonsteorien. Teleskopet ble oppfunnet lenge før hans tid.",
+  "img": [
+   "🏆",
+   "🔬",
+   "🐢"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Radio waves are a type of sound wave.",
+   "Velcro was inspired by burrs that stuck to a dog's fur.",
+   "Many touchscreens sense the electric charge of your finger."
+  ],
+  "lie": 0,
+  "x": "Radio waves are electromagnetic waves, like light, and can travel through empty space. Sound waves cannot.",
+  "zh": [
+   "无线电波是一种声波。",
+   "魔术贴的灵感来自粘在狗毛上的刺果。",
+   "许多触摸屏能感应手指的电荷。"
+  ],
+  "zx": "无线电波是电磁波，和光一样能在真空中传播；声波不能。",
+  "nb": [
+   "Radiobølger er en type lydbølger.",
+   "Borrelås ble inspirert av borrer som satt fast i pelsen på en hund.",
+   "Mange berøringsskjermer kjenner av den elektriske ladningen i fingeren din."
+  ],
+  "nx": "Radiobølger er elektromagnetiske bølger, som lys, og kan gå gjennom tomt rom. Lydbølger kan ikke det.",
+  "img": [
+   "📻",
+   "🐕",
+   "📱"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Stirring sugar into water makes a solution.",
+   "When salt dissolves in water, the salt is gone forever.",
+   "Sand can be separated from water by filtering."
+  ],
+  "lie": 1,
+  "x": "The salt is still there, just spread out in tiny pieces. Evaporate the water and the salt comes back.",
+  "zh": [
+   "把糖搅进水里会形成溶液。",
+   "盐溶解在水里后，盐就永远消失了。",
+   "用过滤的方法可以把沙子从水里分开。"
+  ],
+  "zx": "盐还在，只是分散成了极小的颗粒。把水蒸发掉，盐就回来了。",
+  "nb": [
+   "Å røre sukker ut i vann lager en løsning.",
+   "Når salt løses i vann, er saltet borte for alltid.",
+   "Sand kan skilles fra vann ved filtrering."
+  ],
+  "nx": "Saltet er der fortsatt, bare spredt i bittesmå biter. Fordamp vannet, så kommer saltet tilbake.",
+  "img": [
+   "🥄",
+   "🧂",
+   "🏖️"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Mixing red, green and blue light makes white light.",
+   "A convex lens can focus light to a point.",
+   "A white shirt absorbs all the colors of light."
+  ],
+  "lie": 2,
+  "x": "A white shirt reflects most colors, which is why it looks white. A black shirt absorbs most.",
+  "zh": [
+   "把红、绿、蓝三色光混合起来会得到白光。",
+   "凸透镜可以把光聚焦到一点。",
+   "白衬衫会吸收所有颜色的光。"
+  ],
+  "zx": "白衬衫反射大多数颜色的光，所以看起来是白的。黑衬衫才吸收大部分光。",
+  "nb": [
+   "Å blande rødt, grønt og blått lys gir hvitt lys.",
+   "En konveks linse kan samle lys i ett punkt.",
+   "En hvit skjorte absorberer alle fargene i lyset."
+  ],
+  "nx": "En hvit skjorte reflekterer de fleste fargene, derfor ser den hvit ut. En svart skjorte absorberer mest.",
+  "img": [
+   "🔴",
+   "🔍",
+   "👕"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Animal cells have a rigid cell wall.",
+   "Mitochondria release energy inside cells.",
+   "All plants and animals are made of cells."
+  ],
+  "lie": 0,
+  "x": "Plant cells have a stiff cell wall. Animal cells only have a thin, flexible membrane.",
+  "zh": [
+   "动物细胞有坚硬的细胞壁。",
+   "线粒体在细胞内释放能量。",
+   "所有的植物和动物都是由细胞组成的。"
+  ],
+  "zx": "植物细胞才有坚硬的细胞壁，动物细胞只有一层薄薄的柔软细胞膜。",
+  "nb": [
+   "Dyreceller har en stiv cellevegg.",
+   "Mitokondrier frigjør energi inne i cellene.",
+   "Alle planter og dyr er laget av celler."
+  ],
+  "nx": "Planteceller har en stiv cellevegg. Dyreceller har bare en tynn, bøyelig cellemembran.",
+  "img": [
+   "🧱",
+   "⚡",
+   "🔬"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Earth's tilted axis causes the seasons.",
+   "Earth is much closer to the Sun in the northern summer.",
+   "Summer sunlight hits the ground more directly than winter sunlight."
+  ],
+  "lie": 1,
+  "x": "Earth is actually a little closer to the Sun in January. The tilt, not distance, makes the seasons.",
+  "zh": [
+   "地球倾斜的自转轴造成了四季。",
+   "北半球的夏天，地球离太阳近得多。",
+   "夏天的阳光比冬天的阳光更直接地照到地面。"
+  ],
+  "zx": "其实一月份地球离太阳还稍近一点。造成四季的是倾斜，不是距离。",
+  "nb": [
+   "Jordas skrå akse gir årstidene.",
+   "Jorda er mye nærmere sola om sommeren på den nordlige halvkule.",
+   "Sommersollys treffer bakken mer direkte enn vintersollys."
+  ],
+  "nx": "Jorda er faktisk litt nærmere sola i januar. Det er skråstillingen, ikke avstanden, som gir årstidene.",
+  "img": [
+   "🌍",
+   "☀️",
+   "🌗"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Fiber optic cables send data as flashes of light.",
+   "Computer chips are mostly made from silicon.",
+   "Computer chips are mostly made from rubber."
+  ],
+  "lie": 2,
+  "x": "Chips are made from silicon, which comes from sand and rock.",
+  "zh": [
+   "光纤用闪烁的光来传送数据。",
+   "电脑芯片主要是用硅制成的。",
+   "电脑芯片主要是用橡胶制成的。"
+  ],
+  "zx": "芯片用硅制成，硅来自沙子和岩石。",
+  "nb": [
+   "Fiberoptiske kabler sender data som lysglimt.",
+   "Databrikker er for det meste laget av silisium.",
+   "Databrikker er for det meste laget av gummi."
+  ],
+  "nx": "Brikker lages av silisium, som kommer fra sand og stein.",
+  "img": [
+   "🌐",
+   "💻",
+   "🔌"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Astronauts float on the space station because there is no gravity there.",
+   "The International Space Station orbits Earth about 16 times a day.",
+   "Astronauts float on the station because they are in free fall around Earth."
+  ],
+  "lie": 0,
+  "x": "Gravity is still strong at the station. Astronauts float because they and the station are falling around Earth together.",
+  "zh": [
+   "宇航员在空间站里飘浮，是因为那里没有重力。",
+   "国际空间站每天绕地球大约16圈。",
+   "宇航员飘浮是因为他们和空间站一起绕着地球自由下落。"
+  ],
+  "zx": "空间站那里重力依然很强。宇航员飘浮是因为他们和空间站一起绕着地球下落。",
+  "nb": [
+   "Astronauter svever på romstasjonen fordi det ikke er tyngdekraft der.",
+   "Den internasjonale romstasjonen går rundt jorda omtrent 16 ganger i døgnet.",
+   "Astronauter svever fordi de er i fritt fall rundt jorda."
+  ],
+  "nx": "Tyngdekraften er fortsatt sterk der. Astronautene svever fordi de og romstasjonen faller rundt jorda sammen.",
+  "img": [
+   "🧑‍🚀",
+   "🛰️",
+   "🌍"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Recycling aluminum cans uses much less energy than making new aluminum.",
+   "Coal is a renewable source of energy.",
+   "Fossil fuels formed from ancient plants and tiny sea creatures."
+  ],
+  "lie": 1,
+  "x": "Coal took millions of years to form, so we cannot make more fast enough. It is not renewable.",
+  "zh": [
+   "回收铝罐比制造新铝节省很多能量。",
+   "煤是一种可再生能源。",
+   "化石燃料是由远古植物和微小海洋生物形成的。"
+  ],
+  "zx": "煤需要几百万年才能形成，我们无法很快补充，所以它不可再生。",
+  "nb": [
+   "Å resirkulere aluminiumsbokser bruker mye mindre energi enn å lage nytt aluminium.",
+   "Kull er en fornybar energikilde.",
+   "Fossile brensler ble dannet av eldgamle planter og bittesmå sjødyr."
+  ],
+  "nx": "Kull brukte millioner av år på å dannes, så vi kan ikke lage mer raskt nok. Det er ikke fornybart.",
+  "img": [
+   "🥫",
+   "🌴",
+   "⛏️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Einstein's equation E=mc² links energy and mass.",
+   "In a vacuum, light travels at about 300,000 kilometers per second.",
+   "The speed of light in a vacuum depends on how fast its source moves."
+  ],
+  "lie": 2,
+  "x": "The speed of light in a vacuum is the same for every observer, whatever the motion of the source.",
+  "zh": [
+   "爱因斯坦的方程E=mc²把能量和质量联系起来。",
+   "光在真空中的速度约为每秒30万公里。",
+   "真空中的光速取决于光源移动得有多快。"
+  ],
+  "zx": "真空中的光速对每个观察者都一样，与光源的运动无关。",
+  "nb": [
+   "Einsteins ligning E=mc² knytter energi og masse sammen.",
+   "I vakuum går lyset omtrent 300 000 kilometer i sekundet.",
+   "Lysets fart i vakuum avhenger av hvor fort kilden beveger seg."
+  ],
+  "nx": "Lysets fart i vakuum er den samme for alle observatører, uansett hvordan kilden beveger seg.",
+  "img": [
+   "💡",
+   "🚀",
+   "⚛️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "On the Kelvin scale, water freezes at 100 K.",
+   "Absolute zero is about minus 273 degrees Celsius.",
+   "Some materials become superconductors, with zero electrical resistance, when cooled enough."
+  ],
+  "lie": 0,
+  "x": "Water freezes at about 273 K, which is 0 degrees Celsius.",
+  "zh": [
+   "在开尔文温标上，水在100K时结冰。",
+   "绝对零度约为零下273摄氏度。",
+   "一些材料冷却到足够低的温度时会变成超导体，电阻为零。"
+  ],
+  "zx": "水大约在273K结冰，也就是0摄氏度。",
+  "nb": [
+   "På kelvinskalaen fryser vann ved 100 K.",
+   "Det absolutte nullpunkt er omtrent minus 273 grader celsius.",
+   "Noen materialer blir superledere, uten elektrisk motstand, når de kjøles ned nok."
+  ],
+  "nx": "Vann fryser ved omtrent 273 K, som er 0 grader celsius.",
+  "img": [
+   "🧊",
+   "🥶",
+   "🌡️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Radiocarbon dating can be used on the remains of once-living things.",
+   "Radiocarbon dating works on rocks that are hundreds of millions of years old.",
+   "Isotopes of an element have the same number of protons but different numbers of neutrons."
+  ],
+  "lie": 1,
+  "x": "Carbon-14 fades away too fast. Radiocarbon dating only works back about 50,000 years.",
+  "zh": [
+   "放射性碳测年可以用来测定曾经有生命的物体的遗骸。",
+   "放射性碳测年适用于几亿年前的岩石。",
+   "同一元素的同位素质子数相同，中子数不同。"
+  ],
+  "zx": "碳-14消失得太快，碳测年只能追溯到大约5万年前。",
+  "nb": [
+   "Radiokarbondatering kan brukes på rester av ting som en gang levde.",
+   "Radiokarbondatering virker på bergarter som er hundrevis av millioner år gamle.",
+   "Isotoper av et grunnstoff har like mange protoner, men ulikt antall nøytroner."
+  ],
+  "nx": "Karbon-14 forsvinner for fort. Radiokarbondatering virker bare omtrent 50 000 år tilbake.",
+  "img": [
+   "🦴",
+   "🪨",
+   "⚛️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Noble gases rarely react with other elements.",
+   "A catalyst speeds up a reaction without being used up.",
+   "Exothermic reactions take in heat from their surroundings."
+  ],
+  "lie": 2,
+  "x": "Exothermic reactions give out heat. Reactions that take in heat are called endothermic.",
+  "zh": [
+   "稀有气体很少与其他元素发生反应。",
+   "催化剂能加快反应，而自己不会被消耗掉。",
+   "放热反应会从周围吸收热量。"
+  ],
+  "zx": "放热反应是放出热量；吸收热量的反应叫吸热反应。",
+  "nb": [
+   "Edelgasser reagerer sjelden med andre grunnstoffer.",
+   "En katalysator øker farten på en reaksjon uten å bli brukt opp.",
+   "Eksoterme reaksjoner tar opp varme fra omgivelsene."
+  ],
+  "nx": "Eksoterme reaksjoner gir fra seg varme. Reaksjoner som tar opp varme kalles endoterme.",
+  "img": [
+   "🎈",
+   "⚗️",
+   "🔥"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Most human body cells normally have 64 chromosomes.",
+   "DNA has the shape of a double helix.",
+   "Cells copy their DNA before they divide."
+  ],
+  "lie": 0,
+  "x": "Most human body cells have 46 chromosomes, arranged in 23 pairs.",
+  "zh": [
+   "大多数人体细胞通常有64条染色体。",
+   "DNA呈双螺旋形状。",
+   "细胞在分裂之前会复制自己的DNA。"
+  ],
+  "zx": "大多数人体细胞有46条染色体，组成23对。",
+  "nb": [
+   "De fleste menneskeceller har normalt 64 kromosomer.",
+   "DNA har form som en dobbel heliks.",
+   "Celler kopierer DNAet sitt før de deler seg."
+  ],
+  "nx": "De fleste menneskeceller har 46 kromosomer, ordnet i 23 par.",
+  "img": [
+   "👤",
+   "🧬",
+   "✂️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Bacteria can evolve resistance to antibiotics.",
+   "Giraffes got long necks by stretching them and passing that on to their young.",
+   "Charles Darwin and Alfred Russel Wallace both proposed natural selection."
+  ],
+  "lie": 1,
+  "x": "Traits gained during life are not passed on. Longer-necked giraffes survived better and had more young.",
+  "zh": [
+   "细菌能够进化出对抗生素的耐药性。",
+   "长颈鹿通过拉伸脖子变长，并把这一点传给后代。",
+   "查尔斯·达尔文和阿尔弗雷德·华莱士都提出了自然选择。"
+  ],
+  "zx": "后天获得的特征不会遗传。脖子更长的长颈鹿存活得更好，留下了更多后代。",
+  "nb": [
+   "Bakterier kan utvikle motstand mot antibiotika.",
+   "Sjiraffer fikk lang hals ved å strekke den og gi det videre til ungene.",
+   "Charles Darwin og Alfred Russel Wallace foreslo begge naturlig utvalg."
+  ],
+  "nx": "Egenskaper man får i løpet av livet arves ikke. Sjiraffer med lengre hals overlevde bedre og fikk flere unger.",
+  "img": [
+   "🧫",
+   "🦒",
+   "📖"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Time runs slightly slower close to a strong source of gravity.",
+   "GPS satellites must correct for the effects of relativity.",
+   "Special relativity says time runs the same for all observers, however fast they move."
+  ],
+  "lie": 2,
+  "x": "Special relativity says that time passes differently for observers moving at different speeds.",
+  "zh": [
+   "在强引力源附近，时间会走得稍慢一些。",
+   "GPS卫星必须修正相对论带来的影响。",
+   "狭义相对论说，无论运动多快，所有观察者的时间走得都一样。"
+  ],
+  "zx": "狭义相对论指出，以不同速度运动的观察者，时间流逝的快慢不同。",
+  "nb": [
+   "Tiden går litt saktere nær en sterk tyngdekilde.",
+   "GPS-satellitter må korrigere for virkningene av relativitet.",
+   "Spesiell relativitetsteori sier at tiden går likt for alle observatører, uansett fart."
+  ],
+  "nx": "Spesiell relativitetsteori sier at tiden går ulikt for observatører som beveger seg med ulik fart.",
+  "img": [
+   "🌌",
+   "🛰️",
+   "⏱️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Radio waves have shorter wavelengths than gamma rays.",
+   "Visible light is only a small part of the electromagnetic spectrum.",
+   "X-rays have shorter wavelengths than visible light."
+  ],
+  "lie": 0,
+  "x": "Radio waves have the longest wavelengths. Gamma rays have the shortest.",
+  "zh": [
+   "无线电波的波长比伽马射线短。",
+   "可见光只是电磁波谱的一小部分。",
+   "X射线的波长比可见光短。"
+  ],
+  "zx": "无线电波的波长最长，伽马射线的波长最短。",
+  "nb": [
+   "Radiobølger har kortere bølgelengde enn gammastråler.",
+   "Synlig lys er bare en liten del av det elektromagnetiske spekteret.",
+   "Røntgenstråler har kortere bølgelengde enn synlig lys."
+  ],
+  "nx": "Radiobølger har de lengste bølgelengdene. Gammastråler har de korteste.",
+  "img": [
+   "📻",
+   "🌈",
+   "🦴"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "A refrigerator uses energy to move heat out of its inside.",
+   "Heat naturally flows from cold objects to hot ones without any help.",
+   "No heat engine can turn all of its heat into useful work."
+  ],
+  "lie": 1,
+  "x": "Heat flows from hot to cold by itself. Moving it the other way, as a fridge does, takes energy.",
+  "zh": [
+   "冰箱用能量把热量从内部转移出去。",
+   "热量会自然地从冷的物体流向热的物体，不需要任何帮助。",
+   "没有任何热机能把全部热量变成有用的功。"
+  ],
+  "zx": "热量自己会从热处流向冷处。像冰箱那样反过来移动，需要消耗能量。",
+  "nb": [
+   "Et kjøleskap bruker energi til å flytte varme ut fra innsiden.",
+   "Varme flyter av seg selv fra kalde ting til varme ting, uten hjelp.",
+   "Ingen varmemotor kan gjøre all varmen sin om til nyttig arbeid."
+  ],
+  "nx": "Varme flyter av seg selv fra varmt til kaldt. Å flytte den andre veien, som et kjøleskap gjør, krever energi.",
+  "img": [
+   "🧊",
+   "🌡️",
+   "⚙️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Graphene is a single layer of carbon atoms.",
+   "Diamond and graphite are both made of pure carbon.",
+   "Steel is mainly an alloy of copper and tin."
+  ],
+  "lie": 2,
+  "x": "Steel is mostly iron with a little carbon. An alloy of copper and tin is called bronze.",
+  "zh": [
+   "石墨烯是由单层碳原子组成的。",
+   "金刚石和石墨都是由纯碳构成的。",
+   "钢主要是铜和锡的合金。"
+  ],
+  "zx": "钢主要是铁加少量碳。铜和锡的合金叫青铜。",
+  "nb": [
+   "Grafén er ett enkelt lag med karbonatomer.",
+   "Diamant og grafitt er begge laget av rent karbon.",
+   "Stål er hovedsakelig en legering av kobber og tinn."
+  ],
+  "nx": "Stål er for det meste jern med litt karbon. En legering av kobber og tinn kalles bronse.",
+  "img": [
+   "✏️",
+   "💎",
+   "🔩"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "White blood cells are the cells that carry oxygen around the body.",
+   "Insulin helps cells take in glucose from the blood.",
+   "Red blood cells carry oxygen using a protein called hemoglobin."
+  ],
+  "lie": 0,
+  "x": "Red blood cells carry oxygen. White blood cells help defend the body against germs.",
+  "zh": [
+   "白细胞是在体内运送氧气的细胞。",
+   "胰岛素帮助细胞从血液中吸收葡萄糖。",
+   "红细胞靠一种叫血红蛋白的蛋白质携带氧气。"
+  ],
+  "zx": "运送氧气的是红细胞。白细胞帮助身体抵御细菌和病毒。",
+  "nb": [
+   "Hvite blodceller er cellene som frakter oksygen rundt i kroppen.",
+   "Insulin hjelper cellene å ta opp glukose fra blodet.",
+   "Røde blodceller bærer oksygen ved hjelp av et protein som heter hemoglobin."
+  ],
+  "nx": "Røde blodceller frakter oksygen. Hvite blodceller hjelper kroppen å forsvare seg mot smittestoffer.",
+  "img": [
+   "🔬",
+   "💉",
+   "🩸"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Earth's outer core is made of liquid metal.",
+   "Earth's crust makes up most of the planet's volume.",
+   "Earth's surface is broken into large tectonic plates."
+  ],
+  "lie": 1,
+  "x": "The crust is a thin skin. The mantle makes up most of Earth's volume.",
+  "zh": [
+   "地球的外核是由液态金属组成的。",
+   "地壳占了地球体积的大部分。",
+   "地球表面被分成若干大的板块。"
+  ],
+  "zx": "地壳只是薄薄的一层。地幔才占地球体积的大部分。",
+  "nb": [
+   "Jordas ytre kjerne består av flytende metall.",
+   "Jordskorpa utgjør mesteparten av planetens volum.",
+   "Jordas overflate er delt opp i store tektoniske plater."
+  ],
+  "nx": "Skorpa er et tynt skall. Mantelen utgjør det meste av jordas volum.",
+  "img": [
+   "🌍",
+   "🔥",
+   "🌋"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Carbon dioxide is a greenhouse gas.",
+   "The ozone layer absorbs much of the Sun's harmful ultraviolet light.",
+   "The hole in the ozone layer is the main cause of global warming."
+  ],
+  "lie": 2,
+  "x": "The ozone hole and global warming are separate problems. Warming is mainly caused by greenhouse gases like carbon dioxide.",
+  "zh": [
+   "二氧化碳是一种温室气体。",
+   "臭氧层吸收了太阳的大部分有害紫外线。",
+   "臭氧层空洞是全球变暖的主要原因。"
+  ],
+  "zx": "臭氧层空洞和全球变暖是两个不同的问题。变暖主要由二氧化碳等温室气体造成。",
+  "nb": [
+   "Karbondioksid er en klimagass.",
+   "Ozonlaget tar opp mye av sollysets skadelige ultrafiolette stråler.",
+   "Hullet i ozonlaget er hovedårsaken til global oppvarming."
+  ],
+  "nx": "Ozonhullet og global oppvarming er to ulike problemer. Oppvarmingen skyldes hovedsakelig klimagasser som karbondioksid.",
+  "img": [
+   "🏭",
+   "☀️",
+   "🌡️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Edward Jenner developed the first vaccine, against polio.",
+   "Edward Jenner developed the first vaccine, against smallpox.",
+   "Vaccines train your body to recognize germs before they can make you ill."
+  ],
+  "lie": 0,
+  "x": "Jenner's vaccine in 1796 was against smallpox. The polio vaccines came in the 1950s.",
+  "zh": [
+   "爱德华·詹纳研制出了第一种疫苗，用来预防脊髓灰质炎。",
+   "爱德华·詹纳研制出了第一种疫苗，用来预防天花。",
+   "疫苗能让你的身体在生病之前先认识细菌和病毒。"
+  ],
+  "zx": "詹纳1796年的疫苗是预防天花的。脊髓灰质炎疫苗是20世纪50年代才出现的。",
+  "nb": [
+   "Edward Jenner utviklet den første vaksinen, mot polio.",
+   "Edward Jenner utviklet den første vaksinen, mot kopper.",
+   "Vaksiner lærer kroppen din å kjenne igjen smittestoffer før de rekker å gjøre deg syk."
+  ],
+  "nx": "Jenners vaksine i 1796 var mot kopper. Poliovaksinene kom på 1950-tallet.",
+  "img": [
+   "💉",
+   "🛡️",
+   "🧫"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Sweating cools you down as the sweat evaporates.",
+   "Most of your body heat escapes through your head.",
+   "Shivering is your muscles making heat."
+  ],
+  "lie": 1,
+  "x": "Heat escapes from any uncovered skin. The head is only about 7 to 10 percent of the body's surface.",
+  "zh": [
+   "出汗时汗水蒸发，能让你降温。",
+   "你身体的大部分热量是从头部散失的。",
+   "打寒战是你的肌肉在产生热量。"
+  ],
+  "zx": "任何裸露的皮肤都会散热。头部只占身体表面积的大约7%到10%。",
+  "nb": [
+   "Svette kjøler deg ned når svetten fordamper.",
+   "Mesteparten av kroppsvarmen forsvinner gjennom hodet.",
+   "Skjelving er musklene dine som lager varme."
+  ],
+  "nx": "Varme slipper ut fra all bar hud. Hodet er bare omtrent 7 til 10 prosent av kroppens overflate.",
+  "img": [
+   "🧢",
+   "💦",
+   "🥶"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The Coriolis effect helps shape the spin of large storms.",
+   "Earth rotates from west to east.",
+   "Sinks always drain in opposite directions on either side of the equator."
+  ],
+  "lie": 2,
+  "x": "The Coriolis effect is far too weak for a small sink. The drain shape and water motion decide the swirl.",
+  "zh": [
+   "科里奥利效应有助于塑造大型风暴的旋转方向。",
+   "地球自西向东自转。",
+   "水槽排水的方向在赤道两侧总是相反的。"
+  ],
+  "zx": "科里奥利效应对小水槽来说太弱了，旋转方向由水槽形状和水的运动决定。",
+  "nb": [
+   "Corioliseffekten er med på å gi store stormer sin rotasjon.",
+   "Jorda roterer fra vest mot øst.",
+   "Vasker tømmes alltid i motsatt retning på hver side av ekvator."
+  ],
+  "nx": "Corioliseffekten er altfor svak for en liten vask. Formen på sluket og vannets bevegelse avgjør.",
+  "img": [
+   "🌀",
+   "🌍",
+   "🚿"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "One byte is made of 16 bits.",
+   "Computers store information using binary digits, 0 and 1.",
+   "A bit is the smallest unit of digital information."
+  ],
+  "lie": 0,
+  "x": "One byte is made of 8 bits.",
+  "zh": [
+   "一个字节由16个比特组成。",
+   "计算机用二进制数字0和1来存储信息。",
+   "比特是数字信息的最小单位。"
+  ],
+  "zx": "一个字节由8个比特组成。",
+  "nb": [
+   "En byte består av 16 biter.",
+   "Datamaskiner lagrer informasjon med binære sifre, 0 og 1.",
+   "En bit er den minste enheten for digital informasjon."
+  ],
+  "nx": "En byte består av 8 biter.",
+  "img": [
+   "💾",
+   "💻",
+   "🔢"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Light waves can be polarized.",
+   "Sound waves in air can be polarized.",
+   "Sound waves in air are longitudinal waves."
+  ],
+  "lie": 1,
+  "x": "Sound in air vibrates along its direction of travel, so it cannot be polarized. Light waves wiggle sideways.",
+  "zh": [
+   "光波可以被偏振。",
+   "空气中的声波可以被偏振。",
+   "空气中的声波是纵波。"
+  ],
+  "zx": "空气中的声音沿着传播方向振动，所以不能偏振。光波是横向抖动的。",
+  "nb": [
+   "Lysbølger kan polariseres.",
+   "Lydbølger i luft kan polariseres.",
+   "Lydbølger i luft er langsgående bølger."
+  ],
+  "nx": "Lyd i luft svinger langs bevegelsesretningen og kan derfor ikke polariseres. Lysbølger svinger sidelengs.",
+  "img": [
+   "🕶️",
+   "🔊",
+   "🎵"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Nuclear fusion powers the Sun.",
+   "Nuclear fission splits heavy atoms such as uranium.",
+   "Nuclear power plants make electricity by burning uranium like coal."
+  ],
+  "lie": 2,
+  "x": "Nuclear plants split atoms to make heat. Nothing is burned.",
+  "zh": [
+   "核聚变是太阳的能量来源。",
+   "核裂变会把铀这样的重原子分裂开。",
+   "核电站像烧煤一样燃烧铀来发电。"
+  ],
+  "zx": "核电站靠分裂原子产生热量，并不是燃烧什么东西。",
+  "nb": [
+   "Kjernefysisk fusjon driver sola.",
+   "Kjernespalting deler tunge atomer som uran.",
+   "Kjernekraftverk lager strøm ved å brenne uran som kull."
+  ],
+  "nx": "Kjernekraftverk deler atomer for å lage varme. Ingenting blir brent.",
+  "img": [
+   "☀️",
+   "⚛️",
+   "🏭"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Helium is the most common element in the universe.",
+   "Sodium reacts strongly with water.",
+   "Mercury is a liquid metal at room temperature."
+  ],
+  "lie": 0,
+  "x": "Hydrogen is the most common element in the universe, with helium second.",
+  "zh": [
+   "氦是宇宙中最常见的元素。",
+   "钠与水会发生剧烈反应。",
+   "汞在室温下是液态金属。"
+  ],
+  "zx": "宇宙中最常见的元素是氢，氦排第二。",
+  "nb": [
+   "Helium er det vanligste grunnstoffet i universet.",
+   "Natrium reagerer kraftig med vann.",
+   "Kvikksølv er et flytende metall ved romtemperatur."
+  ],
+  "nx": "Hydrogen er det vanligste grunnstoffet i universet, og helium er nummer to.",
+  "img": [
+   "🎈",
+   "🧂",
+   "🌡️"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Viruses cannot reproduce on their own.",
+   "Viruses are larger than most bacteria.",
+   "Bacteria are single-celled organisms with no nucleus."
+  ],
+  "lie": 1,
+  "x": "Viruses are much smaller than most bacteria.",
+  "zh": [
+   "病毒不能独自繁殖。",
+   "病毒比大多数细菌都大。",
+   "细菌是没有细胞核的单细胞生物。"
+  ],
+  "zx": "病毒比大多数细菌小得多。",
+  "nb": [
+   "Virus kan ikke formere seg på egen hånd.",
+   "Virus er større enn de fleste bakterier.",
+   "Bakterier er encellede organismer uten cellekjerne."
+  ],
+  "nx": "Virus er mye mindre enn de fleste bakterier.",
+  "img": [
+   "🦠",
+   "🔭",
+   "🧫"
+  ]
+ }
+]

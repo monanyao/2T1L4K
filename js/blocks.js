@@ -13,6 +13,12 @@ export const BLOCKS = {
   iron: { name: 'Metal block', top: '#eeeeee', left: '#cfcfcf', right: '#b0b0b0' },
   obsidian: { name: 'Dark glassy block', top: '#4a3a70', left: '#33265a', right: '#241a42' },
   lava: { name: 'Lava-like block', top: '#ffa83a', left: '#ea7a1f', right: '#cf5f12' },
+  dirt: { name: 'Earth-like block', top: '#a0703a', left: '#8a5a2b', right: '#6f4720' },
+  leaves: { name: 'Leafy block', top: '#4fae3c', left: '#3a8a2c', right: '#2d6e22' },
+  ice: { name: 'Ice-like block', top: '#d6f1ff', left: '#a9ddf5', right: '#8cc7e3' },
+  emerald: { name: 'Green gem block', top: '#5fe08a', left: '#2fbf63', right: '#239a4f' },
+  coal: { name: 'Coal-like block', top: '#5a5a5a', left: '#3f3f3f', right: '#2e2e2e' },
+  snow: { name: 'Snow-like block', top: '#ffffff', left: '#e3eaf2', right: '#cdd8e4' },
   water: { name: 'Water-like block', top: '#6db3ff', left: '#4a90e6', right: '#3677c8' },
 };
 

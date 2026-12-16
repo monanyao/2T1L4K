@@ -1,0 +1,2933 @@
+[
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Blueberries grow on big oak trees.",
+   "Strawberries are red when they are ripe.",
+   "Blueberries are small and round."
+  ],
+  "lie": 0,
+  "x": "Blueberries grow on small bushes, not on big trees.",
+  "zh": [
+   "蓝莓长在大橡树上。",
+   "草莓成熟时是红色的。",
+   "蓝莓又小又圆。"
+  ],
+  "zx": "蓝莓长在矮矮的灌木丛上，不是长在大树上。",
+  "nb": [
+   "Blåbær vokser på store eiker.",
+   "Jordbær er røde når de er modne.",
+   "Blåbær er små og runde."
+  ],
+  "nx": "Blåbær vokser på små busker, ikke på store trær.",
+  "img": [
+   "🌳",
+   "🍓",
+   "🌿"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A watermelon has a green rind outside.",
+   "Watermelons grow on tall trees.",
+   "Watermelon is often red or pink inside."
+  ],
+  "lie": 1,
+  "x": "Watermelons grow on vines that crawl along the ground.",
+  "zh": [
+   "西瓜外面有绿色的皮。",
+   "西瓜长在高高的树上。",
+   "西瓜里面常常是红色或粉色的。"
+  ],
+  "zx": "西瓜长在贴着地面爬的藤上。",
+  "nb": [
+   "En vannmelon har grønt skall utenpå.",
+   "Vannmeloner vokser på høye trær.",
+   "Vannmelon er ofte rød eller rosa inni."
+  ],
+  "nx": "Vannmeloner vokser på ranker som kryper langs bakken.",
+  "img": [
+   "🍉",
+   "🌳",
+   "🍈"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Grapes can be green or purple.",
+   "Peaches are a little bit fuzzy.",
+   "Peaches are covered in spikes."
+  ],
+  "lie": 2,
+  "x": "A peach has soft fuzz on its skin, not spikes.",
+  "zh": [
+   "葡萄可以是绿色的，也可以是紫色的。",
+   "桃子表面有一层细细的绒毛。",
+   "桃子上长满了刺。"
+  ],
+  "zx": "桃子的皮上是软软的绒毛，不是刺。",
+  "nb": [
+   "Druer kan være grønne eller lilla.",
+   "Fersken er litt lodne.",
+   "Fersken er dekket av pigger."
+  ],
+  "nx": "En fersken har myk lo på skallet, ikke pigger.",
+  "img": [
+   "🍇",
+   "🍑",
+   "🌵"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Mangoes grow in the ground like carrots.",
+   "Mangoes grow on trees.",
+   "A coconut has a hard shell."
+  ],
+  "lie": 0,
+  "x": "Mangoes grow high on trees. Carrots are the ones that grow in the ground.",
+  "zh": [
+   "芒果像胡萝卜一样长在地里。",
+   "芒果长在树上。",
+   "椰子有坚硬的壳。"
+  ],
+  "zx": "芒果长在高高的树上。长在地里的是胡萝卜。",
+  "nb": [
+   "Mango vokser i bakken som gulrøtter.",
+   "Mango vokser på trær.",
+   "En kokosnøtt har et hardt skall."
+  ],
+  "nx": "Mango vokser høyt oppe i trær. Det er gulrøtter som vokser i bakken.",
+  "img": [
+   "🥕",
+   "🥭",
+   "🥥"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Lemons are yellow.",
+   "Lemons taste as sweet as candy.",
+   "Bees help many fruit trees make fruit."
+  ],
+  "lie": 1,
+  "x": "Lemons are sour, not sweet like candy.",
+  "zh": [
+   "柠檬是黄色的。",
+   "柠檬像糖果一样甜。",
+   "蜜蜂帮助许多果树结出果实。"
+  ],
+  "zx": "柠檬是酸的，不像糖果那样甜。",
+  "nb": [
+   "Sitroner er gule.",
+   "Sitroner smaker like søtt som godteri.",
+   "Bier hjelper mange frukttrær med å lage frukt."
+  ],
+  "nx": "Sitroner er sure, ikke søte som godteri.",
+  "img": [
+   "🍋",
+   "🍬",
+   "🐝"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Orange juice is made from squeezed oranges.",
+   "An orange has a thick peel.",
+   "Orange juice is made from squeezed bananas."
+  ],
+  "lie": 2,
+  "x": "Orange juice comes from squeezing oranges.",
+  "zh": [
+   "橙汁是用榨过的橙子做的。",
+   "橙子有一层厚厚的皮。",
+   "橙汁是用榨过的香蕉做的。"
+  ],
+  "zx": "橙汁是把橙子榨出来的。",
+  "nb": [
+   "Appelsinjuice lages av presset appelsin.",
+   "En appelsin har et tykt skall.",
+   "Appelsinjuice lages av presset banan."
+  ],
+  "nx": "Appelsinjuice kommer fra å presse appelsiner.",
+  "img": [
+   "🧃",
+   "🍊",
+   "🍌"
+  ],
+  "cats": [
+   "fruits",
+   "beverages"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A kiwi has a hard shell like a turtle.",
+   "A kiwi has fuzzy brown skin.",
+   "Most kiwis are green inside."
+  ],
+  "lie": 0,
+  "x": "A kiwi has thin, fuzzy skin, not a hard shell.",
+  "zh": [
+   "猕猴桃像乌龟一样有硬壳。",
+   "猕猴桃有毛茸茸的棕色外皮。",
+   "大多数猕猴桃里面是绿色的。"
+  ],
+  "zx": "猕猴桃的皮薄薄的、毛茸茸的，没有硬壳。",
+  "nb": [
+   "En kiwi har hardt skall som en skilpadde.",
+   "En kiwi har et lodnet, brunt skall.",
+   "De fleste kiwier er grønne inni."
+  ],
+  "nx": "En kiwi har tynt, lodnent skall, ikke hardt skall.",
+  "img": [
+   "🐢",
+   "🥝",
+   "🟢"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Pears are wide at the bottom and narrow at the top.",
+   "Pears are shaped like a cube.",
+   "Apples can be red, green or yellow."
+  ],
+  "lie": 1,
+  "x": "Pears are shaped a bit like a bell, not like a cube.",
+  "zh": [
+   "梨的下面宽，上面窄。",
+   "梨的形状像一个方块。",
+   "苹果可以是红色、绿色或黄色的。"
+  ],
+  "zx": "梨有点像钟的形状，不是方块。",
+  "nb": [
+   "Pærer er brede nederst og smale øverst.",
+   "Pærer er formet som en kube.",
+   "Epler kan være røde, grønne eller gule."
+  ],
+  "nx": "Pærer er litt formet som en bjelle, ikke som en kube.",
+  "img": [
+   "🍐",
+   "🧊",
+   "🍏"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A pineapple has a crown of spiky leaves.",
+   "Ripe pineapples smell sweet.",
+   "Pineapples are blue inside."
+  ],
+  "lie": 2,
+  "x": "Pineapples are yellow inside, not blue.",
+  "zh": [
+   "菠萝头上有一簇带刺的叶子。",
+   "熟了的菠萝闻起来很香甜。",
+   "菠萝里面是蓝色的。"
+  ],
+  "zx": "菠萝里面是黄色的，不是蓝色的。",
+  "nb": [
+   "En ananas har en krone av spisse blader.",
+   "Modne ananas lukter søtt.",
+   "Ananas er blå inni."
+  ],
+  "nx": "Ananas er gul inni, ikke blå.",
+  "img": [
+   "🍍",
+   "👃",
+   "🔵"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Raspberries grow deep underground.",
+   "Raspberries are red berries.",
+   "Blackberries are very dark purple."
+  ],
+  "lie": 0,
+  "x": "Raspberries grow on bushes above the ground.",
+  "zh": [
+   "覆盆子长在很深的地下。",
+   "覆盆子是红色的浆果。",
+   "黑莓是很深的紫色。"
+  ],
+  "zx": "覆盆子长在地面上的灌木丛上。",
+  "nb": [
+   "Bringebær vokser dypt under jorda.",
+   "Bringebær er røde bær.",
+   "Bjørnebær er veldig mørkt lilla."
+  ],
+  "nx": "Bringebær vokser på busker over bakken.",
+  "img": [
+   "⛏️",
+   "🍓",
+   "🍇"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Prunes are dried plums.",
+   "Raisins are dried oranges.",
+   "Dried apricots are chewy."
+  ],
+  "lie": 1,
+  "x": "Raisins are dried grapes, not oranges.",
+  "zh": [
+   "西梅干是晒干的李子。",
+   "葡萄干是晒干的橙子。",
+   "杏干嚼起来很有嚼劲。"
+  ],
+  "zx": "葡萄干是晒干的葡萄，不是橙子。",
+  "nb": [
+   "Svisker er tørkede plommer.",
+   "Rosiner er tørkede appelsiner.",
+   "Tørkede aprikoser er seige."
+  ],
+  "nx": "Rosiner er tørkede druer, ikke appelsiner.",
+  "img": [
+   "🍑",
+   "🍇",
+   "🍊"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Plants need sunlight to grow.",
+   "Fruit trees need sun and water.",
+   "Fruit trees grow with no sun or water."
+  ],
+  "lie": 2,
+  "x": "Every plant needs light and water to grow well.",
+  "zh": [
+   "植物需要阳光才能长大。",
+   "果树需要阳光和水。",
+   "果树不需要阳光和水也能长。"
+  ],
+  "zx": "所有植物都需要光和水才能长好。",
+  "nb": [
+   "Planter trenger sollys for å vokse.",
+   "Frukttrær trenger sol og vann.",
+   "Frukttrær vokser uten sol og vann."
+  ],
+  "nx": "Alle planter trenger lys og vann for å vokse godt.",
+  "img": [
+   "☀️",
+   "💧",
+   "🌳"
+  ],
+  "cats": [
+   "plants",
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Bananas are shaped like cubes.",
+   "Bananas grow in bunches on a plant.",
+   "Bananas are curved."
+  ],
+  "lie": 0,
+  "x": "Bananas are long and curved, not cube-shaped.",
+  "zh": [
+   "香蕉是方块形的。",
+   "香蕉一串一串地长在植物上。",
+   "香蕉是弯弯的。"
+  ],
+  "zx": "香蕉又长又弯，不是方块形的。",
+  "nb": [
+   "Bananer er formet som kuber.",
+   "Bananer vokser i klaser på en plante.",
+   "Bananer er krumme."
+  ],
+  "nx": "Bananer er lange og krumme, ikke kubeformede.",
+  "img": [
+   "📦",
+   "🍌",
+   "🌴"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A pomegranate has lots of red seeds inside.",
+   "Cherries are as big as pumpkins.",
+   "A cherry has a long thin stem."
+  ],
+  "lie": 1,
+  "x": "Cherries are small, about the size of a big marble.",
+  "zh": [
+   "石榴里面有很多红色的籽。",
+   "樱桃和南瓜一样大。",
+   "樱桃有一根细长的梗。"
+  ],
+  "zx": "樱桃很小，大约像一颗大弹珠。",
+  "nb": [
+   "En granateple har mange røde frø inni.",
+   "Kirsebær er like store som gresskar.",
+   "Et kirsebær har en lang, tynn stilk."
+  ],
+  "nx": "Kirsebær er små, omtrent på størrelse med en stor kule.",
+  "img": [
+   "🍎",
+   "🎃",
+   "🍒"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Limes are green.",
+   "Lemons and limes are citrus fruits.",
+   "Limes are red like tomatoes."
+  ],
+  "lie": 2,
+  "x": "Limes are green, not red.",
+  "zh": [
+   "青柠是绿色的。",
+   "柠檬和青柠都是柑橘类水果。",
+   "青柠像番茄一样是红色的。"
+  ],
+  "zx": "青柠是绿色的，不是红色的。",
+  "nb": [
+   "Lime er grønn.",
+   "Sitron og lime er sitrusfrukter.",
+   "Lime er rød som tomater."
+  ],
+  "nx": "Lime er grønn, ikke rød.",
+  "img": [
+   "🍋",
+   "🍊",
+   "🍅"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Apple trees have blue flowers in spring.",
+   "Apple trees have flowers in spring.",
+   "A plum has one hard stone inside."
+  ],
+  "lie": 0,
+  "x": "Apple blossoms are white or pink, not blue.",
+  "zh": [
+   "苹果树在春天开蓝色的花。",
+   "苹果树在春天开花。",
+   "李子里面有一个硬核。"
+  ],
+  "zx": "苹果花是白色或粉色的，不是蓝色的。",
+  "nb": [
+   "Epletrær har blå blomster om våren.",
+   "Epletrær har blomster om våren.",
+   "En plomme har én hard stein inni."
+  ],
+  "nx": "Epleblomster er hvite eller rosa, ikke blå.",
+  "img": [
+   "🔵",
+   "🌸",
+   "🍑"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A cantaloupe is a melon.",
+   "Melons grow on tall palm trees.",
+   "Melons grow on vines."
+  ],
+  "lie": 1,
+  "x": "Melons grow on vines near the ground.",
+  "zh": [
+   "哈密瓜是一种甜瓜。",
+   "瓜长在高高的棕榈树上。",
+   "瓜长在藤上。"
+  ],
+  "zx": "瓜长在靠近地面的藤上。",
+  "nb": [
+   "En cantaloupe er en melon.",
+   "Meloner vokser på høye palmer.",
+   "Meloner vokser på ranker."
+  ],
+  "nx": "Meloner vokser på ranker nær bakken.",
+  "img": [
+   "🍈",
+   "🌴",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Coconut water is inside a coconut.",
+   "Dates grow on palm trees.",
+   "Dates grow on rose bushes."
+  ],
+  "lie": 2,
+  "x": "Dates grow on tall date palm trees.",
+  "zh": [
+   "椰子水在椰子里面。",
+   "椰枣长在棕榈树上。",
+   "椰枣长在玫瑰花丛上。"
+  ],
+  "zx": "椰枣长在高高的椰枣树（一种棕榈树）上。",
+  "nb": [
+   "Kokosvann finnes inni en kokosnøtt.",
+   "Dadler vokser på palmer.",
+   "Dadler vokser på rosebusker."
+  ],
+  "nx": "Dadler vokser på høye daddelpalmer.",
+  "img": [
+   "🥥",
+   "🌴",
+   "🌹"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "A mango has no seed at all.",
+   "Mango skin can be green, yellow or red.",
+   "Mangoes grow in warm countries."
+  ],
+  "lie": 0,
+  "x": "A mango has one big, flat seed in the middle.",
+  "zh": [
+   "芒果里面一颗种子也没有。",
+   "芒果皮可以是绿色、黄色或红色的。",
+   "芒果长在温暖的国家。"
+  ],
+  "zx": "芒果中间有一颗又大又扁的种子。",
+  "nb": [
+   "En mango har ikke noe frø i det hele tatt.",
+   "Mangoskall kan være grønt, gult eller rødt.",
+   "Mango vokser i varme land."
+  ],
+  "nx": "En mango har ett stort, flatt frø i midten.",
+  "img": [
+   "🚫",
+   "🥭",
+   "🌞"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Jam is made from cooked fruit and sugar.",
+   "Jam is made from cooked carrots and salt.",
+   "Smoothies are often made with fruit."
+  ],
+  "lie": 1,
+  "x": "Jam is cooked fruit and sugar, so it tastes sweet.",
+  "zh": [
+   "果酱是用煮过的水果和糖做的。",
+   "果酱是用煮过的胡萝卜和盐做的。",
+   "奶昔常常是用水果做的。"
+  ],
+  "zx": "果酱是水果加糖煮成的，所以是甜的。",
+  "nb": [
+   "Syltetøy lages av kokt frukt og sukker.",
+   "Syltetøy lages av kokte gulrøtter og salt.",
+   "Smoothier lages ofte med frukt."
+  ],
+  "nx": "Syltetøy er kokt frukt og sukker, så det smaker søtt.",
+  "img": [
+   "🍓",
+   "🥕",
+   "🥤"
+  ],
+  "cats": [
+   "fruits",
+   "dishes"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Unripe bananas are green.",
+   "Very ripe bananas get brown spots.",
+   "A banana turns green when it gets ripe."
+  ],
+  "lie": 2,
+  "x": "A banana starts green and turns yellow when it is ripe.",
+  "zh": [
+   "没熟的香蕉是绿色的。",
+   "很熟的香蕉会长出褐色的斑点。",
+   "香蕉熟了就变成绿色。"
+  ],
+  "zx": "香蕉开始是绿色的，熟了就变成黄色。",
+  "nb": [
+   "Umodne bananer er grønne.",
+   "Veldig modne bananer får brune flekker.",
+   "En banan blir grønn når den blir moden."
+  ],
+  "nx": "En banan er først grønn og blir gul når den er moden.",
+  "img": [
+   "🍌",
+   "🟤",
+   "🟢"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Grapes grow on pine trees.",
+   "Grapes grow on vines.",
+   "Vines can climb up poles and fences."
+  ],
+  "lie": 0,
+  "x": "Grapes grow on vines, not on pine trees.",
+  "zh": [
+   "葡萄长在松树上。",
+   "葡萄长在藤上。",
+   "藤蔓可以爬上杆子和篱笆。"
+  ],
+  "zx": "葡萄长在藤上，不是长在松树上。",
+  "nb": [
+   "Druer vokser på furutrær.",
+   "Druer vokser på vinranker.",
+   "Ranker kan klatre opp stolper og gjerder."
+  ],
+  "nx": "Druer vokser på vinranker, ikke på furutrær.",
+  "img": [
+   "🌲",
+   "🍇",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "4-6",
+  "d": 1,
+  "s": [
+   "Oranges are round like balls.",
+   "Oranges have a hard shell you crack open.",
+   "Orange peel smells fresh."
+  ],
+  "lie": 1,
+  "x": "You peel an orange. It has no hard shell to crack.",
+  "zh": [
+   "橙子像球一样圆。",
+   "橙子有要敲开的硬壳。",
+   "橙子皮闻起来很清新。"
+  ],
+  "zx": "橙子是剥皮吃的，没有要敲开的硬壳。",
+  "nb": [
+   "Appelsiner er runde som baller.",
+   "Appelsiner har et hardt skall du må knekke.",
+   "Appelsinskall lukter friskt."
+  ],
+  "nx": "Man skreller en appelsin. Den har ikke hardt skall som må knekkes.",
+  "img": [
+   "🍊",
+   "🥚",
+   "👃"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Fruit forms from the flower of a plant.",
+   "Bees carry pollen from flower to flower.",
+   "Fruit is made in the roots of a plant."
+  ],
+  "lie": 2,
+  "x": "A fruit grows from a flower, not from the roots.",
+  "zh": [
+   "果实是由植物的花长成的。",
+   "蜜蜂把花粉从一朵花带到另一朵花。",
+   "果实是在植物的根里长出来的。"
+  ],
+  "zx": "果实是由花长成的，不是在根里长的。",
+  "nb": [
+   "Frukt utvikles fra blomsten på en plante.",
+   "Bier bærer pollen fra blomst til blomst.",
+   "Frukt lages i røttene på en plante."
+  ],
+  "nx": "Frukt vokser fra en blomst, ikke fra røttene.",
+  "img": [
+   "🌸",
+   "🐝",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Bananas grow on palm trees.",
+   "Banana plants are not real trees.",
+   "Bananas grow in big bunches."
+  ],
+  "lie": 0,
+  "x": "A banana plant is a giant herb with a soft stem, not a palm.",
+  "zh": [
+   "香蕉长在棕榈树上。",
+   "香蕉植株不是真正的树。",
+   "香蕉一大串一大串地长。"
+  ],
+  "zx": "香蕉植株是一种巨大的草本植物，茎很软，不是棕榈树。",
+  "nb": [
+   "Bananer vokser på palmer.",
+   "Bananplanter er ikke ekte trær.",
+   "Bananer vokser i store klaser."
+  ],
+  "nx": "En bananplante er en kjempestor urt med myk stamme, ikke en palme.",
+  "img": [
+   "🌴",
+   "🌿",
+   "🍌"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Oranges, lemons and limes are all citrus fruits.",
+   "Citrus fruits grow best in the freezing Arctic.",
+   "Citrus fruits have lots of vitamin C."
+  ],
+  "lie": 1,
+  "x": "Citrus trees like warm, sunny places and do not like hard frost.",
+  "zh": [
+   "橙子、柠檬和青柠都是柑橘类水果。",
+   "柑橘类水果在冰冷的北极长得最好。",
+   "柑橘类水果含有很多维生素C。"
+  ],
+  "zx": "柑橘树喜欢温暖、阳光充足的地方，怕严寒。",
+  "nb": [
+   "Appelsiner, sitroner og lime er alle sitrusfrukter.",
+   "Sitrusfrukter vokser best i den iskalde Arktis.",
+   "Sitrusfrukter inneholder mye C-vitamin."
+  ],
+  "nx": "Sitrustrær liker varme, solrike steder og tåler ikke hard frost.",
+  "img": [
+   "🍊",
+   "🧊",
+   "🍋"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Strawberries are a good source of vitamin C.",
+   "Strawberries taste sweet when they are ripe.",
+   "Strawberries grow on tall trees."
+  ],
+  "lie": 2,
+  "x": "Strawberries grow on small, low plants close to the ground.",
+  "zh": [
+   "草莓含有很多维生素C。",
+   "草莓成熟时尝起来是甜的。",
+   "草莓长在高大的树上。"
+  ],
+  "zx": "草莓长在靠近地面的矮小植物上。",
+  "nb": [
+   "Jordbær er en god kilde til C-vitamin.",
+   "Jordbær smaker søtt når de er modne.",
+   "Jordbær vokser på høye trær."
+  ],
+  "nx": "Jordbær vokser på små, lave planter nær bakken.",
+  "img": [
+   "🍓",
+   "🔴",
+   "🌳"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Coconuts grow in cold, snowy lands.",
+   "Coconut water is the liquid inside a young coconut.",
+   "Coconut palms often grow near warm, sandy beaches."
+  ],
+  "lie": 0,
+  "x": "Coconut palms need warm, tropical weather.",
+  "zh": [
+   "椰子长在寒冷多雪的地方。",
+   "椰子水是嫩椰子里面的汁液。",
+   "椰子树常常长在温暖的沙滩边。"
+  ],
+  "zx": "椰子树需要温暖的热带天气。",
+  "nb": [
+   "Kokosnøtter vokser i kalde, snørike land.",
+   "Kokosvann er væsken inni en ung kokosnøtt.",
+   "Kokospalmer vokser ofte nær varme, sandete strender."
+  ],
+  "nx": "Kokospalmer trenger varmt, tropisk vær.",
+  "img": [
+   "❄️",
+   "🥥",
+   "🏖️"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Drying fruit takes out most of its water.",
+   "Raisins grow on raisin trees.",
+   "Dried apricots are made from fresh apricots."
+  ],
+  "lie": 1,
+  "x": "Raisins are grapes that were dried. There are no raisin trees.",
+  "zh": [
+   "晒干水果会去掉大部分水分。",
+   "葡萄干长在葡萄干树上。",
+   "杏干是用新鲜杏子做的。"
+  ],
+  "zx": "葡萄干是晒干的葡萄，并没有什么葡萄干树。",
+  "nb": [
+   "Når frukt tørkes, forsvinner det meste av vannet.",
+   "Rosiner vokser på rosintrær.",
+   "Tørkede aprikoser lages av ferske aprikoser."
+  ],
+  "nx": "Rosiner er druer som er tørket. Det finnes ingen rosintrær.",
+  "img": [
+   "☀️",
+   "🌳",
+   "🍑"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A pineapple is really many small fruits joined together.",
+   "A pineapple plant is low and spiky.",
+   "Pineapples grow underground."
+  ],
+  "lie": 2,
+  "x": "Pineapples grow above the ground in the middle of a spiky plant.",
+  "zh": [
+   "一个菠萝其实是许多小果实长在一起。",
+   "菠萝植株矮矮的，带着刺。",
+   "菠萝长在地下。"
+  ],
+  "zx": "菠萝长在地面上，在带刺植株的中间。",
+  "nb": [
+   "En ananas er egentlig mange små frukter som har vokst sammen.",
+   "En ananasplante er lav og stikkende.",
+   "Ananas vokser under jorda."
+  ],
+  "nx": "Ananas vokser over bakken midt i en stikkende plante.",
+  "img": [
+   "🍍",
+   "🌵",
+   "⛏️"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "An avocado has hundreds of tiny seeds.",
+   "An avocado has one big seed.",
+   "Avocados grow on trees."
+  ],
+  "lie": 0,
+  "x": "An avocado has just one big seed, called a pit.",
+  "zh": [
+   "牛油果里面有几百颗小种子。",
+   "牛油果有一颗大种子。",
+   "牛油果长在树上。"
+  ],
+  "zx": "牛油果只有一颗大种子，叫做果核。",
+  "nb": [
+   "En avokado har hundrevis av bittesmå frø.",
+   "En avokado har ett stort frø.",
+   "Avokado vokser på trær."
+  ],
+  "nx": "En avokado har bare ett stort frø, som kalles stein.",
+  "img": [
+   "✨",
+   "🥑",
+   "🌳"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Apples are in the same plant family as roses.",
+   "Apples are in the same plant family as cacti.",
+   "Apple seeds are inside the core."
+  ],
+  "lie": 1,
+  "x": "Apples belong to the rose family, not the cactus family.",
+  "zh": [
+   "苹果和玫瑰属于同一个植物家族。",
+   "苹果和仙人掌属于同一个植物家族。",
+   "苹果的种子在果心里面。"
+  ],
+  "zx": "苹果属于蔷薇科，不是仙人掌科。",
+  "nb": [
+   "Epler er i samme plantefamilie som roser.",
+   "Epler er i samme plantefamilie som kaktuser.",
+   "Eplefrøene sitter inni kjernehuset."
+  ],
+  "nx": "Epler hører til rosefamilien, ikke kaktusfamilien.",
+  "img": [
+   "🌹",
+   "🌵",
+   "🍎"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Watermelon is mostly made of water.",
+   "Watermelons grow on vines along the ground.",
+   "Watermelons are mostly made of sugar."
+  ],
+  "lie": 2,
+  "x": "A watermelon is about 90 percent water.",
+  "zh": [
+   "西瓜主要是由水组成的。",
+   "西瓜长在贴着地面的藤上。",
+   "西瓜主要是由糖组成的。"
+  ],
+  "zx": "西瓜大约百分之九十是水。",
+  "nb": [
+   "Vannmelon består mest av vann.",
+   "Vannmeloner vokser på ranker langs bakken.",
+   "Vannmeloner består mest av sukker."
+  ],
+  "nx": "En vannmelon er omtrent 90 prosent vann.",
+  "img": [
+   "💧",
+   "🍉",
+   "🍬"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Blueberries grow on tall palm trees.",
+   "Blueberries grow on bushes.",
+   "Blueberries have a pale, dusty coating."
+  ],
+  "lie": 0,
+  "x": "Blueberries grow on low or medium bushes, not on palm trees.",
+  "zh": [
+   "蓝莓长在高高的棕榈树上。",
+   "蓝莓长在灌木丛上。",
+   "蓝莓表面有一层淡淡的粉霜。"
+  ],
+  "zx": "蓝莓长在矮矮的灌木丛上，不是棕榈树上。",
+  "nb": [
+   "Blåbær vokser på høye palmer.",
+   "Blåbær vokser på busker.",
+   "Blåbær har et lyst, støvet belegg."
+  ],
+  "nx": "Blåbær vokser på lave eller middels høye busker, ikke på palmer.",
+  "img": [
+   "🌴",
+   "🌿",
+   "🍇"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Kiwifruit has tiny black seeds.",
+   "Kiwifruit grows on a tall pine tree.",
+   "Kiwifruit is named after the kiwi bird."
+  ],
+  "lie": 1,
+  "x": "Kiwifruit grows on a woody vine that climbs, not on a pine tree.",
+  "zh": [
+   "猕猴桃里有细小的黑色种子。",
+   "猕猴桃长在高高的松树上。",
+   "猕猴桃的英文名 kiwifruit 是以几维鸟命名的。"
+  ],
+  "zx": "猕猴桃长在会攀爬的木质藤蔓上，不是松树上。",
+  "nb": [
+   "Kiwifrukt har bittesmå svarte frø.",
+   "Kiwifrukt vokser på et høyt furutre.",
+   "Kiwifrukt er oppkalt etter kiwifuglen."
+  ],
+  "nx": "Kiwifrukt vokser på en klatrende, treaktig slyngplante, ikke på et furutre.",
+  "img": [
+   "🥝",
+   "🌲",
+   "🐦"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A pomegranate holds many juicy seeds called arils.",
+   "A pomegranate has a tough, leathery skin.",
+   "A pomegranate has only one single big seed."
+  ],
+  "lie": 2,
+  "x": "A pomegranate is packed with hundreds of small seeds.",
+  "zh": [
+   "石榴里有许多多汁的籽粒。",
+   "石榴有一层硬硬的、像皮革一样的外皮。",
+   "石榴里面只有一颗大种子。"
+  ],
+  "zx": "石榴里面塞满了几百颗小种子。",
+  "nb": [
+   "En granateple rommer mange saftige frø som kalles arilser.",
+   "En granateple har et hardt, lærlignende skall.",
+   "En granateple har bare ett eneste stort frø."
+  ],
+  "nx": "En granateple er full av hundrevis av små frø.",
+  "img": [
+   "🍎",
+   "🛡️",
+   "1️⃣"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Apples have one hard pit like a cherry.",
+   "Plums and cherries have one hard pit inside.",
+   "Apricots are stone fruits."
+  ],
+  "lie": 0,
+  "x": "Apples have several small seeds in a core. They are not stone fruits.",
+  "zh": [
+   "苹果像樱桃一样有一个硬核。",
+   "李子和樱桃里面都有一个硬核。",
+   "杏是核果。"
+  ],
+  "zx": "苹果的果心里有好几颗小种子，它不是核果。",
+  "nb": [
+   "Epler har én hard stein som et kirsebær.",
+   "Plommer og kirsebær har én hard stein inni.",
+   "Aprikoser er steinfrukter."
+  ],
+  "nx": "Epler har flere små frø i et kjernehus. De er ikke steinfrukter.",
+  "img": [
+   "🍏",
+   "🍒",
+   "🍑"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Ripe fruit is usually sweeter than unripe fruit.",
+   "Fruit ripens faster in the freezer.",
+   "Apples give off a gas that helps other fruit ripen."
+  ],
+  "lie": 1,
+  "x": "Cold slows ripening down. Warmth makes fruit ripen faster.",
+  "zh": [
+   "成熟的水果通常比没熟的更甜。",
+   "水果放在冰柜里熟得更快。",
+   "苹果会释放一种气体，帮助其他水果成熟。"
+  ],
+  "zx": "低温会让水果熟得更慢，温暖才会让它熟得更快。",
+  "nb": [
+   "Moden frukt er vanligvis søtere enn umoden frukt.",
+   "Frukt modnes raskere i fryseren.",
+   "Epler gir fra seg en gass som hjelper annen frukt å modnes."
+  ],
+  "nx": "Kulde bremser modningen. Varme får frukt til å modnes raskere.",
+  "img": [
+   "🍌",
+   "🧊",
+   "🍎"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A cantaloupe's rind looks like a net.",
+   "Honeydew melons are pale green inside.",
+   "A melon is a kind of citrus fruit."
+  ],
+  "lie": 2,
+  "x": "Melons belong to the gourd family with cucumbers. Citrus fruits are oranges and lemons.",
+  "zh": [
+   "网纹甜瓜的皮看起来像一张网。",
+   "蜜瓜里面是淡绿色的。",
+   "甜瓜是一种柑橘类水果。"
+  ],
+  "zx": "甜瓜和黄瓜同属葫芦科。柑橘类水果指橙子、柠檬这些。",
+  "nb": [
+   "Skallet på en cantaloupe ser ut som et nett.",
+   "Honningmeloner er lysegrønne inni.",
+   "En melon er en slags sitrusfrukt."
+  ],
+  "nx": "Meloner hører til gresskarfamilien sammen med agurk. Sitrusfrukter er appelsiner og sitroner.",
+  "img": [
+   "🍈",
+   "🟢",
+   "🍊"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A fruit seed grows into a new plant in one day.",
+   "Birds that eat berries can carry seeds far away.",
+   "A seed can grow into a new plant."
+  ],
+  "lie": 0,
+  "x": "Seeds need time. A tree can take years to grow big.",
+  "zh": [
+   "水果的种子一天就能长成新植物。",
+   "吃浆果的鸟可以把种子带到很远的地方。",
+   "一颗种子可以长成一株新植物。"
+  ],
+  "zx": "种子需要时间，一棵树要长好几年才会长大。",
+  "nb": [
+   "Et fruktfrø vokser til en ny plante på én dag.",
+   "Fugler som spiser bær kan bære frø langt av gårde.",
+   "Et frø kan vokse til en ny plante."
+  ],
+  "nx": "Frø trenger tid. Et tre kan bruke mange år på å bli stort.",
+  "img": [
+   "⏰",
+   "🐦",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "Some bananas have red skin.",
+   "Some lemons are naturally blue.",
+   "Some melons have orange flesh."
+  ],
+  "lie": 1,
+  "x": "Lemons are yellow or green. No lemon is naturally blue.",
+  "zh": [
+   "有些香蕉的皮是红色的。",
+   "有些柠檬天生是蓝色的。",
+   "有些瓜的果肉是橙色的。"
+  ],
+  "zx": "柠檬是黄色或绿色的，没有天生蓝色的柠檬。",
+  "nb": [
+   "Noen bananer har rødt skall.",
+   "Noen sitroner er naturlig blå.",
+   "Noen meloner har oransje fruktkjøtt."
+  ],
+  "nx": "Sitroner er gule eller grønne. Ingen sitroner er naturlig blå.",
+  "img": [
+   "🍌",
+   "🍋",
+   "🍈"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Applesauce is made from cooked apples.",
+   "Guacamole is made from avocados.",
+   "Guacamole is made from mashed bananas."
+  ],
+  "lie": 2,
+  "x": "Guacamole is mashed avocado, usually with lime and salt.",
+  "zh": [
+   "苹果酱是用煮过的苹果做的。",
+   "鳄梨酱是用牛油果做的。",
+   "鳄梨酱是用捣碎的香蕉做的。"
+  ],
+  "zx": "鳄梨酱是捣碎的牛油果，通常加青柠和盐。",
+  "nb": [
+   "Eplemos lages av kokte epler.",
+   "Guacamole lages av avokado.",
+   "Guacamole lages av moste bananer."
+  ],
+  "nx": "Guacamole er moset avokado, vanligvis med lime og salt.",
+  "img": [
+   "🍎",
+   "🥑",
+   "🍌"
+  ],
+  "cats": [
+   "fruits",
+   "dishes"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "A papaya has one big stone like a peach.",
+   "Papayas grow in warm places.",
+   "A papaya has many small black seeds in the middle."
+  ],
+  "lie": 0,
+  "x": "A papaya is full of small black seeds, not one big stone.",
+  "zh": [
+   "木瓜像桃子一样有一个大核。",
+   "木瓜长在温暖的地方。",
+   "木瓜中间有许多小黑籽。"
+  ],
+  "zx": "木瓜里面是许多小黑籽，不是一个大核。",
+  "nb": [
+   "En papaya har én stor stein som en fersken.",
+   "Papaya vokser på varme steder.",
+   "En papaya har mange små svarte frø i midten."
+  ],
+  "nx": "En papaya er full av små svarte frø, ikke én stor stein.",
+  "img": [
+   "🍑",
+   "🌞",
+   "⚫"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Dates grow in hanging bunches on palm trees.",
+   "Dates grow on grass in meadows.",
+   "Dates are very sweet."
+  ],
+  "lie": 1,
+  "x": "Dates grow high up on date palm trees.",
+  "zh": [
+   "椰枣一串串地挂在棕榈树上。",
+   "椰枣长在草地上的草丛里。",
+   "椰枣非常甜。"
+  ],
+  "zx": "椰枣长在高高的椰枣树上。",
+  "nb": [
+   "Dadler henger i klaser på palmer.",
+   "Dadler vokser på gress i enger.",
+   "Dadler er veldig søte."
+  ],
+  "nx": "Dadler vokser høyt oppe på daddelpalmer.",
+  "img": [
+   "🌴",
+   "🌾",
+   "🍯"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 1,
+  "s": [
+   "Lychees have a bumpy red skin.",
+   "Lychee fruit is white and juicy inside.",
+   "Lychees grow on cacti in the desert."
+  ],
+  "lie": 2,
+  "x": "Lychees grow on tall trees in warm, wet places.",
+  "zh": [
+   "荔枝的外皮是红色的，凹凸不平。",
+   "荔枝的果肉是白色的，多汁。",
+   "荔枝长在沙漠里的仙人掌上。"
+  ],
+  "zx": "荔枝长在温暖潮湿地方的高大树上。",
+  "nb": [
+   "Litchi har ujevnt rødt skall.",
+   "Litchifrukt er hvit og saftig inni.",
+   "Litchi vokser på kaktuser i ørkenen."
+  ],
+  "nx": "Litchi vokser på høye trær på varme, fuktige steder.",
+  "img": [
+   "🔴",
+   "⚪",
+   "🌵"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "7-9",
+  "d": 2,
+  "s": [
+   "A raspberry has one big hard pit like a cherry.",
+   "A raspberry is made of many tiny juicy parts.",
+   "Many blackberry bushes have thorns."
+  ],
+  "lie": 0,
+  "x": "A raspberry is a cluster of tiny parts, each with its own seed.",
+  "zh": [
+   "覆盆子像樱桃一样有一个大硬核。",
+   "一颗覆盆子是由许多小小的多汁颗粒组成的。",
+   "许多黑莓灌木上有刺。"
+  ],
+  "zx": "覆盆子是一簇小颗粒，每颗都有自己的种子。",
+  "nb": [
+   "Et bringebær har én stor hard stein som et kirsebær.",
+   "Et bringebær består av mange bittesmå saftige deler.",
+   "Mange bjørnebærbusker har torner."
+  ],
+  "nx": "Et bringebær er en klynge av små deler, hver med sitt eget frø.",
+  "img": [
+   "🍒",
+   "🍓",
+   "🌿"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Botanically, cucumbers and pumpkins are fruits.",
+   "Botanically, a fruit grows from the roots of a plant.",
+   "Botanically, a fruit grows from the flower's ovary."
+  ],
+  "lie": 1,
+  "x": "A fruit develops from the flower's ovary, which holds the seeds. Roots are a different plant part.",
+  "zh": [
+   "从植物学上说，黄瓜和南瓜都是果实。",
+   "从植物学上说，果实是从植物的根上长出来的。",
+   "从植物学上说，果实是由花的子房长成的。"
+  ],
+  "zx": "果实由花里装着种子的子房长成，根是植物的另一个部分。",
+  "nb": [
+   "Botanisk sett er agurk og gresskar frukter.",
+   "Botanisk sett vokser en frukt ut av røttene på en plante.",
+   "Botanisk sett vokser en frukt ut av blomstens eggstokk."
+  ],
+  "nx": "En frukt utvikles fra blomstens eggstokk, som rommer frøene. Røttene er en annen del av planten.",
+  "img": [
+   "🥒",
+   "🌱",
+   "🌸"
+  ],
+  "cats": [
+   "fruits",
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A pineapple top can be planted to grow a new plant.",
+   "Pineapples come originally from South America.",
+   "Pineapples were first grown in Hawaii."
+  ],
+  "lie": 2,
+  "x": "Pineapples come from South America. They reached Hawaii much later.",
+  "zh": [
+   "菠萝顶可以种下去，长成新的植株。",
+   "菠萝最早来自南美洲。",
+   "菠萝最早是在夏威夷种植的。"
+  ],
+  "zx": "菠萝原产于南美洲，很久以后才传到夏威夷。",
+  "nb": [
+   "Toppen av en ananas kan plantes og vokse til en ny plante.",
+   "Ananas kommer opprinnelig fra Sør-Amerika.",
+   "Ananas ble først dyrket på Hawaii."
+  ],
+  "nx": "Ananas kommer fra Sør-Amerika. Den kom til Hawaii mye senere.",
+  "img": [
+   "🍍",
+   "🌎",
+   "🏝️"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A pomelo is the smallest citrus fruit, smaller than a lime.",
+   "A pomelo is the largest of all citrus fruits.",
+   "Kumquats are small citrus fruits that you can eat with the peel."
+  ],
+  "lie": 0,
+  "x": "Pomelos can be as big as a head. They are the biggest citrus fruits.",
+  "zh": [
+   "柚子是最小的柑橘类水果，比青柠还小。",
+   "柚子是所有柑橘类水果中最大的。",
+   "金桔是一种小小的柑橘，连皮一起吃。"
+  ],
+  "zx": "柚子可以有人的脑袋那么大，是最大的柑橘类水果。",
+  "nb": [
+   "Pomelo er den minste sitrusfrukten, mindre enn en lime.",
+   "Pomelo er den største av alle sitrusfruktene.",
+   "Kumquat er små sitrusfrukter som kan spises med skallet."
+  ],
+  "nx": "Pomeloer kan bli store som et hode. De er de største sitrusfruktene.",
+  "img": [
+   "🟢",
+   "🍊",
+   "🍋"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Scurvy is an illness caused by too little vitamin C.",
+   "Scurvy is caused by eating too much fruit.",
+   "Long ago, sailors ate citrus fruit to prevent scurvy."
+  ],
+  "lie": 1,
+  "x": "Scurvy comes from too little vitamin C, which fruit like oranges and limes can supply.",
+  "zh": [
+   "坏血病是因为维生素C太少引起的疾病。",
+   "坏血病是因为吃了太多水果引起的。",
+   "很久以前，水手们吃柑橘类水果来预防坏血病。"
+  ],
+  "zx": "坏血病是缺少维生素C引起的，橙子、青柠这类水果可以补充维生素C。",
+  "nb": [
+   "Skjørbuk er en sykdom som skyldes for lite C-vitamin.",
+   "Skjørbuk skyldes at man spiser for mye frukt.",
+   "For lenge siden spiste sjøfolk sitrusfrukter for å forebygge skjørbuk."
+  ],
+  "nx": "Skjørbuk kommer av for lite C-vitamin, som frukt som appelsiner og lime gir.",
+  "img": [
+   "🍋",
+   "🍎",
+   "⛵"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Wild bananas have many hard seeds.",
+   "Bananas are a good source of potassium.",
+   "Bananas contain no potassium at all."
+  ],
+  "lie": 2,
+  "x": "Bananas are well known for their potassium, a mineral the body needs.",
+  "zh": [
+   "野生香蕉里有许多坚硬的种子。",
+   "香蕉是钾的良好来源。",
+   "香蕉里一点钾也没有。"
+  ],
+  "zx": "香蕉的钾含量很有名，钾是身体需要的矿物质。",
+  "nb": [
+   "Ville bananer har mange harde frø.",
+   "Bananer er en god kilde til kalium.",
+   "Bananer inneholder ikke kalium i det hele tatt."
+  ],
+  "nx": "Bananer er kjent for kalium, et mineral kroppen trenger.",
+  "img": [
+   "🌿",
+   "🍌",
+   "🚫"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "The red part of a strawberry is a swollen root.",
+   "Each tiny \"seed\" on a strawberry is really a small fruit.",
+   "Strawberry plants spread by sending out runners."
+  ],
+  "lie": 0,
+  "x": "The red part is a swollen part of the flower base, not a root.",
+  "zh": [
+   "草莓红色的部分是膨大的根。",
+   "草莓表面每一颗小“籽”其实是一个小果实。",
+   "草莓植株靠伸出匍匐茎来扩散。"
+  ],
+  "zx": "红色的部分是花托膨大形成的，不是根。",
+  "nb": [
+   "Den røde delen av et jordbær er en oppsvulmet rot.",
+   "Hvert lille «frø» på et jordbær er egentlig en liten frukt.",
+   "Jordbærplanter sprer seg ved å sende ut utløpere."
+  ],
+  "nx": "Den røde delen er en oppsvulmet del av blomsterbunnen, ikke en rot.",
+  "img": [
+   "🥕",
+   "🍓",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Coconuts can float on seawater and drift to new shores.",
+   "Coconuts sink straight to the bottom of the sea.",
+   "A coconut is a drupe, like a peach."
+  ],
+  "lie": 1,
+  "x": "Coconuts float thanks to their husk, so they can drift across the sea.",
+  "zh": [
+   "椰子可以浮在海水上，漂到新的海岸。",
+   "椰子会直接沉到海底。",
+   "椰子是一种核果，和桃子一样。"
+  ],
+  "zx": "椰子的外壳让它浮在水上，所以能漂过大海。",
+  "nb": [
+   "Kokosnøtter kan flyte på sjøvann og drive til nye strender.",
+   "Kokosnøtter synker rett til bunns i havet.",
+   "En kokosnøtt er en steinfrukt, som en fersken."
+  ],
+  "nx": "Kokosnøtter flyter takket være skallet, så de kan drive over havet.",
+  "img": [
+   "🥥",
+   "⚓",
+   "🍑"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Avocados ripen after they are picked from the tree.",
+   "Botanically, an avocado is a berry with one big seed.",
+   "Avocados are a type of citrus fruit."
+  ],
+  "lie": 2,
+  "x": "Avocados belong to the laurel family. Citrus fruits are oranges, lemons and limes.",
+  "zh": [
+   "牛油果从树上摘下来以后才会成熟。",
+   "从植物学上说，牛油果是只有一颗大种子的浆果。",
+   "牛油果是一种柑橘类水果。"
+  ],
+  "zx": "牛油果属于樟科，柑橘类水果指橙子、柠檬和青柠。",
+  "nb": [
+   "Avokado modnes etter at den er plukket fra treet.",
+   "Botanisk sett er en avokado et bær med ett stort frø.",
+   "Avokado er en type sitrusfrukt."
+  ],
+  "nx": "Avokado hører til laurbærfamilien. Sitrusfrukter er appelsiner, sitroner og lime.",
+  "img": [
+   "🥑",
+   "🌳",
+   "🍊"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Grapes are classified as stone fruits.",
+   "Botanically, a grape is a berry.",
+   "Sultanas are a type of dried grape."
+  ],
+  "lie": 0,
+  "x": "A grape is a berry, with soft flesh and seeds, not a single hard stone.",
+  "zh": [
+   "葡萄被归类为核果。",
+   "从植物学上说，葡萄是一种浆果。",
+   "无籽葡萄干（苏丹娜）是一种葡萄干。"
+  ],
+  "zx": "葡萄是浆果，果肉软，里面有种子，没有单独的硬核。",
+  "nb": [
+   "Druer regnes som steinfrukter.",
+   "Botanisk sett er en drue et bær.",
+   "Sultanas er en type tørket drue."
+  ],
+  "nx": "En drue er et bær med mykt fruktkjøtt og frø, ikke en enkelt hard stein.",
+  "img": [
+   "🍑",
+   "🍇",
+   "☀️"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A cherry has a single hard pit.",
+   "Cherries grow on low vines along the ground.",
+   "Cherry trees flower in spring before the fruit forms."
+  ],
+  "lie": 1,
+  "x": "Cherries grow on trees. Low vines are what melons and strawberries grow on.",
+  "zh": [
+   "一颗樱桃里面有一个硬核。",
+   "樱桃长在贴着地面的藤上。",
+   "樱桃树在春天开花，之后才结果。"
+  ],
+  "zx": "樱桃长在树上。贴地的藤上长的是瓜和草莓这类。",
+  "nb": [
+   "Et kirsebær har én hard stein.",
+   "Kirsebær vokser på lave ranker langs bakken.",
+   "Kirsebærtrær blomstrer om våren før frukten dannes."
+  ],
+  "nx": "Kirsebær vokser på trær. Lave ranker er det meloner og jordbær vokser på.",
+  "img": [
+   "🍒",
+   "🌱",
+   "🌸"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Ethylene is a gas that helps many fruits ripen.",
+   "Bananas can ripen after they are picked.",
+   "Strawberries get much sweeter after they are picked."
+  ],
+  "lie": 2,
+  "x": "Strawberries do not ripen further once picked, so they should be picked ripe.",
+  "zh": [
+   "乙烯是一种能帮助许多水果成熟的气体。",
+   "香蕉摘下来之后还能继续成熟。",
+   "草莓摘下来以后会变得更甜。"
+  ],
+  "zx": "草莓摘下后不会再继续成熟，所以要熟了再摘。",
+  "nb": [
+   "Etylen er en gass som hjelper mange frukter å modnes.",
+   "Bananer kan modnes etter at de er plukket.",
+   "Jordbær blir mye søtere etter at de er plukket."
+  ],
+  "nx": "Jordbær modnes ikke videre etter plukking, så de må plukkes modne.",
+  "img": [
+   "🍌",
+   "🍎",
+   "🍓"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Chlorophyll makes blueberries blue.",
+   "Anthocyanins give blueberries their blue-purple color.",
+   "Carotenoids give many orange fruits their color."
+  ],
+  "lie": 0,
+  "x": "Chlorophyll is the green color in leaves. Anthocyanins make blueberries blue.",
+  "zh": [
+   "叶绿素让蓝莓变成蓝色。",
+   "花青素让蓝莓呈蓝紫色。",
+   "类胡萝卜素让许多橙色水果有了颜色。"
+  ],
+  "zx": "叶绿素是叶子里的绿色，让蓝莓变蓝的是花青素。",
+  "nb": [
+   "Klorofyll gjør blåbær blå.",
+   "Antocyaniner gir blåbær den blålilla fargen.",
+   "Karotenoider gir mange oransje frukter fargen sin."
+  ],
+  "nx": "Klorofyll er den grønne fargen i blader. Antocyaniner gjør blåbær blå.",
+  "img": [
+   "🌿",
+   "🍇",
+   "🥭"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Whole fruit has more fiber than the juice squeezed from it.",
+   "Fruits contain no sugar at all.",
+   "Most fruits contain natural sugar."
+  ],
+  "lie": 1,
+  "x": "Fruits contain natural sugar, which is why they taste sweet.",
+  "zh": [
+   "整个水果比榨出来的果汁含有更多膳食纤维。",
+   "水果里一点糖也没有。",
+   "大多数水果含有天然糖分。"
+  ],
+  "zx": "水果含有天然糖分，所以尝起来是甜的。",
+  "nb": [
+   "Hel frukt har mer fiber enn juicen som presses av den.",
+   "Frukt inneholder ikke sukker i det hele tatt.",
+   "De fleste frukter inneholder naturlig sukker."
+  ],
+  "nx": "Frukt inneholder naturlig sukker, og derfor smaker den søtt.",
+  "img": [
+   "🍊",
+   "🚫",
+   "🍓"
+  ],
+  "cats": [
+   "fruits",
+   "sweeteners"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Dried fruit keeps longer than fresh fruit because it has little water.",
+   "Raisins weigh less than the grapes they come from.",
+   "Dried fruit spoils faster than fresh fruit because it has less water."
+  ],
+  "lie": 2,
+  "x": "Little water means fewer germs can grow, so dried fruit keeps for a long time.",
+  "zh": [
+   "干果比新鲜水果放得更久，因为它含水很少。",
+   "葡萄干比做成它的葡萄更轻。",
+   "干果比新鲜水果坏得更快，因为它含的水更少。"
+  ],
+  "zx": "水少，细菌就不容易生长，所以干果可以放很久。",
+  "nb": [
+   "Tørket frukt holder seg lenger enn fersk frukt fordi den har lite vann.",
+   "Rosiner veier mindre enn druene de kommer fra.",
+   "Tørket frukt blir dårlig raskere enn fersk frukt fordi den har mindre vann."
+  ],
+  "nx": "Lite vann betyr at færre bakterier kan vokse, så tørket frukt holder seg lenge.",
+  "img": [
+   "🍇",
+   "⚖️",
+   "⏰"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Cranberries sink in water like stones.",
+   "Cranberries have tiny air pockets that make them float.",
+   "Many cranberry fields are flooded at harvest time."
+  ],
+  "lie": 0,
+  "x": "Air pockets inside cranberries make them float, which helps harvesters collect them.",
+  "zh": [
+   "蔓越莓在水里会像石头一样沉下去。",
+   "蔓越莓里有小小的气室，所以能浮起来。",
+   "许多蔓越莓田在收获时会被灌满水。"
+  ],
+  "zx": "蔓越莓里的气室让它浮在水面上，方便收集。",
+  "nb": [
+   "Tranebær synker i vann som steiner.",
+   "Tranebær har bittesmå luftlommer som får dem til å flyte.",
+   "Mange tranebærfelt settes under vann ved innhøsting."
+  ],
+  "nx": "Luftlommer inni tranebærene får dem til å flyte, og det gjør innhøstingen enklere.",
+  "img": [
+   "🪨",
+   "🌊",
+   "🚜"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Watermelon is in the same plant family as cucumbers and pumpkins.",
+   "Watermelon is closely related to apples.",
+   "Watermelon first came from Africa."
+  ],
+  "lie": 1,
+  "x": "Watermelon belongs to the gourd family. Apples belong to the rose family.",
+  "zh": [
+   "西瓜与黄瓜和南瓜属于同一个植物家族。",
+   "西瓜和苹果是近亲。",
+   "西瓜最早来自非洲。"
+  ],
+  "zx": "西瓜属于葫芦科，苹果属于蔷薇科。",
+  "nb": [
+   "Vannmelon er i samme plantefamilie som agurk og gresskar.",
+   "Vannmelon er nært i slekt med epler.",
+   "Vannmelon kom først fra Afrika."
+  ],
+  "nx": "Vannmelon hører til gresskarfamilien. Epler hører til rosefamilien.",
+  "img": [
+   "🥒",
+   "🍎",
+   "🌍"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Pears are often picked before they are fully ripe.",
+   "Pears belong to the rose family.",
+   "Pears grow on climbing vines."
+  ],
+  "lie": 2,
+  "x": "Pears grow on trees, not on vines.",
+  "zh": [
+   "梨常常在完全成熟之前就被摘下来。",
+   "梨属于蔷薇科。",
+   "梨长在攀爬的藤蔓上。"
+  ],
+  "zx": "梨长在树上，不是长在藤上。",
+  "nb": [
+   "Pærer plukkes ofte før de er helt modne.",
+   "Pærer hører til rosefamilien.",
+   "Pærer vokser på klatrende slyngplanter."
+  ],
+  "nx": "Pærer vokser på trær, ikke på slyngplanter.",
+  "img": [
+   "🍐",
+   "🌹",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Silkworms mainly eat banana leaves.",
+   "Silkworms eat mulberry leaves.",
+   "Mulberries are sweet, berry-like fruits that grow on trees."
+  ],
+  "lie": 0,
+  "x": "Silkworms feed mostly on mulberry leaves.",
+  "zh": [
+   "蚕主要吃香蕉叶。",
+   "蚕吃桑叶。",
+   "桑葚是长在树上的、像浆果一样的甜果实。"
+  ],
+  "zx": "蚕主要吃桑叶。",
+  "nb": [
+   "Silkeormer spiser hovedsakelig bananblader.",
+   "Silkeormer spiser morbærblader.",
+   "Morbær er søte, bærlignende frukter som vokser på trær."
+  ],
+  "nx": "Silkeormer lever hovedsakelig av morbærblader.",
+  "img": [
+   "🍌",
+   "🐛",
+   "🌳"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Durian is famous for its strong smell.",
+   "Durian has a smooth skin with no spikes.",
+   "Durian has a husk covered in spikes."
+  ],
+  "lie": 1,
+  "x": "Durian is covered in thick, sharp spikes.",
+  "zh": [
+   "榴莲以气味浓烈而闻名。",
+   "榴莲的皮很光滑，没有刺。",
+   "榴莲的外壳上布满尖刺。"
+  ],
+  "zx": "榴莲的外壳上长满又粗又尖的刺。",
+  "nb": [
+   "Durian er kjent for sin sterke lukt.",
+   "Durian har glatt skall uten pigger.",
+   "Durian har et skall dekket av pigger."
+  ],
+  "nx": "Durian er dekket av tykke, skarpe pigger.",
+  "img": [
+   "👃",
+   "✨",
+   "🌵"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Jackfruit is the largest fruit that grows on a tree.",
+   "A single jackfruit can weigh over 10 kilograms.",
+   "A jackfruit is smaller than a lemon."
+  ],
+  "lie": 2,
+  "x": "A jackfruit is huge, often as big as a bowling ball or bigger.",
+  "zh": [
+   "菠萝蜜是树上长的最大的水果。",
+   "一个菠萝蜜可以重达十公斤以上。",
+   "菠萝蜜比柠檬还小。"
+  ],
+  "zx": "菠萝蜜非常大，常常像保龄球那么大，甚至更大。",
+  "nb": [
+   "Jackfrukt er den største frukten som vokser på et tre.",
+   "En enkelt jackfrukt kan veie over 10 kilo.",
+   "En jackfrukt er mindre enn en sitron."
+  ],
+  "nx": "En jackfrukt er enorm, ofte like stor som en bowlingkule eller større.",
+  "img": [
+   "🌳",
+   "⚖️",
+   "🍋"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Dragon fruit grows on tall palm trees.",
+   "Dragon fruit grows on a cactus.",
+   "Dragon fruit has tiny black seeds you can eat."
+  ],
+  "lie": 0,
+  "x": "Dragon fruit grows on a climbing cactus, not on a palm.",
+  "zh": [
+   "火龙果长在高高的棕榈树上。",
+   "火龙果长在仙人掌上。",
+   "火龙果里有可以吃的小黑籽。"
+  ],
+  "zx": "火龙果长在攀爬的仙人掌上，不是棕榈树。",
+  "nb": [
+   "Dragefrukt vokser på høye palmer.",
+   "Dragefrukt vokser på en kaktus.",
+   "Dragefrukt har bittesmå svarte frø som kan spises."
+  ],
+  "nx": "Dragefrukt vokser på en klatrende kaktus, ikke på en palme.",
+  "img": [
+   "🌴",
+   "🌵",
+   "⚫"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "A swallowed watermelon seed does not grow in your tummy.",
+   "If you swallow a watermelon seed, a plant grows in your tummy.",
+   "A seed needs soil, water and warmth to sprout."
+  ],
+  "lie": 1,
+  "x": "A seed cannot sprout in your tummy because it has no light, soil or air there.",
+  "zh": [
+   "吞下的西瓜籽不会在肚子里发芽。",
+   "如果吞下西瓜籽，肚子里会长出一株植物。",
+   "种子需要土壤、水和温暖才能发芽。"
+  ],
+  "zx": "种子在肚子里不会发芽，因为那里没有光、土壤和空气。",
+  "nb": [
+   "Et svelget vannmelonfrø vokser ikke i magen din.",
+   "Hvis du svelger et vannmelonfrø, vokser det en plante i magen.",
+   "Et frø trenger jord, vann og varme for å spire."
+  ],
+  "nx": "Et frø kan ikke spire i magen, for der er det verken lys, jord eller luft.",
+  "img": [
+   "🍉",
+   "😮",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "10-12",
+  "d": 2,
+  "s": [
+   "Most apple trees are grown by grafting a cutting onto a rootstock.",
+   "It takes several years for a young apple tree to bear fruit.",
+   "A seed from a Granny Smith apple always grows into a tree with Granny Smith apples."
+  ],
+  "lie": 2,
+  "x": "Apple seeds give mixed offspring, so growers graft cuttings to keep a variety the same.",
+  "zh": [
+   "大多数苹果树是把枝条嫁接到砧木上种出来的。",
+   "一棵幼小的苹果树要过好几年才会结果。",
+   "青苹果的种子总是长成同样结青苹果的树。"
+  ],
+  "zx": "苹果种子长出的树各不相同，所以果农用嫁接来保持品种不变。",
+  "nb": [
+   "De fleste epletrær dyrkes ved å pode en stikling på en grunnstamme.",
+   "Det tar flere år før et ungt epletre bærer frukt.",
+   "Et frø fra et Granny Smith-eple vokser alltid til et tre med Granny Smith-epler."
+  ],
+  "nx": "Epler gir blandede avkom fra frø, så dyrkere poder for å holde sorten lik.",
+  "img": [
+   "🌳",
+   "⏰",
+   "🍏"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Botanically, raspberries are true berries.",
+   "Botanically, blueberries are true berries.",
+   "Botanically, a peach is a drupe, a fruit with a stony pit."
+  ],
+  "lie": 0,
+  "x": "A raspberry is an aggregate of tiny drupelets, so it is not a true berry.",
+  "zh": [
+   "从植物学上说，覆盆子是真正的浆果。",
+   "从植物学上说，蓝莓是真正的浆果。",
+   "从植物学上说，桃子是核果，里面有一个硬核。"
+  ],
+  "zx": "覆盆子是由许多小核果聚合而成的聚合果，所以不是真正的浆果。",
+  "nb": [
+   "Botanisk sett er bringebær ekte bær.",
+   "Botanisk sett er blåbær ekte bær.",
+   "Botanisk sett er en fersken en steinfrukt, med en hard stein inni."
+  ],
+  "nx": "Et bringebær er en samlefrukt av mange bittesmå steinfrukter, så det er ikke et ekte bær.",
+  "img": [
+   "🍓",
+   "🍇",
+   "🍑"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "The Gros Michel banana was largely replaced by the Cavendish because of Panama disease.",
+   "The Cavendish replaced the Gros Michel because the Gros Michel was found to be poisonous.",
+   "A fungus strain called TR4 now threatens Cavendish bananas."
+  ],
+  "lie": 1,
+  "x": "Gros Michel was not poisonous. The soil fungus Panama disease wiped out many plantations.",
+  "zh": [
+   "大米歇尔香蕉大量被卡文迪许取代，是因为巴拿马病。",
+   "卡文迪许取代大米歇尔，是因为发现大米歇尔有毒。",
+   "一种叫TR4的真菌菌株现在威胁着卡文迪许香蕉。"
+  ],
+  "zx": "大米歇尔并没有毒，是土壤真菌引起的巴拿马病毁掉了许多种植园。",
+  "nb": [
+   "Gros Michel-bananen ble i stor grad erstattet av Cavendish på grunn av Panama-sykdommen.",
+   "Cavendish erstattet Gros Michel fordi Gros Michel viste seg å være giftig.",
+   "En soppstamme kalt TR4 truer nå Cavendish-bananer."
+  ],
+  "nx": "Gros Michel var ikke giftig. Jordsoppen Panama-sykdommen ødela mange plantasjer.",
+  "img": [
+   "🍌",
+   "🧪",
+   "🍄"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Seedless watermelons come from plants with three sets of chromosomes.",
+   "Commercial bananas are grown from cuttings or suckers, not from seeds.",
+   "Seedless watermelons are made by removing the seeds from each fruit by hand."
+  ],
+  "lie": 2,
+  "x": "Seedless watermelons are bred by crossing plants with different chromosome numbers, so seeds never form properly.",
+  "zh": [
+   "无籽西瓜来自有三组染色体的植株。",
+   "商业种植的香蕉是用插条或吸芽种出来的，而不是用种子。",
+   "无籽西瓜是用手把每个果实里的籽取出来做成的。"
+  ],
+  "zx": "无籽西瓜是用染色体数目不同的植株杂交培育的，所以种子不会正常形成。",
+  "nb": [
+   "Frøløse vannmeloner kommer fra planter med tre sett kromosomer.",
+   "Kommersielle bananer dyrkes fra stiklinger eller sideskudd, ikke fra frø.",
+   "Frøløse vannmeloner lages ved å fjerne frøene fra hver frukt for hånd."
+  ],
+  "nx": "Frøløse vannmeloner avles frem ved å krysse planter med ulikt antall kromosomer, så frøene dannes aldri ordentlig.",
+  "img": [
+   "🍉",
+   "🍌",
+   "🖐️"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Pectin is a protein found only in animals.",
+   "Pectin is a natural substance in fruit that helps jam set.",
+   "Apple cores and citrus peels are rich in pectin."
+  ],
+  "lie": 0,
+  "x": "Pectin is a plant fiber found in fruit cell walls, not an animal protein.",
+  "zh": [
+   "果胶是只存在于动物身上的一种蛋白质。",
+   "果胶是水果中的一种天然物质，能帮助果酱凝固。",
+   "苹果核和柑橘皮富含果胶。"
+  ],
+  "zx": "果胶是存在于水果细胞壁里的植物纤维，不是动物蛋白质。",
+  "nb": [
+   "Pektin er et protein som bare finnes i dyr.",
+   "Pektin er et naturlig stoff i frukt som hjelper syltetøy å stivne.",
+   "Eplekjernehus og sitrusskall er rike på pektin."
+  ],
+  "nx": "Pektin er en plantefiber i fruktens cellevegger, ikke et dyreprotein.",
+  "img": [
+   "🐄",
+   "🍓",
+   "🍊"
+  ],
+  "cats": [
+   "fruits",
+   "dishes"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Astringent persimmons make your mouth pucker until they are fully ripe, because of tannins.",
+   "Persimmons are a type of citrus fruit.",
+   "Botanically, a persimmon is a berry."
+  ],
+  "lie": 1,
+  "x": "Persimmons belong to the ebony family, not the citrus family.",
+  "zh": [
+   "涩柿子在完全成熟之前，因为含有单宁，会让嘴巴发涩。",
+   "柿子是一种柑橘类水果。",
+   "从植物学上说，柿子是一种浆果。"
+  ],
+  "zx": "柿子属于柿树科（乌木家族），不是柑橘类。",
+  "nb": [
+   "Snerpende kaki får munnen til å trekke seg sammen til de er helt modne, på grunn av tanniner.",
+   "Kaki er en type sitrusfrukt.",
+   "Botanisk sett er en kaki et bær."
+  ],
+  "nx": "Kaki hører til ibenholtfamilien, ikke sitrusfamilien.",
+  "img": [
+   "🍊",
+   "🍋",
+   "🌳"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Mangoes belong to the same plant family as cashews.",
+   "Mangoes are native to South Asia.",
+   "Mangoes are native to the Amazon rainforest."
+  ],
+  "lie": 2,
+  "x": "Mangoes come from South Asia, where they have been grown for thousands of years.",
+  "zh": [
+   "芒果与腰果属于同一个植物科。",
+   "芒果原产于南亚。",
+   "芒果原产于亚马逊雨林。"
+  ],
+  "zx": "芒果原产于南亚，那里已经种植了几千年。",
+  "nb": [
+   "Mango hører til samme plantefamilie som cashewnøtter.",
+   "Mango har sin opprinnelse i Sør-Asia.",
+   "Mango har sin opprinnelse i Amazonas-regnskogen."
+  ],
+  "nx": "Mango kommer fra Sør-Asia, der den har blitt dyrket i tusenvis av år.",
+  "img": [
+   "🥭",
+   "🌏",
+   "🌴"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Olives are botanically a type of nut.",
+   "Olives are drupes with a single pit.",
+   "Fresh olives are very bitter and are usually cured before eating."
+  ],
+  "lie": 0,
+  "x": "Olives are drupes, a stone fruit with one pit, not nuts.",
+  "zh": [
+   "从植物学上说，油橄榄是一种坚果。",
+   "油橄榄是只有一个核的核果。",
+   "新鲜的油橄榄非常苦，通常要腌制后才吃。"
+  ],
+  "zx": "油橄榄是核果，有一个核，不是坚果。",
+  "nb": [
+   "Botanisk sett er oliven en type nøtt.",
+   "Oliven er steinfrukter med én enkelt stein.",
+   "Ferske oliven er veldig bitre og blir vanligvis syltet før de spises."
+  ],
+  "nx": "Oliven er steinfrukter med én stein, ikke nøtter.",
+  "img": [
+   "🥜",
+   "🌳",
+   "🧂"
+  ],
+  "cats": [
+   "fruits",
+   "oils-fats",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Chocolate is made from seeds found inside the cacao fruit.",
+   "Chocolate is made from the pulp of a fruit, with the seeds thrown away.",
+   "Cacao pods can grow straight out of the tree trunk."
+  ],
+  "lie": 1,
+  "x": "Chocolate comes from the cacao seeds, which are fermented, dried and roasted.",
+  "zh": [
+   "巧克力是用可可果里面的种子做的。",
+   "巧克力是用水果的果肉做的，种子都被扔掉了。",
+   "可可果荚可以直接长在树干上。"
+  ],
+  "zx": "巧克力来自可可种子，种子经过发酵、晒干和烘烤。",
+  "nb": [
+   "Sjokolade lages av frø som sitter inni kakaofrukten.",
+   "Sjokolade lages av fruktkjøttet i en frukt, mens frøene kastes.",
+   "Kakaobelger kan vokse rett ut fra trestammen."
+  ],
+  "nx": "Sjokolade kommer fra kakaofrøene, som gjæres, tørkes og ristes.",
+  "img": [
+   "🍫",
+   "🗑️",
+   "🌳"
+  ],
+  "cats": [
+   "fruits",
+   "nuts-seeds",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Vanilla beans are the fruit of an orchid plant.",
+   "Black pepper is the dried fruit of a climbing vine.",
+   "Cloves are the dried fruits of a berry bush."
+  ],
+  "lie": 2,
+  "x": "Cloves are dried flower buds, not fruits.",
+  "zh": [
+   "香草豆是一种兰花的果实。",
+   "黑胡椒是一种攀爬藤蔓的干燥果实。",
+   "丁香是一种浆果灌木的干燥果实。"
+  ],
+  "zx": "丁香是晒干的花蕾，不是果实。",
+  "nb": [
+   "Vaniljebønner er frukten til en orkidéplante.",
+   "Sort pepper er den tørkede frukten av en klatreplante.",
+   "Nellik er de tørkede fruktene fra en bærbusk."
+  ],
+  "nx": "Nellik er tørkede blomsterknopper, ikke frukter.",
+  "img": [
+   "🌺",
+   "⚫",
+   "🌸"
+  ],
+  "cats": [
+   "herbs-spices",
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "A pineapple forms from a single flower.",
+   "A pineapple is a multiple fruit formed from many flowers fused together.",
+   "Mulberries and jackfruit are also multiple fruits."
+  ],
+  "lie": 0,
+  "x": "A pineapple comes from a whole spike of many flowers that grow together.",
+  "zh": [
+   "菠萝是由一朵花形成的。",
+   "菠萝是由许多花融合在一起形成的聚花果。",
+   "桑葚和菠萝蜜也是聚花果。"
+  ],
+  "zx": "菠萝来自一整穗许多朵花，它们长在一起形成果实。",
+  "nb": [
+   "En ananas dannes fra én enkelt blomst.",
+   "En ananas er en sammensatt frukt dannet av mange blomster som har smeltet sammen.",
+   "Morbær og jackfrukt er også sammensatte frukter."
+  ],
+  "nx": "En ananas kommer fra en hel stand med mange blomster som vokser sammen.",
+  "img": [
+   "🌸",
+   "🍍",
+   "🌳"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Apples are mostly water, around 85 percent.",
+   "There are fewer than 20 apple varieties in the world.",
+   "There are thousands of apple varieties in the world."
+  ],
+  "lie": 1,
+  "x": "Thousands of apple varieties exist, though only a few are common in shops.",
+  "zh": [
+   "苹果主要是水，大约占百分之八十五。",
+   "世界上的苹果品种不到二十种。",
+   "世界上有几千种苹果品种。"
+  ],
+  "zx": "苹果品种有几千种，只是商店里常见的只有少数几种。",
+  "nb": [
+   "Epler består mest av vann, rundt 85 prosent.",
+   "Det finnes færre enn 20 eplesorter i verden.",
+   "Det finnes tusenvis av eplesorter i verden."
+  ],
+  "nx": "Det finnes tusenvis av eplesorter, men bare noen få er vanlige i butikkene.",
+  "img": [
+   "💧",
+   "🔢",
+   "🍎"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 2,
+  "s": [
+   "Grapes and raisins can be harmful to dogs.",
+   "Fruit bats help spread seeds in tropical forests.",
+   "Grapes are a safe daily snack for dogs."
+  ],
+  "lie": 2,
+  "x": "Grapes and raisins can make dogs ill, so they should not eat them.",
+  "zh": [
+   "葡萄和葡萄干可能对狗有害。",
+   "果蝠帮助在热带森林里传播种子。",
+   "葡萄是狗每天都可以安全吃的零食。"
+  ],
+  "zx": "葡萄和葡萄干会让狗生病，所以不能给狗吃。",
+  "nb": [
+   "Druer og rosiner kan være skadelige for hunder.",
+   "Flaggermus som spiser frukt hjelper til med å spre frø i tropiske skoger.",
+   "Druer er en trygg daglig snacks for hunder."
+  ],
+  "nx": "Druer og rosiner kan gjøre hunder syke, så de bør ikke få dem.",
+  "img": [
+   "🐕",
+   "🦇",
+   "🍇"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Each segment of an orange is a separate seed.",
+   "Citrus fruits such as oranges are a special kind of berry called a hesperidium.",
+   "Orange peel has tiny oil glands that give off a fresh scent."
+  ],
+  "lie": 0,
+  "x": "The segments are juicy parts of one fruit. The seeds are the small pips inside.",
+  "zh": [
+   "橙子的每一瓣都是一颗单独的种子。",
+   "橙子这类柑橘属于一种特殊的浆果，叫柑果。",
+   "橙皮里有微小的油腺，会散发清新的香味。"
+  ],
+  "zx": "每一瓣是同一个果实里多汁的部分，种子是里面的小籽。",
+  "nb": [
+   "Hver båt i en appelsin er et eget frø.",
+   "Sitrusfrukter som appelsiner er en spesiell type bær som kalles hesperidium.",
+   "Appelsinskall har bittesmå oljekjertler som gir fra seg en frisk duft."
+  ],
+  "nx": "Båtene er saftige deler av én frukt. Frøene er de små kjernene inni.",
+  "img": [
+   "🌰",
+   "🍊",
+   "👃"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Bananas contain a small amount of radioactive potassium-40, which is harmless.",
+   "Banana plants produce ripe fruit every week all year.",
+   "Banana plants grow from an underground stem called a corm."
+  ],
+  "lie": 1,
+  "x": "A banana plant fruits once, and then new shoots from the corm take over.",
+  "zh": [
+   "香蕉含有少量放射性钾-40，对人体无害。",
+   "香蕉植株一年到头每周都会结出成熟的果实。",
+   "香蕉植株是从一种叫球茎的地下茎长出来的。"
+  ],
+  "zx": "一株香蕉只结一次果，之后球茎上长出的新芽接着生长。",
+  "nb": [
+   "Bananer inneholder en liten mengde radioaktivt kalium-40, som er ufarlig.",
+   "Bananplanter gir modne frukter hver uke hele året.",
+   "Bananplanter vokser fra en underjordisk stamme som kalles en jordstamme."
+  ],
+  "nx": "En bananplante bærer frukt én gang, så tar nye skudd fra jordstammen over.",
+  "img": [
+   "🍌",
+   "📅",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Kiwifruit originated in China.",
+   "Kiwifruit contains actinidin, an enzyme that breaks down protein.",
+   "Kiwifruit originated in New Zealand."
+  ],
+  "lie": 2,
+  "x": "Kiwifruit came from China. New Zealand growers developed the crop and named it after the bird.",
+  "zh": [
+   "猕猴桃起源于中国。",
+   "猕猴桃含有猕猴桃蛋白酶，它能分解蛋白质。",
+   "猕猴桃起源于新西兰。"
+  ],
+  "zx": "猕猴桃起源于中国，新西兰的果农把它发展成了作物，并用几维鸟来命名。",
+  "nb": [
+   "Kiwifrukt har sin opprinnelse i Kina.",
+   "Kiwifrukt inneholder aktinidin, et enzym som bryter ned protein.",
+   "Kiwifrukt har sin opprinnelse i New Zealand."
+  ],
+  "nx": "Kiwifrukt kom fra Kina. Dyrkere i New Zealand utviklet avlingen og oppkalte den etter fuglen.",
+  "img": [
+   "🥝",
+   "🧪",
+   "🐦"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "A cashew nut grows inside the flesh of the cashew apple.",
+   "Coffee beans are the seeds of a small red fruit.",
+   "A cashew nut hangs from the bottom of a cashew apple."
+  ],
+  "lie": 0,
+  "x": "The cashew nut hangs outside the cashew apple, at its bottom end.",
+  "zh": [
+   "腰果长在腰果梨的果肉里面。",
+   "咖啡豆是一种红色小果实的种子。",
+   "腰果挂在腰果梨的底部。"
+  ],
+  "zx": "腰果挂在腰果梨的外面，在它的底端。",
+  "nb": [
+   "En cashewnøtt vokser inni fruktkjøttet på cashew-eplet.",
+   "Kaffebønner er frøene i en liten rød frukt.",
+   "En cashewnøtt henger under et cashew-eple."
+  ],
+  "nx": "Cashewnøtten henger utenfor cashew-eplet, nederst på det.",
+  "img": [
+   "🍎",
+   "☕",
+   "🌰"
+  ],
+  "cats": [
+   "fruits",
+   "nuts-seeds",
+   "beverages"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Citric acid gives lemons their sour taste.",
+   "Lemon juice is alkaline, like baking soda solution.",
+   "Lemon juice is acidic, with a pH of about 2."
+  ],
+  "lie": 1,
+  "x": "Lemon juice is acidic, with a low pH. Baking soda is the alkaline one.",
+  "zh": [
+   "柠檬酸让柠檬有了酸味。",
+   "柠檬汁是碱性的，像小苏打溶液一样。",
+   "柠檬汁是酸性的，pH值大约是2。"
+  ],
+  "zx": "柠檬汁是酸性的，pH值很低；小苏打才是碱性的。",
+  "nb": [
+   "Sitronsyre gir sitroner den sure smaken.",
+   "Sitronsaft er basisk, som en oppløsning av natron.",
+   "Sitronsaft er sur, med en pH på omtrent 2."
+  ],
+  "nx": "Sitronsaft er sur og har lav pH. Det er natron som er basisk.",
+  "img": [
+   "🍋",
+   "🧁",
+   "🧪"
+  ],
+  "cats": [
+   "fruits"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Navel oranges are seedless because of a natural mutation.",
+   "Navel orange trees are propagated by grafting.",
+   "Navel oranges are grown by planting their seeds."
+  ],
+  "lie": 2,
+  "x": "Navel oranges have no real seeds. Growers graft cuttings onto other trees.",
+  "zh": [
+   "脐橙没有籽，是因为一次自然变异。",
+   "脐橙树是靠嫁接繁殖的。",
+   "脐橙是通过种下它们的种子来种植的。"
+  ],
+  "zx": "脐橙没有真正的种子，果农把枝条嫁接到其他树上。",
+  "nb": [
+   "Navelappelsiner er frøløse på grunn av en naturlig mutasjon.",
+   "Navelappelsintrær formeres ved poding.",
+   "Navelappelsiner dyrkes ved å plante frøene deres."
+  ],
+  "nx": "Navelappelsiner har ingen ekte frø. Dyrkere poder stiklinger på andre trær.",
+  "img": [
+   "🍊",
+   "🌳",
+   "🌱"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Rambutan is closely related to the apple.",
+   "Rambutan is a close relative of lychee.",
+   "Rambutan's name comes from the Malay word for hair."
+  ],
+  "lie": 0,
+  "x": "Rambutan belongs to the soapberry family with lychee, not the rose family with apples.",
+  "zh": [
+   "红毛丹和苹果是近亲。",
+   "红毛丹是荔枝的近亲。",
+   "红毛丹的名字来自马来语里“头发”这个词。"
+  ],
+  "zx": "红毛丹和荔枝同属无患子科，不是和苹果同属的蔷薇科。",
+  "nb": [
+   "Rambutan er nært i slekt med eplet.",
+   "Rambutan er en nær slektning av litchi.",
+   "Navnet rambutan kommer fra det malayiske ordet for hår."
+  ],
+  "nx": "Rambutan hører til såpetrefamilien sammen med litchi, ikke rosefamilien sammen med epler.",
+  "img": [
+   "🍎",
+   "🔴",
+   "💇"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "An almond is the seed inside a fruit that looks like a small green peach.",
+   "Almonds are botanically true nuts.",
+   "Almond trees are related to peach and plum trees."
+  ],
+  "lie": 1,
+  "x": "An almond is the seed of a drupe, like a peach pit, so it is not a true nut.",
+  "zh": [
+   "巴旦木（扁桃仁）是一种果实里的种子，那果实看起来像一个小小的绿桃子。",
+   "从植物学上说，巴旦木（扁桃仁）是真正的坚果。",
+   "扁桃树与桃树和李树是近亲。"
+  ],
+  "zx": "巴旦木是核果的种子，像桃核一样，所以不是真正的坚果。",
+  "nb": [
+   "En mandel er frøet inni en frukt som ligner en liten grønn fersken.",
+   "Mandler er botanisk sett ekte nøtter.",
+   "Mandeltrær er i slekt med fersken- og plommetrær."
+  ],
+  "nx": "En mandel er frøet i en steinfrukt, som en ferskenstein, så den er ikke en ekte nøtt.",
+  "img": [
+   "🌰",
+   "🥜",
+   "🍑"
+  ],
+  "cats": [
+   "nuts-seeds",
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Tomatoes are in the nightshade family, together with potatoes.",
+   "Tomatoes originated in western South America.",
+   "Tomatoes originated in Italy."
+  ],
+  "lie": 2,
+  "x": "Tomatoes came from the Americas and reached Europe, including Italy, only in the 1500s.",
+  "zh": [
+   "番茄和土豆同属茄科。",
+   "番茄起源于南美洲西部。",
+   "番茄起源于意大利。"
+  ],
+  "zx": "番茄来自美洲，到十六世纪才传到欧洲，包括意大利。",
+  "nb": [
+   "Tomater hører til nattskyggefamilien sammen med poteter.",
+   "Tomater har sin opprinnelse i det vestlige Sør-Amerika.",
+   "Tomater har sin opprinnelse i Italia."
+  ],
+  "nx": "Tomater kom fra Amerika og nådde Europa, også Italia, først på 1500-tallet.",
+  "img": [
+   "🍅",
+   "🥔",
+   "🍝"
+  ],
+  "cats": [
+   "fruits",
+   "vegetables",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "Most apples are grown near the equator in rainforests.",
+   "Apple and cherry trees need a cold winter period to fruit well.",
+   "Frost during blossom time can ruin a fruit harvest."
+  ],
+  "lie": 0,
+  "x": "Apples prefer temperate climates with cold winters, not hot rainforests.",
+  "zh": [
+   "大多数苹果种在赤道附近的雨林里。",
+   "苹果树和樱桃树需要一段寒冷的冬天才能结好果。",
+   "开花期遇到霜冻会毁掉水果的收成。"
+  ],
+  "zx": "苹果喜欢冬天寒冷的温带气候，不是炎热的雨林。",
+  "nb": [
+   "De fleste epler dyrkes nær ekvator i regnskog.",
+   "Eple- og kirsebærtrær trenger en kald vinterperiode for å gi god frukt.",
+   "Frost i blomstringstiden kan ødelegge fruktavlingen."
+  ],
+  "nx": "Epler trives i tempererte strøk med kalde vintre, ikke i varm regnskog.",
+  "img": [
+   "🌴",
+   "❄️",
+   "🌸"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ },
+ {
+  "age": "13+",
+  "d": 3,
+  "s": [
+   "All Hass avocados trace back to one mother tree grown in California.",
+   "The Hass avocado was first bred in Spain.",
+   "Hass avocado skin darkens from green to purplish-black as it ripens."
+  ],
+  "lie": 1,
+  "x": "The Hass avocado came from California, where mail carrier Rudolph Hass patented it in the 1930s.",
+  "zh": [
+   "所有哈斯牛油果都来自加利福尼亚的同一棵母树。",
+   "哈斯牛油果最早是在西班牙培育出来的。",
+   "哈斯牛油果成熟时，果皮会从绿色变成紫黑色。"
+  ],
+  "zx": "哈斯牛油果来自加利福尼亚，邮递员鲁道夫·哈斯在1930年代为它申请了专利。",
+  "nb": [
+   "Alle Hass-avokadoer stammer fra ett mortre i California.",
+   "Hass-avokadoen ble først avlet frem i Spania.",
+   "Skallet på Hass-avokado blir mørkere, fra grønt til lilla-svart, når den modnes."
+  ],
+  "nx": "Hass-avokadoen kom fra California, der postbudet Rudolph Hass tok patent på den på 1930-tallet.",
+  "img": [
+   "🥑",
+   "🏰",
+   "🌳"
+  ],
+  "cats": [
+   "fruits",
+   "plants"
+  ]
+ }
+]
