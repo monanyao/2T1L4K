@@ -119,6 +119,7 @@ console.log('Category coverage: ' + Object.entries(categoryCount).map(([c, n]) =
     for (const l of langList) if (!c.name?.[l]) err(`${w}: missing name ${l}`);
     if (!Array.isArray(c.stats) || c.stats.length !== 6 || c.stats.some((n) => !Number.isInteger(n) || n < 1 || n > 255)) err(`${w}: stats must be six integers`);
     if (!Array.isArray(c.types) || !c.types.length || c.types.some((x) => !cd.typeNames[x])) err(`${w}: bad types`);
+    if (!/^#[0-9a-f]{6}$/i.test(c.bg || '') || !Array.isArray(c.frame) || c.frame.length !== 3) err(`${w}: run node scripts/analyze-sprites.mjs (bg/frame missing)`);
     if (!existsSync(join(root, 'img', 'pokemon', c.slug + '.png'))) err(`${w}: picture img/pokemon/${c.slug}.png missing`);
   }
   for (const group of [cd.statLabels, cd.typeNames]) for (const [k, v] of Object.entries(group)) for (const l of langList) if (!v[l]) err(`pokemon-cards: ${k} lacks ${l}`);

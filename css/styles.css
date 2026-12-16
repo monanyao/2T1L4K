@@ -378,7 +378,8 @@ body.pk .logo-btn { border-radius: 50%; }
   background: linear-gradient(#fffbe0, #fff); border: 5px solid #ffcb05; outline: 3px solid #1b2a6b; outline-offset: -8px;
   border-radius: 18px; padding: .9rem .9rem .75rem; text-align: center;
 }
-.pk-card-img { display: block; margin: 0 auto; width: min(11rem, 30dvh); height: min(11rem, 30dvh); object-fit: contain; background: #dfe6ff; border-radius: 14px; border: 2px solid #3b4cca; }
+.pk-frame { width: min(11rem, 30dvh); height: min(11rem, 30dvh); margin: 0 auto; overflow: hidden; border-radius: 14px; border: 2px solid #3b4cca; background: #dfe6ff; display: flex; align-items: center; justify-content: center; }
+.pk-card-img { display: block; width: 100%; height: 100%; object-fit: contain; transform-origin: 50% 50%; }
 .pk-card h3 { margin: .4rem 0 .15rem; font-size: 1.35rem; }
 .pk-num { font-weight: 600; font-size: .9rem; color: #333f80; }
 .pk-types { display: flex; justify-content: center; gap: .4rem; margin: 0 0 .5rem; }
@@ -394,5 +395,5 @@ body.pk .logo-btn { border-radius: 50%; }
 .cards-nav { display: grid; grid-template-columns: 3rem 1fr 3rem; gap: .5rem; align-items: center; }
 .cards-nav .secondary, .cards-nav .primary { min-height: 3rem; font-size: 1.1rem; margin: 0; padding: 0 .5rem; }
 .cards-nav .secondary { font-size: 1.6rem; line-height: 1; }
-@media (max-height: 44rem) { .cards-hint { display: none; } .pk-card-img { width: min(8rem, 26dvh); height: min(8rem, 26dvh); } .stat { font-size: .8rem; } }
+@media (max-height: 44rem) { .cards-hint { display: none; } .pk-frame { width: min(8rem, 26dvh); height: min(8rem, 26dvh); } .stat { font-size: .8rem; } }
 .app.tighter .statement:has(.pk-img) { min-height: 3.25em; padding-top: .4em; padding-bottom: .4em; }
