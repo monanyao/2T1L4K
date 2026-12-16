@@ -1,10 +1,18 @@
 // Pure game logic: no DOM, no storage.
 
 export const MINECRAFT_TOPIC = 'minecraft';
+export const POKEMON_TOPIC = 'pokemon';
 
-// Minecraft mode plays only Minecraft questions; normal mode never includes them.
+// Each special mode owns exactly one topic. A special mode plays only its own questions;
+// normal mode (including Surprise me) never includes any of them.
+export const MODE_TOPICS = { minecraft: MINECRAFT_TOPIC, pokemon: POKEMON_TOPIC };
+
+export function modeOfTopic(topicId) {
+  return Object.keys(MODE_TOPICS).find((m) => MODE_TOPICS[m] === topicId) || 'normal';
+}
+
 export function filterByMode(questions, mode) {
-  return questions.filter((q) => (q.topic === MINECRAFT_TOPIC) === (mode === 'minecraft'));
+  return questions.filter((q) => modeOfTopic(q.topic) === mode);
 }
 
 export function getEligible(questions, ageGroup, topics) {

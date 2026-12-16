@@ -175,7 +175,19 @@ Rules:
 - API data is not treated as fact-checked; every adapted fact is verified against an independent reliable source.
 - Licenses are verified before first import and recorded; a Credits page in the app lists sources and licenses.
 
-### 4.5 Third-Party Brands and Copyright (Minecraft)
+### 3.7.3 Pokémon Mode
+Pokémon is a second dedicated **mode**, built exactly like Minecraft mode (3.7.1) and sitting next to it in the top-left header area.
+- A **"Pokémon mode" button** (own "orb" icon plus the translated words, check mark when on) is a toggle, visible only on the setup screen. Pressing the other mode's button switches directly between modes.
+- **On:** only Pokémon questions are played (topic `pokemon`, 100 questions: 25 per age group), the player picks an age, a mode banner and the unofficial fan-quiz notice (key `unofficialNoticePk`) are shown, and the notice stays visible during rounds.
+- **Off (default):** Pokémon questions never appear in normal play, including Surprise Me, and never in Minecraft mode. Each mode loads only its own question file.
+- **Theme:** `body.pk` in `css/styles.css`: bright blue / yellow palette, round bouncy shapes, original styling, text pairs at >= 4.5:1.
+- **Pictures:** emoji plus our own generic `pk:` icons in `js/orbs.js` (orb, spark, flame, drop, leaf, star, egg, paw). They are NOT Pokémon artwork: no Poké Ball, no creature likenesses.
+- The mode is saved in preferences like the Minecraft mode.
+
+### 4.5 Third-Party Brands and Copyright (Minecraft and Pokémon)
+Pokémon follows the same rules as Minecraft below: its names, logos, artwork, sprites, sounds and characters belong to Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company. No official assets, no Poké Ball or creature drawings, facts in our own words (never copied Pokédex or game text), names only to say what a question is about, never in the app title, domain or logo, and the unofficial fan-quiz notice stays on the setup screen, during rounds and in Credits in every language. Nintendo and The Pokémon Company actively enforce their rights, so this mode needs a fresh trademark check before any promotion or monetization.
+
+The Minecraft rules:
 Minecraft, its name, logo, textures, sprites, characters and sounds belong to Mojang Studios / Microsoft. To avoid copyright and trademark problems:
 - **No Minecraft assets.** No official icons, textures, block or item sprites, logos, screenshots, fonts, sounds, or likenesses of characters (for example the Creeper face or the default player skins). Pictures for this topic are standard emoji and our own generic `cube:` drawings only. Do not trace or recreate Minecraft textures pixel by pixel.
 - **Facts only.** Questions state facts about the game in our own words. The name "Minecraft" and mob/block names are used only to say what the questions are about, never as the name of this app, its domain, or its logo.
@@ -210,7 +222,7 @@ A build-time/CI script (e.g. Node) validates all question files: schema, three s
 ### 4.4 Starter Content
 Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved`, has a picture per statement, and is available in English and Chinese.
 
-Current state: 1,100 questions, exactly 100 for each of the 11 active topics (including Minecraft, which is served only in Minecraft mode). Per age group a topic has roughly 21 to 26 questions, so every topic/age combination meets the 10 target. The topics geography, history, sports and technology are still empty and hidden. All questions were written by an AI assistant and passed one independent AI fact-check pass; they still need a human fact-check and native-speaker review of the Chinese and Norwegian text.
+Current state: 1,200 questions, exactly 100 for each of the 12 active topics (Minecraft and Pokémon are each served only in their own mode). Per age group a topic has roughly 21 to 26 questions, so every topic/age combination meets the 10 target. The topics geography, history, sports and technology are still empty and hidden. All questions were written by an AI assistant and passed one independent AI fact-check pass; they still need a human fact-check and native-speaker review of the Chinese and Norwegian text.
 
 Content is authored in bulk files under `scripts/content-src/<topic>.json` (see docs/content-authoring-brief.md) and merged by `scripts/author-content.mjs`.
 

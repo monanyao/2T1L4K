@@ -8,7 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(join(root, p), 'utf8').replace(/\r\n/g, '\n');
 
 // Dependency order. Modules are single-scope concatenated, so names must not clash.
-const order = ['data', 'flags', 'blocks', 'pictures', 'game', 'storage', 'i18n', 'logo', 'app'];
+const order = ['data', 'flags', 'blocks', 'orbs', 'pictures', 'game', 'storage', 'i18n', 'logo', 'app'];
 const code = order.map((m) => {
   const src = read(`js/${m}.js`)
     .split('\n')

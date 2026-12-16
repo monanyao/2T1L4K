@@ -23,6 +23,11 @@
 - For "where food comes from" questions, keep animal-sourced facts matter-of-fact and gentle for young ages.
 - Use countries only for well-documented origins. Origins of dishes are often disputed: pick claims that are clearly documented, or rephrase as "famous in" rather than "invented in".
 
+## Pokémon mode
+- Same rules as Minecraft below: facts in our own words, no official artwork, no Poké Ball or creature drawings (only emoji and `pk:` icons from js/orbs.js), no copied Pokédex text, and the unofficial notice (not affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company) on the setup screen, during rounds and in Credits.
+- Pokémon faint, they never die; no fighting-to-hurt wording. Avoid facts that change with new games.
+- Nintendo and The Pokémon Company enforce their IP: recheck their current fan-content rules before promoting or monetizing.
+
 ## Minecraft and other brands
 - Questions are facts in our own words about the game. Never use official artwork, textures, logos, sounds, screenshots or character likenesses; pictures are emoji or our own `cube:` drawings.
 - Keep it unofficial: the notice that the quiz is not affiliated with Mojang or Microsoft must stay on the setup screen and Credits page.

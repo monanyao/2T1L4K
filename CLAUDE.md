@@ -27,6 +27,10 @@ index.html works from file:// via offline/bundle.js (generated, do not edit). Af
 - The "Minecraft mode" button is visible only on the setup screen.
 - Minecraft is a mode (state.mode, toggle button), not a normal topic: normal mode never serves topic `minecraft` and Minecraft mode serves only it (filterByMode in js/game.js). Theme is `body.mc` in css/styles.css. Keep every text pair at >= 4.5:1 contrast when changing colors.
 
+## Pokémon mode
+- Same pattern as Minecraft mode: a mode (state.mode === 'pokemon', MODES table in js/app.js, MODE_TOPICS in js/game.js), topic `pokemon`, theme `body.pk`, never in normal play or Minecraft mode. To add another mode, add it to MODES and MODE_TOPICS, a topic, a theme class, i18n keys and a notice.
+- IP: no Pokémon artwork, no Poké Ball or creature drawings, no copied Pokédex text. Use emoji and our own `pk:` icons (js/orbs.js). Keep the unofficial notice (unofficialNoticePk, creditsBody) in every language. Pokémon faint, never die.
+
 ## Third-party IP (Minecraft)
 - Never add Minecraft (or any game) icons, textures, sprites, logos, screenshots, fonts, sounds, or character likenesses. Use emoji and our own generic `cube:` drawings (js/blocks.js). Do not trace or recreate game textures. See specs §4.5.
 - Mention Minecraft only as a topic name and in facts. Keep the unofficial-fan-quiz notice (i18n key unofficialNotice, plus creditsBody) in every language. Do not use the name in the app title, domain or logo.

@@ -197,7 +197,8 @@ const add = (topic, ageGroup, difficulty, statements, lieIndex, explanation, zhS
 for (const row of [...rows, ...foodRows, ...minecraftRows]) add(...row);
 // Bulk questions written in scripts/content-src/<topic>.json (see docs/content-authoring-brief.md).
 let rowCount = rows.length + foodRows.length + minecraftRows.length;
-for (const topic of Object.keys(byTopic)) {
+const bulkTopics = new Set([...Object.keys(byTopic), 'pokemon']);
+for (const topic of bulkTopics) {
   const src = join(root, 'scripts', 'content-src', topic + '.json');
   if (!existsSync(src)) continue;
   for (const q of JSON.parse(readFileSync(src, 'utf8'))) {

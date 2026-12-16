@@ -144,5 +144,15 @@
       "zh-Hans": "Minecraft（我的世界）"
     },
     "file": "minecraft.json"
+  },
+  {
+    "id": "pokemon",
+    "emoji": "⚡",
+    "label": {
+      "en": "Pokémon",
+      "nb": "Pokémon",
+      "zh-Hans": "宝可梦"
+    },
+    "file": "pokemon.json"
   }
 ]

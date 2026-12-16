@@ -1,4 +1,4 @@
-import { getEligible, pickNext, shuffleStatements, topicsWithQuestions, filterByMode, MINECRAFT_TOPIC } from './game.js';
+import { getEligible, pickNext, shuffleStatements, topicsWithQuestions, filterByMode, modeOfTopic } from './game.js';
 import { loadPrefs, savePrefs, clearPrefs } from './storage.js';
 import { loadJson } from './data.js';
 import { pictureElement } from './pictures.js';
@@ -15,7 +15,7 @@ const state = {
   topics: [],
   questions: [],
   lang: 'en',
-  mode: 'normal', // normal | minecraft
+  mode: 'normal', // normal | minecraft | pokemon
   age: null,
   setupStep: 'age', // age | topics (normal mode)
   topicIds: [], // empty = surprise me (all topics)
@@ -64,21 +64,27 @@ function pool() {
   return filterByMode(state.questions, state.mode);
 }
 
-/* ---------- Minecraft mode (top-left button) ---------- */
+/* ---------- Special modes (top-left buttons): Minecraft, Pokémon ---------- */
+// Each mode has its own theme class on <body>, texts, icon and unofficial-fan-quiz notice.
+const MODES = {
+  minecraft: { cls: 'mc', label: 'mcModeLabel', tagline: 'mcTagline', all: 'mcAllAbout', notice: 'unofficialNotice', icon: 'cube:grass' },
+  pokemon: { cls: 'pk', label: 'pkModeLabel', tagline: 'pkTagline', all: 'pkAllAbout', notice: 'unofficialNoticePk', icon: 'pk:orb' },
+};
+
 function applyMode() {
-  document.body.classList.toggle('mc', state.mode === 'minecraft');
+  for (const [id, m] of Object.entries(MODES)) document.body.classList.toggle(m.cls, state.mode === id);
 }
 
 function renderModeButton() {
-  const on = state.mode === 'minecraft';
   modeBar.replaceChildren(
-    el('button', {
-      type: 'button',
-      class: 'mode-btn',
-      'aria-pressed': String(on),
-      'aria-label': t('mcModeLabel'),
-      onclick: toggleMode,
-    }, pictureElement('cube:grass'), el('span', { text: t('mcModeLabel') })),
+    ...Object.entries(MODES).map(([id, m]) =>
+      el('button', {
+        type: 'button',
+        class: 'mode-btn mode-' + m.cls,
+        'aria-pressed': String(state.mode === id),
+        'aria-label': t(m.label),
+        onclick: () => toggleMode(id),
+      }, pictureElement(m.icon), el('span', { text: t(m.label) }))),
   );
 }
 
@@ -119,8 +125,8 @@ function onLogoClick() {
   dialog.showModal();
 }
 
-async function toggleMode() {
-  const next = state.mode === 'minecraft' ? 'normal' : 'minecraft';
+async function toggleMode(target) {
+  const next = state.mode === target ? 'normal' : target;
   try {
     await ensureQuestions(next);
   } catch (err) {
@@ -202,8 +208,8 @@ function render(moveFocus = true) {
   modeBar.hidden = state.screen !== 'setup';
   const screens = { setup: renderSetup, round: renderRound, reveal: renderReveal, credits: renderCredits, end: renderEnd };
   screens[state.screen]();
-  if (state.mode === 'minecraft' && (state.screen === 'round' || state.screen === 'reveal')) {
-    show(el('p', { class: 'disclaimer', text: t('unofficialNotice') }));
+  if (MODES[state.mode] && (state.screen === 'round' || state.screen === 'reveal')) {
+    show(el('p', { class: 'disclaimer', text: t(MODES[state.mode].notice) }));
   }
   fit();
   if (moveFocus) focusHeading();
@@ -219,7 +225,8 @@ function startGame() {
 
 // Setup is two short steps in normal mode (age, then topics) so each fits on a phone screen without scrolling.
 function renderSetup() {
-  const mc = state.mode === 'minecraft';
+  const cfg = MODES[state.mode];
+  const mc = Boolean(cfg);
   const onTopics = !mc && state.age && state.setupStep === 'topics';
   const ageGroup = state.ageGroups.find((a) => a.id === state.age);
   const notice = state.notice ? el('p', { class: 'notice', role: 'status', text: state.notice }) : null;
@@ -275,14 +282,14 @@ function renderSetup() {
 
   show(
     el('h1', { 'data-focus': true, text: t('appTitle') }),
-    mc ? el('p', { class: 'mode-banner' }, pictureElement('cube:grass'), t('mcModeLabel')) : null,
-    el('p', { class: 'lead optional', text: mc ? t('mcTagline') : t('tagline') }),
+    mc ? el('p', { class: 'mode-banner' }, pictureElement(cfg.icon), t(cfg.label)) : null,
+    el('p', { class: 'lead optional', text: mc ? t(cfg.tagline) : t('tagline') }),
     notice,
     el('section', { class: 'grow', 'aria-labelledby': 'age-h' },
       el('h2', { id: 'age-h', text: t('chooseAge') }),
       el('div', { class: 'choices ages' }, ...ageButtons)),
-    mc ? el('p', { class: 'hint optional', text: t('mcAllAbout') }) : null,
-    mc ? el('p', { class: 'disclaimer', text: t('unofficialNotice') }) : null,
+    mc ? el('p', { class: 'hint optional', text: t(cfg.all) }) : null,
+    mc ? el('p', { class: 'disclaimer', text: t(cfg.notice) }) : null,
     mc ? playButton : null,
     footer(),
   );
@@ -421,10 +428,10 @@ async function load() {
   state.topics = topics;
 }
 
-// Question files are loaded per mode, so normal play never downloads the Minecraft questions and vice versa.
+// Question files are loaded per mode, so normal play never downloads the Minecraft or Pokémon questions and each mode downloads only its own.
 const loadedFiles = new Set();
 async function ensureQuestions(mode) {
-  const files = state.topics.filter((tp) => tp.file && !loadedFiles.has(tp.file) && (tp.id === MINECRAFT_TOPIC) === (mode === 'minecraft'));
+  const files = state.topics.filter((tp) => tp.file && !loadedFiles.has(tp.file) && modeOfTopic(tp.id) === mode);
   const lists = await Promise.all(files.map((tp) => loadJson(`data/questions/${tp.file}`)));
   files.forEach((tp) => loadedFiles.add(tp.file));
   state.questions.push(...lists.flat().filter((q) => q.reviewStatus === 'approved'));
@@ -450,7 +457,7 @@ async function start() {
     renderLangBar();
     renderLogo();
     await load();
-    state.mode = prefs.mode === 'minecraft' ? 'minecraft' : 'normal';
+    state.mode = MODES[prefs.mode] ? prefs.mode : 'normal';
     await ensureQuestions(state.mode);
     applyMode();
     renderModeButton();

@@ -276,3 +276,66 @@ body { height: 100dvh; display: flex; flex-direction: column; overflow: hidden; 
 /* Minecraft theme for the new pieces */
 body.mc .age-chip { color: #fff; }
 body.mc .choices.ages .choice[aria-pressed="false"] { box-shadow: 0 4px 0 #1c1c1c; }
+
+/* ---------- Pokémon mode theme ----------
+   Bright blue / yellow palette with round, bouncy shapes. Original styling only: no game artwork,
+   logo or font. All text pairs are chosen for >= 4.5:1 contrast. */
+.pk-icon { height: 2.25rem; width: 2.25rem; display: block; }
+.mode-btn .pk-icon { height: 1.5rem; width: 1.5rem; }
+.mode-banner .pk-icon { height: 2rem; width: 2rem; }
+.mode-pk { border-color: #3b4cca; color: #1b2a6b; }
+.mode-pk[aria-pressed="true"] { background: #ffcb05; color: #1b2a6b; border-color: #1b2a6b; }
+body.pk {
+  --bg: #fff6c2; --card: #ffffff; --text: #1b2a6b; --muted: #333f80;
+  --primary: #3b4cca; --primary-dark: #1b2a6b; --border: #3b4cca; --focus: #d6249f; --radius: 22px;
+  background-color: #fff6c2;
+  background-image: radial-gradient(rgba(59,76,202,.08) 3px, transparent 3px);
+  background-size: 28px 28px;
+  color: var(--text);
+}
+body.pk h1 { color: #1b2a6b; text-shadow: 0 2px 0 #ffcb05; }
+body.pk .lang-btn, body.pk .mode-btn { background: #fff; color: #1b2a6b; border: 3px solid #3b4cca; border-radius: 999px; box-shadow: 0 3px 0 #1b2a6b; }
+body.pk .lang-btn[aria-pressed="true"] { background: #3b4cca; color: #fff; }
+body.pk .mode-btn[aria-pressed="true"] { background: #ffcb05; color: #1b2a6b; border-color: #1b2a6b; }
+body.pk .choice { background: #fff; color: #1b2a6b; border: 3px solid #3b4cca; box-shadow: 0 4px 0 #1b2a6b; }
+body.pk .choice[aria-pressed="true"] { background: #ffcb05; color: #1b2a6b; border-color: #1b2a6b; box-shadow: 0 4px 0 #1b2a6b; }
+body.pk .choice[aria-pressed="true"]::after { color: #1b2a6b; }
+body.pk .primary { background: #3b4cca; color: #fff; border: 3px solid #1b2a6b; box-shadow: 0 5px 0 #1b2a6b; font-weight: 800; }
+body.pk .primary:hover:not(:disabled) { background: #4a5ce0; }
+body.pk .secondary { background: #fff; color: #1b2a6b; border: 3px solid #3b4cca; box-shadow: 0 4px 0 #1b2a6b; }
+body.pk .link { color: #1b2a6b; text-decoration: underline; }
+body.pk .statement { background: #fff; color: #1b2a6b; border: 3px solid #3b4cca; box-shadow: 0 4px 0 #1b2a6b; }
+body.pk button.statement:hover { background: #fff0a0; border-color: #1b2a6b; }
+body.pk .letter { background: #3b4cca; color: #fff; }
+body.pk .revealed.is-true { background: #dcf5e0; border-color: #1d7a34; }
+body.pk .revealed.is-lie { background: #ffe3e3; border-color: #b3261e; border-style: dashed; }
+body.pk .revealed.picked { box-shadow: 0 0 0 3px #ffcb05, 0 4px 0 #1b2a6b; }
+body.pk .tag { background: #1b2a6b; }
+body.pk .tag.true { color: #a8f0b4; }
+body.pk .tag.lie { color: #ffc2c2; }
+body.pk .tag.pick { color: #ffe066; }
+body.pk .result { background: #ffcb05; color: #1b2a6b; border: 3px solid #1b2a6b; }
+body.pk .why { background: #fff; border: 3px solid #ffcb05; color: #1b2a6b; }
+body.pk .notice { background: #fff; border-color: #3b4cca; color: #1b2a6b; }
+body.pk .age-chip { color: #1b2a6b; }
+body.pk .confirm { background: #fff; color: #1b2a6b; border: 3px solid #3b4cca; border-radius: 22px; }
+body.pk .logo-btn { border-radius: 50%; }
+.mode-bar { display: flex; gap: .5rem; flex-wrap: wrap; }
+
+/* Two mode buttons make the header taller on narrow phones: compact them and, in the last shrink step, use three topic columns */
+@media (max-width: 30rem) {
+  .mode-btn { font-size: .8rem; padding: 0 .5rem 0 .375rem; gap: .3rem; min-height: 2.5rem; }
+  .mode-bar { gap: .375rem; }
+  .top-left { gap: .375rem; }
+}
+.app.tighter .choices.topics { grid-template-columns: repeat(3, 1fr); }
+.app.tighter .choices.topics .choice { flex-direction: column; justify-content: center; text-align: center; gap: .1em; padding: .15em .25em; min-height: 2.75rem; font-size: .85em; }
+.app.tighter .choices.topics .choice::after { margin: 0; }
+/* Last-resort squeeze for very short screens (320x568) */
+.app.tighter { gap: .25em; padding-bottom: .4rem; }
+.app.tighter h1 { font-size: 1.15em; }
+.app.tighter .choices.topics { gap: .3em; }
+.app.tighter .choices.topics .choice { min-height: 2.4rem; }
+.app.tighter .primary { min-height: 2.75rem; }
+.app.tighter .link { min-height: 2.25rem; }
+.app.tighter .choices.topics .choice { min-height: 2.1rem; font-size: .8em; }

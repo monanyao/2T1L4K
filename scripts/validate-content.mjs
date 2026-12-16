@@ -4,6 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FLAGS } from '../js/flags.js';
 import { BLOCKS } from '../js/blocks.js';
+import { PK_ICONS } from '../js/orbs.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -75,6 +76,7 @@ for (const f of files) {
       for (const p of q.images) for (const tok of p.split(/\s+/)) {
         if (tok.startsWith('flag:') && !FLAGS[tok.slice(5)]) err(`${w}: unknown flag "${tok}"`);
         if (tok.startsWith('cube:') && !BLOCKS[tok.slice(5)]) err(`${w}: unknown cube "${tok}"`);
+        if (tok.startsWith('pk:') && !PK_ICONS[tok.slice(3)]) err(`${w}: unknown pk icon "${tok}"`);
       }
     }
     if (q.categories !== undefined) {

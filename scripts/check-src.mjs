@@ -5,10 +5,12 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FLAGS } from '../js/flags.js';
 import { BLOCKS } from '../js/blocks.js';
+import { PK_ICONS } from '../js/orbs.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const topic = process.argv[2];
-if (!topic) { console.error('usage: node scripts/check-src.mjs <topic>'); process.exit(2); }
+const arg = process.argv[2];
+const topic = (arg || '').replace(/-[ab]$/, ''); // pokemon-a / pokemon-b are halves of one topic
+if (!arg) { console.error('usage: node scripts/check-src.mjs <topic>'); process.exit(2); }
 
 // How many NEW questions each age group needs per topic (existing ones already counted).
 const TARGETS = {
@@ -23,6 +25,8 @@ const TARGETS = {
   'sweet-treats': { '4-6': 23, '7-9': 23, '10-12': 23, '13+': 23 },
   'food-origins': { '4-6': 22, '7-9': 22, '10-12': 22, '13+': 23 },
   minecraft: { '4-6': 23, '7-9': 21, '10-12': 21, '13+': 23 },
+  'pokemon-a': { '4-6': 25, '7-9': 25, '10-12': 0, '13+': 0 },
+  'pokemon-b': { '4-6': 0, '7-9': 0, '10-12': 25, '13+': 25 },
 };
 const FOOD = new Set(['amazing-fruits', 'wonderful-vegetables', 'food-world', 'sweet-treats', 'food-origins']);
 const MAX_S = { '4-6': 60, '7-9': 90, '10-12': 130, '13+': 170 };
@@ -31,7 +35,7 @@ const CATS = new Set(JSON.parse(readFileSync(join(root, 'data/categories.json'),
 const BLOCK = /\b(kill(s|ed|ing)?|murder\w*|death|dead|die[sd]?|gun|weapon|war|sex\w*|drug\w*|alcohol|beer|wine|gambl\w*|suicide|terror\w*|rape|naked|cigarette\w*|smok\w+)\b/i;
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
-const file = join(root, 'scripts/content-src', `${topic}.json`);
+const file = join(root, 'scripts/content-src', `${arg}.json`);
 if (!existsSync(file)) { console.error('missing', file); process.exit(1); }
 let list;
 try { list = JSON.parse(readFileSync(file, 'utf8')); } catch (e) { console.error('invalid JSON:', e.message); process.exit(1); }
@@ -68,6 +72,7 @@ list.forEach((q, i) => {
   if (arr3(q.img, 'img')) q.img.forEach((p) => p.split(/\s+/).forEach((tok) => {
     if (tok.startsWith('flag:')) { if (!(topic === 'food-world') || !FLAGS[tok.slice(5)]) e(i, `flag not allowed here: ${tok}`); }
     else if (tok.startsWith('cube:')) { if (topic !== 'minecraft' || !BLOCKS[tok.slice(5)]) e(i, `cube not allowed here: ${tok}`); }
+    else if (tok.startsWith('pk:')) { if (topic !== 'pokemon' || !PK_ICONS[tok.slice(3)]) e(i, `pk icon not allowed here: ${tok}`); }
   }));
   if (FOOD.has(topic)) {
     if (!Array.isArray(q.cats) || !q.cats.length || !q.cats.every((c) => CATS.has(c))) e(i, `cats required, valid ids only: ${JSON.stringify(q.cats)}`);
@@ -75,9 +80,9 @@ list.forEach((q, i) => {
   if (arr3(q.s, 's') && arr3(q.zh, 'zh') && q.s.some((s, j) => s === q.zh[j])) e(i, 'Chinese equals English');
   if (arr3(q.s, 's') && arr3(q.nb, 'nb') && q.s.some((s, j) => s === q.nb[j] && s.length > 12)) e(i, 'Norwegian equals English');
 });
-const want = TARGETS[topic];
+const want = TARGETS[arg];
 if (!want) { console.error('unknown topic', topic); process.exit(2); }
 for (const a of Object.keys(want)) if (counts[a] !== want[a]) errors.push(`age ${a}: have ${counts[a]}, need ${want[a]}`);
 if (Math.max(...lies) > list.length * 0.45) errors.push(`lie positions unbalanced: ${lies}`);
 if (errors.length) { console.error(errors.slice(0, 60).join('\n')); console.error(`\n${errors.length} problem(s). counts=${JSON.stringify(counts)} lie positions=${lies}`); process.exit(1); }
-console.log(`OK ${topic}: ${list.length} questions, counts=${JSON.stringify(counts)}, lie positions=${lies}`);
+console.log(`OK ${arg}: ${list.length} questions, counts=${JSON.stringify(counts)}, lie positions=${lies}`);

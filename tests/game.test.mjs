@@ -54,8 +54,9 @@ test('every flag has a name and drawable shapes', () => {
 });
 
 import { filterByMode } from '../js/game.js';
-test('minecraft mode plays only minecraft questions, normal mode never does', () => {
-  const all = [mk('a', 'minecraft', '7-9'), mk('b', 'animals', '7-9'), mk('c', 'space', '7-9')];
+test('each special mode plays only its own questions, normal mode never includes them', () => {
+  const all = [mk('a', 'minecraft', '7-9'), mk('b', 'animals', '7-9'), mk('c', 'space', '7-9'), mk('d', 'pokemon', '7-9')];
   assert.deepEqual(filterByMode(all, 'minecraft').map((q) => q.id), ['a']);
+  assert.deepEqual(filterByMode(all, 'pokemon').map((q) => q.id), ['d']);
   assert.deepEqual(filterByMode(all, 'normal').map((q) => q.id), ['b', 'c']);
 });

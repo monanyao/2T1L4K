@@ -162,6 +162,7 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [x] Make Minecraft a dedicated mode: toggle button, Minecraft-only questions (excluded from normal play), Minecraft-style theme (`body.mc`), mode saved in preferences (specs §3.7.1).
 - [x] Grow the Minecraft topic to 100 questions (served only in Minecraft mode, never in Surprise me). [ ] Still needs a Minecraft-savvy person to fact-check it (versions change; tag facts with the game version if needed).
 - [x] No-scroll phone layout: two-step setup, flex-fill screens, `fit()` shrinking, lazy loading of question files per mode.
+- [x] Add Pokémon mode (specs 3.7.3): isolated like Minecraft mode, 100 questions, `body.pk` blue/yellow theme, own generic `pk:` icons (js/orbs.js), unofficial notice; modes generalized via MODES in js/app.js and MODE_TOPICS in js/game.js. [ ] Needs a Pokémon-savvy person to fact-check it.
 - [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
 
 ## Dependencies and Order
@@ -178,6 +179,7 @@ Phase 6 can start as soon as the schema is fixed (end of Phase 1) and runs along
 | Incorrect or ambiguous facts reach kids | Source required in review, second reviewer, validator checks structure |
 | Imported trivia is not kid-safe or is too hard | Draft-only import, age-appropriateness checklist and blocklist, human `approved` gate, parent/teacher spot-check |
 | License or attribution breach (CC BY-SA / non-commercial terms, copied Bright Sprouts text) | Verify terms first, record in `docs/sources.md`, Credits page, never copy Bright Sprouts text |
+| Pokémon trademark/copyright claim (strictly enforced) | No official assets or creature/ball drawings, own icons + emoji, facts in own words, unofficial notice everywhere, non-commercial; recheck before promoting |
 | Minecraft trademark/copyright claim | No official assets (emoji + own cubes only), facts in our own words, unofficial disclaimer, non-commercial, recheck Mojang's guidelines before any promotion |
 | Poor or inconsistent Chinese translation | Native-speaker review, re-check true/false after translating, drop wordplay-dependent questions |
 | Translation doubles content workload | Validator makes it visible early; ship fewer questions rather than untranslated ones |
