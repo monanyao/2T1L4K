@@ -27,8 +27,11 @@ Edit `scripts/author-content.mjs` (general topics) or `scripts/content-food.mjs`
 
 Every statement needs a picture (`images`: emoji, `flag:xx` and/or `cube:name`). Flags live in `js/flags.js`. Food questions also need `categories` from `data/categories.json`.
 
-## Minecraft topic and trademarks
-The Minecraft topic is an **unofficial fan quiz**, not affiliated with, made, approved or sponsored by Mojang Studios or Microsoft. Minecraft is their trademark. The project contains no Minecraft artwork, textures, logos, sounds or characters: pictures are standard emoji and original generic cube drawings (`js/blocks.js`). See specs §4.5 before changing this topic.
+## Minecraft mode and trademarks
+Tap the **Minecraft** button in the top-left corner to switch to Minecraft mode (Minecraft-only questions and a stone/dirt/grass theme). Tap it again to go back.
+
+
+The Minecraft mode is an **unofficial fan quiz**, not affiliated with, made, approved or sponsored by Mojang Studios or Microsoft. Minecraft is their trademark. The project contains no Minecraft artwork, textures, logos, sounds or characters: pictures are standard emoji and original generic cube drawings (`js/blocks.js`). See specs §4.5 before changing this topic.
 
 ## Deploy
 Pushing to `main` runs `.github/workflows/pages.yml`, which validates content, runs tests, and publishes to GitHub Pages. In the repo settings, set Pages source to **GitHub Actions**. All paths are relative so it works under `/2T1L4K/`.

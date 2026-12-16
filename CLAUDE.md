@@ -21,6 +21,9 @@ If these documents conflict, intent > specs > plan. Flag the conflict rather tha
 ## Offline bundle
 index.html works from file:// via offline/bundle.js (generated, do not edit). After any change to js/ or data/ run `node scripts/build-offline.mjs` and commit the result; CI fails if it is stale. Keep modules bundle-safe: single-line imports, unique top-level names across js/*.js, load JSON only through js/data.js (never raw fetch).
 
+## Minecraft mode
+- Minecraft is a mode (state.mode, top-left button), not a normal topic: normal mode never serves topic `minecraft` and Minecraft mode serves only it (filterByMode in js/game.js). Theme is `body.mc` in css/styles.css. Keep every text pair at >= 4.5:1 contrast when changing colors.
+
 ## Third-party IP (Minecraft)
 - Never add Minecraft (or any game) icons, textures, sprites, logos, screenshots, fonts, sounds, or character likenesses. Use emoji and our own generic `cube:` drawings (js/blocks.js). Do not trace or recreate game textures. See specs §4.5.
 - Mention Minecraft only as a topic name and in facts. Keep the unofficial-fan-quiz notice (i18n key unofficialNotice, plus creditsBody) in every language. Do not use the name in the app title, domain or logo.

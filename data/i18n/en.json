@@ -33,5 +33,8 @@
   "reset": "Reset saved settings",
   "resetDone": "Saved settings cleared.",
   "adultTip": "Grown-up tip: read the three statements aloud and talk about the answer together.",
-  "unofficialNotice": "Unofficial fan quiz: not affiliated with Mojang or Microsoft."
+  "unofficialNotice": "Unofficial fan quiz: not affiliated with Mojang or Microsoft.",
+  "mcModeLabel": "Minecraft mode",
+  "mcTagline": "Minecraft mode: pick an age and spot the lie about blocks, mobs and more!",
+  "mcAllAbout": "Every question in this mode is about Minecraft."
 }

@@ -35,7 +35,7 @@ Animals & Nature, Space & Planets, Dinosaurs & Prehistoric Life, Science & Inven
 
 Food-themed topics (added after the first draft): **Amazing Fruits**, **Wonderful Vegetables**, **Food Around the World** (statements about countries show the country's flag), **Sweet Treats**, and **Where Food Comes From**.
 
-Also: **Minecraft**, a fan-quiz topic about the game (mobs, blocks, crafting, dimensions, history). It is unofficial, so see 4.5 for the rules that keep it clear of copyright and trademark problems.
+Also: **Minecraft**, available only in Minecraft mode (3.7.1), a fan-quiz about the game (mobs, blocks, crafting, dimensions, history). It is unofficial, so see 4.5 for the rules that keep it clear of copyright and trademark problems.
 
 Content categories (tags on questions, `data/categories.json`), used to make sure the food and plant subject areas are covered: Fruits, Vegetables, Grains & Cereals, Beans & Legumes, Nuts & Seeds, Meat, Fish & Seafood, Dairy Products, Eggs, Herbs & Spices, Mushrooms & Fungi, Oils & Fats, Sweeteners, Seasonings & Condiments, Beverages, Cuisines, Food Dishes, and Plants. A question can carry several categories. Categories are not shown to players; validation reports coverage per category.
 
@@ -78,6 +78,14 @@ Localization is **in MVP scope** (promoted from post-MVP).
 - `<html lang>` is updated on every switch so assistive technology pronounces text correctly.
 - If a translation is missing, fall back to English (flagged in development). Approved questions must always have a Chinese and a Norwegian translation (enforced by validation). Age-group, topic and category labels are also translated into all languages.
 - Typography uses a system font stack that includes CJK fonts with no web fonts; layouts must not clip or overflow in either language.
+
+### 3.7.1 Minecraft Mode
+Minecraft is a dedicated **mode**, not an ordinary topic.
+- A **Minecraft button** (own cube icon plus the word "Minecraft", with a check mark when on) sits in the **top-left corner** of every screen, opposite the language buttons. It is a toggle (`aria-pressed`), keyboard-operable, with a translated accessible name ("Minecraft mode").
+- **On:** only Minecraft questions are played. The topic chooser is replaced by a note that every question is about Minecraft; the player still picks an age. A mode banner is shown, and the unofficial fan-quiz notice appears on the setup, round and reveal screens.
+- **Off (default):** Minecraft questions never appear, including in Surprise Me.
+- Switching modes returns to setup and clears the topic selection and the seen-question list. The mode is saved with the other preferences and cleared by Reset.
+- **Theme:** Minecraft mode uses an earthy stone-grey / dirt-brown / grass-green palette with square, chunky, hard-shadow shapes and a subtle block-grid background (`body.mc` in `css/styles.css`). It is original styling: no game textures, logo or font. Every text/background pair keeps at least 4.5:1 contrast, correctness is still shown by text and icon, and `prefers-reduced-motion` is respected.
 
 ### 3.8 Post-MVP (not in first release)
 Score/streaks (non-punitive), 5/10-round modes, favorites, read-aloud (Web Speech API), PWA/offline, additional languages (including Traditional Chinese, pinyin and Nynorsk), animations/sound (respecting preferences), parent mode.
@@ -279,7 +287,8 @@ Browsers block ES modules and `fetch` on `file://` pages. So the page also works
 - [ ] No data collected; preferences (if saved) are resettable.
 - [ ] Meets accessibility requirements in §5.1.
 - [ ] Each statement is shown with a picture; statements naming a country show its flag, on every platform.
-- [ ] The Minecraft topic is playable with no Minecraft artwork, and the unofficial-fan-quiz notice is shown on the setup screen and Credits page in every language.
+- [ ] A top-left Minecraft button toggles Minecraft mode: only Minecraft questions are played, the Minecraft theme is applied, normal mode never shows Minecraft questions, and the choice is remembered.
+- [ ] Minecraft mode uses no Minecraft artwork, and the unofficial-fan-quiz notice is shown on the setup screen and Credits page in every language.
 - [ ] Food topics (Amazing Fruits, Wonderful Vegetables, Food Around the World, Sweet Treats, Where Food Comes From) are playable, and every food/plant category has questions.
 - [ ] The game can be played fully in English, Simplified Chinese or Norwegian, switchable at any time, with the choice remembered.
 - [ ] Only `approved`, age-appropriate questions with Chinese translations are served; imported content is attributed on a Credits page.

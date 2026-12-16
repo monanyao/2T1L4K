@@ -1,4 +1,4 @@
-import { getEligible, pickNext, shuffleStatements, topicsWithQuestions } from './game.js';
+import { getEligible, pickNext, shuffleStatements, topicsWithQuestions, filterByMode } from './game.js';
 import { loadPrefs, savePrefs, clearPrefs } from './storage.js';
 import { loadJson } from './data.js';
 import { pictureElement } from './pictures.js';
@@ -6,12 +6,14 @@ import { LANGS, loadI18n, detectLang, setLang, t, pick, localizeQuestion } from 
 
 const app = document.getElementById('app');
 const langBar = document.getElementById('lang-bar');
+const modeBar = document.getElementById('mode-bar');
 
 const state = {
   ageGroups: [],
   topics: [],
   questions: [],
   lang: 'en',
+  mode: 'normal', // normal | minecraft
   age: null,
   topicIds: [], // empty = surprise me (all topics)
   screen: 'setup', // setup | round | reveal | credits | end
@@ -51,7 +53,43 @@ function focusHeading() {
 
 /* ---------- Persistence ---------- */
 function persist() {
-  savePrefs({ lang: state.lang, age: state.age, topicIds: state.topicIds });
+  savePrefs({ lang: state.lang, age: state.age, topicIds: state.topicIds, mode: state.mode });
+}
+
+// Questions available in the current mode.
+function pool() {
+  return filterByMode(state.questions, state.mode);
+}
+
+/* ---------- Minecraft mode (top-left button) ---------- */
+function applyMode() {
+  document.body.classList.toggle('mc', state.mode === 'minecraft');
+}
+
+function renderModeButton() {
+  const on = state.mode === 'minecraft';
+  modeBar.replaceChildren(
+    el('button', {
+      type: 'button',
+      class: 'mode-btn',
+      'aria-pressed': String(on),
+      'aria-label': t('mcModeLabel'),
+      onclick: toggleMode,
+    }, pictureElement('cube:grass'), el('span', { text: 'Minecraft' })),
+  );
+}
+
+function toggleMode() {
+  state.mode = state.mode === 'minecraft' ? 'normal' : 'minecraft';
+  state.topicIds = [];
+  state.seen = new Set();
+  state.current = null;
+  state.notice = '';
+  state.screen = 'setup';
+  persist();
+  applyMode();
+  renderModeButton();
+  render();
 }
 
 /* ---------- Language bar ---------- */
@@ -76,6 +114,7 @@ function switchLang(id) {
   persist();
   document.title = t('appTitle');
   renderLangBar();
+  renderModeButton();
   render(false);
 }
 
@@ -84,11 +123,15 @@ function render(moveFocus = true) {
   app.replaceChildren();
   const screens = { setup: renderSetup, round: renderRound, reveal: renderReveal, credits: renderCredits, end: renderEnd };
   screens[state.screen]();
+  if (state.mode === 'minecraft' && (state.screen === 'round' || state.screen === 'reveal')) {
+    show(el('p', { class: 'disclaimer', text: t('unofficialNotice') }));
+  }
   if (moveFocus) focusHeading();
 }
 
 function renderSetup() {
-  const available = state.age ? topicsWithQuestions(state.questions, state.age) : new Set();
+  const mc = state.mode === 'minecraft';
+  const available = state.age ? topicsWithQuestions(pool(), state.age) : new Set();
   const visibleTopics = state.topics.filter((tp) => available.has(tp.id));
 
   const ageButtons = state.ageGroups.map((ag) =>
@@ -98,7 +141,7 @@ function renderSetup() {
       'aria-pressed': String(state.age === ag.id),
       onclick: () => {
         state.age = ag.id;
-        const valid = new Set(topicsWithQuestions(state.questions, ag.id));
+        const valid = new Set(topicsWithQuestions(pool(), ag.id));
         state.topicIds = state.topicIds.filter((id) => valid.has(id));
         persist();
         render(false);
@@ -134,18 +177,21 @@ function renderSetup() {
 
   show(
     el('h1', { 'data-focus': true, text: t('appTitle') }),
-    el('p', { class: 'lead', text: t('tagline') }),
+    mc ? el('p', { class: 'mode-banner' }, pictureElement('cube:grass'), t('mcModeLabel')) : null,
+    el('p', { class: 'lead', text: mc ? t('mcTagline') : t('tagline') }),
     state.notice ? el('p', { class: 'notice', role: 'status', text: state.notice }) : null,
     el('section', { 'aria-labelledby': 'age-h' },
       el('h2', { id: 'age-h', text: t('chooseAge') }),
       el('div', { class: 'choices' }, ...ageButtons)),
-    state.age
+    mc
+      ? (state.age ? el('p', { class: 'hint', text: t('mcAllAbout') }) : el('p', { class: 'hint', text: t('pickAgeFirst') }))
+      : state.age
       ? el('section', { 'aria-labelledby': 'topic-h' },
         el('h2', { id: 'topic-h', text: t('chooseTopics') }),
         el('p', { class: 'hint', text: t('chooseTopicsHint') }),
         el('div', { class: 'choices' }, surprise, ...topicButtons))
       : el('p', { class: 'hint', text: t('pickAgeFirst') }),
-    visibleTopics.some((tp) => tp.id === 'minecraft') ? el('p', { class: 'disclaimer', text: t('unofficialNotice') }) : null,
+    mc ? el('p', { class: 'disclaimer', text: t('unofficialNotice') }) : null,
     el('button', {
       type: 'button',
       class: 'primary',
@@ -173,6 +219,9 @@ function footer() {
         clearPrefs();
         state.age = null;
         state.topicIds = [];
+        state.mode = 'normal';
+        applyMode();
+        renderModeButton();
         state.notice = t('resetDone');
         render(false);
       },
@@ -181,7 +230,7 @@ function footer() {
 }
 
 function nextRound() {
-  const eligible = getEligible(state.questions, state.age, state.topicIds);
+  const eligible = getEligible(pool(), state.age, state.topicIds);
   if (!eligible.length) {
     state.notice = t('noQuestions');
     state.screen = 'setup';
@@ -313,9 +362,12 @@ async function start() {
     document.title = t('appTitle');
     renderLangBar();
     await load();
+    state.mode = prefs.mode === 'minecraft' ? 'minecraft' : 'normal';
+    applyMode();
+    renderModeButton();
     if (prefs.age && state.ageGroups.some((a) => a.id === prefs.age)) {
       state.age = prefs.age;
-      const valid = topicsWithQuestions(state.questions, state.age);
+      const valid = topicsWithQuestions(pool(), state.age);
       state.topicIds = (prefs.topicIds || []).filter((id) => valid.has(id));
     }
     state.screen = 'setup';

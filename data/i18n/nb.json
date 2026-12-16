@@ -33,5 +33,8 @@
   "reset": "Tilbakestill lagrede innstillinger",
   "resetDone": "Lagrede innstillinger er fjernet.",
   "adultTip": "Tips til voksne: les de tre påstandene høyt og snakk om svaret sammen.",
-  "unofficialNotice": "Uoffisiell fanquiz: ikke tilknyttet Mojang eller Microsoft."
+  "unofficialNotice": "Uoffisiell fanquiz: ikke tilknyttet Mojang eller Microsoft.",
+  "mcModeLabel": "Minecraft-modus",
+  "mcTagline": "Minecraft-modus: velg alder og finn løgnen om blokker, skapninger og mer!",
+  "mcAllAbout": "Alle spørsmålene i denne modusen handler om Minecraft."
 }

@@ -1,5 +1,12 @@
 // Pure game logic: no DOM, no storage.
 
+export const MINECRAFT_TOPIC = 'minecraft';
+
+// Minecraft mode plays only Minecraft questions; normal mode never includes them.
+export function filterByMode(questions, mode) {
+  return questions.filter((q) => (q.topic === MINECRAFT_TOPIC) === (mode === 'minecraft'));
+}
+
 export function getEligible(questions, ageGroup, topics) {
   const wanted = topics && topics.length ? new Set(topics) : null;
   return questions.filter(
