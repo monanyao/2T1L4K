@@ -7,12 +7,14 @@ Live: https://monanyao.github.io/2T1L4K/
 See [intend.md](intend.md), [specs.md](specs.md), [plan.md](plan.md).
 
 ## Run locally
-The game must be served over http (opening index.html directly from disk does not work, because browsers block loading the data files). With Node installed:
+Just double-click `index.html`. It works from disk using a pre-built bundle (`offline/bundle.js`: all code and data in one plain script).
+
+On the web (and with a local server) the page uses the normal modular code and loads the data with `fetch`. To run that way:
 ```
 node scripts/serve.mjs         # then open http://localhost:8080/
-node scripts/serve.mjs 3000    # or pick another port
 ```
-Any other static server also works (for example `python -m http.server 8000`).
+
+**After changing anything in `js/` or `data/`, rebuild the bundle:** `node scripts/build-offline.mjs` (CI fails if it is out of date). Modules must use single-line `import ... from './x.js';` lines and unique top-level names, because the bundle puts them in one scope.
 
 ## Test and validate
 ```

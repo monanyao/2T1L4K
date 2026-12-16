@@ -1,5 +1,6 @@
 import { getEligible, pickNext, shuffleStatements, topicsWithQuestions } from './game.js';
 import { loadPrefs, savePrefs, clearPrefs } from './storage.js';
+import { loadJson } from './data.js';
 import { pictureElement } from './pictures.js';
 import { LANGS, loadI18n, detectLang, setLang, t, pick, localizeQuestion } from './i18n.js';
 
@@ -283,16 +284,10 @@ function renderCredits() {
 }
 
 /* ---------- Bootstrap ---------- */
-async function fetchJson(path) {
-  const res = await fetch(path);
-  if (!res.ok) throw new Error(`${path}: ${res.status}`);
-  return res.json();
-}
-
 async function load() {
-  const [ageGroups, topics] = await Promise.all([fetchJson('data/age-groups.json'), fetchJson('data/topics.json')]);
+  const [ageGroups, topics] = await Promise.all([loadJson('data/age-groups.json'), loadJson('data/topics.json')]);
   const files = topics.filter((tp) => tp.file);
-  const lists = await Promise.all(files.map((tp) => fetchJson(`data/questions/${tp.file}`)));
+  const lists = await Promise.all(files.map((tp) => loadJson(`data/questions/${tp.file}`)));
   state.ageGroups = ageGroups;
   state.topics = topics;
   state.questions = lists.flat().filter((q) => q.reviewStatus === 'approved');

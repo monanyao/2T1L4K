@@ -20,12 +20,16 @@ jobs:
           node-version: 22
       - name: Validate content
         run: node scripts/validate-content.mjs
+      - name: Offline bundle is up to date
+        run: |
+          node scripts/build-offline.mjs
+          git diff --exit-code -- offline || (echo "offline/bundle.js is stale: run node scripts/build-offline.mjs and commit" && exit 1)
       - name: Unit tests
         run: node --test
       - name: Assemble site
         run: |
           mkdir _site
-          cp -r index.html css js data _site/
+          cp -r index.html css js data offline _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -1,3 +1,5 @@
+import { loadJson } from './data.js';
+
 export const LANGS = [
   { id: 'en', label: 'EN', name: 'English' },
   { id: 'zh-Hans', label: '中文', name: '中文' },
@@ -9,9 +11,7 @@ let current = 'en';
 export async function loadI18n() {
   await Promise.all(
     LANGS.map(async ({ id }) => {
-      const res = await fetch(`data/i18n/${id}.json`);
-      if (!res.ok) throw new Error(`i18n ${id}: ${res.status}`);
-      dicts[id] = await res.json();
+      dicts[id] = await loadJson(`data/i18n/${id}.json`);
     }),
   );
 }

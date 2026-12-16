@@ -18,6 +18,9 @@ If these documents conflict, intent > specs > plan. Flag the conflict rather tha
 - Questions can carry `categories` from data/categories.json (fruits, vegetables, grains-cereals, beans-legumes, nuts-seeds, meat, fish-seafood, dairy, eggs, herbs-spices, mushrooms-fungi, oils-fats, sweeteners, seasonings-condiments, beverages, cuisines, dishes, plants). Food questions must have them.
 - Questions are authored in scripts/author-content.mjs and scripts/content-food.mjs; run `node scripts/author-content.mjs` to regenerate data/questions/*.json.
 
+## Offline bundle
+index.html works from file:// via offline/bundle.js (generated, do not edit). After any change to js/ or data/ run `node scripts/build-offline.mjs` and commit the result; CI fails if it is stale. Keep modules bundle-safe: single-line imports, unique top-level names across js/*.js, load JSON only through js/data.js (never raw fetch).
+
 ## Hard Constraints
 - **Static only.** No backend, database, server API, or build step required to run the game.
 - **Vanilla stack.** Plain HTML, CSS, JavaScript (ES modules). Add a framework or dependency only if it clearly improves maintainability, and say why. Node is used only for the content validator and tests.
@@ -45,6 +48,7 @@ js/game.js     # pure logic: getEligible, pickNext, shuffleStatements
 js/ui.js       # rendering and events
 js/storage.js  # safe localStorage wrapper
 js/i18n.js     # translations
+js/data.js     # loadJson (fetch, or embedded data offline)
 js/flags.js    # SVG flags
 js/pictures.js # emoji and flag rendering
 data/age-groups.json, data/topics.json, data/questions/*.json
@@ -73,7 +77,7 @@ Positive and curious. Wrong answers get encouragement ("Good guess! The sneaky o
 
 ## Commands
 (Update as these are created.)
-- Preview locally: any static server from the project root, e.g. `npx serve .` or `python -m http.server`. Do not open via `file://` because module and fetch loading will fail.
+- Preview locally: any static server from the project root, e.g. `npx serve .` or `python -m http.server`. Opening index.html directly also works through offline/bundle.js.
 - Validate content: `node scripts/validate-content.mjs`
 - Unit tests: `node --test`
 

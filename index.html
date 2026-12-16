@@ -17,6 +17,12 @@
   <main id="app" class="app"><p class="lead">Loading…</p></main>
   <noscript><p class="lead">This game needs JavaScript. 这个游戏需要 JavaScript。</p></noscript>
   <script>
+    // Opened from disk (file://)? Browsers block ES modules and fetch there, so load the pre-built bundle.
+    function loadOffline() {
+      var s = document.createElement('script');
+      s.src = 'offline/bundle.js';
+      document.body.appendChild(s);
+    }
     // If the module scripts are blocked (page opened from disk), tell the user how to run it.
     setTimeout(function () {
       var app = document.getElementById('app');
@@ -29,8 +35,8 @@
           : 'Something went wrong while loading. Please refresh. 加载出错，请刷新页面。';
         app.appendChild(p);
       }
-    }, 2500);
+    }, 4000);
   </script>
-  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/app.js" onerror="loadOffline()"></script>
 </body>
 </html>

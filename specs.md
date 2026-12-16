@@ -243,6 +243,9 @@ Plain HTML, CSS, and vanilla JavaScript (ES modules). No framework or build step
 - Use an unbiased shuffle (Fisher–Yates).
 - Screens are managed with simple state (single `state` object) and hash or in-memory navigation; browser Back should not break the game.
 
+### 6.3.1 Opening from disk
+Browsers block ES modules and `fetch` on `file://` pages. So the page also works when double-clicked: if the module script fails to load, `index.html` loads `offline/bundle.js`, a generated classic script that contains all code and data (`scripts/build-offline.mjs`). All JSON loading goes through `js/data.js`, which reads embedded data when present. CI fails if the bundle is out of date.
+
 ### 6.4 Deployment (GitHub Pages)
 - All asset and fetch paths are **relative** so the app works under `/<repo>/`.
 - A GitHub Actions workflow runs content validation, then deploys the static files to Pages (or the repo serves from the `main` branch root/`docs`).
