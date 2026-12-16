@@ -28,7 +28,9 @@ Edit `scripts/author-content.mjs` (general topics) or `scripts/content-food.mjs`
 Every statement needs a picture (`images`: emoji, `flag:xx` and/or `cube:name`). Flags live in `js/flags.js`. Food questions also need `categories` from `data/categories.json`.
 
 ## Minecraft mode and trademarks
-Tap the **Minecraft** button in the top-left corner to switch to Minecraft mode (Minecraft-only questions and a stone/dirt/grass theme). Tap it again to go back.
+On the start screen, tap **Minecraft mode** (next to the logo) to switch to Minecraft-only questions with a stone/dirt/grass theme. Tap it again to go back. The button is only shown before a game starts.
+
+The **logo** in the top-left corner always returns to the start page; during a game it asks you to confirm first.
 
 
 The Minecraft mode is an **unofficial fan quiz**, not affiliated with, made, approved or sponsored by Mojang Studios or Microsoft. Minecraft is their trademark. The project contains no Minecraft artwork, textures, logos, sounds or characters: pictures are standard emoji and original generic cube drawings (`js/blocks.js`). See specs §4.5 before changing this topic.

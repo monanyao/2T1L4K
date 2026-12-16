@@ -179,3 +179,22 @@ body.mc .result { background: #3d5a1f; color: #fff; border: 3px solid #7bc043; }
 body.mc .why { background: #4a4a4a; border: 3px solid #8b5a2b; border-radius: 0; color: #fff; }
 body.mc .notice { border-radius: 0; }
 body.mc .flag { border-radius: 0; }
+
+/* ---------- Logo button, header groups, leave-game dialog ---------- */
+[hidden] { display: none !important; }
+.top-left { display: flex; align-items: center; gap: .625rem; flex-wrap: wrap; }
+.logo-btn { width: 3.25rem; height: 3.25rem; padding: 0; border: none; background: none; border-radius: 14px; }
+.logo { width: 100%; height: 100%; display: block; filter: drop-shadow(0 2px 0 rgba(0,0,0,.25)); }
+.logo-btn:hover .logo { filter: drop-shadow(0 3px 0 rgba(0,0,0,.35)) brightness(1.08); }
+.confirm {
+  border: 3px solid var(--primary); border-radius: 16px; padding: 1.25rem; width: calc(100% - 2rem); max-width: 26rem;
+  background: #fff; color: var(--text); font: inherit;
+}
+.confirm::backdrop { background: rgba(20, 20, 40, .6); }
+.confirm h2 { margin-top: 0; }
+.confirm .primary { margin-top: 0; }
+body.mc .logo-btn { border-radius: 0; }
+body.mc .logo { border-radius: 0; filter: drop-shadow(0 3px 0 #1c1c1c); }
+body.mc .logo-btn:hover .logo { filter: drop-shadow(0 3px 0 #1c1c1c) brightness(1.12); }
+body.mc .confirm { background: #3a3a3a; color: #f5f5f5; border: 3px solid #9be564; border-radius: 0; }
+body.mc .confirm::backdrop { background: rgba(0,0,0,.7); }

@@ -81,11 +81,17 @@ Localization is **in MVP scope** (promoted from post-MVP).
 
 ### 3.7.1 Minecraft Mode
 Minecraft is a dedicated **mode**, not an ordinary topic.
-- A **Minecraft button** (own cube icon plus the word "Minecraft", with a check mark when on) sits in the **top-left corner** of every screen, opposite the language buttons. It is a toggle (`aria-pressed`), keyboard-operable, with a translated accessible name ("Minecraft mode").
+- A **"Minecraft mode" button** (own cube icon plus the translated words "Minecraft mode", with a check mark when on) sits in the top-left area of the header, next to the logo (3.7.2). It is a toggle (`aria-pressed`), keyboard-operable, with a translated accessible name.
+- The button is shown **only on the start (setup) screen, before a game begins**. It is hidden during rounds and answer reveals, and on the credits and end screens.
 - **On:** only Minecraft questions are played. The topic chooser is replaced by a note that every question is about Minecraft; the player still picks an age. A mode banner is shown, and the unofficial fan-quiz notice appears on the setup, round and reveal screens.
 - **Off (default):** Minecraft questions never appear, including in Surprise Me.
 - Switching modes returns to setup and clears the topic selection and the seen-question list. The mode is saved with the other preferences and cleared by Reset.
 - **Theme:** Minecraft mode uses an earthy stone-grey / dirt-brown / grass-green palette with square, chunky, hard-shadow shapes and a subtle block-grid background (`body.mc` in `css/styles.css`). It is original styling: no game textures, logo or font. Every text/background pair keeps at least 4.5:1 contrast, correctness is still shown by text and icon, and `prefers-reduced-motion` is respected.
+
+### 3.7.2 App Logo and Returning to the Start Page
+- An app **logo** sits in the **top-left corner** of every screen. It is an original SVG drawing (`js/logo.js`): three statement cards, two with a green check and one, nudged sideways, with a red cross, echoing "2 Truths, 1 Lie". It is a button with a translated accessible name ("2 Truths, 1 Lie: go to the start page").
+- Clicking it returns to the start (landing/setup) page. On the setup screen it does nothing; on the credits and end screens it goes straight back.
+- **During a game** (round or answer reveal), clicking it first opens a modal confirmation dialog: "Leave this game?" / "Going back to the start page ends your current game." with **Keep playing** (the default, focused button) and **Go to start page**. Esc also keeps playing. Confirming ends the game (seen-question list and round counter reset) and shows the setup screen with the age and topic choices still selected. The dialog is translated and follows the Minecraft theme.
 
 ### 3.8 Post-MVP (not in first release)
 Score/streaks (non-punitive), 5/10-round modes, favorites, read-aloud (Web Speech API), PWA/offline, additional languages (including Traditional Chinese, pinyin and Nynorsk), animations/sound (respecting preferences), parent mode.
@@ -287,7 +293,8 @@ Browsers block ES modules and `fetch` on `file://` pages. So the page also works
 - [ ] No data collected; preferences (if saved) are resettable.
 - [ ] Meets accessibility requirements in §5.1.
 - [ ] Each statement is shown with a picture; statements naming a country show its flag, on every platform.
-- [ ] A top-left Minecraft button toggles Minecraft mode: only Minecraft questions are played, the Minecraft theme is applied, normal mode never shows Minecraft questions, and the choice is remembered.
+- [ ] A logo in the top-left corner returns to the start page; during a game it first asks for confirmation and lets the player keep playing.
+- [ ] The "Minecraft mode" button is shown only before a game starts, and toggles Minecraft mode: only Minecraft questions are played, the Minecraft theme is applied, normal mode never shows Minecraft questions, and the choice is remembered.
 - [ ] Minecraft mode uses no Minecraft artwork, and the unofficial-fan-quiz notice is shown on the setup screen and Credits page in every language.
 - [ ] Food topics (Amazing Fruits, Wonderful Vegetables, Food Around the World, Sweet Treats, Where Food Comes From) are playable, and every food/plant category has questions.
 - [ ] The game can be played fully in English, Simplified Chinese or Norwegian, switchable at any time, with the choice remembered.

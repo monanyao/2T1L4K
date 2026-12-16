@@ -157,7 +157,9 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [x] Add Norwegian (Bokmål, `nb`): UI strings, labels, and a translation for every question (`scripts/translations-nb.mjs`); validator requires it.
 - [ ] Native-speaker review of the Norwegian and Chinese translations.
 - [x] Add the Minecraft topic (12 questions, 3 languages) with original `cube:` drawings and emoji only, plus an unofficial-fan-quiz notice on the setup screen and Credits page (specs §4.5).
-- [x] Make Minecraft a dedicated mode: top-left toggle button, Minecraft-only questions (excluded from normal play), Minecraft-style theme (`body.mc`), mode saved in preferences (specs §3.7.1).
+- [x] Add an app logo (top left, `js/logo.js`) that returns to the start page, with a leave-game confirmation dialog during play (specs §3.7.2).
+- [x] Show the "Minecraft mode" button only on the start screen (before a game begins).
+- [x] Make Minecraft a dedicated mode: toggle button, Minecraft-only questions (excluded from normal play), Minecraft-style theme (`body.mc`), mode saved in preferences (specs §3.7.1).
 - [ ] Grow the Minecraft topic and have a Minecraft-savvy person fact-check it (versions change; tag facts with the game version if needed).
 - [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
 

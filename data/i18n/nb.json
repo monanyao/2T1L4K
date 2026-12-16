@@ -36,5 +36,10 @@
   "unofficialNotice": "Uoffisiell fanquiz: ikke tilknyttet Mojang eller Microsoft.",
   "mcModeLabel": "Minecraft-modus",
   "mcTagline": "Minecraft-modus: velg alder og finn løgnen om blokker, skapninger og mer!",
-  "mcAllAbout": "Alle spørsmålene i denne modusen handler om Minecraft."
+  "mcAllAbout": "Alle spørsmålene i denne modusen handler om Minecraft.",
+  "logoLabel": "2 sannheter, 1 løgn: gå til startsiden",
+  "leaveTitle": "Forlate spillet?",
+  "leaveBody": "Hvis du går tilbake til startsiden, avsluttes spillet du holder på med.",
+  "leaveStay": "Fortsett å spille",
+  "leaveConfirm": "Gå til startsiden"
 }

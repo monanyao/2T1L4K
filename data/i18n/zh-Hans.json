@@ -36,5 +36,10 @@
   "unofficialNotice": "非官方爱好者问答：与 Mojang 或微软没有关联。",
   "mcModeLabel": "Minecraft 模式",
   "mcTagline": "Minecraft 模式：选个年龄，找出关于方块、生物等内容的假话！",
-  "mcAllAbout": "这个模式里的所有问题都和 Minecraft 有关。"
+  "mcAllAbout": "这个模式里的所有问题都和 Minecraft 有关。",
+  "logoLabel": "两真一假：回到起始页",
+  "leaveTitle": "要离开游戏吗？",
+  "leaveBody": "回到起始页会结束当前的游戏。",
+  "leaveStay": "继续游戏",
+  "leaveConfirm": "回到起始页"
 }

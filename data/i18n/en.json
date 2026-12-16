@@ -36,5 +36,10 @@
   "unofficialNotice": "Unofficial fan quiz: not affiliated with Mojang or Microsoft.",
   "mcModeLabel": "Minecraft mode",
   "mcTagline": "Minecraft mode: pick an age and spot the lie about blocks, mobs and more!",
-  "mcAllAbout": "Every question in this mode is about Minecraft."
+  "mcAllAbout": "Every question in this mode is about Minecraft.",
+  "logoLabel": "2 Truths, 1 Lie: go to the start page",
+  "leaveTitle": "Leave this game?",
+  "leaveBody": "Going back to the start page ends your current game.",
+  "leaveStay": "Keep playing",
+  "leaveConfirm": "Go to start page"
 }

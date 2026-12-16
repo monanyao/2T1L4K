@@ -21,8 +21,10 @@ If these documents conflict, intent > specs > plan. Flag the conflict rather tha
 ## Offline bundle
 index.html works from file:// via offline/bundle.js (generated, do not edit). After any change to js/ or data/ run `node scripts/build-offline.mjs` and commit the result; CI fails if it is stale. Keep modules bundle-safe: single-line imports, unique top-level names across js/*.js, load JSON only through js/data.js (never raw fetch).
 
-## Minecraft mode
-- Minecraft is a mode (state.mode, top-left button), not a normal topic: normal mode never serves topic `minecraft` and Minecraft mode serves only it (filterByMode in js/game.js). Theme is `body.mc` in css/styles.css. Keep every text pair at >= 4.5:1 contrast when changing colors.
+## Logo and Minecraft mode
+- The logo (js/logo.js, top-left) returns to the start page; during a game it must show the leave-game confirmation dialog (specs §3.7.2). Never navigate away from a running game without it.
+- The "Minecraft mode" button is visible only on the setup screen.
+- Minecraft is a mode (state.mode, toggle button), not a normal topic: normal mode never serves topic `minecraft` and Minecraft mode serves only it (filterByMode in js/game.js). Theme is `body.mc` in css/styles.css. Keep every text pair at >= 4.5:1 contrast when changing colors.
 
 ## Third-party IP (Minecraft)
 - Never add Minecraft (or any game) icons, textures, sprites, logos, screenshots, fonts, sounds, or character likenesses. Use emoji and our own generic `cube:` drawings (js/blocks.js). Do not trace or recreate game textures. See specs §4.5.
@@ -59,6 +61,7 @@ js/i18n.js     # translations
 js/data.js     # loadJson (fetch, or embedded data offline)
 js/flags.js    # SVG flags
 js/blocks.js   # original generic voxel cubes
+js/logo.js     # app logo
 js/pictures.js # emoji and flag rendering
 data/age-groups.json, data/topics.json, data/questions/*.json
 scripts/validate-content.mjs

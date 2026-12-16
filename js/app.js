@@ -2,11 +2,13 @@ import { getEligible, pickNext, shuffleStatements, topicsWithQuestions, filterBy
 import { loadPrefs, savePrefs, clearPrefs } from './storage.js';
 import { loadJson } from './data.js';
 import { pictureElement } from './pictures.js';
+import { logoElement } from './logo.js';
 import { LANGS, loadI18n, detectLang, setLang, t, pick, localizeQuestion } from './i18n.js';
 
 const app = document.getElementById('app');
 const langBar = document.getElementById('lang-bar');
 const modeBar = document.getElementById('mode-bar');
+const logoBtn = document.getElementById('logo-btn');
 
 const state = {
   ageGroups: [],
@@ -75,8 +77,44 @@ function renderModeButton() {
       'aria-pressed': String(on),
       'aria-label': t('mcModeLabel'),
       onclick: toggleMode,
-    }, pictureElement('cube:grass'), el('span', { text: 'Minecraft' })),
+    }, pictureElement('cube:grass'), el('span', { text: t('mcModeLabel') })),
   );
+}
+
+/* ---------- Logo: back to the landing page, with a warning during a game ---------- */
+function renderLogo() {
+  logoBtn.replaceChildren(logoElement());
+  logoBtn.setAttribute('aria-label', t('logoLabel'));
+  logoBtn.onclick = onLogoClick;
+}
+
+function inGame() {
+  return state.screen === 'round' || state.screen === 'reveal';
+}
+
+function goHome() {
+  state.screen = 'setup';
+  state.current = null;
+  state.seen = new Set();
+  state.roundNumber = 0;
+  state.notice = '';
+  render();
+}
+
+function onLogoClick() {
+  if (!inGame()) {
+    if (state.screen !== 'setup') goHome();
+    return;
+  }
+  const dialog = el('dialog', { class: 'confirm', 'aria-labelledby': 'leave-h' },
+    el('h2', { id: 'leave-h', text: t('leaveTitle') }),
+    el('p', { text: t('leaveBody') }),
+    el('div', { class: 'actions' },
+      el('button', { type: 'button', class: 'primary', autofocus: true, onclick: () => dialog.close() }, t('leaveStay')),
+      el('button', { type: 'button', class: 'secondary', onclick: () => { dialog.close(); goHome(); } }, t('leaveConfirm'))));
+  dialog.addEventListener('close', () => dialog.remove());
+  document.body.append(dialog);
+  dialog.showModal();
 }
 
 function toggleMode() {
@@ -115,12 +153,15 @@ function switchLang(id) {
   document.title = t('appTitle');
   renderLangBar();
   renderModeButton();
+  renderLogo();
   render(false);
 }
 
 /* ---------- Screens ---------- */
 function render(moveFocus = true) {
   app.replaceChildren();
+  // The Minecraft mode button is only offered before a game starts.
+  modeBar.hidden = state.screen !== 'setup';
   const screens = { setup: renderSetup, round: renderRound, reveal: renderReveal, credits: renderCredits, end: renderEnd };
   screens[state.screen]();
   if (state.mode === 'minecraft' && (state.screen === 'round' || state.screen === 'reveal')) {
@@ -361,6 +402,7 @@ async function start() {
     state.lang = setLang(prefs.lang || detectLang());
     document.title = t('appTitle');
     renderLangBar();
+    renderLogo();
     await load();
     state.mode = prefs.mode === 'minecraft' ? 'minecraft' : 'normal';
     applyMode();
