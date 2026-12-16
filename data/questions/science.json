@@ -11,6 +11,11 @@
     "lieIndex": 1,
     "explanation": "Light is much faster. That is why you see lightning before you hear the thunder.",
     "difficulty": 2,
+    "images": [
+      "🧊",
+      "🔊",
+      "⚡"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -36,6 +41,11 @@
     "lieIndex": 1,
     "explanation": "We use our whole brain. Different parts are busy with different jobs, even when we sleep.",
     "difficulty": 2,
+    "images": [
+      "🏖️",
+      "🧠",
+      "🍯"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -61,6 +71,11 @@
     "lieIndex": 2,
     "explanation": "Only some metals, like iron, are magnetic. Aluminum and copper do not stick to magnets.",
     "difficulty": 2,
+    "images": [
+      "🌈",
+      "💎",
+      "🧲"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -86,6 +101,11 @@
     "lieIndex": 1,
     "explanation": "Babies have around 270 to 300 bones. Some of them join together as they grow.",
     "difficulty": 2,
+    "images": [
+      "🦴",
+      "👶",
+      "🩹"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -111,6 +131,11 @@
     "lieIndex": 1,
     "explanation": "Sometimes hot water freezes faster, but not always. It depends on many things, so \"always\" is wrong.",
     "difficulty": 3,
+    "images": [
+      "🍌",
+      "🔥",
+      "🔇"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -136,6 +161,11 @@
     "lieIndex": 2,
     "explanation": "Lightning often strikes the same place again. The Empire State Building is hit about 20 times a year.",
     "difficulty": 3,
+    "images": [
+      "💡",
+      "👀",
+      "⚡"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -161,6 +191,11 @@
     "lieIndex": 0,
     "explanation": "Antibiotics work on bacteria, not viruses. That is why they do not help with colds or flu.",
     "difficulty": 3,
+    "images": [
+      "💊",
+      "💉",
+      "🧬"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -186,6 +221,11 @@
     "lieIndex": 0,
     "explanation": "Glass is a solid. Old window panes were uneven because of how they were made, not because they flowed.",
     "difficulty": 3,
+    "images": [
+      "🪟",
+      "💧",
+      "🥶"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {

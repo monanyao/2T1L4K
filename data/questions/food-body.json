@@ -11,6 +11,11 @@
     "lieIndex": 2,
     "explanation": "You smell with your nose! Your knees help you walk and bend.",
     "difficulty": 1,
+    "images": [
+      "👂",
+      "👀",
+      "🦵"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -36,6 +41,16 @@
     "lieIndex": 1,
     "explanation": "Bread is made from flour, which comes from a plant called wheat. Bakers bake it in an oven.",
     "difficulty": 1,
+    "images": [
+      "🥕",
+      "🍞",
+      "🍎"
+    ],
+    "categories": [
+      "vegetables",
+      "grains-cereals",
+      "fruits"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -61,6 +76,11 @@
     "lieIndex": 2,
     "explanation": "Your brain is inside your head. It helps you think and learn.",
     "difficulty": 1,
+    "images": [
+      "❤️",
+      "🦷",
+      "🧠"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -86,6 +106,17 @@
     "lieIndex": 2,
     "explanation": "Sweets are a fun treat, but your body needs lots of different foods to grow strong.",
     "difficulty": 1,
+    "images": [
+      "💧",
+      "🥦",
+      "🍬"
+    ],
+    "categories": [
+      "beverages",
+      "fruits",
+      "vegetables",
+      "sweeteners"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {

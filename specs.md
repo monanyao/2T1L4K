@@ -1,6 +1,6 @@
 # 2 Truths, 1 Lie for Kids: Technical Specification
 
-Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, and English/Chinese support promoted into the MVP. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
+Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, English/Chinese support promoted into the MVP, food-themed topics and categories, and a picture (with flags) for every statement. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
 
 ## 1. Overview
 A static, mobile-first web app hosting a "2 Truths, 1 Lie" trivia game for children and caregivers. Each round shows three statements on a topic; the player taps the one they think is false, then sees a short educational explanation. No backend, accounts, or personal data.
@@ -32,6 +32,10 @@ Age groups are data-driven (config), so they can be adjusted after testing.
 
 ### 3.3 Topics
 Animals & Nature, Space & Planets, Dinosaurs & Prehistoric Life, Science & Inventions, Geography & Countries, History & Discoveries, Food & Human Body, Sports & Games, Technology & Everyday Objects, and **Mixed / Surprise Me**.
+
+Food-themed topics (added after the first draft): **Amazing Fruits**, **Wonderful Vegetables**, **Food Around the World** (statements about countries show the country's flag), **Sweet Treats**, and **Where Food Comes From**.
+
+Content categories (tags on questions, `data/categories.json`), used to make sure the food and plant subject areas are covered: Fruits, Vegetables, Grains & Cereals, Beans & Legumes, Nuts & Seeds, Meat, Fish & Seafood, Dairy Products, Eggs, Herbs & Spices, Mushrooms & Fungi, Oils & Fats, Sweeteners, Seasonings & Condiments, Beverages, Cuisines, Food Dishes, and Plants. A question can carry several categories. Categories are not shown to players; validation reports coverage per category.
 
 - Multi-select topics; selecting Surprise Me (or none) draws from all topics available for the age group.
 - Only topics with at least one question for the chosen age group are offered (or shown disabled).
@@ -122,6 +126,8 @@ Content lives in static JSON, separate from code.
 | `explanation` | string | yes | Short, child-friendly |
 | `difficulty` | integer 1–3 | no | Within age group |
 | `sources` | string[] | no | Reliable references for fact-checking |
+| `images` | string[3] | yes | One picture per statement, in the same order as `statements` (see 4.1.2) |
+| `categories` | string[] | no | Category IDs from `data/categories.json` (required for food questions) |
 | `reviewStatus` | `draft` \| `reviewed` \| `approved` | yes | Only `approved` questions are served to players |
 | `origin` | `original` \| `adapted` | yes | `adapted` means derived from an external source |
 | `sourceName`, `sourceUrl`, `license` | string | if `adapted` | Attribution for the external source |
@@ -129,8 +135,19 @@ Content lives in static JSON, separate from code.
 
 Suggested layout: `data/topics.json`, `data/age-groups.json`, `data/questions/<topic>.json`, `data/i18n/<lang>.json`. Topic and age-group labels are also provided in both languages.
 
+### 4.1.2 Pictures and Flags
+Every statement is shown with a picture, which helps children who are still learning to read.
+- A picture is **emoji text and/or `flag:xx` tokens** separated by spaces, e.g. `"🍕 flag:it"`. The picture illustrates the statement's subject, not whether it is true, so it must not give the answer away.
+- Flags are drawn as inline SVG from `js/flags.js` (emoji flags do not render on Windows). Current flags: Italy, France, Ireland, Belgium, Peru, Germany, Netherlands, Poland, Sweden, Switzerland, Japan, China, India, Thailand, Türkiye, Greece. A new flag is added to `FLAGS` in `js/flags.js`; validation rejects unknown flag codes.
+- Flag questions that name a country show that country's flag, including when the statement is the false one.
+- Pictures are decorative: `aria-hidden`, because the statement text carries the full meaning. No external image files or requests.
+- Every approved question must have exactly 3 non-empty pictures (validated).
+
 ### 4.1.1 Data Sources
 Questions are authored from the sources below. **They are used at authoring time only; the shipped app makes no external requests.**
+Subject areas covered by the content (see categories in 3.3): food groups (fruits, vegetables, grains and cereals, beans and legumes, nuts and seeds, meat, fish and seafood, dairy, eggs, herbs and spices, mushrooms and fungi, oils and fats, sweeteners, seasonings and condiments, beverages), cuisines, food dishes, and plants. Food content avoids alcohol and anything that encourages unsafe eating; keep it neutral about diets and allergies.
+
+External sources:
 - **[Bright Sprouts: Two Truths and a Lie](https://www.brightsprouts.com/two-truths-and-a-lie/)**: inspiration for format, tone, and topics only. Its text must not be copied; write original statements.
 - **[Open Trivia DB](https://opentdb.com/api.php?amount=10&category=17&difficulty=easy)** (category 17, Science & Nature): multiple-choice items. A correct answer becomes a true statement and an incorrect answer a false one. Licensed CC BY-SA 4.0 (verify).
 - **[The Trivia API](https://the-trivia-api.com/v2/questions?limit=10&categories=science&difficulties=easy)**: same conversion. Free use is non-commercial with attribution (verify).
@@ -166,7 +183,9 @@ Imported trivia is general-audience, so no question is assumed kid-safe.
 A build-time/CI script (e.g. Node) validates all question files: schema, three statements, `lieIndex` range, unique IDs, valid topic/age references, non-empty explanation, reasonable length limits per age group, attribution fields for `adapted` questions, a complete Chinese translation for every `approved` question, and the age-appropriateness screen. CI fails on violations; the app only loads `approved` questions.
 
 ### 4.4 Starter Content
-Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved` and available in English and Chinese.
+Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved`, has a picture per statement, and is available in English and Chinese.
+
+Current state: 91 questions across 10 topics (3 to 8 per topic and age group, short of the 10 target; validation warns). Food topics have 8 questions each, two per age group.
 
 ## 5. Non-Functional Requirements
 
@@ -245,6 +264,8 @@ Plain HTML, CSS, and vanilla JavaScript (ES modules). No framework or build step
 - [ ] Changing age group or topics is possible at any time.
 - [ ] No data collected; preferences (if saved) are resettable.
 - [ ] Meets accessibility requirements in §5.1.
+- [ ] Each statement is shown with a picture; statements naming a country show its flag, on every platform.
+- [ ] Food topics (Amazing Fruits, Wonderful Vegetables, Food Around the World, Sweet Treats, Where Food Comes From) are playable, and every food/plant category has questions.
 - [ ] The game can be played fully in English or Simplified Chinese, switchable at any time, with the choice remembered.
 - [ ] Only `approved`, age-appropriate questions with Chinese translations are served; imported content is attributed on a Credits page.
 - [ ] Adding a new question file/entry requires no code change and is checked by validation.

@@ -1,6 +1,6 @@
 # Content sources
 
-All 48 starter questions are **original**, written for this project. No text was imported from the services below.
+All 91 questions (including the food, fruit, vegetable and sweet topics) are **original**, written for this project. No text was imported from the services below.
 
 | Source | Status | Notes |
 |--------|--------|-------|

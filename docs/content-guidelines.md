@@ -13,6 +13,16 @@
 | 10-12 | Surprising facts, myths busted | Science, deeper animal and space facts |
 | 13+ | Nuanced, myth-busting | Science, space, animal biology |
 
+## Pictures
+- Every statement needs a picture in `images`: emoji and/or `flag:xx` (see js/flags.js). The picture shows the subject and must not reveal the answer.
+- Country statements show that country's flag, even when the statement is the false one.
+
+## Food topics
+- Tag questions with `categories` (data/categories.json). Check coverage with the validator.
+- No alcohol, and no statements that encourage eating unsafe things (raw or wild foods, or anything allergy-related as a challenge). Stay neutral about diets.
+- For "where food comes from" questions, keep animal-sourced facts matter-of-fact and gentle for young ages.
+- Use countries only for well-documented origins. Origins of dishes are often disputed: pick claims that are clearly documented, or rephrase as "famous in" rather than "invented in".
+
 ## Never include (any age)
 Violence, war atrocities, detailed death or disease, sexual content, drugs, alcohol, gambling, crime, contested political or religious topics, frightening content, stereotypes.
 

@@ -45,3 +45,10 @@ test('shuffleStatements reaches every position for the lie', () => {
   for (let i = 0; i < 300; i++) seen.add(shuffleStatements({ statements: ['a', 'b', 'c'], lieIndex: 0 }).lieDisplayIndex);
   assert.equal(seen.size, 3);
 });
+
+import { FLAGS } from '../js/flags.js';
+test('every flag has a name and drawable shapes', () => {
+  for (const [code, f] of Object.entries(FLAGS)) {
+    assert.ok(f.name && f.w && f.h && f.shapes.length, code);
+  }
+});

@@ -1,10 +1,11 @@
 // Authoring helper: turns the compact rows below into data/questions/<topic>.json.
 // Run: node scripts/author-content.mjs
-// All questions here are original (written for this project) and still need a human fact-check
+// All questions here (and in content-food.mjs) are original (written for this project) and still need a human fact-check
 // and native-speaker review of the Chinese before wide release (see docs/content-guidelines.md).
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { foodRows, legacyImages, legacyCategories } from './content-food.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -172,24 +173,25 @@ const rows = [
 ];
 
 const byTopic = {};
-for (const [topic, ageGroup, difficulty, statements, lieIndex, explanation, zhStatements, zhExplanation] of rows) {
+const add = (topic, ageGroup, difficulty, statements, lieIndex, explanation, zhStatements, zhExplanation, images, categories) => {
   const list = (byTopic[topic] ??= []);
-  list.push({
-    id: `${topic}-${String(list.length + 1).padStart(4, '0')}`,
-    topic,
-    ageGroup,
-    statements,
-    lieIndex,
-    explanation,
-    difficulty,
+  const id = `${topic}-${String(list.length + 1).padStart(4, '0')}`;
+  const q = {
+    id, topic, ageGroup, statements, lieIndex, explanation, difficulty,
+    images: images ?? legacyImages[id],
+    ...((categories ?? legacyCategories[id]) ? { categories: categories ?? legacyCategories[id] } : {}),
     reviewStatus: 'approved',
     origin: 'original',
     translations: { 'zh-Hans': { statements: zhStatements, explanation: zhExplanation } },
-  });
-}
+  };
+  if (!q.images) throw new Error('No pictures for ' + id);
+  list.push(q);
+};
+for (const row of [...rows, ...foodRows]) add(...row);
+const rowCount = rows.length + foodRows.length;
 
 mkdirSync(join(root, 'data', 'questions'), { recursive: true });
 for (const [topic, list] of Object.entries(byTopic)) {
   writeFileSync(join(root, 'data', 'questions', `${topic}.json`), JSON.stringify(list, null, 2) + '\n');
 }
-console.log(`Wrote ${rows.length} questions across ${Object.keys(byTopic).length} topics.`);
+console.log(`Wrote ${rowCount} questions across ${Object.keys(byTopic).length} topics.`);

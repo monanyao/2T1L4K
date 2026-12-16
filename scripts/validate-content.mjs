@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { FLAGS } from '../js/flags.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -13,6 +14,9 @@ const ageGroups = read('data/age-groups.json');
 const topics = read('data/topics.json');
 const ageIds = new Set(ageGroups.map((a) => a.id));
 const topicIds = new Set(topics.map((t) => t.id));
+const categories = read('data/categories.json');
+const categoryIds = new Set(categories.map((c) => c.id));
+const categoryCount = Object.fromEntries(categories.map((c) => [c.id, 0]));
 const LANGS = ['zh-Hans'];
 const STATUSES = new Set(['draft', 'reviewed', 'approved']);
 const MAX_STATEMENT_CHARS = { '4-6': 60, '7-9': 90, '10-12': 130, '13+': 170 };
@@ -26,7 +30,7 @@ for (const l of LANGS) {
   for (const k of Object.keys(i18n.en)) if (!(k in i18n[l])) err(`i18n ${l}: missing key "${k}"`);
   for (const k of Object.keys(i18n[l])) if (!(k in i18n.en)) err(`i18n ${l}: extra key "${k}"`);
 }
-for (const group of [ageGroups, topics]) {
+for (const group of [ageGroups, topics, categories]) {
   for (const item of group) for (const l of ['en', ...LANGS]) if (!item.label?.[l]) err(`label ${l} missing for "${item.id}"`);
 }
 
@@ -63,6 +67,17 @@ for (const f of files) {
     if (Array.isArray(q.statements)) q.statements.forEach((s, i) => typeof s === 'string' && check(s, `statement ${i}`, maxS));
     if (typeof q.explanation === 'string') check(q.explanation, 'explanation', maxE);
 
+    // Every statement needs a picture (emoji text and/or flag:xx tokens).
+    if (!Array.isArray(q.images) || q.images.length !== 3 || q.images.some((p) => typeof p !== 'string' || !p.trim())) {
+      err(`${w}: needs exactly 3 pictures in images`);
+    } else {
+      for (const p of q.images) for (const tok of p.split(/\s+/)) if (tok.startsWith('flag:') && !FLAGS[tok.slice(5)]) err(`${w}: unknown flag "${tok}"`);
+    }
+    if (q.categories !== undefined) {
+      if (!Array.isArray(q.categories) || !q.categories.length) err(`${w}: categories must be a non-empty array`);
+      else for (const c of q.categories) { if (!categoryIds.has(c)) err(`${w}: unknown category "${c}"`); else categoryCount[c]++; }
+    }
+
     if (q.reviewStatus === 'approved') {
       for (const l of LANGS) {
         const tr = q.translations?.[l];
@@ -82,6 +97,9 @@ for (const a of ageGroups) {
   if (n < 3) err(`age group ${a.id} has only ${n} playable topics (need at least 3)`);
 }
 for (const [k, n] of Object.entries(perCombo)) if (n < 10) warnings.push(`${k} has ${n} approved questions (target is 10)`);
+
+for (const [c, n] of Object.entries(categoryCount)) if (n === 0) warnings.push(`category ${c} has no questions`);
+console.log('Category coverage: ' + Object.entries(categoryCount).map(([c, n]) => `${c}=${n}`).join(', '));
 
 if (!existsSync(join(root, 'index.html'))) err('index.html missing');
 warnings.forEach((m) => console.warn('WARN ', m));

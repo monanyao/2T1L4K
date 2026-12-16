@@ -13,6 +13,11 @@ If these documents conflict, intent > specs > plan. Flag the conflict rather tha
 - English and Simplified Chinese (zh-Hans) are both in the MVP. Every approved question needs a Chinese translation; UI text lives in data/i18n/.
 - Bright Sprouts, Open Trivia DB and The Trivia API are authoring-only sources, never called at runtime. See docs/sources.md and docs/content-guidelines.md. Imported items start as draft; only reviewed, age-appropriate items become approved.
 
+## Pictures and Food Content
+- Every statement has a picture in `images` (emoji and/or `flag:xx`). Flags are SVG in js/flags.js because emoji flags do not render on Windows. Add a flag there before using its code. Never use external image files.
+- Questions can carry `categories` from data/categories.json (fruits, vegetables, grains-cereals, beans-legumes, nuts-seeds, meat, fish-seafood, dairy, eggs, herbs-spices, mushrooms-fungi, oils-fats, sweeteners, seasonings-condiments, beverages, cuisines, dishes, plants). Food questions must have them.
+- Questions are authored in scripts/author-content.mjs and scripts/content-food.mjs; run `node scripts/author-content.mjs` to regenerate data/questions/*.json.
+
 ## Hard Constraints
 - **Static only.** No backend, database, server API, or build step required to run the game.
 - **Vanilla stack.** Plain HTML, CSS, JavaScript (ES modules). Add a framework or dependency only if it clearly improves maintainability, and say why. Node is used only for the content validator and tests.
@@ -39,6 +44,9 @@ js/app.js      # bootstrap, screen routing
 js/game.js     # pure logic: getEligible, pickNext, shuffleStatements
 js/ui.js       # rendering and events
 js/storage.js  # safe localStorage wrapper
+js/i18n.js     # translations
+js/flags.js    # SVG flags
+js/pictures.js # emoji and flag rendering
 data/age-groups.json, data/topics.json, data/questions/*.json
 scripts/validate-content.mjs
 .github/workflows/pages.yml

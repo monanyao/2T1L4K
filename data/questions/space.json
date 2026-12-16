@@ -11,6 +11,11 @@
     "lieIndex": 0,
     "explanation": "The Sun is a super hot star. It warms our Earth!",
     "difficulty": 1,
+    "images": [
+      "🥶",
+      "☀️",
+      "🌙"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -36,6 +41,11 @@
     "lieIndex": 0,
     "explanation": "The Moon is made of rock and dust, not cheese.",
     "difficulty": 1,
+    "images": [
+      "🧀",
+      "🌍",
+      "⭐"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -61,6 +71,11 @@
     "lieIndex": 1,
     "explanation": "The Sun is much too hot for anyone to live on. We live on planet Earth.",
     "difficulty": 1,
+    "images": [
+      "🚀",
+      "☀️",
+      "🌍"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -86,6 +101,11 @@
     "lieIndex": 1,
     "explanation": "The Sun is much, much bigger. The Moon looks about the same size because it is so much closer to us.",
     "difficulty": 1,
+    "images": [
+      "🚀",
+      "🌙",
+      "🌍"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -111,6 +131,11 @@
     "lieIndex": 2,
     "explanation": "Mercury is the closest planet to the Sun. Mars is the fourth planet.",
     "difficulty": 1,
+    "images": [
+      "🪐",
+      "🪐",
+      "🔴"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -136,6 +161,11 @@
     "lieIndex": 0,
     "explanation": "It is the other way around: Earth goes around the Sun. The Sun only looks like it moves across the sky because Earth spins.",
     "difficulty": 1,
+    "images": [
+      "☀️",
+      "🌍",
+      "🌙"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -161,6 +191,11 @@
     "lieIndex": 0,
     "explanation": "Many planets have moons. Mars has two small ones, and Jupiter and Saturn have lots!",
     "difficulty": 2,
+    "images": [
+      "🌍",
+      "🪐",
+      "🪐"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -186,6 +221,11 @@
     "lieIndex": 2,
     "explanation": "The Moon is our nearest neighbor in space. The Sun is about 400 times farther away.",
     "difficulty": 2,
+    "images": [
+      "☀️",
+      "⭐",
+      "🌙"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -211,6 +251,11 @@
     "lieIndex": 2,
     "explanation": "The Sun is a medium-sized star. Some stars are hundreds of times wider.",
     "difficulty": 2,
+    "images": [
+      "🪐",
+      "🌋",
+      "☀️"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -236,6 +281,11 @@
     "lieIndex": 2,
     "explanation": "The Moon does have gravity, but only about one sixth of Earth's. That is why astronauts bounce there.",
     "difficulty": 2,
+    "images": [
+      "☀️",
+      "🌪️",
+      "🌙"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -261,6 +311,11 @@
     "lieIndex": 1,
     "explanation": "Venus is the hottest planet. Its thick air traps heat like a blanket.",
     "difficulty": 2,
+    "images": [
+      "🛁",
+      "🔥",
+      "🪐"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -286,6 +341,11 @@
     "lieIndex": 2,
     "explanation": "The Moon is about 384,000 km away. Nothing built by people can be seen from there with the naked eye.",
     "difficulty": 2,
+    "images": [
+      "🔇",
+      "👣",
+      "🧱"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -311,6 +371,11 @@
     "lieIndex": 2,
     "explanation": "The Sun shines through nuclear fusion, which turns hydrogen into helium. There is no oxygen fire.",
     "difficulty": 3,
+    "images": [
+      "⭐",
+      "🪐",
+      "🔥"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -336,6 +401,11 @@
     "lieIndex": 1,
     "explanation": "The black hole would have the same gravity as the Sun, so Earth would keep orbiting. It would just be dark and cold.",
     "difficulty": 3,
+    "images": [
+      "🌌",
+      "🕳️",
+      "✨"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -361,6 +431,11 @@
     "lieIndex": 2,
     "explanation": "Jupiter, Uranus, and Neptune have rings too. Saturn's are just the biggest and brightest.",
     "difficulty": 3,
+    "images": [
+      "🔄",
+      "🪐",
+      "💍"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -386,6 +461,11 @@
     "lieIndex": 2,
     "explanation": "Gravity there is still about 90% as strong as on Earth. Astronauts float because they are in constant free fall around Earth.",
     "difficulty": 3,
+    "images": [
+      "🧑‍🚀",
+      "⚖️",
+      "🛰️"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {

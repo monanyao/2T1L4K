@@ -19,7 +19,9 @@ node --test
 ```
 
 ## Add questions
-Edit `scripts/author-content.mjs` and run `node scripts/author-content.mjs` (regenerates `data/questions/*.json`), or edit the JSON directly. Each question needs English text, a Chinese translation, and `reviewStatus: "approved"` after review. A new topic needs an entry in `data/topics.json` with its `file`. See [docs/content-guidelines.md](docs/content-guidelines.md).
+Edit `scripts/author-content.mjs` (general topics) or `scripts/content-food.mjs` (food topics) and run `node scripts/author-content.mjs` (regenerates `data/questions/*.json`), or edit the JSON directly. Each question needs English text, a Chinese translation, and `reviewStatus: "approved"` after review. A new topic needs an entry in `data/topics.json` with its `file`. See [docs/content-guidelines.md](docs/content-guidelines.md).
+
+Every statement needs a picture (`images`: emoji and/or `flag:xx`). Flags live in `js/flags.js`. Food questions also need `categories` from `data/categories.json`.
 
 ## Deploy
 Pushing to `main` runs `.github/workflows/pages.yml`, which validates content, runs tests, and publishes to GitHub Pages. In the repo settings, set Pages source to **GitHub Actions**. All paths are relative so it works under `/2T1L4K/`.

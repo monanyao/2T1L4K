@@ -1,0 +1,278 @@
+[
+  {
+    "id": "wonderful-vegetables-0001",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "4-6",
+    "statements": [
+      "Carrots grow under the ground.",
+      "Peas grow inside pods.",
+      "Potatoes grow on tall trees."
+    ],
+    "lieIndex": 2,
+    "explanation": "Potatoes grow under the ground, just like carrots.",
+    "difficulty": 1,
+    "images": [
+      "🥕",
+      "🌱",
+      "🥔"
+    ],
+    "categories": [
+      "vegetables",
+      "beans-legumes",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "胡萝卜长在地下。",
+          "豌豆长在豆荚里。",
+          "土豆长在高高的树上。"
+        ],
+        "explanation": "土豆和胡萝卜一样，长在地下。"
+      }
+    }
+  },
+  {
+    "id": "wonderful-vegetables-0002",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "4-6",
+    "statements": [
+      "Corn grows on tall plants.",
+      "Broccoli looks like tiny trees.",
+      "Pumpkins grow in the sky."
+    ],
+    "lieIndex": 2,
+    "explanation": "Pumpkins grow on vines close to the ground.",
+    "difficulty": 1,
+    "images": [
+      "🌽",
+      "🥦",
+      "🎃"
+    ],
+    "categories": [
+      "vegetables",
+      "grains-cereals",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "玉米长在高高的植株上。",
+          "西兰花看起来像小树。",
+          "南瓜长在天上。"
+        ],
+        "explanation": "南瓜长在靠近地面的藤蔓上。"
+      }
+    }
+  },
+  {
+    "id": "wonderful-vegetables-0003",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "7-9",
+    "statements": [
+      "Carrots are roots.",
+      "Broccoli is mostly flower buds.",
+      "Lettuce is a root."
+    ],
+    "lieIndex": 2,
+    "explanation": "Lettuce is made of leaves. Carrots are roots, and broccoli is mostly flower buds.",
+    "difficulty": 1,
+    "images": [
+      "🥕",
+      "🥦",
+      "🥬"
+    ],
+    "categories": [
+      "vegetables",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "胡萝卜是根。",
+          "西兰花主要是花蕾。",
+          "生菜是根。"
+        ],
+        "explanation": "生菜是叶子。胡萝卜是根，西兰花主要是花蕾。"
+      }
+    }
+  },
+  {
+    "id": "wonderful-vegetables-0004",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "7-9",
+    "statements": [
+      "Peas are seeds that grow in pods.",
+      "Cucumbers are mostly water.",
+      "Potatoes were first grown in Italy."
+    ],
+    "lieIndex": 2,
+    "explanation": "Potatoes were first grown long ago in the Andes mountains of South America.",
+    "difficulty": 1,
+    "images": [
+      "🌱",
+      "🥒",
+      "🥔"
+    ],
+    "categories": [
+      "vegetables",
+      "beans-legumes",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "豌豆是长在豆荚里的种子。",
+          "黄瓜大部分是水。",
+          "土豆最早是在意大利种植的。"
+        ],
+        "explanation": "土豆最早是很久以前在南美洲的安第斯山脉种植的。"
+      }
+    }
+  },
+  {
+    "id": "wonderful-vegetables-0005",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "10-12",
+    "statements": [
+      "Carrots used to be mostly purple or yellow.",
+      "Tomatoes are botanically fruits.",
+      "Eating lots of carrots lets you see in the dark."
+    ],
+    "lieIndex": 2,
+    "explanation": "Carrots have vitamin A, which is good for your eyes, but they will not give you night vision.",
+    "difficulty": 2,
+    "images": [
+      "🥕",
+      "🍅",
+      "🌙"
+    ],
+    "categories": [
+      "vegetables",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "胡萝卜以前大多是紫色或黄色的。",
+          "从植物学上说，番茄是水果。",
+          "多吃胡萝卜能让你在黑暗中看见东西。"
+        ],
+        "explanation": "胡萝卜含有对眼睛好的维生素A，但不会让你拥有夜视能力。"
+      }
+    }
+  },
+  {
+    "id": "wonderful-vegetables-0006",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "10-12",
+    "statements": [
+      "Green potatoes can have natural toxins and should not be eaten.",
+      "Cutting onions releases a gas that irritates your eyes.",
+      "Pumpkins are vegetables, not fruits, because they are not sweet."
+    ],
+    "lieIndex": 2,
+    "explanation": "Pumpkins hold seeds, so botanists call them fruits. Taste does not decide it.",
+    "difficulty": 2,
+    "images": [
+      "🥔",
+      "🧅",
+      "🎃"
+    ],
+    "categories": [
+      "vegetables",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "发绿的土豆可能含有天然毒素，不应该吃。",
+          "切洋葱会释放出刺激眼睛的气体。",
+          "南瓜不甜，所以是蔬菜而不是水果。"
+        ],
+        "explanation": "南瓜里面有种子，所以植物学家把它叫做水果。是不是水果和甜不甜没有关系。"
+      }
+    }
+  },
+  {
+    "id": "wonderful-vegetables-0007",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "13+",
+    "statements": [
+      "Broccoli, cabbage, kale and cauliflower all come from one wild plant species.",
+      "The heat in chili peppers comes from a chemical called capsaicin.",
+      "Birds feel the burn of chili peppers more than mammals do."
+    ],
+    "lieIndex": 2,
+    "explanation": "Birds cannot feel capsaicin. This helps chili plants, because birds eat the fruit and spread the seeds.",
+    "difficulty": 3,
+    "images": [
+      "🥦",
+      "🌶️",
+      "🐦"
+    ],
+    "categories": [
+      "vegetables",
+      "plants",
+      "herbs-spices"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "西兰花、卷心菜、羽衣甘蓝和花椰菜都来自同一种野生植物。",
+          "辣椒的辣来自一种叫辣椒素的化学物质。",
+          "鸟比哺乳动物更能感觉到辣椒的辣。"
+        ],
+        "explanation": "鸟感觉不到辣椒素。这对辣椒有好处，因为鸟吃了果实还能帮它传播种子。"
+      }
+    }
+  },
+  {
+    "id": "wonderful-vegetables-0008",
+    "topic": "wonderful-vegetables",
+    "ageGroup": "13+",
+    "statements": [
+      "Raw cassava contains natural compounds that must be removed before eating.",
+      "Beets get their deep red color from pigments called betalains.",
+      "Frozen vegetables are always less nutritious than fresh ones."
+    ],
+    "lieIndex": 2,
+    "explanation": "Vegetables are often frozen soon after picking, so frozen ones can be as nutritious as fresh ones that sat for days.",
+    "difficulty": 3,
+    "images": [
+      "🍠",
+      "🟥",
+      "🧊"
+    ],
+    "categories": [
+      "vegetables",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "生木薯含有天然化合物，吃之前必须去除。",
+          "甜菜的深红色来自叫做甜菜红素的色素。",
+          "冷冻蔬菜的营养总是比新鲜蔬菜差。"
+        ],
+        "explanation": "蔬菜常常在采摘后很快就冷冻，所以冷冻蔬菜的营养可以和放了好几天的新鲜蔬菜一样。"
+      }
+    }
+  }
+]

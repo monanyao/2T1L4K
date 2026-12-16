@@ -1,0 +1,280 @@
+[
+  {
+    "id": "sweet-treats-0001",
+    "topic": "sweet-treats",
+    "ageGroup": "4-6",
+    "statements": [
+      "Ice cream is cold.",
+      "Honey is made by bees.",
+      "Lollipops grow on trees."
+    ],
+    "lieIndex": 2,
+    "explanation": "Lollipops are made by people from sugar. They do not grow on trees!",
+    "difficulty": 1,
+    "images": [
+      "🍦",
+      "🍯",
+      "🍭"
+    ],
+    "categories": [
+      "sweeteners",
+      "dairy"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "冰淇淋是冰凉的。",
+          "蜂蜜是蜜蜂做的。",
+          "棒棒糖长在树上。"
+        ],
+        "explanation": "棒棒糖是人用糖做的，不是长在树上的！"
+      }
+    }
+  },
+  {
+    "id": "sweet-treats-0002",
+    "topic": "sweet-treats",
+    "ageGroup": "4-6",
+    "statements": [
+      "Cookies are baked in an oven.",
+      "Cotton candy is made from sugar.",
+      "Ice cream is hot."
+    ],
+    "lieIndex": 2,
+    "explanation": "Ice cream is cold. It melts when it gets warm!",
+    "difficulty": 1,
+    "images": [
+      "🍪",
+      "🍬",
+      "🍦"
+    ],
+    "categories": [
+      "sweeteners",
+      "grains-cereals"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "饼干是在烤箱里烤出来的。",
+          "棉花糖是用糖做的。",
+          "冰淇淋是热的。"
+        ],
+        "explanation": "冰淇淋是冷的，天气一热它就化了！"
+      }
+    }
+  },
+  {
+    "id": "sweet-treats-0003",
+    "topic": "sweet-treats",
+    "ageGroup": "7-9",
+    "statements": [
+      "Chocolate is made from cacao beans.",
+      "Maple syrup comes from tree sap.",
+      "All sugar comes from sugar cane."
+    ],
+    "lieIndex": 2,
+    "explanation": "Sugar also comes from sugar beets, which are root vegetables.",
+    "difficulty": 1,
+    "images": [
+      "🍫",
+      "🍁",
+      "🌾"
+    ],
+    "categories": [
+      "sweeteners",
+      "nuts-seeds",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "巧克力是用可可豆做的。",
+          "枫糖浆来自树的汁液。",
+          "所有的糖都来自甘蔗。"
+        ],
+        "explanation": "糖还可以来自甜菜，甜菜是一种根茎类蔬菜。"
+      }
+    }
+  },
+  {
+    "id": "sweet-treats-0004",
+    "topic": "sweet-treats",
+    "ageGroup": "7-9",
+    "statements": [
+      "Honey bees turn flower nectar into honey.",
+      "Marshmallows were first made with sap from the marshmallow plant.",
+      "Jelly beans grow on bean plants."
+    ],
+    "lieIndex": 2,
+    "explanation": "Jelly beans are made in factories from sugar and flavors. They are not real beans.",
+    "difficulty": 1,
+    "images": [
+      "🐝",
+      "☁️",
+      "🍬"
+    ],
+    "categories": [
+      "sweeteners",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蜜蜂把花蜜变成蜂蜜。",
+          "棉花糖最早是用药蜀葵这种植物的汁液做的。",
+          "软糖豆长在豆类植物上。"
+        ],
+        "explanation": "软糖豆是工厂用糖和香料做的，并不是真正的豆子。"
+      }
+    }
+  },
+  {
+    "id": "sweet-treats-0005",
+    "topic": "sweet-treats",
+    "ageGroup": "10-12",
+    "statements": [
+      "Chocolate comes from the seeds of the cacao tree.",
+      "Vanilla comes from the pod of an orchid.",
+      "Honey in a closed jar goes bad within a month."
+    ],
+    "lieIndex": 2,
+    "explanation": "Honey is so low in water and so sugary that germs struggle to grow in it. It can last for years.",
+    "difficulty": 2,
+    "images": [
+      "🍫",
+      "🌺",
+      "🍯"
+    ],
+    "categories": [
+      "sweeteners",
+      "nuts-seeds",
+      "herbs-spices",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "巧克力来自可可树的种子。",
+          "香草来自一种兰花的豆荚。",
+          "密封罐里的蜂蜜一个月内就会变质。"
+        ],
+        "explanation": "蜂蜜水分很少、糖分很高，细菌很难在里面生长，可以保存很多年。"
+      }
+    }
+  },
+  {
+    "id": "sweet-treats-0006",
+    "topic": "sweet-treats",
+    "ageGroup": "10-12",
+    "statements": [
+      "Salt mixed into ice helps ice cream freeze.",
+      "Caramel is made by heating sugar until it turns brown.",
+      "Hard candy is made by freezing sugar."
+    ],
+    "lieIndex": 2,
+    "explanation": "Hard candy is made by cooking sugar syrup until it is very hot and then letting it cool and harden.",
+    "difficulty": 2,
+    "images": [
+      "🧂",
+      "🍮",
+      "🍬"
+    ],
+    "categories": [
+      "sweeteners",
+      "dairy",
+      "seasonings-condiments"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "在冰里加盐有助于冰淇淋冻住。",
+          "焦糖是把糖加热到变成棕色做成的。",
+          "硬糖是把糖冷冻做成的。"
+        ],
+        "explanation": "硬糖是把糖浆煮到很烫，再让它冷却变硬做成的。"
+      }
+    }
+  },
+  {
+    "id": "sweet-treats-0007",
+    "topic": "sweet-treats",
+    "ageGroup": "13+",
+    "statements": [
+      "Chocolate melts close to body temperature, which makes it feel smooth in your mouth.",
+      "It takes about 40 liters of maple sap to make 1 liter of syrup.",
+      "Sugar dissolves faster in cold water than in hot water."
+    ],
+    "lieIndex": 2,
+    "explanation": "Heat makes sugar dissolve faster, because the water molecules move faster.",
+    "difficulty": 3,
+    "images": [
+      "🍫",
+      "🍁",
+      "🧊"
+    ],
+    "categories": [
+      "sweeteners",
+      "nuts-seeds",
+      "beverages"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "巧克力在接近体温时就会融化，所以入口顺滑。",
+          "大约需要40升枫树汁液才能熬出1升枫糖浆。",
+          "糖在冷水里比在热水里溶解得更快。"
+        ],
+        "explanation": "温度越高糖溶解得越快，因为水分子运动得更快。"
+      }
+    }
+  },
+  {
+    "id": "sweet-treats-0008",
+    "topic": "sweet-treats",
+    "ageGroup": "13+",
+    "statements": [
+      "Cacao beans are fermented before they become chocolate.",
+      "Stevia is a sweetener made from the leaves of a plant.",
+      "Honey is made when bees digest pollen."
+    ],
+    "lieIndex": 2,
+    "explanation": "Bees make honey from flower nectar, not pollen. Pollen is their protein food.",
+    "difficulty": 3,
+    "images": [
+      "🍫",
+      "🌿",
+      "🐝"
+    ],
+    "categories": [
+      "sweeteners",
+      "nuts-seeds",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "可可豆要先发酵，才能变成巧克力。",
+          "甜菊糖是用一种植物的叶子做成的甜味剂。",
+          "蜂蜜是蜜蜂消化花粉后做成的。"
+        ],
+        "explanation": "蜜蜂用花蜜酿蜂蜜，不是用花粉。花粉是它们的蛋白质食物。"
+      }
+    }
+  }
+]

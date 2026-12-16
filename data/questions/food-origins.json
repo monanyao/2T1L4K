@@ -1,0 +1,389 @@
+[
+  {
+    "id": "food-origins-0001",
+    "topic": "food-origins",
+    "ageGroup": "4-6",
+    "statements": [
+      "Milk comes from cows.",
+      "Eggs come from chickens.",
+      "Cheese comes from trees."
+    ],
+    "lieIndex": 2,
+    "explanation": "Cheese is made from milk. Farmers and cheese makers turn milk into cheese.",
+    "difficulty": 1,
+    "images": [
+      "🐮",
+      "🐔",
+      "🌳"
+    ],
+    "categories": [
+      "dairy",
+      "eggs",
+      "beverages"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "牛奶来自奶牛。",
+          "鸡蛋来自母鸡。",
+          "奶酪来自树。"
+        ],
+        "explanation": "奶酪是用牛奶做的。人们把牛奶做成奶酪。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0002",
+    "topic": "food-origins",
+    "ageGroup": "4-6",
+    "statements": [
+      "Honey comes from bees.",
+      "Orange juice comes from oranges.",
+      "Spaghetti grows on trees."
+    ],
+    "lieIndex": 2,
+    "explanation": "Spaghetti is made from flour, which comes from wheat. It is cooked, not picked!",
+    "difficulty": 1,
+    "images": [
+      "🐝",
+      "🍊",
+      "🌳"
+    ],
+    "categories": [
+      "sweeteners",
+      "beverages",
+      "fruits",
+      "grains-cereals"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蜂蜜来自蜜蜂。",
+          "橙汁来自橙子。",
+          "意大利面长在树上。"
+        ],
+        "explanation": "意大利面是用面粉做的，面粉来自小麦。它是做出来的，不是摘下来的！"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0003",
+    "topic": "food-origins",
+    "ageGroup": "7-9",
+    "statements": [
+      "Flour comes from grinding grains like wheat.",
+      "Bacon comes from pigs.",
+      "Tofu is made from rice."
+    ],
+    "lieIndex": 2,
+    "explanation": "Tofu is made from soybeans.",
+    "difficulty": 1,
+    "images": [
+      "🌾",
+      "🐷",
+      "🌱"
+    ],
+    "categories": [
+      "grains-cereals",
+      "meat",
+      "beans-legumes"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "面粉是把小麦这样的谷物磨碎做成的。",
+          "培根来自猪。",
+          "豆腐是用大米做的。"
+        ],
+        "explanation": "豆腐是用大豆做的。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0004",
+    "topic": "food-origins",
+    "ageGroup": "7-9",
+    "statements": [
+      "Peanuts grow underground.",
+      "Olive oil comes from olives.",
+      "Cheese can only be made from cow's milk."
+    ],
+    "lieIndex": 2,
+    "explanation": "Cheese can also be made from the milk of goats, sheep, and buffalo.",
+    "difficulty": 1,
+    "images": [
+      "🥜",
+      "🫒",
+      "🧀"
+    ],
+    "categories": [
+      "nuts-seeds",
+      "beans-legumes",
+      "oils-fats",
+      "dairy"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "花生长在地下。",
+          "橄榄油来自橄榄。",
+          "奶酪只能用牛奶做。"
+        ],
+        "explanation": "奶酪也可以用山羊、绵羊和水牛的奶做。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0005",
+    "topic": "food-origins",
+    "ageGroup": "10-12",
+    "statements": [
+      "Mushrooms are fungi, not plants.",
+      "Wheat, rice and corn are all grasses.",
+      "Yogurt is made by adding sugar to milk."
+    ],
+    "lieIndex": 2,
+    "explanation": "Yogurt is made by adding friendly bacteria to warm milk. The bacteria turn the milk thick and tangy.",
+    "difficulty": 2,
+    "images": [
+      "🍄",
+      "🌾",
+      "🥛"
+    ],
+    "categories": [
+      "mushrooms-fungi",
+      "grains-cereals",
+      "dairy",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蘑菇是真菌，不是植物。",
+          "小麦、水稻和玉米都是禾本科植物（草）。",
+          "酸奶是往牛奶里加糖做成的。"
+        ],
+        "explanation": "酸奶是往温牛奶里加有益细菌做成的，细菌会让牛奶变得浓稠带酸味。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0006",
+    "topic": "food-origins",
+    "ageGroup": "10-12",
+    "statements": [
+      "Many salmon are born in rivers, live in the ocean, then return to rivers.",
+      "Olives are fruits.",
+      "Black pepper grows underground like a root."
+    ],
+    "lieIndex": 2,
+    "explanation": "Pepper grows as small berries on a climbing vine. Peppercorns are the dried berries.",
+    "difficulty": 2,
+    "images": [
+      "🐟",
+      "🫒",
+      "⚫"
+    ],
+    "categories": [
+      "fish-seafood",
+      "fruits",
+      "oils-fats",
+      "herbs-spices"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "许多鲑鱼出生在河里，生活在海里，然后再回到河里。",
+          "橄榄是水果。",
+          "黑胡椒像根一样长在地下。"
+        ],
+        "explanation": "胡椒长在攀缘藤蔓上，是一粒粒小浆果。胡椒粒就是晒干的浆果。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0007",
+    "topic": "food-origins",
+    "ageGroup": "13+",
+    "statements": [
+      "Most of the world's vanilla comes from Madagascar.",
+      "Cacao flowers are pollinated by tiny midges.",
+      "Cinnamon comes from the roots of a tree."
+    ],
+    "lieIndex": 2,
+    "explanation": "Cinnamon is made from the inner bark of cinnamon trees.",
+    "difficulty": 3,
+    "images": [
+      "🌺",
+      "🍫",
+      "🌳"
+    ],
+    "categories": [
+      "herbs-spices",
+      "sweeteners",
+      "plants"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "世界上大部分的香草来自马达加斯加。",
+          "可可花是由小蠓虫传粉的。",
+          "肉桂来自一种树的根。"
+        ],
+        "explanation": "肉桂是用肉桂树的内层树皮做成的。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0008",
+    "topic": "food-origins",
+    "ageGroup": "13+",
+    "statements": [
+      "Saffron comes from the tiny stigmas of crocus flowers, picked by hand.",
+      "Truffles are fungi that grow underground near tree roots.",
+      "Most wasabi paste in restaurants is pure ground wasabi root."
+    ],
+    "lieIndex": 2,
+    "explanation": "Real wasabi is rare and costly. Much of what is served is horseradish, mustard and green coloring.",
+    "difficulty": 3,
+    "images": [
+      "🌸",
+      "🍄",
+      "🟢"
+    ],
+    "categories": [
+      "herbs-spices",
+      "mushrooms-fungi",
+      "seasonings-condiments"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "藏红花来自番红花很小的柱头，要用手工采摘。",
+          "松露是长在地下、靠近树根的真菌。",
+          "餐馆里大多数芥末酱是纯的山葵根磨成的。"
+        ],
+        "explanation": "真正的山葵很稀少也很贵。很多餐馆里的“芥末”其实是辣根、芥末和绿色色素做的。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0009",
+    "topic": "food-origins",
+    "ageGroup": "4-6",
+    "statements": [
+      "Hens lay eggs.",
+      "Fish swim in water.",
+      "Sausages grow on bushes."
+    ],
+    "lieIndex": 2,
+    "explanation": "Sausages are made by people, usually from meat like pork or beef.",
+    "difficulty": 1,
+    "images": [
+      "🐔",
+      "🐟",
+      "🌭"
+    ],
+    "categories": [
+      "eggs",
+      "fish-seafood",
+      "meat"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "母鸡会下蛋。",
+          "鱼在水里游。",
+          "香肠长在灌木丛上。"
+        ],
+        "explanation": "香肠是人做的，通常用猪肉或牛肉等肉类做成。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0010",
+    "topic": "food-origins",
+    "ageGroup": "7-9",
+    "statements": [
+      "Hamburger patties are made from ground beef, which comes from cows.",
+      "Salmon, tuna and cod are fish.",
+      "Shrimp are mammals."
+    ],
+    "lieIndex": 2,
+    "explanation": "Shrimp are crustaceans, like crabs and lobsters.",
+    "difficulty": 1,
+    "images": [
+      "🍔",
+      "🐟",
+      "🦐"
+    ],
+    "categories": [
+      "meat",
+      "fish-seafood"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "汉堡肉饼是用牛肉末做的，牛肉来自牛。",
+          "三文鱼、金枪鱼和鳕鱼都是鱼。",
+          "虾是哺乳动物。"
+        ],
+        "explanation": "虾是甲壳动物，和螃蟹、龙虾是一类。"
+      }
+    }
+  },
+  {
+    "id": "food-origins-0011",
+    "topic": "food-origins",
+    "ageGroup": "10-12",
+    "statements": [
+      "The color of an eggshell depends on the hen's breed.",
+      "Oysters are animals.",
+      "Brown eggs are much healthier than white eggs."
+    ],
+    "lieIndex": 2,
+    "explanation": "Brown and white eggs are nearly the same inside. Shell color only depends on the kind of hen.",
+    "difficulty": 2,
+    "images": [
+      "🥚",
+      "🦪",
+      "🟤"
+    ],
+    "categories": [
+      "eggs",
+      "fish-seafood"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蛋壳的颜色取决于母鸡的品种。",
+          "牡蛎是动物。",
+          "棕色鸡蛋比白色鸡蛋健康得多。"
+        ],
+        "explanation": "棕壳蛋和白壳蛋里面几乎一样，壳的颜色只取决于母鸡的品种。"
+      }
+    }
+  }
+]

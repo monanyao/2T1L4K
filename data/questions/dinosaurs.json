@@ -11,6 +11,11 @@
     "lieIndex": 1,
     "explanation": "Dinosaurs died out about 66 million years ago. Humans appeared millions of years later.",
     "difficulty": 1,
+    "images": [
+      "🦖",
+      "🧑",
+      "🪶"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -36,6 +41,11 @@
     "lieIndex": 2,
     "explanation": "Dinosaurs lived on land. The big swimming reptiles of that time were not dinosaurs.",
     "difficulty": 1,
+    "images": [
+      "🐦",
+      "🦕",
+      "🌊"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -61,6 +71,11 @@
     "lieIndex": 0,
     "explanation": "Dinosaurs came in many sizes. Some were tiny, and only some were giants.",
     "difficulty": 1,
+    "images": [
+      "🏢",
+      "🐔",
+      "🦴"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -86,6 +101,11 @@
     "lieIndex": 2,
     "explanation": "Velociraptor was about the size of a turkey, much smaller than movies show.",
     "difficulty": 1,
+    "images": [
+      "🦕",
+      "🥚",
+      "🚌"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {

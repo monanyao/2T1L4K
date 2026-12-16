@@ -144,6 +144,18 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [ ] Tag `v1.0.0` and confirm the live Pages deployment.
 - [ ] Do a short real-world trial with a family on a commute; record feedback.
 
+## Phase 9: Food Topics, Categories, and Pictures
+**Goal:** Add food and plant content, and show a picture for each statement (specs §3.3, §4.1.2).
+- [x] Add `data/categories.json` (fruits, vegetables, grains and cereals, beans and legumes, nuts and seeds, meat, fish and seafood, dairy, eggs, herbs and spices, mushrooms and fungi, oils and fats, sweeteners, seasonings and condiments, beverages, cuisines, dishes, plants) with English and Chinese labels.
+- [x] Add topics: Amazing Fruits, Wonderful Vegetables, Food Around the World, Sweet Treats, Where Food Comes From.
+- [x] Author food questions (`scripts/content-food.mjs`): 8 per topic, 2 per age group, each with Chinese translation, pictures, and categories.
+- [x] Add `images` (3 per question) to all questions; validator requires them.
+- [x] Draw SVG flags in `js/flags.js` and render pictures in `js/pictures.js`; flags shown for country statements.
+- [x] Validator: unknown category or flag fails the build; prints category coverage and warns on empty categories.
+- [ ] Grow each food topic toward 10 questions per age group (currently 2), and add flags for more countries as needed.
+- [ ] Human fact-check, age-appropriateness review, and native-speaker review of the new questions.
+- [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
+
 ## Dependencies and Order
 ```
 0 Setup → 1 Data → 2 Logic → 3 UI → 4 Styling → 5 Accessibility

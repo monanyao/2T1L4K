@@ -1,0 +1,284 @@
+[
+  {
+    "id": "food-world-0001",
+    "topic": "food-world",
+    "ageGroup": "4-6",
+    "statements": [
+      "Pizza comes from Italy.",
+      "Sushi comes from France.",
+      "Pad Thai comes from Thailand."
+    ],
+    "lieIndex": 1,
+    "explanation": "Sushi comes from Japan! France is famous for baguettes and croissants.",
+    "difficulty": 1,
+    "images": [
+      "🍕 flag:it",
+      "🍣 flag:fr",
+      "🍜 flag:th"
+    ],
+    "categories": [
+      "cuisines",
+      "dishes"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "披萨来自意大利。",
+          "寿司来自法国。",
+          "泰式炒河粉来自泰国。"
+        ],
+        "explanation": "寿司来自日本！法国以法棍面包和羊角面包闻名。"
+      }
+    }
+  },
+  {
+    "id": "food-world-0002",
+    "topic": "food-world",
+    "ageGroup": "4-6",
+    "statements": [
+      "Baguettes are a famous bread from France.",
+      "Chopsticks are often used in China.",
+      "Pasta is a famous food from Sweden."
+    ],
+    "lieIndex": 2,
+    "explanation": "Pasta is a famous food from Italy. Sweden is known for meatballs!",
+    "difficulty": 1,
+    "images": [
+      "🥖 flag:fr",
+      "🥢 flag:cn",
+      "🍝 flag:se"
+    ],
+    "categories": [
+      "cuisines",
+      "dishes",
+      "grains-cereals"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "法棍是法国有名的面包。",
+          "中国人常用筷子吃饭。",
+          "意大利面是瑞典有名的食物。"
+        ],
+        "explanation": "意大利面是意大利有名的食物。瑞典以肉丸闻名！"
+      }
+    }
+  },
+  {
+    "id": "food-world-0003",
+    "topic": "food-world",
+    "ageGroup": "7-9",
+    "statements": [
+      "Waffles are a famous treat in Belgium.",
+      "Feta cheese is a famous cheese from Greece.",
+      "Bratwurst sausages are a famous food from Peru."
+    ],
+    "lieIndex": 2,
+    "explanation": "Bratwurst is from Germany. Peru is known for potatoes and a fish dish called ceviche.",
+    "difficulty": 1,
+    "images": [
+      "🧇 flag:be",
+      "🧀 flag:gr",
+      "🌭 flag:pe"
+    ],
+    "categories": [
+      "cuisines",
+      "dishes",
+      "dairy"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "华夫饼是比利时有名的美食。",
+          "菲达奶酪是希腊有名的奶酪。",
+          "德式香肠是秘鲁有名的食物。"
+        ],
+        "explanation": "德式香肠来自德国。秘鲁以土豆和一道叫“酸橘汁腌鱼”的菜闻名。"
+      }
+    }
+  },
+  {
+    "id": "food-world-0004",
+    "topic": "food-world",
+    "ageGroup": "7-9",
+    "statements": [
+      "Ramen is a popular noodle soup in Japan.",
+      "Pierogi are stuffed dumplings from Poland.",
+      "Tea first came from Ireland."
+    ],
+    "lieIndex": 2,
+    "explanation": "Tea first came from China, where people have grown it for thousands of years.",
+    "difficulty": 1,
+    "images": [
+      "🍜 flag:jp",
+      "🥟 flag:pl",
+      "🍵 flag:ie"
+    ],
+    "categories": [
+      "cuisines",
+      "dishes",
+      "beverages"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "拉面是日本很受欢迎的汤面。",
+          "皮罗吉是波兰的馅饺子。",
+          "茶最早来自爱尔兰。"
+        ],
+        "explanation": "茶最早来自中国，那里的人们已经种茶几千年了。"
+      }
+    }
+  },
+  {
+    "id": "food-world-0005",
+    "topic": "food-world",
+    "ageGroup": "10-12",
+    "statements": [
+      "Ketchup began as a fish sauce in China.",
+      "Sushi started as a way to keep fish fresh using fermented rice.",
+      "Tomatoes first grew in Italy."
+    ],
+    "lieIndex": 2,
+    "explanation": "Tomatoes come from the Americas. They reached Italy after ships carried them across the ocean.",
+    "difficulty": 2,
+    "images": [
+      "🍅 flag:cn",
+      "🍣 flag:jp",
+      "🍅 flag:it"
+    ],
+    "categories": [
+      "seasonings-condiments",
+      "cuisines",
+      "dishes",
+      "vegetables"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "番茄酱最初是中国的一种鱼酱。",
+          "寿司起初是用发酵的米来保存鱼的方法。",
+          "番茄最早生长在意大利。"
+        ],
+        "explanation": "番茄来自美洲。是船只把它们带过大洋，才到了意大利。"
+      }
+    }
+  },
+  {
+    "id": "food-world-0006",
+    "topic": "food-world",
+    "ageGroup": "10-12",
+    "statements": [
+      "Potatoes first grew in the Andes mountains of South America.",
+      "Chili peppers came to India from the Americas.",
+      "The cacao tree first grew in Switzerland."
+    ],
+    "lieIndex": 2,
+    "explanation": "Cacao first grew in the warm rainforests of the Americas. Switzerland is famous for making chocolate.",
+    "difficulty": 2,
+    "images": [
+      "🥔 flag:pe",
+      "🌶️ flag:in",
+      "🍫 flag:ch"
+    ],
+    "categories": [
+      "cuisines",
+      "herbs-spices",
+      "vegetables",
+      "sweeteners"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "土豆最早生长在南美洲的安第斯山脉。",
+          "辣椒是从美洲传到印度的。",
+          "可可树最早生长在瑞士。"
+        ],
+        "explanation": "可可树最早生长在美洲温暖的雨林里。瑞士是因为会做巧克力而出名。"
+      }
+    }
+  },
+  {
+    "id": "food-world-0007",
+    "topic": "food-world",
+    "ageGroup": "13+",
+    "statements": [
+      "Thailand's government helped make pad thai a national dish in the 1930s and 1940s.",
+      "Greek yogurt is thick because the watery whey is strained out.",
+      "Curry powder is an ancient spice mix that Indian cooks have always used."
+    ],
+    "lieIndex": 2,
+    "explanation": "Indian cooks use many different spice blends. The single \"curry powder\" was a later invention made for export.",
+    "difficulty": 3,
+    "images": [
+      "🍜 flag:th",
+      "🥛 flag:gr",
+      "🍛 flag:in"
+    ],
+    "categories": [
+      "cuisines",
+      "dishes",
+      "herbs-spices",
+      "dairy"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "泰国政府在20世纪三四十年代推动泰式炒河粉成为国菜。",
+          "希腊酸奶很浓稠，是因为滤掉了水状的乳清。",
+          "咖喱粉是古老的香料混合物，印度厨师一直都在用。"
+        ],
+        "explanation": "印度厨师会用许多不同的香料配方。单一的“咖喱粉”是后来为出口而发明的。"
+      }
+    }
+  },
+  {
+    "id": "food-world-0008",
+    "topic": "food-world",
+    "ageGroup": "13+",
+    "statements": [
+      "The Netherlands is one of the biggest food exporters in the world.",
+      "Peru has thousands of different kinds of potatoes.",
+      "The holes in Swiss cheese are tunnels dug by cheese mites."
+    ],
+    "lieIndex": 2,
+    "explanation": "The holes come from gas bubbles that form while the cheese ripens.",
+    "difficulty": 3,
+    "images": [
+      "🧑‍🌾 flag:nl",
+      "🥔 flag:pe",
+      "🧀 flag:ch"
+    ],
+    "categories": [
+      "cuisines",
+      "dairy",
+      "vegetables"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "荷兰是世界上最大的食品出口国之一。",
+          "秘鲁有成千上万种不同的土豆。",
+          "瑞士奶酪上的洞是奶酪螨虫挖出来的隧道。"
+        ],
+        "explanation": "这些洞是奶酪成熟时产生的气泡形成的。"
+      }
+    }
+  }
+]

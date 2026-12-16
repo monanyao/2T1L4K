@@ -1,5 +1,6 @@
 import { getEligible, pickNext, shuffleStatements, topicsWithQuestions } from './game.js';
 import { loadPrefs, savePrefs, clearPrefs } from './storage.js';
+import { pictureElement } from './pictures.js';
 import { LANGS, loadI18n, detectLang, setLang, t, pick, localizeQuestion } from './i18n.js';
 
 const app = document.getElementById('app');
@@ -205,6 +206,7 @@ function statementList(reveal) {
   const text = localizeQuestion(q).statements;
   const items = order.map((origIdx, pos) => {
     const label = el('span', { class: 'stmt-text', text: text[origIdx] });
+    const pic = pictureElement(q.images?.[origIdx]);
     const letter = el('span', { class: 'letter', 'aria-hidden': 'true', text: 'ABC'[pos] });
     if (!reveal) {
       return el('li', {}, el('button', {
@@ -216,14 +218,14 @@ function statementList(reveal) {
           state.screen = 'reveal';
           render();
         },
-      }, letter, label));
+      }, letter, pic, label));
     }
     const isLie = pos === lieDisplayIndex;
     const tags = [];
     tags.push(el('span', { class: `tag ${isLie ? 'lie' : 'true'}`, text: isLie ? `❌ ${t('theLie')}` : `✅ ${t('isTrue')}` }));
     if (pos === chosen) tags.push(el('span', { class: 'tag pick', text: `👆 ${t('yourPick')}` }));
     return el('li', {}, el('div', { class: `statement revealed ${isLie ? 'is-lie' : 'is-true'}${pos === chosen ? ' picked' : ''}` },
-      letter, el('span', { class: 'stmt-body' }, label, el('span', { class: 'tags' }, ...tags))));
+      letter, pic, el('span', { class: 'stmt-body' }, label, el('span', { class: 'tags' }, ...tags))));
   });
   return el('ol', { class: 'statements' }, ...items);
 }

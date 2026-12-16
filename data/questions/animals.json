@@ -11,6 +11,11 @@
     "lieIndex": 2,
     "explanation": "Ducks say quack! Dogs say woof.",
     "difficulty": 1,
+    "images": [
+      "🐱",
+      "🐮",
+      "🐶"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -36,6 +41,11 @@
     "lieIndex": 2,
     "explanation": "Elephants have big ears, but they cannot fly. Their ears help them stay cool.",
     "difficulty": 1,
+    "images": [
+      "🐟",
+      "🐦",
+      "🐘"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -61,6 +71,11 @@
     "lieIndex": 0,
     "explanation": "Snakes have no legs at all. They slide along the ground!",
     "difficulty": 1,
+    "images": [
+      "🐍",
+      "🐝",
+      "🐸"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -86,6 +101,11 @@
     "lieIndex": 0,
     "explanation": "Lions live on land, in grasslands called savannas. Whales and fish live in the ocean.",
     "difficulty": 1,
+    "images": [
+      "🦁",
+      "🦒",
+      "🐧"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -111,6 +131,11 @@
     "lieIndex": 1,
     "explanation": "Sharks are fish, not mammals. Octopuses really do have three hearts!",
     "difficulty": 1,
+    "images": [
+      "🐙",
+      "🦈",
+      "🦋"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -136,6 +161,11 @@
     "lieIndex": 2,
     "explanation": "Spiders are arachnids. Insects have six legs, but spiders have eight.",
     "difficulty": 1,
+    "images": [
+      "🦁",
+      "🐬",
+      "🕷️"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -161,6 +191,11 @@
     "lieIndex": 0,
     "explanation": "Bats are mammals. They have fur and feed their babies milk.",
     "difficulty": 1,
+    "images": [
+      "🦇",
+      "🦇",
+      "🦘"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -186,6 +221,11 @@
     "lieIndex": 0,
     "explanation": "The hump stores fat, which camels can use as energy when food is hard to find.",
     "difficulty": 2,
+    "images": [
+      "🐪",
+      "🐪",
+      "🏜️"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -211,6 +251,11 @@
     "lieIndex": 2,
     "explanation": "Goldfish can remember things for months. Scientists have even trained them to respond to signals.",
     "difficulty": 2,
+    "images": [
+      "🐋",
+      "🐦",
+      "🐠"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -236,6 +281,11 @@
     "lieIndex": 2,
     "explanation": "Ostriches do not do this. They run fast, or lie low on the ground, to avoid danger.",
     "difficulty": 2,
+    "images": [
+      "🦎",
+      "🐌",
+      "🐦"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -261,6 +311,11 @@
     "lieIndex": 2,
     "explanation": "Bats can see. Many also use echolocation, which is like using sound to \"see\" in the dark.",
     "difficulty": 2,
+    "images": [
+      "🐨",
+      "🦩",
+      "🦇"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -286,6 +341,11 @@
     "lieIndex": 2,
     "explanation": "Penguins cannot fly. Their wings work like flippers for swimming.",
     "difficulty": 2,
+    "images": [
+      "🐙",
+      "🦐",
+      "🐧"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -311,6 +371,11 @@
     "lieIndex": 2,
     "explanation": "Hippos' closest living relatives are whales and dolphins, which share a common ancestor with them.",
     "difficulty": 3,
+    "images": [
+      "🔬",
+      "🐾",
+      "🦛"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -336,6 +401,11 @@
     "lieIndex": 2,
     "explanation": "Crows, otters, chimpanzees, and many other animals use tools too.",
     "difficulty": 3,
+    "images": [
+      "🐅",
+      "🦈",
+      "🛠️"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -361,6 +431,11 @@
     "lieIndex": 2,
     "explanation": "Bulls are not triggered by red. They react to the movement of the cape.",
     "difficulty": 3,
+    "images": [
+      "🐬",
+      "🦩",
+      "🐂"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
@@ -386,6 +461,11 @@
     "lieIndex": 2,
     "explanation": "Some sharks can rest on the sea floor and pump water over their gills.",
     "difficulty": 3,
+    "images": [
+      "🐆",
+      "🦒",
+      "🦈"
+    ],
     "reviewStatus": "approved",
     "origin": "original",
     "translations": {
