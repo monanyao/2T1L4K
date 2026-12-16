@@ -156,6 +156,8 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [ ] Human fact-check, age-appropriateness review, and native-speaker review of the new questions.
 - [x] Add Norwegian (Bokmål, `nb`): UI strings, labels, and a translation for every question (`scripts/translations-nb.mjs`); validator requires it.
 - [ ] Native-speaker review of the Norwegian and Chinese translations.
+- [x] Add the Minecraft topic (12 questions, 3 languages) with original `cube:` drawings and emoji only, plus an unofficial-fan-quiz notice on the setup screen and Credits page (specs §4.5).
+- [ ] Grow the Minecraft topic and have a Minecraft-savvy person fact-check it (versions change; tag facts with the game version if needed).
 - [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
 
 ## Dependencies and Order
@@ -172,6 +174,7 @@ Phase 6 can start as soon as the schema is fixed (end of Phase 1) and runs along
 | Incorrect or ambiguous facts reach kids | Source required in review, second reviewer, validator checks structure |
 | Imported trivia is not kid-safe or is too hard | Draft-only import, age-appropriateness checklist and blocklist, human `approved` gate, parent/teacher spot-check |
 | License or attribution breach (CC BY-SA / non-commercial terms, copied Bright Sprouts text) | Verify terms first, record in `docs/sources.md`, Credits page, never copy Bright Sprouts text |
+| Minecraft trademark/copyright claim | No official assets (emoji + own cubes only), facts in our own words, unofficial disclaimer, non-commercial, recheck Mojang's guidelines before any promotion |
 | Poor or inconsistent Chinese translation | Native-speaker review, re-check true/false after translating, drop wordplay-dependent questions |
 | Translation doubles content workload | Validator makes it visible early; ship fewer questions rather than untranslated ones |
 | Content volume is the bottleneck | Start authoring early (Phase 6 in parallel); ship with fewer topics for some age groups rather than weak questions |

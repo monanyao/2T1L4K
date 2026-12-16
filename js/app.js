@@ -145,6 +145,7 @@ function renderSetup() {
         el('p', { class: 'hint', text: t('chooseTopicsHint') }),
         el('div', { class: 'choices' }, surprise, ...topicButtons))
       : el('p', { class: 'hint', text: t('pickAgeFirst') }),
+    visibleTopics.some((tp) => tp.id === 'minecraft') ? el('p', { class: 'disclaimer', text: t('unofficialNotice') }) : null,
     el('button', {
       type: 'button',
       class: 'primary',

@@ -1,6 +1,7 @@
 import { flagElement } from './flags.js';
+import { cubeElement } from './blocks.js';
 
-// A picture spec is emoji text and/or "flag:xx" tokens separated by spaces, e.g. "🍕 flag:it".
+// A picture spec is emoji text, "flag:xx" and/or "cube:name" tokens separated by spaces, e.g. "🍕 flag:it".
 export function pictureElement(spec) {
   const wrap = document.createElement('span');
   wrap.className = 'pic';
@@ -9,6 +10,9 @@ export function pictureElement(spec) {
     if (token.startsWith('flag:')) {
       const f = flagElement(token.slice(5));
       if (f) wrap.append(f);
+    } else if (token.startsWith('cube:')) {
+      const c = cubeElement(token.slice(5));
+      if (c) wrap.append(c);
     } else {
       const e = document.createElement('span');
       e.className = 'pic-emoji';

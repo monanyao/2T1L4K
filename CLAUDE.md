@@ -10,16 +10,21 @@ Guidance for the dev agent working on **2 Truths, 1 Lie for Kids**, a static, mo
 If these documents conflict, intent > specs > plan. Flag the conflict rather than silently choosing.
 
 ## Languages and Sources
-- English, Simplified Chinese (zh-Hans) and Norwegian Bokmål (nb) are all in the MVP. Every approved question needs a Chinese and a Norwegian translation (Norwegian lives in scripts/translations-nb.mjs, keyed by question id; Chinese is inline in the question rows); UI text lives in data/i18n/. To add a language: add it to LANGS in js/i18n.js and scripts/validate-content.mjs, add data/i18n/<id>.json, add labels to age-groups/topics/categories, translate every question, then rebuild.
+- English, Simplified Chinese (zh-Hans) and Norwegian Bokmål (nb) are all in the MVP. Every approved question needs a Chinese and a Norwegian translation (Norwegian lives in scripts/translations-nb.mjs and content-minecraft.mjs, keyed by question id; Chinese is inline in the question rows); UI text lives in data/i18n/. To add a language: add it to LANGS in js/i18n.js and scripts/validate-content.mjs, add data/i18n/<id>.json, add labels to age-groups/topics/categories, translate every question, then rebuild.
 - Bright Sprouts, Open Trivia DB and The Trivia API are authoring-only sources, never called at runtime. See docs/sources.md and docs/content-guidelines.md. Imported items start as draft; only reviewed, age-appropriate items become approved.
 
 ## Pictures and Food Content
-- Every statement has a picture in `images` (emoji and/or `flag:xx`). Flags are SVG in js/flags.js because emoji flags do not render on Windows. Add a flag there before using its code. Never use external image files.
+- Every statement has a picture in `images` (emoji, `flag:xx` and/or `cube:name`). Flags are SVG in js/flags.js because emoji flags do not render on Windows. Add a flag there before using its code. Never use external image files.
 - Questions can carry `categories` from data/categories.json (fruits, vegetables, grains-cereals, beans-legumes, nuts-seeds, meat, fish-seafood, dairy, eggs, herbs-spices, mushrooms-fungi, oils-fats, sweeteners, seasonings-condiments, beverages, cuisines, dishes, plants). Food questions must have them.
 - Questions are authored in scripts/author-content.mjs and scripts/content-food.mjs; run `node scripts/author-content.mjs` to regenerate data/questions/*.json.
 
 ## Offline bundle
 index.html works from file:// via offline/bundle.js (generated, do not edit). After any change to js/ or data/ run `node scripts/build-offline.mjs` and commit the result; CI fails if it is stale. Keep modules bundle-safe: single-line imports, unique top-level names across js/*.js, load JSON only through js/data.js (never raw fetch).
+
+## Third-party IP (Minecraft)
+- Never add Minecraft (or any game) icons, textures, sprites, logos, screenshots, fonts, sounds, or character likenesses. Use emoji and our own generic `cube:` drawings (js/blocks.js). Do not trace or recreate game textures. See specs §4.5.
+- Mention Minecraft only as a topic name and in facts. Keep the unofficial-fan-quiz notice (i18n key unofficialNotice, plus creditsBody) in every language. Do not use the name in the app title, domain or logo.
+- Game facts can change between versions: keep statements version-safe or say which version.
 
 ## Hard Constraints
 - **Static only.** No backend, database, server API, or build step required to run the game.
@@ -50,6 +55,7 @@ js/storage.js  # safe localStorage wrapper
 js/i18n.js     # translations
 js/data.js     # loadJson (fetch, or embedded data offline)
 js/flags.js    # SVG flags
+js/blocks.js   # original generic voxel cubes
 js/pictures.js # emoji and flag rendering
 data/age-groups.json, data/topics.json, data/questions/*.json
 scripts/validate-content.mjs

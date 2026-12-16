@@ -1,0 +1,458 @@
+[
+  {
+    "id": "minecraft-0001",
+    "topic": "minecraft",
+    "ageGroup": "4-6",
+    "statements": [
+      "Minecraft is made of blocks.",
+      "In Minecraft you can dig and build things.",
+      "Pigs can drive cars in Minecraft."
+    ],
+    "lieIndex": 2,
+    "explanation": "There are no cars in the basic game. Players can build, dig, and explore!",
+    "difficulty": 1,
+    "images": [
+      "cube:grass",
+      "⛏️",
+      "🐷"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "Minecraft（我的世界）是由方块组成的。",
+          "在 Minecraft 里你可以挖掘和建造东西。",
+          "在 Minecraft 里猪可以开汽车。"
+        ],
+        "explanation": "基础游戏里没有汽车。玩家可以建造、挖掘和探险！"
+      },
+      "nb": {
+        "statements": [
+          "Minecraft er laget av blokker.",
+          "I Minecraft kan du grave og bygge ting.",
+          "Griser kan kjøre bil i Minecraft."
+        ],
+        "explanation": "Det finnes ingen biler i grunnspillet. Spillere kan bygge, grave og utforske!"
+      }
+    }
+  },
+  {
+    "id": "minecraft-0002",
+    "topic": "minecraft",
+    "ageGroup": "4-6",
+    "statements": [
+      "Cows give milk in Minecraft.",
+      "Sheep give wool in Minecraft.",
+      "Chickens give pizza in Minecraft."
+    ],
+    "lieIndex": 2,
+    "explanation": "Chickens lay eggs, not pizza!",
+    "difficulty": 1,
+    "images": [
+      "🐮",
+      "🐑",
+      "🐔"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "在 Minecraft 里奶牛可以产奶。",
+          "在 Minecraft 里绵羊可以产羊毛。",
+          "在 Minecraft 里鸡会产披萨。"
+        ],
+        "explanation": "鸡会下蛋，不会产披萨！"
+      },
+      "nb": {
+        "statements": [
+          "Kuer gir melk i Minecraft.",
+          "Sauer gir ull i Minecraft.",
+          "Høner gir pizza i Minecraft."
+        ],
+        "explanation": "Høner legger egg, ikke pizza!"
+      }
+    }
+  },
+  {
+    "id": "minecraft-0003",
+    "topic": "minecraft",
+    "ageGroup": "7-9",
+    "statements": [
+      "A Minecraft day lasts about 20 minutes in real life.",
+      "Zombies catch fire in sunlight.",
+      "You need a diamond pickaxe to mine coal."
+    ],
+    "lieIndex": 2,
+    "explanation": "A wooden pickaxe is enough for coal. A diamond pickaxe is a strong tool, needed for things like obsidian.",
+    "difficulty": 1,
+    "images": [
+      "⏰",
+      "☀️",
+      "⛏️"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "Minecraft 里的一天大约等于现实中的20分钟。",
+          "僵尸在阳光下会着火。",
+          "挖煤需要钻石镐。"
+        ],
+        "explanation": "木镐就能挖煤。钻石镐是很强的工具，比如挖黑曜石就需要它。"
+      },
+      "nb": {
+        "statements": [
+          "En dag i Minecraft varer omtrent 20 minutter i virkeligheten.",
+          "Zombier tar fyr i sollys.",
+          "Du trenger en diamanthakke for å hakke kull."
+        ],
+        "explanation": "En trehakke holder for å hakke kull. Diamanthakken er et sterkt verktøy, som trengs til for eksempel obsidian."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0004",
+    "topic": "minecraft",
+    "ageGroup": "7-9",
+    "statements": [
+      "Lava can turn into obsidian or cobblestone when water touches it.",
+      "Chickens fall slowly when they flap their wings.",
+      "Sand stays floating in the air when nothing is under it."
+    ],
+    "lieIndex": 2,
+    "explanation": "Sand and gravel fall down when nothing is holding them up.",
+    "difficulty": 1,
+    "images": [
+      "cube:lava",
+      "🐔",
+      "cube:sand"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "岩浆遇到水可以变成黑曜石或圆石。",
+          "鸡拍动翅膀时会缓缓落下。",
+          "沙子方块下面没有东西时也会悬在空中。"
+        ],
+        "explanation": "沙子和砂砾下面没有支撑时会掉下来。"
+      },
+      "nb": {
+        "statements": [
+          "Lava kan bli til obsidian eller brostein når vann berører den.",
+          "Høner faller sakte når de flakser med vingene.",
+          "Sand blir hengende i lufta når det ikke er noe under."
+        ],
+        "explanation": "Sand og grus faller ned når ingenting holder dem oppe."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0005",
+    "topic": "minecraft",
+    "ageGroup": "7-9",
+    "statements": [
+      "Bees make honey in Minecraft.",
+      "Cats can scare away creepers.",
+      "Sheep can only be white."
+    ],
+    "lieIndex": 2,
+    "explanation": "Sheep come in different colors, and you can dye their wool.",
+    "difficulty": 1,
+    "images": [
+      "🐝",
+      "🐱",
+      "🐑"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "在 Minecraft 里蜜蜂会酿蜂蜜。",
+          "猫可以吓跑苦力怕。",
+          "绵羊只有白色的。"
+        ],
+        "explanation": "绵羊有不同的颜色，你还可以给羊毛染色。"
+      },
+      "nb": {
+        "statements": [
+          "Bier lager honning i Minecraft.",
+          "Katter kan skremme bort creepere.",
+          "Sauer kan bare være hvite."
+        ],
+        "explanation": "Sauer finnes i ulike farger, og du kan farge ullen."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0006",
+    "topic": "minecraft",
+    "ageGroup": "7-9",
+    "statements": [
+      "Villagers trade using emeralds.",
+      "Wolves can be tamed with bones.",
+      "Cats can be tamed with sticks."
+    ],
+    "lieIndex": 2,
+    "explanation": "Cats are tamed with raw cod or salmon.",
+    "difficulty": 1,
+    "images": [
+      "💚",
+      "🐺",
+      "🐱"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "村民用绿宝石交易。",
+          "狼可以用骨头驯服。",
+          "猫可以用木棍驯服。"
+        ],
+        "explanation": "猫要用生的鳕鱼或鲑鱼来驯服。"
+      },
+      "nb": {
+        "statements": [
+          "Landsbyboere handler med smaragder.",
+          "Ulver kan temmes med bein.",
+          "Katter kan temmes med pinner."
+        ],
+        "explanation": "Katter temmes med rå torsk eller laks."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0007",
+    "topic": "minecraft",
+    "ageGroup": "10-12",
+    "statements": [
+      "Minecraft was first released to the public in 2009.",
+      "Microsoft bought Mojang, the company behind Minecraft.",
+      "Minecraft was first made by a big team of 500 people."
+    ],
+    "lieIndex": 2,
+    "explanation": "It was first made by one person, Markus Persson.",
+    "difficulty": 2,
+    "images": [
+      "📅",
+      "🏢",
+      "👨‍💻"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "Minecraft 于2009年首次向公众发布。",
+          "微软收购了开发 Minecraft 的 Mojang 公司。",
+          "Minecraft 最初是由500人的大团队开发的。"
+        ],
+        "explanation": "它最初是由一个人——马库斯·佩尔松（Markus Persson）——开始制作的。"
+      },
+      "nb": {
+        "statements": [
+          "Minecraft ble først lansert for publikum i 2009.",
+          "Microsoft kjøpte Mojang, selskapet bak Minecraft.",
+          "Minecraft ble først laget av et stort team på 500 personer."
+        ],
+        "explanation": "Det ble først laget av én person, Markus Persson."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0008",
+    "topic": "minecraft",
+    "ageGroup": "10-12",
+    "statements": [
+      "The Nether is a hot dimension full of lava.",
+      "The Ender Dragon lives in the End.",
+      "You can reach the End by digging straight down to bedrock."
+    ],
+    "lieIndex": 2,
+    "explanation": "To reach the End you must find and activate an End portal in a stronghold. Digging down only takes you to bedrock.",
+    "difficulty": 2,
+    "images": [
+      "cube:lava",
+      "🐉",
+      "cube:stone"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "下界是一个炎热、遍布岩浆的维度。",
+          "末影龙住在末地。",
+          "一直向下挖到基岩就能到达末地。"
+        ],
+        "explanation": "要进入末地，必须在要塞里找到末地传送门并激活它。向下挖只会到达基岩。"
+      },
+      "nb": {
+        "statements": [
+          "Nether er en varm dimensjon full av lava.",
+          "Enderdragen bor i End.",
+          "Du kommer til End ved å grave rett ned til grunnfjellet."
+        ],
+        "explanation": "For å komme til End må du finne og aktivere en End-portal i en festning. Å grave rett ned tar deg bare til grunnfjellet."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0009",
+    "topic": "minecraft",
+    "ageGroup": "10-12",
+    "statements": [
+      "Creepers started out as a mistake while making a pig.",
+      "Hostile monsters spawn in the dark, so torches help.",
+      "Redstone dust is used to make armor."
+    ],
+    "lieIndex": 2,
+    "explanation": "Redstone dust is used to build circuits and machines, like automatic doors.",
+    "difficulty": 2,
+    "images": [
+      "🐷",
+      "🔦",
+      "🔴"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "苦力怕最初源于制作一只猪时出的一个错误。",
+          "敌对怪物会在黑暗处生成，所以火把能帮上忙。",
+          "红石粉是用来制作盔甲的。"
+        ],
+        "explanation": "红石粉用来制作电路和机器，比如自动门。"
+      },
+      "nb": {
+        "statements": [
+          "Creepere startet som en feil da en gris skulle lages.",
+          "Fiendtlige monstre dukker opp i mørket, så fakler hjelper.",
+          "Redstone-støv brukes til å lage rustning."
+        ],
+        "explanation": "Redstone-støv brukes til å bygge kretser og maskiner, som automatiske dører."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0010",
+    "topic": "minecraft",
+    "ageGroup": "10-12",
+    "statements": [
+      "One block in Minecraft is one cubic meter.",
+      "Minecraft is the best-selling video game of all time.",
+      "Minecraft Java Edition is written in the Python language."
+    ],
+    "lieIndex": 2,
+    "explanation": "Java Edition is written in Java, which is how it got its name.",
+    "difficulty": 2,
+    "images": [
+      "🧊",
+      "🏆",
+      "💻"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "Minecraft 里的一个方块是一立方米。",
+          "Minecraft 是史上销量最高的电子游戏。",
+          "Minecraft Java 版是用 Python 语言编写的。"
+        ],
+        "explanation": "Java 版是用 Java 语言编写的，名字就是这么来的。"
+      },
+      "nb": {
+        "statements": [
+          "En blokk i Minecraft er én kubikkmeter.",
+          "Minecraft er tidenes best selgende dataspill.",
+          "Minecraft Java Edition er skrevet i programmeringsspråket Python."
+        ],
+        "explanation": "Java Edition er skrevet i Java, og det er derfor den heter det."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0011",
+    "topic": "minecraft",
+    "ageGroup": "13+",
+    "statements": [
+      "Piglins in the Nether love gold.",
+      "Endermen can teleport.",
+      "Obsidian can be mined with an iron pickaxe."
+    ],
+    "lieIndex": 2,
+    "explanation": "Mining obsidian needs a diamond or netherite pickaxe.",
+    "difficulty": 3,
+    "images": [
+      "cube:gold",
+      "🟣",
+      "cube:obsidian"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "下界的猪灵喜欢黄金。",
+          "末影人可以瞬移。",
+          "用铁镐就能挖黑曜石。"
+        ],
+        "explanation": "挖黑曜石需要钻石镐或下界合金镐。"
+      },
+      "nb": {
+        "statements": [
+          "Piglins i Nether elsker gull.",
+          "Endermen kan teleportere.",
+          "Obsidian kan hakkes med en jernhakke."
+        ],
+        "explanation": "For å hakke obsidian trenger du en diamanthakke eller en netherite-hakke."
+      }
+    }
+  },
+  {
+    "id": "minecraft-0012",
+    "topic": "minecraft",
+    "ageGroup": "13+",
+    "statements": [
+      "Using the same seed in the same version gives the same world.",
+      "Iron golems protect villages.",
+      "The Wither is a friendly mob that guards villages."
+    ],
+    "lieIndex": 2,
+    "explanation": "The Wither is a dangerous boss that players can build. Iron golems are the ones that guard villages.",
+    "difficulty": 3,
+    "images": [
+      "🌱",
+      "🤖",
+      "🌑"
+    ],
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "在同一版本中使用同一个种子，会生成同一个世界。",
+          "铁傀儡会保护村庄。",
+          "凋灵是守卫村庄的友好生物。"
+        ],
+        "explanation": "凋灵是玩家可以召唤的危险首领怪物。守卫村庄的是铁傀儡。"
+      },
+      "nb": {
+        "statements": [
+          "Med samme seed i samme versjon får du samme verden.",
+          "Jerngolemer beskytter landsbyer.",
+          "Wither er et vennlig vesen som vokter landsbyer."
+        ],
+        "explanation": "Wither er en farlig sjef som spillere kan bygge. Det er jerngolemene som vokter landsbyene."
+      }
+    }
+  }
+]

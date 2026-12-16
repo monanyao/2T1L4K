@@ -25,7 +25,10 @@ node --test
 ## Add questions
 Edit `scripts/author-content.mjs` (general topics) or `scripts/content-food.mjs` (food topics) and run `node scripts/author-content.mjs` (regenerates `data/questions/*.json`), or edit the JSON directly. Each question needs English text, a Chinese translation (inline), a Norwegian translation (`scripts/translations-nb.mjs`, keyed by question id), and `reviewStatus: "approved"` after review. A new topic needs an entry in `data/topics.json` with its `file`. See [docs/content-guidelines.md](docs/content-guidelines.md).
 
-Every statement needs a picture (`images`: emoji and/or `flag:xx`). Flags live in `js/flags.js`. Food questions also need `categories` from `data/categories.json`.
+Every statement needs a picture (`images`: emoji, `flag:xx` and/or `cube:name`). Flags live in `js/flags.js`. Food questions also need `categories` from `data/categories.json`.
+
+## Minecraft topic and trademarks
+The Minecraft topic is an **unofficial fan quiz**, not affiliated with, made, approved or sponsored by Mojang Studios or Microsoft. Minecraft is their trademark. The project contains no Minecraft artwork, textures, logos, sounds or characters: pictures are standard emoji and original generic cube drawings (`js/blocks.js`). See specs §4.5 before changing this topic.
 
 ## Deploy
 Pushing to `main` runs `.github/workflows/pages.yml`, which validates content, runs tests, and publishes to GitHub Pages. In the repo settings, set Pages source to **GitHub Actions**. All paths are relative so it works under `/2T1L4K/`.

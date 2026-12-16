@@ -134,5 +134,15 @@
       "nb": "Hvor kommer maten fra?"
     },
     "file": "food-origins.json"
+  },
+  {
+    "id": "minecraft",
+    "emoji": "⛏️",
+    "label": {
+      "en": "Minecraft",
+      "nb": "Minecraft",
+      "zh-Hans": "Minecraft（我的世界）"
+    },
+    "file": "minecraft.json"
   }
 ]

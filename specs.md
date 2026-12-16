@@ -1,6 +1,6 @@
 # 2 Truths, 1 Lie for Kids: Technical Specification
 
-Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, English, Chinese and Norwegian support promoted into the MVP, food-themed topics and categories, and a picture (with flags) for every statement. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
+Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, English, Chinese and Norwegian support promoted into the MVP, food-themed topics and categories, a picture (with flags) for every statement, and a Minecraft fan-quiz topic with original artwork only. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
 
 ## 1. Overview
 A static, mobile-first web app hosting a "2 Truths, 1 Lie" trivia game for children and caregivers. Each round shows three statements on a topic; the player taps the one they think is false, then sees a short educational explanation. No backend, accounts, or personal data.
@@ -34,6 +34,8 @@ Age groups are data-driven (config), so they can be adjusted after testing.
 Animals & Nature, Space & Planets, Dinosaurs & Prehistoric Life, Science & Inventions, Geography & Countries, History & Discoveries, Food & Human Body, Sports & Games, Technology & Everyday Objects, and **Mixed / Surprise Me**.
 
 Food-themed topics (added after the first draft): **Amazing Fruits**, **Wonderful Vegetables**, **Food Around the World** (statements about countries show the country's flag), **Sweet Treats**, and **Where Food Comes From**.
+
+Also: **Minecraft**, a fan-quiz topic about the game (mobs, blocks, crafting, dimensions, history). It is unofficial, so see 4.5 for the rules that keep it clear of copyright and trademark problems.
 
 Content categories (tags on questions, `data/categories.json`), used to make sure the food and plant subject areas are covered: Fruits, Vegetables, Grains & Cereals, Beans & Legumes, Nuts & Seeds, Meat, Fish & Seafood, Dairy Products, Eggs, Herbs & Spices, Mushrooms & Fungi, Oils & Fats, Sweeteners, Seasonings & Condiments, Beverages, Cuisines, Food Dishes, and Plants. A question can carry several categories. Categories are not shown to players; validation reports coverage per category.
 
@@ -137,8 +139,9 @@ Suggested layout: `data/topics.json`, `data/age-groups.json`, `data/questions/<t
 
 ### 4.1.2 Pictures and Flags
 Every statement is shown with a picture, which helps children who are still learning to read.
-- A picture is **emoji text and/or `flag:xx` tokens** separated by spaces, e.g. `"🍕 flag:it"`. The picture illustrates the statement's subject, not whether it is true, so it must not give the answer away.
+- A picture is **emoji text, `flag:xx` and/or `cube:name` tokens** separated by spaces, e.g. `"🍕 flag:it"`. The picture illustrates the statement's subject, not whether it is true, so it must not give the answer away.
 - Flags are drawn as inline SVG from `js/flags.js` (emoji flags do not render on Windows). Current flags: Italy, France, Ireland, Belgium, Peru, Germany, Netherlands, Poland, Sweden, Switzerland, Japan, China, India, Thailand, Türkiye, Greece. A new flag is added to `FLAGS` in `js/flags.js`; validation rejects unknown flag codes.
+- `cube:name` draws an original, generic three-tone isometric cube (`js/blocks.js`: grass, stone, wood, sand, diamond, gold, iron, obsidian, lava, water). They are our own flat-color drawings, not game textures. Validation rejects unknown cube names.
 - Flag questions that name a country show that country's flag, including when the statement is the false one.
 - Pictures are decorative: `aria-hidden`, because the statement text carries the full meaning. No external image files or requests.
 - Every approved question must have exactly 3 non-empty pictures (validated).
@@ -157,6 +160,14 @@ Rules:
 - Source difficulty gives only a starting age-group guess (easy → 7–9, medium → 10–12, hard → 13+); nothing from these sources is used for ages 4–6 unless rewritten by hand.
 - API data is not treated as fact-checked; every adapted fact is verified against an independent reliable source.
 - Licenses are verified before first import and recorded; a Credits page in the app lists sources and licenses.
+
+### 4.5 Third-Party Brands and Copyright (Minecraft)
+Minecraft, its name, logo, textures, sprites, characters and sounds belong to Mojang Studios / Microsoft. To avoid copyright and trademark problems:
+- **No Minecraft assets.** No official icons, textures, block or item sprites, logos, screenshots, fonts, sounds, or likenesses of characters (for example the Creeper face or the default player skins). Pictures for this topic are standard emoji and our own generic `cube:` drawings only. Do not trace or recreate Minecraft textures pixel by pixel.
+- **Facts only.** Questions state facts about the game in our own words. The name "Minecraft" and mob/block names are used only to say what the questions are about, never as the name of this app, its domain, or its logo.
+- **Clear disclaimer.** The app says it is an unofficial fan quiz, not made, approved or sponsored by Mojang or Microsoft: on the setup screen when the topic is available, and on the Credits page, in every language.
+- **Non-commercial.** No ads, payments or monetization (already a non-goal). Before any commercial use or wider promotion, re-read Mojang's current usage guidelines and the EULA; this spec does not replace legal advice.
+- A request or contribution that adds official artwork must be refused or replaced with an original drawing.
 
 ### 4.2 Content Quality Rules
 - Exactly two true and one false statement; one unambiguous answer.
@@ -185,7 +196,7 @@ A build-time/CI script (e.g. Node) validates all question files: schema, three s
 ### 4.4 Starter Content
 Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved`, has a picture per statement, and is available in English and Chinese.
 
-Current state: 91 questions across 10 topics (3 to 8 per topic and age group, short of the 10 target; validation warns). Food topics have 8 questions each, two per age group.
+Current state: 103 questions across 11 topics (3 to 8 per topic and age group, short of the 10 target; validation warns). Food topics have 8 questions each, two per age group.
 
 ## 5. Non-Functional Requirements
 
@@ -268,6 +279,7 @@ Browsers block ES modules and `fetch` on `file://` pages. So the page also works
 - [ ] No data collected; preferences (if saved) are resettable.
 - [ ] Meets accessibility requirements in §5.1.
 - [ ] Each statement is shown with a picture; statements naming a country show its flag, on every platform.
+- [ ] The Minecraft topic is playable with no Minecraft artwork, and the unofficial-fan-quiz notice is shown on the setup screen and Credits page in every language.
 - [ ] Food topics (Amazing Fruits, Wonderful Vegetables, Food Around the World, Sweet Treats, Where Food Comes From) are playable, and every food/plant category has questions.
 - [ ] The game can be played fully in English, Simplified Chinese or Norwegian, switchable at any time, with the choice remembered.
 - [ ] Only `approved`, age-appropriate questions with Chinese translations are served; imported content is attributed on a Credits page.

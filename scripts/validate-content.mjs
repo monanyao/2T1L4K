@@ -3,6 +3,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FLAGS } from '../js/flags.js';
+import { BLOCKS } from '../js/blocks.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -71,7 +72,10 @@ for (const f of files) {
     if (!Array.isArray(q.images) || q.images.length !== 3 || q.images.some((p) => typeof p !== 'string' || !p.trim())) {
       err(`${w}: needs exactly 3 pictures in images`);
     } else {
-      for (const p of q.images) for (const tok of p.split(/\s+/)) if (tok.startsWith('flag:') && !FLAGS[tok.slice(5)]) err(`${w}: unknown flag "${tok}"`);
+      for (const p of q.images) for (const tok of p.split(/\s+/)) {
+        if (tok.startsWith('flag:') && !FLAGS[tok.slice(5)]) err(`${w}: unknown flag "${tok}"`);
+        if (tok.startsWith('cube:') && !BLOCKS[tok.slice(5)]) err(`${w}: unknown cube "${tok}"`);
+      }
     }
     if (q.categories !== undefined) {
       if (!Array.isArray(q.categories) || !q.categories.length) err(`${w}: categories must be a non-empty array`);

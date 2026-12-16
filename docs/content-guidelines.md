@@ -14,7 +14,7 @@
 | 13+ | Nuanced, myth-busting | Science, space, animal biology |
 
 ## Pictures
-- Every statement needs a picture in `images`: emoji and/or `flag:xx` (see js/flags.js). The picture shows the subject and must not reveal the answer.
+- Every statement needs a picture in `images`: emoji, `flag:xx` (js/flags.js) and/or `cube:name` (js/blocks.js). The picture shows the subject and must not reveal the answer.
 - Country statements show that country's flag, even when the statement is the false one.
 
 ## Food topics
@@ -22,6 +22,12 @@
 - No alcohol, and no statements that encourage eating unsafe things (raw or wild foods, or anything allergy-related as a challenge). Stay neutral about diets.
 - For "where food comes from" questions, keep animal-sourced facts matter-of-fact and gentle for young ages.
 - Use countries only for well-documented origins. Origins of dishes are often disputed: pick claims that are clearly documented, or rephrase as "famous in" rather than "invented in".
+
+## Minecraft and other brands
+- Questions are facts in our own words about the game. Never use official artwork, textures, logos, sounds, screenshots or character likenesses; pictures are emoji or our own `cube:` drawings.
+- Keep it unofficial: the notice that the quiz is not affiliated with Mojang or Microsoft must stay on the setup screen and Credits page.
+- Prefer facts that stay true across versions. Avoid frightening detail; mobs are described plainly and never with violent wording.
+- No commercial use. Recheck Mojang's current usage guidelines before promoting or monetizing.
 
 ## Never include (any age)
 Violence, war atrocities, detailed death or disease, sexual content, drugs, alcohol, gambling, crime, contested political or religious topics, frightening content, stereotypes.

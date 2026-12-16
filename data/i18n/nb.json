@@ -28,9 +28,10 @@
   "retry": "Prøv igjen",
   "credits": "Om spillet",
   "creditsTitle": "Om dette spillet",
-  "creditsBody": "Alle spørsmålene i dette spillet er skrevet for dette prosjektet. Spørsmålsformatet er inspirert av partyleken «To sannheter og en løgn». Spillet har ingen reklame, ingen kontoer og samler ikke inn personopplysninger. Spørsmålene er skrevet av en KI-assistent og bør dobbeltsjekkes av en voksen. Si fra hvis du finner en feil.",
+  "creditsBody": "Alle spørsmålene i dette spillet er skrevet for dette prosjektet. Spørsmålsformatet er inspirert av partyleken «To sannheter og en løgn». Spillet har ingen reklame, ingen kontoer og samler ikke inn personopplysninger. Spørsmålene er skrevet av en KI-assistent og bør dobbeltsjekkes av en voksen. Si fra hvis du finner en feil. Minecraft er et varemerke tilhørende Mojang Studios / Microsoft. Denne quizen er et uoffisielt fanprosjekt og er ikke laget, godkjent eller sponset av Mojang eller Microsoft. Den bruker ingen Minecraft-grafikk, logoer, lyder eller figurer: bildene er våre egne enkle tegninger og vanlige emojier.",
   "back": "Tilbake",
   "reset": "Tilbakestill lagrede innstillinger",
   "resetDone": "Lagrede innstillinger er fjernet.",
-  "adultTip": "Tips til voksne: les de tre påstandene høyt og snakk om svaret sammen."
+  "adultTip": "Tips til voksne: les de tre påstandene høyt og snakk om svaret sammen.",
+  "unofficialNotice": "Uoffisiell fanquiz: ikke tilknyttet Mojang eller Microsoft."
 }

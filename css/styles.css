@@ -116,3 +116,6 @@ body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC",
   .statement { gap: .625rem; padding: .75rem; font-size: 1.125rem; }
   .letter { display: none; }
 }
+
+.disclaimer { font-size: .9rem; color: var(--muted); margin: 1rem 0 0; }
+.cube { height: 2.25rem; width: auto; display: block; }

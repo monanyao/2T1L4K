@@ -5,7 +5,9 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { nb } from './translations-nb.mjs';
+import { nb as nbBase } from './translations-nb.mjs';
+import { minecraftRows, minecraftNb } from './content-minecraft.mjs';
+const nb = { ...nbBase, ...minecraftNb };
 import { foodRows, legacyImages, legacyCategories } from './content-food.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -190,8 +192,8 @@ const add = (topic, ageGroup, difficulty, statements, lieIndex, explanation, zhS
   if (!q.images) throw new Error('No pictures for ' + id);
   list.push(q);
 };
-for (const row of [...rows, ...foodRows]) add(...row);
-const rowCount = rows.length + foodRows.length;
+for (const row of [...rows, ...foodRows, ...minecraftRows]) add(...row);
+const rowCount = rows.length + foodRows.length + minecraftRows.length;
 
 mkdirSync(join(root, 'data', 'questions'), { recursive: true });
 for (const [topic, list] of Object.entries(byTopic)) {
