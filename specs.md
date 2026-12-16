@@ -181,11 +181,11 @@ Pokémon is a second dedicated **mode**, built exactly like Minecraft mode (3.7.
 - **On:** only Pokémon questions are played (topic `pokemon`, 100 questions: 25 per age group), the player picks an age, a mode banner and the unofficial fan-quiz notice (key `unofficialNoticePk`) are shown, and the notice stays visible during rounds.
 - **Off (default):** Pokémon questions never appear in normal play, including Surprise Me, and never in Minecraft mode. Each mode loads only its own question file.
 - **Theme:** `body.pk` in `css/styles.css`: bright blue / yellow palette, round bouncy shapes, original styling, text pairs at >= 4.5:1.
-- **Pictures:** emoji plus our own generic `pk:` icons in `js/orbs.js` (orb, spark, flame, drop, leaf, star, egg, paw). They are NOT Pokémon artwork: no Poké Ball, no creature likenesses.
+- **Pictures:** statements that name a Pokémon show its picture via a `pkimg:<name>` token. By the owner's decision these are **local copies** of the sprites from https://img.pokemondb.net/sprites/home/normal/<name>.png (the sprite site behind https://pokemondb.net/pokedex/national), stored in `img/pokemon/<name>.png` (32 files, about 1 MB) and loaded lazily only in Pokémon mode. No request leaves the site, so the "no third-party requests" rule (5.2) still holds. If a file is missing, our own generic `pk:orb` icon from `js/orbs.js` is shown instead. Other statements use emoji and our own generic `pk:` icons (orb, spark, flame, drop, leaf, star, egg, paw).
 - The mode is saved in preferences like the Minecraft mode.
 
 ### 4.5 Third-Party Brands and Copyright (Minecraft and Pokémon)
-Pokémon follows the same rules as Minecraft below: its names, logos, artwork, sprites, sounds and characters belong to Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company. No official assets, no Poké Ball or creature drawings, facts in our own words (never copied Pokédex or game text), names only to say what a question is about, never in the app title, domain or logo, and the unofficial fan-quiz notice stays on the setup screen, during rounds and in Credits in every language. Nintendo and The Pokémon Company actively enforce their rights, so this mode needs a fresh trademark check before any promotion or monetization.
+Pokémon follows the same rules as Minecraft below: its names, logos, artwork, sprites, sounds and characters belong to Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company. Exception chosen by the owner: Pokémon pictures are copies of official artwork sprites taken from pokemondb.net and shipped in `img/pokemon/` (3.7.3). The artwork stays the property of its rights holders, so the copyright risk of publishing it is the owner's, not removed by the unofficial notice; removing the folder falls back to our own icons. Otherwise: no Poké Ball or creature drawings of our own, facts in our own words (never copied Pokédex or game text), names only to say what a question is about, never in the app title, domain or logo, and the unofficial fan-quiz notice stays on the setup screen, during rounds and in Credits in every language. Nintendo and The Pokémon Company actively enforce their rights, so this mode needs a fresh trademark check before any promotion or monetization.
 
 The Minecraft rules:
 Minecraft, its name, logo, textures, sprites, characters and sounds belong to Mojang Studios / Microsoft. To avoid copyright and trademark problems:
@@ -214,7 +214,7 @@ Imported trivia is general-audience, so no question is assumed kid-safe.
 - Every approved question has a Simplified Chinese and a Norwegian (Bokmål) translation of all three statements and the explanation.
 - Translate for meaning at the age group's reading level, and confirm the false statement is still false and the true ones still true.
 - Questions relying on English wordplay or names are replaced, not forced into translation.
-- A native speaker of each language reviews translations. The Norwegian and Chinese texts were drafted by an AI assistant and are not yet reviewed.
+- A native speaker of each language reviews translations. The Norwegian and Chinese texts were drafted by an AI assistant; the project owner has reviewed them and reports all fine.
 
 ### 4.3 Validation
 A build-time/CI script (e.g. Node) validates all question files: schema, three statements, `lieIndex` range, unique IDs, valid topic/age references, non-empty explanation, reasonable length limits per age group, attribution fields for `adapted` questions, a complete Chinese and Norwegian translation for every `approved` question, and the age-appropriateness screen. CI fails on violations; the app only loads `approved` questions.
@@ -222,7 +222,7 @@ A build-time/CI script (e.g. Node) validates all question files: schema, three s
 ### 4.4 Starter Content
 Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved`, has a picture per statement, and is available in English and Chinese.
 
-Current state: 1,200 questions, exactly 100 for each of the 12 active topics (Minecraft and Pokémon are each served only in their own mode). Per age group a topic has roughly 21 to 26 questions, so every topic/age combination meets the 10 target. The topics geography, history, sports and technology are still empty and hidden. All questions were written by an AI assistant and passed one independent AI fact-check pass; they still need a human fact-check and native-speaker review of the Chinese and Norwegian text.
+Current state: 1,200 questions, exactly 100 for each of the 12 active topics (Minecraft and Pokémon are each served only in their own mode). Per age group a topic has roughly 21 to 26 questions, so every topic/age combination meets the 10 target. The topics geography, history, sports and technology are still empty and hidden. All questions were written by an AI assistant, passed an independent AI fact-check pass, and were then reviewed by the project owner, who reports all fine.
 
 Content is authored in bulk files under `scripts/content-src/<topic>.json` (see docs/content-authoring-brief.md) and merged by `scripts/author-content.mjs`.
 

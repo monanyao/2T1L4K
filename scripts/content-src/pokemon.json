@@ -22,9 +22,9 @@
   ],
   "nx": "Pikachu er gul og har en hale som et lyn, ikke en blå fiskehale.",
   "img": [
-   "🐟",
-   "🐭",
-   "⚡"
+   "pkimg:pikachu",
+   "pkimg:pikachu",
+   "pkimg:pikachu"
   ]
  },
  {
@@ -50,9 +50,9 @@
   ],
   "nx": "Charmander har en flamme på halen. Skallet tilhører Squirtle.",
   "img": [
-   "🦎",
-   "🐚",
-   "🔥"
+   "pkimg:charmander",
+   "pkimg:charmander",
+   "pkimg:charmander"
   ]
  },
  {
@@ -78,9 +78,9 @@
   ],
   "nx": "Squirtle er en liten skilpadde. Den svømmer og har skall, men ingen vinger.",
   "img": [
-   "💧",
-   "🐢",
-   "🐦"
+   "pkimg:squirtle",
+   "pkimg:squirtle",
+   "pkimg:squirtle"
   ]
  },
  {
@@ -106,9 +106,9 @@
   ],
   "nx": "Bulbasaur har en planteknopp på ryggen. Flammen på halen er Charmander.",
   "img": [
-   "🌿",
-   "🔥",
-   "🌱"
+   "pkimg:bulbasaur",
+   "pkimg:bulbasaur",
+   "pkimg:bulbasaur"
   ]
  },
  {
@@ -134,9 +134,9 @@
   ],
   "nx": "Jigglypuff er liten, rund og rosa, ikke høy og grønn.",
   "img": [
-   "🎈",
-   "🎤",
-   "🌲"
+   "pkimg:jigglypuff",
+   "pkimg:jigglypuff",
+   "pkimg:jigglypuff"
   ]
  },
  {
@@ -162,9 +162,9 @@
   ],
   "nx": "Snorlax er diger. Pikachu er mye mindre enn Snorlax.",
   "img": [
-   "🐭",
-   "🐻",
-   "😴"
+   "pkimg:snorlax",
+   "pkimg:snorlax",
+   "pkimg:snorlax"
   ]
  },
  {
@@ -190,9 +190,9 @@
   ],
   "nx": "Magikarp er en fisk som bor i vann. Den flyr ikke.",
   "img": [
-   "🐟",
-   "💧",
-   "🐦"
+   "pkimg:magikarp",
+   "pkimg:magikarp",
+   "pkimg:magikarp"
   ]
  },
  {
@@ -218,9 +218,9 @@
   ],
   "nx": "Psyduck ser ut som en gul and, ikke en lilla flaggermus.",
   "img": [
-   "🦇",
-   "🦆",
-   "💧"
+   "pkimg:psyduck",
+   "pkimg:psyduck",
+   "pkimg:psyduck"
   ]
  },
  {
@@ -246,9 +246,9 @@
   ],
   "nx": "Meowth ser ut som en katt, ikke en fugl.",
   "img": [
-   "🐱",
-   "🐦",
-   "💰"
+   "pkimg:meowth",
+   "pkimg:meowth",
+   "pkimg:meowth"
   ]
  },
  {
@@ -274,9 +274,9 @@
   ],
   "nx": "Eevee kan utvikle seg på mange ulike måter. Det gjør den spesiell.",
   "img": [
-   "🧬",
-   "🦊",
-   "🐾"
+   "pkimg:eevee",
+   "pkimg:eevee",
+   "pkimg:eevee"
   ]
  },
  {
@@ -330,9 +330,9 @@
   ],
   "nx": "Pikachu blir til Raichu. Charizard kommer fra Charmander.",
   "img": [
-   "⚡",
-   "🔥",
-   "🐉"
+   "pkimg:pikachu",
+   "pkimg:charmander",
+   "pkimg:pikachu"
   ]
  },
  {
@@ -387,7 +387,7 @@
   "nx": "Ash er en gutt som trener Pokémon. Han er et menneske, ikke en Pokémon.",
   "img": [
    "🧢",
-   "🐭",
+   "pkimg:pikachu",
    "🎀"
   ]
  },
@@ -499,8 +499,8 @@
   "nx": "Pichu er en liten Pokémon-baby. Raichu er større enn Pichu.",
   "img": [
    "🥚",
-   "⚡",
-   "🐣"
+   "pkimg:pichu",
+   "pkimg:pichu"
   ]
  },
  {
@@ -554,9 +554,9 @@
   ],
   "nx": "I Kanto er startvalgene Bulbasaur, Charmander og Squirtle. Snorlax er ikke ett av dem.",
   "img": [
-   "🌱",
-   "😴",
-   "🐢"
+   "pkimg:bulbasaur",
+   "pkimg:snorlax",
+   "pkimg:squirtle"
   ]
  },
  {
@@ -584,7 +584,7 @@
   "img": [
    "🃏",
    "🔁",
-   "⭐"
+   "pkimg:pikachu"
   ]
  },
  {
@@ -638,9 +638,9 @@
   ],
   "nx": "Charizard er en oransje, vinget Pokémon som ligner en drage og spyr ild.",
   "img": [
-   "🐲",
-   "🔥",
-   "🌊"
+   "pkimg:charizard",
+   "pkimg:charizard",
+   "pkimg:charizard"
   ]
  },
  {
@@ -666,8 +666,8 @@
   ],
   "nx": "Pikachu lager strøm, så den er elektrisk, ikke gress.",
   "img": [
-   "🍃",
-   "pk:spark",
+   "pkimg:pikachu",
+   "pkimg:pikachu",
    "💧"
   ]
  },
@@ -722,9 +722,9 @@
   ],
   "nx": "Raichu er elektrisk, akkurat som Pikachu, ikke gress.",
   "img": [
-   "🌿",
-   "💎",
-   "⚡"
+   "pkimg:raichu",
+   "pkimg:pikachu",
+   "pkimg:raichu"
   ]
  },
  {
@@ -750,9 +750,9 @@
   ],
   "nx": "Eevee kan bli mange Pokémon, men Pikachu er ikke en av dem.",
   "img": [
-   "🧬",
-   "🐭",
-   "🦊"
+   "pkimg:eevee",
+   "pkimg:eevee",
+   "pkimg:eevee"
   ]
  },
  {
@@ -974,9 +974,9 @@
   ],
   "nx": "Mewtwo er psykisk med sterke tankekrefter, ikke vann.",
   "img": [
-   "🌊",
-   "🔮",
-   "🧬"
+   "pkimg:mewtwo",
+   "pkimg:mewtwo",
+   "pkimg:mewtwo"
   ]
  },
  {
@@ -1002,9 +1002,9 @@
   ],
   "nx": "Snorlax er normal-type, ikke ild.",
   "img": [
-   "🐻",
-   "🔥",
-   "🍼"
+   "pkimg:snorlax",
+   "pkimg:snorlax",
+   "pkimg:snorlax"
   ]
  },
  {
@@ -1030,9 +1030,9 @@
   ],
   "nx": "Magikarp blir til Gyarados. Dragonite kommer fra Dratini og Dragonair.",
   "img": [
-   "🐉",
-   "🐟",
-   "💦"
+   "pkimg:magikarp",
+   "pkimg:magikarp",
+   "pkimg:magikarp"
   ]
  },
  {
@@ -1058,9 +1058,9 @@
   ],
   "nx": "Psyduck blir til Golduck. Snorlax har ikke noe med den å gjøre.",
   "img": [
-   "🦆",
-   "😴",
-   "🌊"
+   "pkimg:psyduck",
+   "pkimg:psyduck",
+   "pkimg:psyduck"
   ]
  },
  {
@@ -1086,9 +1086,9 @@
   ],
   "nx": "Meowth ligner en katt og er normal-type, ikke gress.",
   "img": [
-   "🚀",
-   "🐱",
-   "🌿"
+   "pkimg:meowth",
+   "pkimg:meowth",
+   "pkimg:meowth"
   ]
  },
  {
@@ -1114,9 +1114,9 @@
   ],
   "nx": "Jigglypuff blir til Wigglytuff. Clefable kommer fra Clefairy.",
   "img": [
-   "🎤",
-   "🌙",
-   "🎈"
+   "pkimg:jigglypuff",
+   "pkimg:jigglypuff",
+   "pkimg:jigglypuff"
   ]
  },
  {
@@ -1142,9 +1142,9 @@
   ],
   "nx": "Squirtle er vann-starteren i Kanto. Bulbasaur er gress-starteren.",
   "img": [
-   "🌱",
-   "🌿",
-   "💧"
+   "pkimg:bulbasaur",
+   "pkimg:bulbasaur",
+   "pkimg:bulbasaur"
   ]
  },
  {
@@ -1170,9 +1170,9 @@
   ],
   "nx": "Wartortle er utviklingen til Squirtle. Charmander blir til Charmeleon.",
   "img": [
-   "🐢",
-   "🦎",
-   "🔥"
+   "pkimg:charmander",
+   "pkimg:charmeleon",
+   "pkimg:charizard"
   ]
  },
  {
@@ -1198,9 +1198,9 @@
   ],
   "nx": "Blastoise er vann-type, akkurat som Squirtle.",
   "img": [
-   "🐢",
-   "💧",
-   "🌿"
+   "pkimg:squirtle",
+   "pkimg:blastoise",
+   "pkimg:blastoise"
   ]
  },
  {
@@ -1254,9 +1254,9 @@
   ],
   "nx": "Cyndaquil er ild-starteren i Johto, ikke vann.",
   "img": [
-   "🍃",
-   "🐭",
-   "🐊"
+   "pkimg:chikorita",
+   "pkimg:cyndaquil",
+   "pkimg:totodile"
   ]
  },
  {
@@ -1422,7 +1422,7 @@
   ],
   "nx": "Pikachu er en elektrisk Pokémon, ikke en ild-Pokémon.",
   "img": [
-   "🐭",
+   "pkimg:pikachu",
    "🌍",
    "👻"
   ]
@@ -1478,9 +1478,9 @@
   ],
   "nx": "Blastoise er Squirtles siste form. Bulbasaur utvikler seg til Ivysaur og så Venusaur.",
   "img": [
-   "🦎",
-   "🐢",
-   "🌱"
+   "pkimg:charmander",
+   "pkimg:squirtle",
+   "pkimg:bulbasaur"
   ]
  },
  {
@@ -1506,9 +1506,9 @@
   ],
   "nx": "Det er motsatt: Pikachu utvikler seg til Raichu. Pichu er den lille formen før Pikachu.",
   "img": [
-   "⚡",
-   "💛",
-   "🪨"
+   "pkimg:raichu",
+   "pkimg:pichu",
+   "pkimg:pikachu"
   ]
  },
  {
@@ -1647,8 +1647,8 @@
   "nx": "Ash starter med Pikachu, som han får av professor Oak.",
   "img": [
    "🏠",
-   "⚡",
-   "🔥"
+   "pkimg:pikachu",
+   "pkimg:charmander"
   ]
  },
  {
@@ -1758,9 +1758,9 @@
   ],
   "nx": "Squirtle er ren vann-type. Den har bare én type.",
   "img": [
-   "🐢",
-   "🐲",
-   "🌱"
+   "pkimg:squirtle",
+   "pkimg:charizard",
+   "pkimg:bulbasaur"
   ]
  },
  {
@@ -1815,7 +1815,7 @@
   "nx": "En evne er en innebygd egenskap. Gjenstander den bærer kalles holdte gjenstander.",
   "img": [
    "🧬",
-   "🐭",
+   "pkimg:pikachu",
    "🎒"
   ]
  },
@@ -1898,9 +1898,9 @@
   ],
   "nx": "Meowth er en normal type, en katte-Pokémon, ikke en vann-type.",
   "img": [
-   "🐱",
-   "😺",
-   "💦"
+   "pkimg:meowth",
+   "pkimg:meowth",
+   "pkimg:meowth"
   ]
  },
  {
@@ -1954,9 +1954,9 @@
   ],
   "nx": "Mewtwo er ren psykisk type, uten tilknytning til ild.",
   "img": [
-   "🧪",
-   "🔥",
-   "🧬"
+   "pkimg:mewtwo",
+   "pkimg:mewtwo",
+   "pkimg:mewtwo"
   ]
  },
  {
@@ -1982,9 +1982,9 @@
   ],
   "nx": "Magikarp er ren vann-type. Gyarados er vann og flyvende, ikke drage.",
   "img": [
-   "🐟",
-   "📈",
-   "🐉"
+   "pkimg:magikarp",
+   "pkimg:magikarp",
+   "pkimg:magikarp"
   ]
  },
  {
@@ -2010,9 +2010,9 @@
   ],
   "nx": "Chikorita er gress-type. Vann-starteren i Johto er Totodile.",
   "img": [
-   "🐾",
-   "🔥",
-   "🦎"
+   "pkimg:chikorita",
+   "pkimg:cyndaquil",
+   "pkimg:treecko"
   ]
  },
  {
@@ -2094,9 +2094,9 @@
   ],
   "nx": "Bulbasaur er nummer 1. Pikachu har nummer 25.",
   "img": [
-   "⚡",
-   "🌱",
-   "🔚"
+   "pkimg:pikachu",
+   "pkimg:bulbasaur",
+   "pkimg:mew"
   ]
  },
  {
@@ -2150,9 +2150,9 @@
   ],
   "nx": "Ild og flyvende gjør Charizard dobbelt svak mot vann, ikke fire ganger. Bare stein gir fire.",
   "img": [
-   "🪨",
-   "⚡",
-   "💧"
+   "pkimg:charizard",
+   "pkimg:gyarados",
+   "pkimg:charizard"
   ]
  },
  {
@@ -2178,9 +2178,9 @@
   ],
   "nx": "Flareon trenger en Fire Stone. Leaf Stone brukes til gress-utviklinger.",
   "img": [
-   "🍃",
-   "💧",
-   "⚡"
+   "pkimg:eevee",
+   "pkimg:eevee",
+   "pkimg:eevee"
   ]
  },
  {
@@ -2206,9 +2206,9 @@
   ],
   "nx": "Haunter utvikler seg til Gengar ved bytte, ikke med en Moon Stone.",
   "img": [
-   "🔄",
-   "🌙",
-   "👻"
+   "pkimg:kadabra",
+   "pkimg:haunter",
+   "pkimg:gengar"
   ]
  },
  {
@@ -2403,7 +2403,7 @@
   "nx": "Shiny er bare en annen farge. Verdiene er ikke annerledes.",
   "img": [
    "✨",
-   "🌊",
+   "pkimg:gyarados",
    "📊"
   ]
  },
@@ -2544,7 +2544,7 @@
   "img": [
    "⏱️",
    "📈",
-   "🔥"
+   "pkimg:charizard"
   ]
  },
  {
@@ -2570,9 +2570,9 @@
   ],
   "nx": "Umbreon krever vennskap om natten. Om dagen blir det Espeon.",
   "img": [
-   "🦇",
-   "🔮",
-   "🌑"
+   "pkimg:golbat",
+   "pkimg:eevee",
+   "pkimg:eevee"
   ]
  },
  {
@@ -2626,9 +2626,9 @@
   ],
   "nx": "Garchomp er drage og bakke, ikke ild.",
   "img": [
-   "👻",
-   "🦈",
-   "🥋"
+   "pkimg:gengar",
+   "pkimg:garchomp",
+   "pkimg:lucario"
   ]
  },
  {
@@ -2682,9 +2682,9 @@
   ],
   "nx": "Rayquaza er drage og flyvende.",
   "img": [
-   "🌌",
-   "🌊",
-   "⛰️"
+   "pkimg:rayquaza",
+   "pkimg:kyogre",
+   "pkimg:groudon"
   ]
  },
  {
@@ -2738,9 +2738,9 @@
   ],
   "nx": "Ditto utvikler seg ikke i det hele tatt.",
   "img": [
-   "🟣",
-   "🎭",
-   "🔁"
+   "pkimg:ditto",
+   "pkimg:ditto",
+   "pkimg:ditto"
   ]
  },
  {
@@ -2796,7 +2796,7 @@
   "img": [
    "🎉",
    "🗓️",
-   "⭐"
+   "pkimg:pikachu"
   ]
  }
 ]

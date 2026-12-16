@@ -153,16 +153,17 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [x] Draw SVG flags in `js/flags.js` and render pictures in `js/pictures.js`; flags shown for country statements.
 - [x] Validator: unknown category or flag fails the build; prints category coverage and warns on empty categories.
 - [x] Grow every active topic to 100 questions (about 21 to 26 per age group) via `scripts/content-src/*.json`, with an independent AI review pass; 32 flags and 22 cubes cover the pictures.
-- [ ] Human fact-check, age-appropriateness review, and native-speaker review of the new questions.
+- [x] Human fact-check, age-appropriateness review, and native-speaker review of the new questions (done by the project owner, who reports all fine).
 - [x] Add Norwegian (Bokmål, `nb`): UI strings, labels, and a translation for every question (`scripts/translations-nb.mjs`); validator requires it.
-- [ ] Native-speaker review of the Norwegian and Chinese translations.
+- [x] Review of the Norwegian and Chinese translations (done by the project owner, who reports all fine).
 - [x] Add the Minecraft topic (12 questions, 3 languages) with original `cube:` drawings and emoji only, plus an unofficial-fan-quiz notice on the setup screen and Credits page (specs §4.5).
 - [x] Add an app logo (top left, `js/logo.js`) that returns to the start page, with a leave-game confirmation dialog during play (specs §3.7.2).
 - [x] Show the "Minecraft mode" button only on the start screen (before a game begins).
 - [x] Make Minecraft a dedicated mode: toggle button, Minecraft-only questions (excluded from normal play), Minecraft-style theme (`body.mc`), mode saved in preferences (specs §3.7.1).
-- [x] Grow the Minecraft topic to 100 questions (served only in Minecraft mode, never in Surprise me). [ ] Still needs a Minecraft-savvy person to fact-check it (versions change; tag facts with the game version if needed).
+- [x] Grow the Minecraft topic to 100 questions (served only in Minecraft mode, never in Surprise me). [x] Reviewed by the project owner (all fine). Facts can still change between game versions (versions change; tag facts with the game version if needed).
 - [x] No-scroll phone layout: two-step setup, flex-fill screens, `fit()` shrinking, lazy loading of question files per mode.
-- [x] Add Pokémon mode (specs 3.7.3): isolated like Minecraft mode, 100 questions, `body.pk` blue/yellow theme, own generic `pk:` icons (js/orbs.js), unofficial notice; modes generalized via MODES in js/app.js and MODE_TOPICS in js/game.js. [ ] Needs a Pokémon-savvy person to fact-check it.
+- [x] Add Pokémon mode (specs 3.7.3): isolated like Minecraft mode, 100 questions, `body.pk` blue/yellow theme, own generic `pk:` icons (js/orbs.js), unofficial notice; modes generalized via MODES in js/app.js and MODE_TOPICS in js/game.js. [x] Reviewed by the project owner (all fine).
+- [x] Pokémon pictures: `pkimg:` tokens show local sprites (`img/pokemon/`, copied from pokemondb.net, owner decision) for statements that name a Pokémon; fallback icon on error. [ ] Owner to confirm they are comfortable publishing the artwork.
 - [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
 
 ## Dependencies and Order

@@ -24,7 +24,7 @@
 - Use countries only for well-documented origins. Origins of dishes are often disputed: pick claims that are clearly documented, or rephrase as "famous in" rather than "invented in".
 
 ## Pokémon mode
-- Same rules as Minecraft below: facts in our own words, no official artwork, no Poké Ball or creature drawings (only emoji and `pk:` icons from js/orbs.js), no copied Pokédex text, and the unofficial notice (not affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company) on the setup screen, during rounds and in Credits.
+- Same rules as Minecraft below: facts in our own words, no Poké Ball or creature drawings of our own; Pokémon pictures are local copies of pokemondb.net sprites (`pkimg:` tokens, `img/pokemon/`, owner decision; rights holders keep the copyright), other pictures are emoji and `pk:` icons from js/orbs.js, no copied Pokédex text, and the unofficial notice (not affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company) on the setup screen, during rounds and in Credits.
 - Pokémon faint, they never die; no fighting-to-hurt wording. Avoid facts that change with new games.
 - Nintendo and The Pokémon Company enforce their IP: recheck their current fan-content rules before promoting or monetizing.
 

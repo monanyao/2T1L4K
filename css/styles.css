@@ -339,3 +339,5 @@ body.pk .logo-btn { border-radius: 50%; }
 .app.tighter .primary { min-height: 2.75rem; }
 .app.tighter .link { min-height: 2.25rem; }
 .app.tighter .choices.topics .choice { min-height: 2.1rem; font-size: .8em; }
+.pk-img { height: 2.5rem; width: 2.5rem; object-fit: contain; display: block; }
+.mode-banner .pk-img { height: 2rem; width: 2rem; }

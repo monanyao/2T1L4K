@@ -17,7 +17,7 @@ If these documents conflict, intent > specs > plan. Flag the conflict rather tha
 - Every statement has a picture in `images` (emoji, `flag:xx` and/or `cube:name`). Flags are SVG in js/flags.js because emoji flags do not render on Windows. Add a flag there before using its code. Never use external image files.
 - Questions can carry `categories` from data/categories.json (fruits, vegetables, grains-cereals, beans-legumes, nuts-seeds, meat, fish-seafood, dairy, eggs, herbs-spices, mushrooms-fungi, oils-fats, sweeteners, seasonings-condiments, beverages, cuisines, dishes, plants). Food questions must have them.
 - Questions: bulk files in scripts/content-src/<topic>.json (rules in docs/content-authoring-brief.md; validate with `node scripts/check-src.mjs <topic>`), older rows in scripts/author-content.mjs, content-food.mjs, content-minecraft.mjs. Run `node scripts/author-content.mjs` to regenerate data/questions/*.json (target: 100 per active topic), then validate and rebuild the offline bundle.
-- All content is AI-written and not human fact-checked: never describe it as reviewed.
+- Content was AI-written, checked by a separate AI reviewer, and then reviewed by the project owner, who reported (2026-12) that all reviews are done and fine. New or changed questions are not reviewed until the owner says so: say so when you add some.
 
 ## Offline bundle
 index.html works from file:// via offline/bundle.js (generated, do not edit). After any change to js/ or data/ run `node scripts/build-offline.mjs` and commit the result; CI fails if it is stale. Keep modules bundle-safe: single-line imports, unique top-level names across js/*.js, load JSON only through js/data.js (never raw fetch).
@@ -29,7 +29,7 @@ index.html works from file:// via offline/bundle.js (generated, do not edit). Af
 
 ## Pokémon mode
 - Same pattern as Minecraft mode: a mode (state.mode === 'pokemon', MODES table in js/app.js, MODE_TOPICS in js/game.js), topic `pokemon`, theme `body.pk`, never in normal play or Minecraft mode. To add another mode, add it to MODES and MODE_TOPICS, a topic, a theme class, i18n keys and a notice.
-- IP: no Pokémon artwork, no Poké Ball or creature drawings, no copied Pokédex text. Use emoji and our own `pk:` icons (js/orbs.js). Keep the unofficial notice (unofficialNoticePk, creditsBody) in every language. Pokémon faint, never die.
+- Pictures: statements naming a Pokémon use `pkimg:<name>`, a local sprite in img/pokemon/<name>.png (copied from pokemondb.net at the owner's request; the pages workflow copies img/). Keep the onerror fallback to the `pk:orb` icon. Never hotlink external images and never add other copyrighted artwork; no Poké Ball or creature drawings of our own, no copied Pokédex text. Otherwise use emoji and our own `pk:` icons (js/orbs.js). Keep the unofficial notice (unofficialNoticePk, creditsBody) in every language. Pokémon faint, never die.
 
 ## Third-party IP (Minecraft)
 - Never add Minecraft (or any game) icons, textures, sprites, logos, screenshots, fonts, sounds, or character likenesses. Use emoji and our own generic `cube:` drawings (js/blocks.js). Do not trace or recreate game textures. See specs §4.5.

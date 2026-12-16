@@ -72,6 +72,7 @@ list.forEach((q, i) => {
   if (arr3(q.img, 'img')) q.img.forEach((p) => p.split(/\s+/).forEach((tok) => {
     if (tok.startsWith('flag:')) { if (!(topic === 'food-world') || !FLAGS[tok.slice(5)]) e(i, `flag not allowed here: ${tok}`); }
     else if (tok.startsWith('cube:')) { if (topic !== 'minecraft' || !BLOCKS[tok.slice(5)]) e(i, `cube not allowed here: ${tok}`); }
+    else if (tok.startsWith('pkimg:')) { if (topic !== 'pokemon' || !/^[a-z0-9-]+$/.test(tok.slice(6))) e(i, `pkimg not allowed here: ${tok}`); }
     else if (tok.startsWith('pk:')) { if (topic !== 'pokemon' || !PK_ICONS[tok.slice(3)]) e(i, `pk icon not allowed here: ${tok}`); }
   }));
   if (FOOD.has(topic)) {

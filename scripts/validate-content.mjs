@@ -76,6 +76,7 @@ for (const f of files) {
       for (const p of q.images) for (const tok of p.split(/\s+/)) {
         if (tok.startsWith('flag:') && !FLAGS[tok.slice(5)]) err(`${w}: unknown flag "${tok}"`);
         if (tok.startsWith('cube:') && !BLOCKS[tok.slice(5)]) err(`${w}: unknown cube "${tok}"`);
+        if (tok.startsWith('pkimg:') && (q.topic !== 'pokemon' || !/^[a-z0-9-]+$/.test(tok.slice(6)))) err(`${w}: bad pkimg "${tok}"`);
         if (tok.startsWith('pk:') && !PK_ICONS[tok.slice(3)]) err(`${w}: unknown pk icon "${tok}"`);
       }
     }
