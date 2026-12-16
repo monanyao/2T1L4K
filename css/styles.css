@@ -416,3 +416,26 @@ body.pk .logo-btn { border-radius: 50%; }
 .cards-nav .secondary { font-size: 1.6rem; line-height: 1; }
 @media (max-height: 44rem) { .cards-hint { display: none; } .pk-frame { width: min(8rem, 26dvh); height: min(8rem, 26dvh); } .stat { font-size: .8rem; } }
 .app.tighter .statement:has(.pk-img) { min-height: 3.25em; padding-top: .4em; padding-bottom: .4em; }
+.app.tighter .statement, .app.tighter .statement:has(.pk-img) { min-height: 2.8em; padding-top: .3em; padding-bottom: .3em; }
+.app.tighter .why, .app.tighter .result { padding: .25em .5em; }
+.app.tighter .tags { gap: .15em; }
+/* Type colours as on https://pokemondb.net/pokedex/all; text colour picked for >= 4.5:1 contrast */
+.pk-type.type-normal { background: #aaaa99; color: #14142b; }
+.pk-type.type-fire { background: #ff4422; color: #14142b; }
+.pk-type.type-water { background: #3399ff; color: #14142b; }
+.pk-type.type-electric { background: #ffcc33; color: #14142b; }
+.pk-type.type-grass { background: #77cc55; color: #14142b; }
+.pk-type.type-ice { background: #66ccff; color: #14142b; }
+.pk-type.type-fighting { background: #bb5544; color: #fff; }
+.pk-type.type-poison { background: #aa5599; color: #fff; }
+.pk-type.type-ground { background: #ddbb55; color: #14142b; }
+.pk-type.type-flying { background: #8899ff; color: #14142b; }
+.pk-type.type-psychic { background: #ff5599; color: #14142b; }
+.pk-type.type-bug { background: #aabb22; color: #14142b; }
+.pk-type.type-rock { background: #bbaa66; color: #14142b; }
+.pk-type.type-ghost { background: #6666bb; color: #fff; }
+.pk-type.type-dragon { background: #7766ee; color: #000; }
+.pk-type.type-dark { background: #775544; color: #fff; }
+.pk-type.type-steel { background: #aaaabb; color: #14142b; }
+.pk-type.type-fairy { background: #ee99ee; color: #14142b; }
+.pk-type { border-color: rgba(0,0,0,.35); text-transform: uppercase; letter-spacing: .03em; font-size: .8rem; }

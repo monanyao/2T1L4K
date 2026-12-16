@@ -157,7 +157,8 @@ async function openCards() {
 
 function renderModeButton() {
   modeBar.replaceChildren(
-    ...Object.entries(MODES).map(([id, m]) =>
+    // While a mode is on, only its own button is shown (to switch it off); the other mode's button is hidden.
+    ...Object.entries(MODES).filter(([id]) => state.mode === 'normal' || state.mode === id).map(([id, m]) =>
       el('button', {
         type: 'button',
         class: 'mode-btn mode-' + m.cls,
