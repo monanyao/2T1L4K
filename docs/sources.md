@@ -8,6 +8,8 @@ All 1,200 questions (100 per topic) are **original**, written by an AI assistant
 | https://opentdb.com (category 17) | Not imported yet | Believed CC BY-SA 4.0: verify before import and add attribution |
 | https://the-trivia-api.com | Not imported yet | Believed free for non-commercial use with attribution: verify before import |
 
+Pokémon cards (data/pokemon-cards.json): types and base stats copied from https://pokemondb.net/pokedex/all (facts, not artwork); Norwegian names are the English ones; Chinese names are the common official ones, to be checked.
+
 Pokémon: facts come from general knowledge of the franchise and need a check against official or well-known references by a Pokémon-savvy person (never copy Pokédex or game text). Pokémon pictures are copies of sprites from https://img.pokemondb.net (see https://pokemondb.net/pokedex/national), stored in img/pokemon/ by the owner's decision; the artwork belongs to its rights holders. No logos, sounds or creature drawings of our own are used.
 
 Minecraft: facts come from general knowledge of the game and need a check against the official Minecraft Wiki or in-game behavior (the wiki text itself must not be copied). No Minecraft artwork, textures, logos or sounds are used; see specs §4.5.

@@ -1,0 +1,784 @@
+{
+ "note": "Base stats and types from https://pokemondb.net/pokedex/all. Names: Norwegian uses the English names.",
+ "statLabels": {
+  "hp": {
+   "en": "HP",
+   "zh-Hans": "体力",
+   "nb": "HP"
+  },
+  "attack": {
+   "en": "Attack",
+   "zh-Hans": "攻击",
+   "nb": "Angrep"
+  },
+  "defense": {
+   "en": "Defense",
+   "zh-Hans": "防御",
+   "nb": "Forsvar"
+  },
+  "spAtk": {
+   "en": "Sp. Atk",
+   "zh-Hans": "特攻",
+   "nb": "Spes. angrep"
+  },
+  "spDef": {
+   "en": "Sp. Def",
+   "zh-Hans": "特防",
+   "nb": "Spes. forsvar"
+  },
+  "speed": {
+   "en": "Speed",
+   "zh-Hans": "速度",
+   "nb": "Fart"
+  },
+  "total": {
+   "en": "Total",
+   "zh-Hans": "总和",
+   "nb": "Sum"
+  }
+ },
+ "typeNames": {
+  "Normal": {
+   "en": "Normal",
+   "zh-Hans": "一般",
+   "nb": "Normal"
+  },
+  "Fire": {
+   "en": "Fire",
+   "zh-Hans": "火",
+   "nb": "Ild"
+  },
+  "Water": {
+   "en": "Water",
+   "zh-Hans": "水",
+   "nb": "Vann"
+  },
+  "Electric": {
+   "en": "Electric",
+   "zh-Hans": "电",
+   "nb": "Elektrisk"
+  },
+  "Grass": {
+   "en": "Grass",
+   "zh-Hans": "草",
+   "nb": "Gress"
+  },
+  "Ice": {
+   "en": "Ice",
+   "zh-Hans": "冰",
+   "nb": "Is"
+  },
+  "Fighting": {
+   "en": "Fighting",
+   "zh-Hans": "格斗",
+   "nb": "Kamp"
+  },
+  "Poison": {
+   "en": "Poison",
+   "zh-Hans": "毒",
+   "nb": "Gift"
+  },
+  "Ground": {
+   "en": "Ground",
+   "zh-Hans": "地面",
+   "nb": "Bakke"
+  },
+  "Flying": {
+   "en": "Flying",
+   "zh-Hans": "飞行",
+   "nb": "Flyvende"
+  },
+  "Psychic": {
+   "en": "Psychic",
+   "zh-Hans": "超能力",
+   "nb": "Psykisk"
+  },
+  "Bug": {
+   "en": "Bug",
+   "zh-Hans": "虫",
+   "nb": "Insekt"
+  },
+  "Rock": {
+   "en": "Rock",
+   "zh-Hans": "岩石",
+   "nb": "Stein"
+  },
+  "Ghost": {
+   "en": "Ghost",
+   "zh-Hans": "幽灵",
+   "nb": "Spøkelse"
+  },
+  "Dragon": {
+   "en": "Dragon",
+   "zh-Hans": "龙",
+   "nb": "Drage"
+  },
+  "Dark": {
+   "en": "Dark",
+   "zh-Hans": "恶",
+   "nb": "Mørk"
+  },
+  "Steel": {
+   "en": "Steel",
+   "zh-Hans": "钢",
+   "nb": "Stål"
+  },
+  "Fairy": {
+   "en": "Fairy",
+   "zh-Hans": "妖精",
+   "nb": "Fe"
+  }
+ },
+ "cards": [
+  {
+   "id": 1,
+   "slug": "bulbasaur",
+   "name": {
+    "en": "Bulbasaur",
+    "zh-Hans": "妙蛙种子",
+    "nb": "Bulbasaur"
+   },
+   "types": [
+    "Grass",
+    "Poison"
+   ],
+   "stats": [
+    45,
+    49,
+    49,
+    65,
+    65,
+    45
+   ]
+  },
+  {
+   "id": 4,
+   "slug": "charmander",
+   "name": {
+    "en": "Charmander",
+    "zh-Hans": "小火龙",
+    "nb": "Charmander"
+   },
+   "types": [
+    "Fire"
+   ],
+   "stats": [
+    39,
+    52,
+    43,
+    60,
+    50,
+    65
+   ]
+  },
+  {
+   "id": 5,
+   "slug": "charmeleon",
+   "name": {
+    "en": "Charmeleon",
+    "zh-Hans": "火恐龙",
+    "nb": "Charmeleon"
+   },
+   "types": [
+    "Fire"
+   ],
+   "stats": [
+    58,
+    64,
+    58,
+    80,
+    65,
+    80
+   ]
+  },
+  {
+   "id": 6,
+   "slug": "charizard",
+   "name": {
+    "en": "Charizard",
+    "zh-Hans": "喷火龙",
+    "nb": "Charizard"
+   },
+   "types": [
+    "Fire",
+    "Flying"
+   ],
+   "stats": [
+    78,
+    84,
+    78,
+    109,
+    85,
+    100
+   ]
+  },
+  {
+   "id": 7,
+   "slug": "squirtle",
+   "name": {
+    "en": "Squirtle",
+    "zh-Hans": "杰尼龟",
+    "nb": "Squirtle"
+   },
+   "types": [
+    "Water"
+   ],
+   "stats": [
+    44,
+    48,
+    65,
+    50,
+    64,
+    43
+   ]
+  },
+  {
+   "id": 9,
+   "slug": "blastoise",
+   "name": {
+    "en": "Blastoise",
+    "zh-Hans": "水箭龟",
+    "nb": "Blastoise"
+   },
+   "types": [
+    "Water"
+   ],
+   "stats": [
+    79,
+    83,
+    100,
+    85,
+    105,
+    78
+   ]
+  },
+  {
+   "id": 25,
+   "slug": "pikachu",
+   "name": {
+    "en": "Pikachu",
+    "zh-Hans": "皮卡丘",
+    "nb": "Pikachu"
+   },
+   "types": [
+    "Electric"
+   ],
+   "stats": [
+    35,
+    55,
+    40,
+    50,
+    50,
+    90
+   ]
+  },
+  {
+   "id": 26,
+   "slug": "raichu",
+   "name": {
+    "en": "Raichu",
+    "zh-Hans": "雷丘",
+    "nb": "Raichu"
+   },
+   "types": [
+    "Electric"
+   ],
+   "stats": [
+    60,
+    90,
+    55,
+    90,
+    80,
+    110
+   ]
+  },
+  {
+   "id": 39,
+   "slug": "jigglypuff",
+   "name": {
+    "en": "Jigglypuff",
+    "zh-Hans": "胖丁",
+    "nb": "Jigglypuff"
+   },
+   "types": [
+    "Normal",
+    "Fairy"
+   ],
+   "stats": [
+    115,
+    45,
+    20,
+    45,
+    25,
+    20
+   ]
+  },
+  {
+   "id": 42,
+   "slug": "golbat",
+   "name": {
+    "en": "Golbat",
+    "zh-Hans": "超音蝠",
+    "nb": "Golbat"
+   },
+   "types": [
+    "Poison",
+    "Flying"
+   ],
+   "stats": [
+    75,
+    80,
+    70,
+    65,
+    75,
+    90
+   ]
+  },
+  {
+   "id": 52,
+   "slug": "meowth",
+   "name": {
+    "en": "Meowth",
+    "zh-Hans": "喵喵",
+    "nb": "Meowth"
+   },
+   "types": [
+    "Normal"
+   ],
+   "stats": [
+    40,
+    45,
+    35,
+    40,
+    40,
+    90
+   ]
+  },
+  {
+   "id": 54,
+   "slug": "psyduck",
+   "name": {
+    "en": "Psyduck",
+    "zh-Hans": "可达鸭",
+    "nb": "Psyduck"
+   },
+   "types": [
+    "Water"
+   ],
+   "stats": [
+    50,
+    52,
+    48,
+    65,
+    50,
+    55
+   ]
+  },
+  {
+   "id": 64,
+   "slug": "kadabra",
+   "name": {
+    "en": "Kadabra",
+    "zh-Hans": "勇基拉",
+    "nb": "Kadabra"
+   },
+   "types": [
+    "Psychic"
+   ],
+   "stats": [
+    40,
+    35,
+    30,
+    120,
+    70,
+    105
+   ]
+  },
+  {
+   "id": 93,
+   "slug": "haunter",
+   "name": {
+    "en": "Haunter",
+    "zh-Hans": "鬼斯通",
+    "nb": "Haunter"
+   },
+   "types": [
+    "Ghost",
+    "Poison"
+   ],
+   "stats": [
+    45,
+    50,
+    45,
+    115,
+    55,
+    95
+   ]
+  },
+  {
+   "id": 94,
+   "slug": "gengar",
+   "name": {
+    "en": "Gengar",
+    "zh-Hans": "耿鬼",
+    "nb": "Gengar"
+   },
+   "types": [
+    "Ghost",
+    "Poison"
+   ],
+   "stats": [
+    60,
+    65,
+    60,
+    130,
+    75,
+    110
+   ]
+  },
+  {
+   "id": 129,
+   "slug": "magikarp",
+   "name": {
+    "en": "Magikarp",
+    "zh-Hans": "鲤鱼王",
+    "nb": "Magikarp"
+   },
+   "types": [
+    "Water"
+   ],
+   "stats": [
+    20,
+    10,
+    55,
+    15,
+    20,
+    80
+   ]
+  },
+  {
+   "id": 130,
+   "slug": "gyarados",
+   "name": {
+    "en": "Gyarados",
+    "zh-Hans": "暴鲤龙",
+    "nb": "Gyarados"
+   },
+   "types": [
+    "Water",
+    "Flying"
+   ],
+   "stats": [
+    95,
+    125,
+    79,
+    60,
+    100,
+    81
+   ]
+  },
+  {
+   "id": 132,
+   "slug": "ditto",
+   "name": {
+    "en": "Ditto",
+    "zh-Hans": "百变怪",
+    "nb": "Ditto"
+   },
+   "types": [
+    "Normal"
+   ],
+   "stats": [
+    48,
+    48,
+    48,
+    48,
+    48,
+    48
+   ]
+  },
+  {
+   "id": 133,
+   "slug": "eevee",
+   "name": {
+    "en": "Eevee",
+    "zh-Hans": "伊布",
+    "nb": "Eevee"
+   },
+   "types": [
+    "Normal"
+   ],
+   "stats": [
+    55,
+    55,
+    50,
+    45,
+    65,
+    55
+   ]
+  },
+  {
+   "id": 143,
+   "slug": "snorlax",
+   "name": {
+    "en": "Snorlax",
+    "zh-Hans": "卡比兽",
+    "nb": "Snorlax"
+   },
+   "types": [
+    "Normal"
+   ],
+   "stats": [
+    160,
+    110,
+    65,
+    65,
+    110,
+    30
+   ]
+  },
+  {
+   "id": 150,
+   "slug": "mewtwo",
+   "name": {
+    "en": "Mewtwo",
+    "zh-Hans": "超梦",
+    "nb": "Mewtwo"
+   },
+   "types": [
+    "Psychic"
+   ],
+   "stats": [
+    106,
+    110,
+    90,
+    154,
+    90,
+    130
+   ]
+  },
+  {
+   "id": 151,
+   "slug": "mew",
+   "name": {
+    "en": "Mew",
+    "zh-Hans": "梦幻",
+    "nb": "Mew"
+   },
+   "types": [
+    "Psychic"
+   ],
+   "stats": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "id": 152,
+   "slug": "chikorita",
+   "name": {
+    "en": "Chikorita",
+    "zh-Hans": "菊草叶",
+    "nb": "Chikorita"
+   },
+   "types": [
+    "Grass"
+   ],
+   "stats": [
+    45,
+    49,
+    65,
+    49,
+    65,
+    45
+   ]
+  },
+  {
+   "id": 155,
+   "slug": "cyndaquil",
+   "name": {
+    "en": "Cyndaquil",
+    "zh-Hans": "火球鼠",
+    "nb": "Cyndaquil"
+   },
+   "types": [
+    "Fire"
+   ],
+   "stats": [
+    39,
+    52,
+    43,
+    60,
+    50,
+    65
+   ]
+  },
+  {
+   "id": 158,
+   "slug": "totodile",
+   "name": {
+    "en": "Totodile",
+    "zh-Hans": "小锯鳄",
+    "nb": "Totodile"
+   },
+   "types": [
+    "Water"
+   ],
+   "stats": [
+    50,
+    65,
+    64,
+    44,
+    48,
+    43
+   ]
+  },
+  {
+   "id": 172,
+   "slug": "pichu",
+   "name": {
+    "en": "Pichu",
+    "zh-Hans": "皮丘",
+    "nb": "Pichu"
+   },
+   "types": [
+    "Electric"
+   ],
+   "stats": [
+    20,
+    40,
+    15,
+    35,
+    35,
+    60
+   ]
+  },
+  {
+   "id": 252,
+   "slug": "treecko",
+   "name": {
+    "en": "Treecko",
+    "zh-Hans": "木守宫",
+    "nb": "Treecko"
+   },
+   "types": [
+    "Grass"
+   ],
+   "stats": [
+    40,
+    45,
+    35,
+    65,
+    55,
+    70
+   ]
+  },
+  {
+   "id": 382,
+   "slug": "kyogre",
+   "name": {
+    "en": "Kyogre",
+    "zh-Hans": "盖欧卡",
+    "nb": "Kyogre"
+   },
+   "types": [
+    "Water"
+   ],
+   "stats": [
+    100,
+    100,
+    90,
+    150,
+    140,
+    90
+   ]
+  },
+  {
+   "id": 383,
+   "slug": "groudon",
+   "name": {
+    "en": "Groudon",
+    "zh-Hans": "固拉多",
+    "nb": "Groudon"
+   },
+   "types": [
+    "Ground"
+   ],
+   "stats": [
+    100,
+    150,
+    140,
+    100,
+    90,
+    90
+   ]
+  },
+  {
+   "id": 384,
+   "slug": "rayquaza",
+   "name": {
+    "en": "Rayquaza",
+    "zh-Hans": "烈空坐",
+    "nb": "Rayquaza"
+   },
+   "types": [
+    "Dragon",
+    "Flying"
+   ],
+   "stats": [
+    105,
+    150,
+    90,
+    150,
+    90,
+    95
+   ]
+  },
+  {
+   "id": 445,
+   "slug": "garchomp",
+   "name": {
+    "en": "Garchomp",
+    "zh-Hans": "烈咬陆鲨",
+    "nb": "Garchomp"
+   },
+   "types": [
+    "Dragon",
+    "Ground"
+   ],
+   "stats": [
+    108,
+    130,
+    95,
+    80,
+    85,
+    102
+   ]
+  },
+  {
+   "id": 448,
+   "slug": "lucario",
+   "name": {
+    "en": "Lucario",
+    "zh-Hans": "路卡利欧",
+    "nb": "Lucario"
+   },
+   "types": [
+    "Fighting",
+    "Steel"
+   ],
+   "stats": [
+    70,
+    110,
+    70,
+    115,
+    70,
+    90
+   ]
+  }
+ ]
+}

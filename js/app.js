@@ -9,6 +9,7 @@ const app = document.getElementById('app');
 const langBar = document.getElementById('lang-bar');
 const modeBar = document.getElementById('mode-bar');
 const logoBtn = document.getElementById('logo-btn');
+const cardsBtn = document.getElementById('cards-btn');
 
 const state = {
   ageGroups: [],
@@ -73,6 +74,80 @@ const MODES = {
 
 function applyMode() {
   for (const [id, m] of Object.entries(MODES)) document.body.classList.toggle(m.cls, state.mode === id);
+  renderCardsButton();
+}
+
+/* ---------- Pokémon cards (pop-up, only in Pokémon mode) ---------- */
+function renderCardsButton() {
+  cardsBtn.hidden = state.mode !== 'pokemon';
+  if (cardsBtn.hidden) return;
+  cardsBtn.replaceChildren(pictureElement('pk:card'));
+  cardsBtn.setAttribute('aria-label', t('pkCardsOpen'));
+  cardsBtn.title = t('pkCardsOpen');
+  cardsBtn.onclick = openCards;
+}
+
+let cardsData = null;
+function statRow(label, value, max, isTotal) {
+  return el('div', { class: 'stat' + (isTotal ? ' total' : '') },
+    el('dt', { text: label }),
+    el('dd', { class: 'stat-num', text: String(value) }),
+    isTotal ? null : el('dd', { class: 'stat-bar', 'aria-hidden': 'true' }, el('span', { style: 'width:' + Math.min(100, Math.round((value / max) * 100)) + '%' })));
+}
+
+function cardElement(c, index, total) {
+  const D = cardsData;
+  const name = pick(c.name);
+  const labels = D.statLabels;
+  const keys = ['hp', 'attack', 'defense', 'spAtk', 'spDef', 'speed'];
+  return el('article', { class: 'pk-card', 'aria-roledescription': 'card', 'aria-label': name + ', ' + (index + 1) + ' / ' + total },
+    el('img', { class: 'pk-card-img', src: 'img/pokemon/' + c.slug + '.png', alt: name, width: '256', height: '256' }),
+    el('h3', {}, name, el('span', { class: 'pk-num', text: ' #' + String(c.id).padStart(4, '0') })),
+    el('p', { class: 'pk-types' }, ...c.types.map((tp) => el('span', { class: 'pk-type type-' + tp.toLowerCase(), text: pick(D.typeNames[tp]) }))),
+    el('dl', { class: 'pk-stats' },
+      ...keys.map((k, i) => statRow(pick(labels[k]), c.stats[i], 160, false)),
+      statRow(pick(labels.total), c.stats.reduce((x, y) => x + y, 0), 0, true)));
+}
+
+async function openCards() {
+  if (document.querySelector('dialog.cards-dialog')) return;
+  try {
+    cardsData = cardsData || await loadJson('data/pokemon-cards.json');
+  } catch (err) {
+    console.error(err);
+    return;
+  }
+  const cards = cardsData.cards;
+  const track = el('div', { class: 'card-track', tabindex: '0', role: 'group', 'aria-label': t('pkCardsTitle') }, ...cards.map((c, i) => cardElement(c, i, cards.length)));
+  const counter = el('span', { class: 'card-count', 'aria-live': 'polite', text: '1 / ' + cards.length });
+  const step = (dir) => {
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    track.scrollBy({ left: dir * track.clientWidth, behavior: smooth ? 'smooth' : 'auto' });
+  };
+  let scrollTimer;
+  track.addEventListener('scroll', () => {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(() => {
+      const i = Math.min(cards.length - 1, Math.max(0, Math.round(track.scrollLeft / Math.max(1, track.clientWidth))));
+      counter.textContent = (i + 1) + ' / ' + cards.length;
+    }, 60);
+  });
+  const dialog = el('dialog', { class: 'cards-dialog', 'aria-labelledby': 'cards-h' },
+    el('div', { class: 'cards-head' },
+      el('h2', { id: 'cards-h', text: t('pkCardsTitle') }), counter),
+    track,
+    el('p', { class: 'cards-hint optional', text: t('pkSwipeHint') }),
+    el('div', { class: 'cards-nav' },
+      el('button', { type: 'button', class: 'secondary', 'aria-label': t('pkPrev'), onclick: () => step(-1) }, '‹'),
+      el('button', { type: 'button', class: 'primary', autofocus: true, onclick: () => dialog.close() }, t('pkBack')),
+      el('button', { type: 'button', class: 'secondary', 'aria-label': t('pkNext'), onclick: () => step(1) }, '›')));
+  dialog.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+  dialog.addEventListener('close', () => dialog.remove());
+  document.body.append(dialog);
+  dialog.showModal();
 }
 
 function renderModeButton() {
@@ -171,6 +246,7 @@ function switchLang(id) {
   renderLangBar();
   renderModeButton();
   renderLogo();
+  renderCardsButton();
   render(false);
 }
 

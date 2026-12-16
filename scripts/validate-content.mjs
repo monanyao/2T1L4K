@@ -108,6 +108,22 @@ for (const [k, n] of Object.entries(perCombo)) if (n < 10) warnings.push(`${k} h
 for (const [c, n] of Object.entries(categoryCount)) if (n === 0) warnings.push(`category ${c} has no questions`);
 console.log('Category coverage: ' + Object.entries(categoryCount).map(([c, n]) => `${c}=${n}`).join(', '));
 
+// Pokémon cards (pop-up in Pokémon mode): names in every language, known types, six stats, picture file present.
+{
+  const cd = read('data/pokemon-cards.json');
+  const langList = ['en', 'zh-Hans', 'nb'];
+  const seenSlug = new Set();
+  for (const c of cd.cards) {
+    const w = `pokemon-cards ${c.slug}`;
+    if (seenSlug.has(c.slug)) err(`${w}: duplicate`); seenSlug.add(c.slug);
+    for (const l of langList) if (!c.name?.[l]) err(`${w}: missing name ${l}`);
+    if (!Array.isArray(c.stats) || c.stats.length !== 6 || c.stats.some((n) => !Number.isInteger(n) || n < 1 || n > 255)) err(`${w}: stats must be six integers`);
+    if (!Array.isArray(c.types) || !c.types.length || c.types.some((x) => !cd.typeNames[x])) err(`${w}: bad types`);
+    if (!existsSync(join(root, 'img', 'pokemon', c.slug + '.png'))) err(`${w}: picture img/pokemon/${c.slug}.png missing`);
+  }
+  for (const group of [cd.statLabels, cd.typeNames]) for (const [k, v] of Object.entries(group)) for (const l of langList) if (!v[l]) err(`pokemon-cards: ${k} lacks ${l}`);
+}
+
 if (!existsSync(join(root, 'index.html'))) err('index.html missing');
 warnings.forEach((m) => console.warn('WARN ', m));
 if (errors.length) {

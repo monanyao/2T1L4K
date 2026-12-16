@@ -34,6 +34,13 @@ export const PK_ICONS = {
     ['circle', { cx: 14.5, cy: 10, r: 1.3, fill: '#58c1a3' }],
     ['circle', { cx: 14, cy: 16, r: 1.8, fill: '#58c1a3' }],
   ],
+  card: [
+    ['rect', { x: 4.5, y: 2, width: 15, height: 20, rx: 2.5, fill: '#ffcb05', stroke: '#1b2a6b', 'stroke-width': 1.5 }],
+    ['rect', { x: 7, y: 4.5, width: 10, height: 8, rx: 1, fill: '#3b4cca' }],
+    ['polygon', { points: '12,5.8 12.9,8 15.2,8.1 13.4,9.5 14,11.7 12,10.4 10,11.7 10.6,9.5 8.8,8.1 11.1,8', fill: '#ffd23f' }],
+    ['rect', { x: 7, y: 14.5, width: 10, height: 1.6, rx: .8, fill: '#1b2a6b' }],
+    ['rect', { x: 7, y: 17.5, width: 6.5, height: 1.6, rx: .8, fill: '#1b2a6b' }],
+  ],
   paw: [
     ['ellipse', { cx: 12, cy: 16, rx: 5.5, ry: 4.5, fill: '#8a5a2b' }],
     ['circle', { cx: 5.5, cy: 10.5, r: 2.2, fill: '#8a5a2b' }],

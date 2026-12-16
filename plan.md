@@ -164,6 +164,7 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [x] No-scroll phone layout: two-step setup, flex-fill screens, `fit()` shrinking, lazy loading of question files per mode.
 - [x] Add Pokémon mode (specs 3.7.3): isolated like Minecraft mode, 100 questions, `body.pk` blue/yellow theme, own generic `pk:` icons (js/orbs.js), unofficial notice; modes generalized via MODES in js/app.js and MODE_TOPICS in js/game.js. [x] Reviewed by the project owner (all fine).
 - [x] Pokémon pictures: `pkimg:` tokens show local sprites (`img/pokemon/`, copied from pokemondb.net, owner decision) for statements that name a Pokémon; fallback icon on error. [ ] Owner to confirm they are comfortable publishing the artwork.
+- [x] Pokémon cards pop-up (card icon next to the logo, swipeable cards with picture, localized name, types and stats, Back to game) and larger Pokémon statement pictures.
 - [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
 
 ## Dependencies and Order
