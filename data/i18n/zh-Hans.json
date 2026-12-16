@@ -1,5 +1,5 @@
 {
-  "appTitle": "两真一假",
+  "appTitle": "两真一假（儿童版）",
   "tagline": "选年龄、选话题，找出假话，学点新知识！",
   "language": "语言",
   "chooseAge": "玩家几岁？",
@@ -50,7 +50,7 @@
   "pkPrev": "上一张卡片",
   "pkNext": "下一张卡片",
   "pkSwipeHint": "左右滑动或点击箭头，可以查看更多卡片。",
-  "logoLabel": "两真一假：回到起始页",
+  "logoLabel": "两真一假（儿童版）：回到起始页",
   "leaveTitle": "要离开游戏吗？",
   "leaveBody": "回到起始页会结束当前的游戏。",
   "leaveStay": "继续游戏",

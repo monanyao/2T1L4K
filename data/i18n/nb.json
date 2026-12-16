@@ -1,5 +1,5 @@
 {
-  "appTitle": "2 sannheter, 1 løgn",
+  "appTitle": "2 sannheter, 1 løgn for barn",
   "tagline": "Velg alder, velg tema, finn løgnen og lær noe nytt!",
   "language": "Språk",
   "chooseAge": "Hvor gammel er spilleren?",
@@ -50,7 +50,7 @@
   "pkPrev": "Forrige kort",
   "pkNext": "Neste kort",
   "pkSwipeHint": "Sveip til venstre eller høyre, eller bruk pilene, for å se flere kort.",
-  "logoLabel": "2 sannheter, 1 løgn: gå til startsiden",
+  "logoLabel": "2 sannheter, 1 løgn for barn: gå til startsiden",
   "leaveTitle": "Forlate spillet?",
   "leaveBody": "Hvis du går tilbake til startsiden, avsluttes spillet du holder på med.",
   "leaveStay": "Fortsett å spille",

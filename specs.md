@@ -3,7 +3,7 @@
 Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, English, Chinese and Norwegian support promoted into the MVP, food-themed topics and categories, a picture (with flags) for every statement, and a Minecraft fan-quiz topic with original artwork only. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
 
 ## 1. Overview
-A static, mobile-first web app hosting a "2 Truths, 1 Lie" trivia game for children and caregivers. Each round shows three statements on a topic; the player taps the one they think is false, then sees a short educational explanation. No backend, accounts, or personal data.
+A static, mobile-first web app, titled "2 Truths, 1 Lie For Kids" (translated in each language), hosting a "2 Truths, 1 Lie" trivia game for children and caregivers. Each round shows three statements on a topic; the player taps the one they think is false, then sees a short educational explanation. No backend, accounts, or personal data.
 
 ## 2. Goals and Non-Goals
 **Goals (MVP):** instant play in a few taps; age-appropriate content; positive, educational feedback; accessible; deployable on GitHub Pages; content expandable without code changes.
@@ -89,7 +89,7 @@ Minecraft is a dedicated **mode**, not an ordinary topic.
 - **Theme:** Minecraft mode uses an earthy stone-grey / dirt-brown / grass-green palette with square, chunky, hard-shadow shapes and a subtle block-grid background (`body.mc` in `css/styles.css`). It is original styling: no game textures, logo or font. Every text/background pair keeps at least 4.5:1 contrast, correctness is still shown by text and icon, and `prefers-reduced-motion` is respected.
 
 ### 3.7.2 App Logo and Returning to the Start Page
-- An app **logo** sits in the **top-left corner** of every screen. It is an original SVG drawing (`js/logo.js`): three statement cards, two with a green check and one, nudged sideways, with a red cross, echoing "2 Truths, 1 Lie". It is a button with a translated accessible name ("2 Truths, 1 Lie: go to the start page").
+- An app **logo** sits in the **top-left corner** of every screen. It is an original SVG drawing (`js/logo.js`): three statement cards, two with a green check and one, nudged sideways, with a red cross, echoing "2 Truths, 1 Lie". It is a button with a translated accessible name ("2 Truths, 1 Lie For Kids: go to the start page").
 - Clicking it returns to the start (landing/setup) page. On the setup screen it does nothing; on the credits and end screens it goes straight back.
 - **During a game** (round or answer reveal), clicking it first opens a modal confirmation dialog: "Leave this game?" / "Going back to the start page ends your current game." with **Keep playing** (the default, focused button) and **Go to start page**. Esc also keeps playing. Confirming ends the game (seen-question list and round counter reset) and shows the setup screen with the age and topic choices still selected. The dialog is translated and follows the Minecraft theme.
 

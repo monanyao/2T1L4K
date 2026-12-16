@@ -1,5 +1,5 @@
 {
-  "appTitle": "2 Truths, 1 Lie",
+  "appTitle": "2 Truths, 1 Lie For Kids",
   "tagline": "Pick an age, pick a topic, spot the lie, learn something new!",
   "language": "Language",
   "chooseAge": "How old is the player?",
@@ -50,7 +50,7 @@
   "pkPrev": "Previous card",
   "pkNext": "Next card",
   "pkSwipeHint": "Swipe left or right, or use the arrows, to see more cards.",
-  "logoLabel": "2 Truths, 1 Lie: go to the start page",
+  "logoLabel": "2 Truths, 1 Lie For Kids: go to the start page",
   "leaveTitle": "Leave this game?",
   "leaveBody": "Going back to the start page ends your current game.",
   "leaveStay": "Keep playing",
