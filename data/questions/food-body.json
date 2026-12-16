@@ -1,0 +1,102 @@
+[
+  {
+    "id": "food-body-0001",
+    "topic": "food-body",
+    "ageGroup": "4-6",
+    "statements": [
+      "You hear with your ears.",
+      "You see with your eyes.",
+      "You smell with your knees."
+    ],
+    "lieIndex": 2,
+    "explanation": "You smell with your nose! Your knees help you walk and bend.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "你用耳朵听声音。",
+          "你用眼睛看东西。",
+          "你用膝盖闻气味。"
+        ],
+        "explanation": "你用鼻子闻气味！膝盖是帮你走路和弯腿的。"
+      }
+    }
+  },
+  {
+    "id": "food-body-0002",
+    "topic": "food-body",
+    "ageGroup": "4-6",
+    "statements": [
+      "Carrots grow in the ground.",
+      "Bread grows on trees.",
+      "Apples grow on trees."
+    ],
+    "lieIndex": 1,
+    "explanation": "Bread is made from flour, which comes from a plant called wheat. Bakers bake it in an oven.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "胡萝卜长在土里。",
+          "面包长在树上。",
+          "苹果长在树上。"
+        ],
+        "explanation": "面包是用面粉做的，面粉来自小麦。面包师傅用烤箱烤出面包。"
+      }
+    }
+  },
+  {
+    "id": "food-body-0003",
+    "topic": "food-body",
+    "ageGroup": "4-6",
+    "statements": [
+      "Your heart pumps blood.",
+      "Your teeth help you chew.",
+      "Your brain is in your foot."
+    ],
+    "lieIndex": 2,
+    "explanation": "Your brain is inside your head. It helps you think and learn.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "你的心脏把血液送到全身。",
+          "牙齿帮你咀嚼食物。",
+          "你的大脑在脚上。"
+        ],
+        "explanation": "大脑在你的头里面，帮你思考和学习。"
+      }
+    }
+  },
+  {
+    "id": "food-body-0004",
+    "topic": "food-body",
+    "ageGroup": "4-6",
+    "statements": [
+      "Drinking water is good for your body.",
+      "Fruits and vegetables help you grow strong.",
+      "Sweets are the best food to eat all day."
+    ],
+    "lieIndex": 2,
+    "explanation": "Sweets are a fun treat, but your body needs lots of different foods to grow strong.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "喝水对身体好。",
+          "水果和蔬菜帮你长得强壮。",
+          "糖果是最适合整天吃的食物。"
+        ],
+        "explanation": "糖果是好吃的小点心，但身体需要吃各种各样的食物才能长得强壮。"
+      }
+    }
+  }
+]

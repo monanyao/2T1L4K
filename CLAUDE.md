@@ -1,0 +1,83 @@
+# CLAUDE.md
+
+Guidance for the dev agent working on **2 Truths, 1 Lie for Kids**, a static, mobile-first trivia game for children and caregivers, hosted on GitHub Pages.
+
+## Source of Truth
+- [intend.md](intend.md): product intent and principles. Read first when a decision is ambiguous.
+- [specs.md](specs.md): requirements, data model, acceptance criteria.
+- [plan.md](plan.md): phased implementation order. Work phase by phase and tick checkboxes as items complete.
+
+If these documents conflict, intent > specs > plan. Flag the conflict rather than silently choosing.
+
+## Languages and Sources
+- English and Simplified Chinese (zh-Hans) are both in the MVP. Every approved question needs a Chinese translation; UI text lives in data/i18n/.
+- Bright Sprouts, Open Trivia DB and The Trivia API are authoring-only sources, never called at runtime. See docs/sources.md and docs/content-guidelines.md. Imported items start as draft; only reviewed, age-appropriate items become approved.
+
+## Hard Constraints
+- **Static only.** No backend, database, server API, or build step required to run the game.
+- **Vanilla stack.** Plain HTML, CSS, JavaScript (ES modules). Add a framework or dependency only if it clearly improves maintainability, and say why. Node is used only for the content validator and tests.
+- **No third-party requests.** No CDNs, web fonts, analytics, trackers, ads, or cookies. Use the system font stack.
+- **Privacy.** No accounts, profiles, or personal data. `localStorage` holds only non-sensitive preferences (age group, topics) and must have a visible Reset. The app must work if storage is blocked.
+- **Relative paths everywhere** (assets, fetches, imports) so it works under `/<repo>/` on GitHub Pages.
+- **No timers or time pressure** by default.
+- **Payload budget:** under 100 KB gzipped excluding question data.
+
+## Content Rules (critical)
+Content is the product. Never compromise it for speed.
+- Every question has exactly **3 statements, 2 true and 1 false**, with `lieIndex` 0-2, a short child-friendly `explanation`, and valid `topic` and `ageGroup` IDs.
+- One unambiguous answer: no disputed, context-dependent, or trick-worded claims.
+- No stereotypes, frightening, or unnecessarily sensitive material.
+- Language must fit the age group (4-6 simplest, 13+ most nuanced).
+- Do not invent facts. Add `sources` for anything non-obvious, and mark any question you are unsure about for human fact-checking instead of shipping it as reviewed. You are not a substitute for fact-checking: state clearly which questions still need human review.
+- Content lives in `data/` JSON, separate from code. Adding questions or topics must never require code changes.
+
+## Planned Structure
+```
+index.html
+css/styles.css
+js/app.js      # bootstrap, screen routing
+js/game.js     # pure logic: getEligible, pickNext, shuffleStatements
+js/ui.js       # rendering and events
+js/storage.js  # safe localStorage wrapper
+data/age-groups.json, data/topics.json, data/questions/*.json
+scripts/validate-content.mjs
+.github/workflows/pages.yml
+```
+Keep `game.js` free of DOM and storage access so it stays unit-testable.
+
+## Coding Conventions
+- Small, readable modules; no clever abstractions. Prefer clarity over cleverness.
+- Use Fisher-Yates for shuffling; always map the shuffled display order back to the lie's displayed index.
+- Handle failure paths: data fetch error (friendly message + Retry), empty eligible question set, exhausted pool (reset seen list and tell the player).
+- Never `innerHTML` with data from JSON; use `textContent` or safe DOM creation.
+- Keep comments to the non-obvious "why".
+
+## Accessibility (WCAG 2.2 AA target, non-negotiable)
+- Semantic HTML, keyboard-operable controls, visible focus.
+- Touch targets at least 48x48 CSS px; contrast at least 4.5:1.
+- **Never convey correct/incorrect by color alone**: always use text plus icon.
+- Announce reveal results via an `aria-live` region; manage focus after answering and on Next Round.
+- Respect `prefers-reduced-motion`; gameplay must work without audio.
+- Design portrait-first from 320 px width; no horizontal scroll; usable at 200% zoom.
+
+## Tone of UI Copy
+Positive and curious. Wrong answers get encouragement ("Good guess! The sneaky one was..."), never shaming or harsh penalties.
+
+## Commands
+(Update as these are created.)
+- Preview locally: any static server from the project root, e.g. `npx serve .` or `python -m http.server`. Do not open via `file://` because module and fetch loading will fail.
+- Validate content: `node scripts/validate-content.mjs`
+- Unit tests: `node --test`
+
+## Definition of Done (per task)
+1. Behavior matches specs.md and the relevant plan.md phase.
+2. `node scripts/validate-content.mjs` and `node --test` pass (once they exist).
+3. Verified in a browser at 320, 375, and 414 px widths, plus keyboard-only operation, for any UI change.
+4. No new external requests, no console errors.
+5. plan.md checkboxes updated; README updated if usage or deployment changed.
+
+## Working Style
+- Work one plan phase at a time; do not build ahead of the current phase except content authoring, which may run in parallel.
+- Out of scope for MVP (do not add unless asked): scores/streaks, round limits, favorites, read-aloud, PWA/offline, languages beyond English and Simplified Chinese, sound, parent mode, multiplayer, leaderboards, monetization.
+- The open questions in specs.md section 9 (illustrations for ages 4-6, preference persistence default, fact-check sources, source links in a parent view) need a user decision. Ask rather than assume.
+- Do not commit or push unless asked.

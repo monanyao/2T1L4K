@@ -1,0 +1,6 @@
+[
+  { "id": "4-6", "label": { "en": "Ages 4–6", "zh-Hans": "4–6岁" }, "emoji": "🧸" },
+  { "id": "7-9", "label": { "en": "Ages 7–9", "zh-Hans": "7–9岁" }, "emoji": "🚀" },
+  { "id": "10-12", "label": { "en": "Ages 10–12", "zh-Hans": "10–12岁" }, "emoji": "🔭" },
+  { "id": "13+", "label": { "en": "Ages 13+", "zh-Hans": "13岁以上" }, "emoji": "🧠" }
+]

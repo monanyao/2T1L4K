@@ -1,0 +1,11 @@
+[
+  { "id": "animals", "emoji": "🦁", "label": { "en": "Animals & Nature", "zh-Hans": "动物与自然" }, "file": "animals.json" },
+  { "id": "space", "emoji": "🪐", "label": { "en": "Space & Planets", "zh-Hans": "太空与行星" }, "file": "space.json" },
+  { "id": "dinosaurs", "emoji": "🦖", "label": { "en": "Dinosaurs & Prehistoric Life", "zh-Hans": "恐龙与远古生物" }, "file": "dinosaurs.json" },
+  { "id": "science", "emoji": "🔬", "label": { "en": "Science & Inventions", "zh-Hans": "科学与发明" }, "file": "science.json" },
+  { "id": "geography", "emoji": "🌍", "label": { "en": "Geography & Countries", "zh-Hans": "地理与国家" } },
+  { "id": "history", "emoji": "🏺", "label": { "en": "History & Discoveries", "zh-Hans": "历史与发现" } },
+  { "id": "food-body", "emoji": "🍎", "label": { "en": "Food & Human Body", "zh-Hans": "食物与人体" }, "file": "food-body.json" },
+  { "id": "sports", "emoji": "⚽", "label": { "en": "Sports & Games", "zh-Hans": "运动与游戏" } },
+  { "id": "technology", "emoji": "💡", "label": { "en": "Technology & Everyday Objects", "zh-Hans": "科技与日常物品" } }
+]

@@ -1,0 +1,260 @@
+# 2 Truths, 1 Lie for Kids: Technical Specification
+
+Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, and English/Chinese support promoted into the MVP. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
+
+## 1. Overview
+A static, mobile-first web app hosting a "2 Truths, 1 Lie" trivia game for children and caregivers. Each round shows three statements on a topic; the player taps the one they think is false, then sees a short educational explanation. No backend, accounts, or personal data.
+
+## 2. Goals and Non-Goals
+**Goals (MVP):** instant play in a few taps; age-appropriate content; positive, educational feedback; accessible; deployable on GitHub Pages; content expandable without code changes.
+
+**Non-goals:** accounts, leaderboards, multiplayer, monetization/ads, user-generated content, backend/database/API dependency, heavy gamification.
+
+## 3. Functional Requirements
+
+### 3.1 Screens and Flow
+1. **Home / Setup**: choose age group, then topics, then Play.
+2. **Round**: three statements, tap to answer.
+3. **Reveal**: correct/incorrect feedback + explanation + Next Round.
+4. **Settings/Change**: change age group or topics at any time; reset saved preferences.
+
+Flow: Open → Age group → Topics (one or more, or *Surprise Me*) → Round → Reveal → Next Round / Change topics / Stop.
+
+### 3.2 Age Groups
+| ID | Label | Content guidance |
+|----|-------|------------------|
+| `4-6` | Ages 4–6 | Very short statements, simple vocabulary, emoji/illustration support, optional adult read-aloud |
+| `7-9` | Ages 7–9 | Short facts, familiar concepts, straightforward explanations |
+| `10-12` | Ages 10–12 | More surprising facts, moderate difficulty, richer explanations |
+| `13+` | Ages 13+ | More challenging claims, nuanced explanations |
+
+Age groups are data-driven (config), so they can be adjusted after testing.
+
+### 3.3 Topics
+Animals & Nature, Space & Planets, Dinosaurs & Prehistoric Life, Science & Inventions, Geography & Countries, History & Discoveries, Food & Human Body, Sports & Games, Technology & Everyday Objects, and **Mixed / Surprise Me**.
+
+- Multi-select topics; selecting Surprise Me (or none) draws from all topics available for the age group.
+- Only topics with at least one question for the chosen age group are offered (or shown disabled).
+- Topics are defined in data; adding a topic requires no game-logic change.
+
+### 3.4 Round Behaviour
+- Pick a question matching the selected age group and topics.
+- Present exactly three statements in **randomized order** (shuffle at display time; map back to `lieIndex`).
+- Each statement is a large, separately tappable control.
+- Selecting a statement locks the answer and moves to Reveal (optionally a confirm step is **not** required; keep taps minimal).
+- No timers by default.
+
+### 3.4.1 Reveal
+- State clearly whether the player was correct, using **text and icon, not color alone**.
+- Visually mark the lie and the player's choice.
+- Show the explanation for why the lie is false, plus optional context on the truths.
+- Tone is encouraging for wrong answers (e.g. "Good guess! The sneaky one was…"). No harsh penalties or shaming.
+- Buttons: **Next Round**, **Change Topics**, **End**.
+
+### 3.5 Question Selection
+- Random selection among eligible questions.
+- Do not repeat a question within a session while unseen eligible questions remain; when exhausted, reset the seen pool and tell the player they've seen them all.
+- Seen-question tracking is in-memory per session (optionally in `sessionStorage`).
+- Handle empty eligible set with a friendly message and a prompt to change selections.
+
+### 3.6 Persistence
+- Optionally store non-sensitive preferences (age group, topics) in `localStorage`.
+- Provide a visible "Reset" action that clears all stored data.
+- Must work fully if storage is unavailable or blocked.
+
+### 3.7 Language (English and Chinese)
+Localization is **in MVP scope** (promoted from post-MVP).
+- Supported languages: English (`en`) and Simplified Chinese (`zh-Hans`).
+- Default is taken from `navigator.language` (Chinese variants → Chinese, otherwise English). The user's choice overrides it and is saved with other preferences.
+- A language switcher (EN / 中文) is reachable from every screen and works mid-session without losing the current round.
+- All UI text comes from per-language string files (`data/i18n/en.json`, `data/i18n/zh-Hans.json`); no hard-coded user-facing text in code.
+- Question statements and explanations are rendered from the question's translation for the active language. `lieIndex` and shuffle mapping are language-independent.
+- `<html lang>` is updated on every switch so assistive technology pronounces text correctly.
+- If a translation is missing, fall back to English (flagged in development). Approved questions must always have a Chinese translation (enforced by validation).
+- Typography uses a system CJK font stack with no web fonts; layouts must not clip or overflow in either language.
+
+### 3.8 Post-MVP (not in first release)
+Score/streaks (non-punitive), 5/10-round modes, favorites, read-aloud (Web Speech API), PWA/offline, additional languages (including Traditional Chinese and pinyin), animations/sound (respecting preferences), parent mode.
+
+## 4. Content Specification
+
+### 4.1 Data Model
+Content lives in static JSON, separate from code.
+
+```json
+{
+  "id": "animals-0001",
+  "topic": "animals",
+  "ageGroup": "7-9",
+  "statements": [
+    "Octopuses have three hearts.",
+    "Sharks are mammals.",
+    "A group of crows is called a murder."
+  ],
+  "lieIndex": 1,
+  "explanation": "Sharks are fish, not mammals. Octopuses really do have three hearts!",
+  "difficulty": 2,
+  "sources": ["https://example.org/source"],
+  "reviewStatus": "approved",
+  "origin": "original",
+  "translations": {
+    "zh-Hans": {
+      "statements": [
+        "章鱼有三颗心脏。",
+        "鲨鱼是哺乳动物。",
+        "……"
+      ],
+      "explanation": "鲨鱼是鱼类，不是哺乳动物。章鱼真的有三颗心脏！"
+    }
+  }
+}
+```
+
+(English text is in the top-level `statements` and `explanation`; the example's third Chinese statement is elided. A real record must have all three.)
+
+| Field | Type | Required | Notes |
+|-------|------|----------|-------|
+| `id` | string | yes | Unique, stable, `<topic>-<number>` |
+| `topic` | string | yes | Must match a topic ID |
+| `ageGroup` | string | yes | Must match an age group ID |
+| `statements` | string[3] | yes | Exactly 3 |
+| `lieIndex` | integer 0–2 | yes | Index of the false statement |
+| `explanation` | string | yes | Short, child-friendly |
+| `difficulty` | integer 1–3 | no | Within age group |
+| `sources` | string[] | no | Reliable references for fact-checking |
+| `reviewStatus` | `draft` \| `reviewed` \| `approved` | yes | Only `approved` questions are served to players |
+| `origin` | `original` \| `adapted` | yes | `adapted` means derived from an external source |
+| `sourceName`, `sourceUrl`, `license` | string | if `adapted` | Attribution for the external source |
+| `translations` | object | yes for approved | Keyed by language ID (`zh-Hans`), each with `statements` (3) and `explanation` |
+
+Suggested layout: `data/topics.json`, `data/age-groups.json`, `data/questions/<topic>.json`, `data/i18n/<lang>.json`. Topic and age-group labels are also provided in both languages.
+
+### 4.1.1 Data Sources
+Questions are authored from the sources below. **They are used at authoring time only; the shipped app makes no external requests.**
+- **[Bright Sprouts: Two Truths and a Lie](https://www.brightsprouts.com/two-truths-and-a-lie/)**: inspiration for format, tone, and topics only. Its text must not be copied; write original statements.
+- **[Open Trivia DB](https://opentdb.com/api.php?amount=10&category=17&difficulty=easy)** (category 17, Science & Nature): multiple-choice items. A correct answer becomes a true statement and an incorrect answer a false one. Licensed CC BY-SA 4.0 (verify).
+- **[The Trivia API](https://the-trivia-api.com/v2/questions?limit=10&categories=science&difficulties=easy)**: same conversion. Free use is non-commercial with attribution (verify).
+
+Rules:
+- Imports are written to a staging area as `draft` and are never served until reviewed.
+- Source difficulty gives only a starting age-group guess (easy → 7–9, medium → 10–12, hard → 13+); nothing from these sources is used for ages 4–6 unless rewritten by hand.
+- API data is not treated as fact-checked; every adapted fact is verified against an independent reliable source.
+- Licenses are verified before first import and recorded; a Credits page in the app lists sources and licenses.
+
+### 4.2 Content Quality Rules
+- Exactly two true and one false statement; one unambiguous answer.
+- No disputed, context-dependent, or trick-worded claims.
+- Language fits the age group; short explanation teaches something useful.
+- No stereotypes, frightening or unnecessarily sensitive content.
+- Fact-checked against reliable sources before publication.
+
+### 4.2.1 Age Appropriateness
+Imported trivia is general-audience, so no question is assumed kid-safe.
+- A written checklist per age group (`docs/content-guidelines.md`) defines allowed topics, vocabulary and sentence length, concept difficulty, and tone.
+- Excluded for all ages: violence, war atrocities, detailed death or disease, sexual content, drugs, alcohol, gambling, crime, contested political or religious topics, frightening content, and stereotypes.
+- Ages 4–6: original or hand-rewritten statements only; very short, common words, concrete subjects.
+- Automated screening (keyword blocklist, statement length and readability limits per age group) flags items for human review; it does not replace review.
+- A human reviewer sets `approved` only after the checklist passes, and a parent or teacher spot-checks a random sample per age group before release.
+
+### 4.2.2 Translation Quality
+- Every approved question has a Simplified Chinese translation of all three statements and the explanation.
+- Translate for meaning at the age group's reading level, and confirm the false statement is still false and the true ones still true.
+- Questions relying on English wordplay or names are replaced, not forced into translation.
+- A native Chinese speaker reviews translations.
+
+### 4.3 Validation
+A build-time/CI script (e.g. Node) validates all question files: schema, three statements, `lieIndex` range, unique IDs, valid topic/age references, non-empty explanation, reasonable length limits per age group, attribution fields for `adapted` questions, a complete Chinese translation for every `approved` question, and the age-appropriateness screen. CI fails on violations; the app only loads `approved` questions.
+
+### 4.4 Starter Content
+Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved` and available in English and Chinese.
+
+## 5. Non-Functional Requirements
+
+### 5.1 Accessibility (target WCAG 2.2 AA)
+- Semantic HTML; all controls keyboard-operable with visible focus.
+- Touch targets ≥ 48×48 CSS px; clear selected states.
+- Contrast ≥ 4.5:1 for text; correctness never conveyed by color alone.
+- Respect `prefers-reduced-motion`; no required audio; no time limits.
+- Announce reveal results to assistive tech (`aria-live` region); logical focus management after answer and on Next Round.
+- Readable typography, scalable with user font size; supports zoom to 200%.
+- Accessibility checks (screen reader, keyboard) are run in both English and Chinese; the language switcher is keyboard-operable and labelled in both languages.
+- Large text and simple wording for early readers (emoji/icon cues at 4–6).
+
+### 5.2 Performance
+- Initial payload (HTML+CSS+JS, excluding question data) < 100 KB gzipped.
+- Load question data per topic lazily or as a single small file; first interactive < 2 s on a typical 4G mobile connection.
+- No external fonts, CDNs, trackers, or third-party requests (system font stack incl. CJK fonts). The content source APIs are never called by the shipped app.
+
+### 5.3 Compatibility and Responsiveness
+- Portrait phone layout first (320 px width and up); supports tablet and desktop.
+- Latest two versions of Chrome, Safari (iOS), Firefox, and Edge.
+- Works when JavaScript modules are served statically from a subpath.
+
+### 5.4 Privacy and Safety
+- No accounts, profiles, analytics identifiers, cookies, or personal-data collection.
+- No ads or external links in the gameplay flow (source links, if shown, only in a parent-facing area).
+- Local storage limited to non-sensitive preferences, resettable.
+
+## 6. Technical Design
+
+### 6.1 Stack
+Plain HTML, CSS, and vanilla JavaScript (ES modules). No framework or build step required for MVP; a small Node script is used only for content validation.
+
+### 6.2 Proposed Structure
+```
+2T1L4K/
+├─ index.html
+├─ css/styles.css
+├─ js/
+│  ├─ app.js          # bootstrap, screen routing
+│  ├─ game.js         # selection, shuffling, seen-tracking (pure logic)
+│  ├─ ui.js           # rendering and event handling
+│  └─ storage.js      # safe localStorage wrapper
+├─ data/
+│  ├─ age-groups.json
+│  ├─ topics.json
+│  └─ questions/*.json
+├─ scripts/validate-content.mjs
+├─ .github/workflows/pages.yml
+└─ README.md
+```
+
+### 6.3 Key Logic
+- `game.js` is pure and unit-testable: `getEligible(questions, ageGroup, topics)`, `pickNext(eligible, seenIds)`, `shuffleStatements(question)` returning display order and the displayed lie index.
+- Use an unbiased shuffle (Fisher–Yates).
+- Screens are managed with simple state (single `state` object) and hash or in-memory navigation; browser Back should not break the game.
+
+### 6.4 Deployment (GitHub Pages)
+- All asset and fetch paths are **relative** so the app works under `/<repo>/`.
+- A GitHub Actions workflow runs content validation, then deploys the static files to Pages (or the repo serves from the `main` branch root/`docs`).
+- README documents local preview (e.g. any static server) and the deploy process.
+
+## 7. Testing
+- **Unit:** selection, no-repeat logic, shuffle mapping, empty-set handling.
+- **Content:** validation script runs in CI.
+- **Manual/device:** iOS Safari and Android Chrome at 320, 375, and 414 px widths; tablet and desktop.
+- **Accessibility:** keyboard-only pass, screen reader pass (VoiceOver/TalkBack), automated check (axe/Lighthouse), 200% zoom, reduced motion.
+- **Offline-failure behaviour:** friendly error if data fails to load, with a Retry button.
+
+## 8. Acceptance Criteria (MVP)
+- [ ] A user can select an age group and topic(s) and be playing within a few taps, with no sign-in.
+- [ ] Each round shows three tappable statements in randomized order, exactly one of which is false.
+- [ ] Reveal shows correct/incorrect (non-color-reliant) and an explanation; Next Round works.
+- [ ] No question repeats in a session until the eligible pool is exhausted.
+- [ ] Mixed-topic / Surprise Me mode works.
+- [ ] Changing age group or topics is possible at any time.
+- [ ] No data collected; preferences (if saved) are resettable.
+- [ ] Meets accessibility requirements in §5.1.
+- [ ] The game can be played fully in English or Simplified Chinese, switchable at any time, with the choice remembered.
+- [ ] Only `approved`, age-appropriate questions with Chinese translations are served; imported content is attributed on a Credits page.
+- [ ] Adding a new question file/entry requires no code change and is checked by validation.
+- [ ] Deploys and runs entirely from GitHub Pages under a project subpath.
+
+## 9. Open Questions
+- Confirm final age-group boundaries after user testing.
+- Which reliable source set will be used for fact-checking, and who reviews content?
+- Illustrations for ages 4–6: emoji only, or custom/licensed images?
+- Should preferences persist by default, or only when the user opts in?
+- Should source links be exposed in a parent-facing view in MVP?
+- Simplified Chinese only, or Traditional as well? Should ages 4–6 get pinyin?
+- Is the app strictly non-commercial (needed for The Trivia API terms)? Confirm the licenses of all three sources before importing.

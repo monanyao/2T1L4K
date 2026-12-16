@@ -1,0 +1,102 @@
+[
+  {
+    "id": "dinosaurs-0001",
+    "topic": "dinosaurs",
+    "ageGroup": "7-9",
+    "statements": [
+      "Tyrannosaurus rex had tiny arms for its big body.",
+      "Dinosaurs and humans lived at the same time.",
+      "Some dinosaurs had feathers."
+    ],
+    "lieIndex": 1,
+    "explanation": "Dinosaurs died out about 66 million years ago. Humans appeared millions of years later.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "霸王龙的手臂相对身体来说很小。",
+          "恐龙和人类生活在同一个时代。",
+          "有些恐龙身上长着羽毛。"
+        ],
+        "explanation": "恐龙大约在6600万年前灭绝，人类是几百万年前才出现的。"
+      }
+    }
+  },
+  {
+    "id": "dinosaurs-0002",
+    "topic": "dinosaurs",
+    "ageGroup": "7-9",
+    "statements": [
+      "Birds are living relatives of dinosaurs.",
+      "Triceratops had three horns.",
+      "All dinosaurs lived in the ocean."
+    ],
+    "lieIndex": 2,
+    "explanation": "Dinosaurs lived on land. The big swimming reptiles of that time were not dinosaurs.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "鸟类是恐龙在今天的亲戚。",
+          "三角龙长着三只角。",
+          "所有恐龙都生活在海里。"
+        ],
+        "explanation": "恐龙生活在陆地上。当时在海里游的大型爬行动物并不是恐龙。"
+      }
+    }
+  },
+  {
+    "id": "dinosaurs-0003",
+    "topic": "dinosaurs",
+    "ageGroup": "7-9",
+    "statements": [
+      "Dinosaurs were all as big as buildings.",
+      "Some dinosaurs were as small as a chicken.",
+      "Fossils are the remains or traces of ancient life."
+    ],
+    "lieIndex": 0,
+    "explanation": "Dinosaurs came in many sizes. Some were tiny, and only some were giants.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "所有恐龙都像大楼一样大。",
+          "有些恐龙只有一只鸡那么小。",
+          "化石是远古生物留下的遗骸或痕迹。"
+        ],
+        "explanation": "恐龙有各种各样的大小。有些很小，只有一部分是巨人。"
+      }
+    }
+  },
+  {
+    "id": "dinosaurs-0004",
+    "topic": "dinosaurs",
+    "ageGroup": "7-9",
+    "statements": [
+      "Brachiosaurus ate plants.",
+      "Dinosaurs laid eggs.",
+      "Velociraptor was as big as a school bus."
+    ],
+    "lieIndex": 2,
+    "explanation": "Velociraptor was about the size of a turkey, much smaller than movies show.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "腕龙吃植物。",
+          "恐龙会下蛋。",
+          "伶盗龙像校车一样大。"
+        ],
+        "explanation": "伶盗龙大约只有一只火鸡那么大，比电影里的小多了。"
+      }
+    }
+  }
+]

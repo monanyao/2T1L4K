@@ -1,0 +1,328 @@
+import { getEligible, pickNext, shuffleStatements, topicsWithQuestions } from './game.js';
+import { loadPrefs, savePrefs, clearPrefs } from './storage.js';
+import { LANGS, loadI18n, detectLang, setLang, t, pick, localizeQuestion } from './i18n.js';
+
+const app = document.getElementById('app');
+const langBar = document.getElementById('lang-bar');
+
+const state = {
+  ageGroups: [],
+  topics: [],
+  questions: [],
+  lang: 'en',
+  age: null,
+  topicIds: [], // empty = surprise me (all topics)
+  screen: 'setup', // setup | round | reveal | credits | end
+  seen: new Set(),
+  roundNumber: 0,
+  played: 0,
+  current: null, // { q, order, lieDisplayIndex, chosen }
+  notice: '',
+};
+
+/* ---------- DOM helpers ---------- */
+function el(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === 'class') node.className = v;
+    else if (k === 'text') node.textContent = v;
+    else if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
+    else if (v === true) node.setAttribute(k, '');
+    else if (v !== false && v != null) node.setAttribute(k, v);
+  }
+  for (const c of children) if (c != null) node.append(c);
+  return node;
+}
+
+// Append to the screen, skipping null/false children.
+function show(...nodes) {
+  app.append(...nodes.filter(Boolean));
+}
+
+function focusHeading() {
+  const h = app.querySelector('[data-focus]');
+  if (h) {
+    h.setAttribute('tabindex', '-1');
+    h.focus({ preventScroll: false });
+  }
+}
+
+/* ---------- Persistence ---------- */
+function persist() {
+  savePrefs({ lang: state.lang, age: state.age, topicIds: state.topicIds });
+}
+
+/* ---------- Language bar ---------- */
+function renderLangBar() {
+  langBar.replaceChildren(
+    ...LANGS.map((l) =>
+      el('button', {
+        type: 'button',
+        class: 'lang-btn',
+        lang: l.id,
+        'aria-pressed': String(state.lang === l.id),
+        'aria-label': l.name,
+        text: l.label,
+        onclick: () => switchLang(l.id),
+      }),
+    ),
+  );
+}
+
+function switchLang(id) {
+  state.lang = setLang(id);
+  persist();
+  document.title = t('appTitle');
+  renderLangBar();
+  render(false);
+}
+
+/* ---------- Screens ---------- */
+function render(moveFocus = true) {
+  app.replaceChildren();
+  const screens = { setup: renderSetup, round: renderRound, reveal: renderReveal, credits: renderCredits, end: renderEnd };
+  screens[state.screen]();
+  if (moveFocus) focusHeading();
+}
+
+function renderSetup() {
+  const available = state.age ? topicsWithQuestions(state.questions, state.age) : new Set();
+  const visibleTopics = state.topics.filter((tp) => available.has(tp.id));
+
+  const ageButtons = state.ageGroups.map((ag) =>
+    el('button', {
+      type: 'button',
+      class: 'choice',
+      'aria-pressed': String(state.age === ag.id),
+      onclick: () => {
+        state.age = ag.id;
+        const valid = new Set(topicsWithQuestions(state.questions, ag.id));
+        state.topicIds = state.topicIds.filter((id) => valid.has(id));
+        persist();
+        render(false);
+      },
+    }, el('span', { class: 'emoji', 'aria-hidden': 'true', text: ag.emoji }), pick(ag.label)),
+  );
+
+  const topicButtons = visibleTopics.map((tp) =>
+    el('button', {
+      type: 'button',
+      class: 'choice',
+      'aria-pressed': String(state.topicIds.includes(tp.id)),
+      onclick: () => {
+        state.topicIds = state.topicIds.includes(tp.id)
+          ? state.topicIds.filter((id) => id !== tp.id)
+          : [...state.topicIds, tp.id];
+        persist();
+        render(false);
+      },
+    }, el('span', { class: 'emoji', 'aria-hidden': 'true', text: tp.emoji }), pick(tp.label)),
+  );
+
+  const surprise = el('button', {
+    type: 'button',
+    class: 'choice',
+    'aria-pressed': String(state.topicIds.length === 0),
+    onclick: () => {
+      state.topicIds = [];
+      persist();
+      render(false);
+    },
+  }, t('surprise'));
+
+  show(
+    el('h1', { 'data-focus': true, text: t('appTitle') }),
+    el('p', { class: 'lead', text: t('tagline') }),
+    state.notice ? el('p', { class: 'notice', role: 'status', text: state.notice }) : null,
+    el('section', { 'aria-labelledby': 'age-h' },
+      el('h2', { id: 'age-h', text: t('chooseAge') }),
+      el('div', { class: 'choices' }, ...ageButtons)),
+    state.age
+      ? el('section', { 'aria-labelledby': 'topic-h' },
+        el('h2', { id: 'topic-h', text: t('chooseTopics') }),
+        el('p', { class: 'hint', text: t('chooseTopicsHint') }),
+        el('div', { class: 'choices' }, surprise, ...topicButtons))
+      : el('p', { class: 'hint', text: t('pickAgeFirst') }),
+    el('button', {
+      type: 'button',
+      class: 'primary',
+      disabled: !state.age,
+      onclick: () => {
+        state.notice = '';
+        state.seen = new Set();
+        state.roundNumber = 0;
+        state.played = 0;
+        nextRound();
+      },
+    }, t('play')),
+    footer(),
+  );
+  state.notice = '';
+}
+
+function footer() {
+  return el('div', { class: 'footer' },
+    el('button', { type: 'button', class: 'link', onclick: () => { state.screen = 'credits'; render(); } }, t('credits')),
+    el('button', {
+      type: 'button',
+      class: 'link',
+      onclick: () => {
+        clearPrefs();
+        state.age = null;
+        state.topicIds = [];
+        state.notice = t('resetDone');
+        render(false);
+      },
+    }, t('reset')),
+  );
+}
+
+function nextRound() {
+  const eligible = getEligible(state.questions, state.age, state.topicIds);
+  if (!eligible.length) {
+    state.notice = t('noQuestions');
+    state.screen = 'setup';
+    render();
+    return;
+  }
+  const { question, reset } = pickNext(eligible, state.seen);
+  if (reset) {
+    state.seen = new Set();
+    state.notice = t('allSeen');
+  } else {
+    state.notice = '';
+  }
+  state.seen.add(question.id);
+  state.roundNumber += 1;
+  const { order, lieDisplayIndex } = shuffleStatements(question);
+  state.current = { q: question, order, lieDisplayIndex, chosen: null };
+  state.screen = 'round';
+  render();
+}
+
+function statementList(reveal) {
+  const { q, order, lieDisplayIndex, chosen } = state.current;
+  const text = localizeQuestion(q).statements;
+  const items = order.map((origIdx, pos) => {
+    const label = el('span', { class: 'stmt-text', text: text[origIdx] });
+    const letter = el('span', { class: 'letter', 'aria-hidden': 'true', text: 'ABC'[pos] });
+    if (!reveal) {
+      return el('li', {}, el('button', {
+        type: 'button',
+        class: 'statement',
+        onclick: () => {
+          state.current.chosen = pos;
+          state.played += 1;
+          state.screen = 'reveal';
+          render();
+        },
+      }, letter, label));
+    }
+    const isLie = pos === lieDisplayIndex;
+    const tags = [];
+    tags.push(el('span', { class: `tag ${isLie ? 'lie' : 'true'}`, text: isLie ? `❌ ${t('theLie')}` : `✅ ${t('isTrue')}` }));
+    if (pos === chosen) tags.push(el('span', { class: 'tag pick', text: `👆 ${t('yourPick')}` }));
+    return el('li', {}, el('div', { class: `statement revealed ${isLie ? 'is-lie' : 'is-true'}${pos === chosen ? ' picked' : ''}` },
+      letter, el('span', { class: 'stmt-body' }, label, el('span', { class: 'tags' }, ...tags))));
+  });
+  return el('ol', { class: 'statements' }, ...items);
+}
+
+function renderRound() {
+  show(
+    el('p', { class: 'round-no', text: t('round', { n: state.roundNumber }) }),
+    el('h1', { 'data-focus': true, text: t('whichLie') }),
+    state.notice ? el('p', { class: 'notice', role: 'status', text: state.notice }) : null,
+    el('p', { class: 'lead', text: t('tapLie') }),
+    statementList(false),
+    el('p', { class: 'hint', text: t('adultTip') }),
+    el('div', { class: 'footer' },
+      el('button', { type: 'button', class: 'link', onclick: goSetup }, t('change'))),
+  );
+}
+
+function goSetup() {
+  state.screen = 'setup';
+  render();
+}
+
+function renderReveal() {
+  const { q, lieDisplayIndex, chosen } = state.current;
+  const correct = chosen === lieDisplayIndex;
+  const { explanation } = localizeQuestion(q);
+  show(
+    el('p', { class: 'round-no', text: t('round', { n: state.roundNumber }) }),
+    el('h1', { 'data-focus': true, class: `result ${correct ? 'good' : 'ok'}`, role: 'status', text: correct ? t('resultCorrect') : t('resultWrong') }),
+    statementList(true),
+    el('section', { class: 'why', 'aria-labelledby': 'why-h' },
+      el('h2', { id: 'why-h', text: `💡 ${t('whyHeading')}` }),
+      el('p', { text: explanation })),
+    el('div', { class: 'actions' },
+      el('button', { type: 'button', class: 'primary', onclick: nextRound }, t('next')),
+      el('button', { type: 'button', class: 'secondary', onclick: goSetup }, t('change')),
+      el('button', { type: 'button', class: 'secondary', onclick: () => { state.screen = 'end'; render(); } }, t('end'))),
+  );
+}
+
+function renderEnd() {
+  show(
+    el('h1', { 'data-focus': true, text: t('appTitle') }),
+    el('p', { class: 'lead', text: state.played ? t('thanks', { n: state.played }) : t('thanksNone') }),
+    el('button', { type: 'button', class: 'primary', onclick: goSetup }, t('play')),
+  );
+}
+
+function renderCredits() {
+  show(
+    el('h1', { 'data-focus': true, text: t('creditsTitle') }),
+    el('p', { class: 'lead', text: t('creditsBody') }),
+    el('button', { type: 'button', class: 'primary', onclick: goSetup }, t('back')),
+  );
+}
+
+/* ---------- Bootstrap ---------- */
+async function fetchJson(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`${path}: ${res.status}`);
+  return res.json();
+}
+
+async function load() {
+  const [ageGroups, topics] = await Promise.all([fetchJson('data/age-groups.json'), fetchJson('data/topics.json')]);
+  const files = topics.filter((tp) => tp.file);
+  const lists = await Promise.all(files.map((tp) => fetchJson(`data/questions/${tp.file}`)));
+  state.ageGroups = ageGroups;
+  state.topics = topics;
+  state.questions = lists.flat().filter((q) => q.reviewStatus === 'approved');
+}
+
+function showError() {
+  app.replaceChildren(
+    el('h1', { 'data-focus': true, text: 'Oops! / 哎呀！' }),
+    el('p', { class: 'lead', role: 'alert', text: `${t('loadError')}` }),
+    el('button', { type: 'button', class: 'primary', onclick: start }, t('retry')),
+  );
+}
+
+async function start() {
+  try {
+    await loadI18n();
+    const prefs = loadPrefs();
+    state.lang = setLang(prefs.lang || detectLang());
+    document.title = t('appTitle');
+    renderLangBar();
+    await load();
+    if (prefs.age && state.ageGroups.some((a) => a.id === prefs.age)) {
+      state.age = prefs.age;
+      const valid = topicsWithQuestions(state.questions, state.age);
+      state.topicIds = (prefs.topicIds || []).filter((id) => valid.has(id));
+    }
+    state.screen = 'setup';
+    render(false);
+  } catch (err) {
+    console.error(err);
+    showError();
+  }
+}
+
+start();

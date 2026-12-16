@@ -1,0 +1,402 @@
+[
+  {
+    "id": "animals-0001",
+    "topic": "animals",
+    "ageGroup": "4-6",
+    "statements": [
+      "A cat says meow.",
+      "A cow says moo.",
+      "A dog says quack."
+    ],
+    "lieIndex": 2,
+    "explanation": "Ducks say quack! Dogs say woof.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "猫会喵喵叫。",
+          "奶牛会哞哞叫。",
+          "小狗会嘎嘎叫。"
+        ],
+        "explanation": "鸭子才会嘎嘎叫！小狗是汪汪叫。"
+      }
+    }
+  },
+  {
+    "id": "animals-0002",
+    "topic": "animals",
+    "ageGroup": "4-6",
+    "statements": [
+      "Fish live in water.",
+      "Birds have feathers.",
+      "Elephants can fly with their ears."
+    ],
+    "lieIndex": 2,
+    "explanation": "Elephants have big ears, but they cannot fly. Their ears help them stay cool.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "鱼生活在水里。",
+          "鸟有羽毛。",
+          "大象可以用耳朵飞。"
+        ],
+        "explanation": "大象的耳朵很大，但是不会飞。大象用耳朵来散热。"
+      }
+    }
+  },
+  {
+    "id": "animals-0003",
+    "topic": "animals",
+    "ageGroup": "4-6",
+    "statements": [
+      "Snakes have four legs.",
+      "Bees make honey.",
+      "Frogs start life as tadpoles."
+    ],
+    "lieIndex": 0,
+    "explanation": "Snakes have no legs at all. They slide along the ground!",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蛇有四条腿。",
+          "蜜蜂会酿蜂蜜。",
+          "青蛙小时候是蝌蚪。"
+        ],
+        "explanation": "蛇一条腿也没有，它们在地上滑行！"
+      }
+    }
+  },
+  {
+    "id": "animals-0004",
+    "topic": "animals",
+    "ageGroup": "4-6",
+    "statements": [
+      "Lions live in the ocean.",
+      "A giraffe has a very long neck.",
+      "Penguins are birds."
+    ],
+    "lieIndex": 0,
+    "explanation": "Lions live on land, in grasslands called savannas. Whales and fish live in the ocean.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "狮子住在海里。",
+          "长颈鹿的脖子很长。",
+          "企鹅是鸟。"
+        ],
+        "explanation": "狮子住在陆地上的大草原。鲸鱼和鱼才住在海里。"
+      }
+    }
+  },
+  {
+    "id": "animals-0005",
+    "topic": "animals",
+    "ageGroup": "7-9",
+    "statements": [
+      "Octopuses have three hearts.",
+      "Sharks are mammals.",
+      "Butterflies taste with their feet."
+    ],
+    "lieIndex": 1,
+    "explanation": "Sharks are fish, not mammals. Octopuses really do have three hearts!",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "章鱼有三颗心脏。",
+          "鲨鱼是哺乳动物。",
+          "蝴蝶用脚来尝味道。"
+        ],
+        "explanation": "鲨鱼是鱼类，不是哺乳动物。章鱼真的有三颗心脏！"
+      }
+    }
+  },
+  {
+    "id": "animals-0006",
+    "topic": "animals",
+    "ageGroup": "7-9",
+    "statements": [
+      "A group of lions is called a pride.",
+      "Dolphins are mammals.",
+      "Spiders are insects."
+    ],
+    "lieIndex": 2,
+    "explanation": "Spiders are arachnids. Insects have six legs, but spiders have eight.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "一群狮子叫做狮群。",
+          "海豚是哺乳动物。",
+          "蜘蛛是昆虫。"
+        ],
+        "explanation": "蜘蛛属于蛛形动物。昆虫有六条腿，蜘蛛有八条腿。"
+      }
+    }
+  },
+  {
+    "id": "animals-0007",
+    "topic": "animals",
+    "ageGroup": "7-9",
+    "statements": [
+      "Bats are birds.",
+      "Bats are the only mammals that can truly fly.",
+      "A baby kangaroo is called a joey."
+    ],
+    "lieIndex": 0,
+    "explanation": "Bats are mammals. They have fur and feed their babies milk.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蝙蝠是鸟。",
+          "蝙蝠是唯一真正会飞的哺乳动物。",
+          "小袋鼠叫做“幼崽”（joey）。"
+        ],
+        "explanation": "蝙蝠是哺乳动物，它们有毛，还用奶水喂养宝宝。"
+      }
+    }
+  },
+  {
+    "id": "animals-0008",
+    "topic": "animals",
+    "ageGroup": "7-9",
+    "statements": [
+      "A camel's hump is full of water.",
+      "A camel's hump stores fat.",
+      "Camels can live in hot deserts."
+    ],
+    "lieIndex": 0,
+    "explanation": "The hump stores fat, which camels can use as energy when food is hard to find.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "骆驼的驼峰里装满了水。",
+          "骆驼的驼峰里储存着脂肪。",
+          "骆驼可以生活在炎热的沙漠里。"
+        ],
+        "explanation": "驼峰里储存的是脂肪。找不到食物时，骆驼可以把脂肪当作能量。"
+      }
+    }
+  },
+  {
+    "id": "animals-0009",
+    "topic": "animals",
+    "ageGroup": "10-12",
+    "statements": [
+      "A blue whale is the largest animal known to have ever lived.",
+      "Crows can recognize human faces.",
+      "Goldfish only have a three-second memory."
+    ],
+    "lieIndex": 2,
+    "explanation": "Goldfish can remember things for months. Scientists have even trained them to respond to signals.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蓝鲸是已知曾经存在过的最大的动物。",
+          "乌鸦能认出人的脸。",
+          "金鱼只有三秒钟的记忆。"
+        ],
+        "explanation": "金鱼能记住事情好几个月。科学家甚至训练过它们对信号做出反应。"
+      }
+    }
+  },
+  {
+    "id": "animals-0010",
+    "topic": "animals",
+    "ageGroup": "10-12",
+    "statements": [
+      "Axolotls can regrow lost limbs.",
+      "A snail has thousands of tiny teeth.",
+      "Ostriches bury their heads in the sand when scared."
+    ],
+    "lieIndex": 2,
+    "explanation": "Ostriches do not do this. They run fast, or lie low on the ground, to avoid danger.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "蝾螈（美西螈）可以重新长出失去的肢体。",
+          "蜗牛有成千上万颗小牙齿。",
+          "鸵鸟害怕时会把头埋进沙子里。"
+        ],
+        "explanation": "鸵鸟并不会这样做。它们会快速奔跑，或者趴在地上来躲避危险。"
+      }
+    }
+  },
+  {
+    "id": "animals-0011",
+    "topic": "animals",
+    "ageGroup": "10-12",
+    "statements": [
+      "Koalas have fingerprints a lot like human ones.",
+      "A group of flamingos is called a flamboyance.",
+      "Bats are blind."
+    ],
+    "lieIndex": 2,
+    "explanation": "Bats can see. Many also use echolocation, which is like using sound to \"see\" in the dark.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "考拉的指纹和人类的很相似。",
+          "一群火烈鸟叫做“flamboyance”（华丽之群）。",
+          "蝙蝠是瞎的。"
+        ],
+        "explanation": "蝙蝠能看见东西。很多蝙蝠还会用回声定位，就像用声音在黑暗中“看”东西。"
+      }
+    }
+  },
+  {
+    "id": "animals-0012",
+    "topic": "animals",
+    "ageGroup": "10-12",
+    "statements": [
+      "Octopus blood is blue.",
+      "A shrimp's heart is in its head area.",
+      "Penguins can fly short distances."
+    ],
+    "lieIndex": 2,
+    "explanation": "Penguins cannot fly. Their wings work like flippers for swimming.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "章鱼的血是蓝色的。",
+          "虾的心脏位于头部区域。",
+          "企鹅可以短距离飞行。"
+        ],
+        "explanation": "企鹅不会飞。它们的翅膀像鳍一样，用来游泳。"
+      }
+    }
+  },
+  {
+    "id": "animals-0013",
+    "topic": "animals",
+    "ageGroup": "13+",
+    "statements": [
+      "Tardigrades can survive in the vacuum of space.",
+      "Wombats produce cube-shaped droppings.",
+      "Hippos are the closest living relatives of horses."
+    ],
+    "lieIndex": 2,
+    "explanation": "Hippos' closest living relatives are whales and dolphins, which share a common ancestor with them.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "缓步动物（水熊虫）能在太空真空中存活。",
+          "袋熊会排出方块形的粪便。",
+          "河马是马现存最近的亲戚。"
+        ],
+        "explanation": "河马现存最近的亲戚是鲸和海豚，它们有共同的祖先。"
+      }
+    }
+  },
+  {
+    "id": "animals-0014",
+    "topic": "animals",
+    "ageGroup": "13+",
+    "statements": [
+      "Tiger stripes are on their skin as well as their fur.",
+      "Sharks are older than trees.",
+      "Humans are the only animals that use tools."
+    ],
+    "lieIndex": 2,
+    "explanation": "Crows, otters, chimpanzees, and many other animals use tools too.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "老虎的条纹不只在毛上，皮肤上也有。",
+          "鲨鱼比树木出现得更早。",
+          "人类是唯一会使用工具的动物。"
+        ],
+        "explanation": "乌鸦、海獭、黑猩猩和许多其他动物也会使用工具。"
+      }
+    }
+  },
+  {
+    "id": "animals-0015",
+    "topic": "animals",
+    "ageGroup": "13+",
+    "statements": [
+      "Dolphins use signature whistles that work like names.",
+      "A flamingo's pink color comes from its diet.",
+      "Bulls charge at the color red because it makes them angry."
+    ],
+    "lieIndex": 2,
+    "explanation": "Bulls are not triggered by red. They react to the movement of the cape.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "海豚会用“签名哨声”，作用就像名字。",
+          "火烈鸟的粉红色来自它们的食物。",
+          "公牛冲向红色是因为红色让它们生气。"
+        ],
+        "explanation": "让公牛冲过去的不是红色，而是斗篷的晃动。"
+      }
+    }
+  },
+  {
+    "id": "animals-0016",
+    "topic": "animals",
+    "ageGroup": "13+",
+    "statements": [
+      "A cheetah cannot roar.",
+      "Giraffes have seven neck bones, just like humans.",
+      "All sharks must keep swimming or they will suffocate."
+    ],
+    "lieIndex": 2,
+    "explanation": "Some sharks can rest on the sea floor and pump water over their gills.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "猎豹不会吼叫。",
+          "长颈鹿和人类一样，都有七块颈椎骨。",
+          "所有鲨鱼都必须不停游动，否则会窒息。"
+        ],
+        "explanation": "有些鲨鱼可以停在海底休息，并让水流过自己的鳃。"
+      }
+    }
+  }
+]

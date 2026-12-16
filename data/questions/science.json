@@ -1,0 +1,202 @@
+[
+  {
+    "id": "science-0001",
+    "topic": "science",
+    "ageGroup": "10-12",
+    "statements": [
+      "Water expands when it freezes.",
+      "Sound travels faster than light.",
+      "Lightning can be hotter than the surface of the Sun."
+    ],
+    "lieIndex": 1,
+    "explanation": "Light is much faster. That is why you see lightning before you hear the thunder.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "水结冰时体积会膨胀。",
+          "声音比光传播得快。",
+          "闪电可以比太阳表面还热。"
+        ],
+        "explanation": "光要快得多。所以你总是先看到闪电，后听到雷声。"
+      }
+    }
+  },
+  {
+    "id": "science-0002",
+    "topic": "science",
+    "ageGroup": "10-12",
+    "statements": [
+      "Glass is made mainly from sand.",
+      "People only use 10% of their brains.",
+      "Honey can stay good to eat for a very long time."
+    ],
+    "lieIndex": 1,
+    "explanation": "We use our whole brain. Different parts are busy with different jobs, even when we sleep.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "玻璃主要是用沙子制成的。",
+          "人只使用了大脑的10%。",
+          "蜂蜜可以保存很长很长时间不变质。"
+        ],
+        "explanation": "我们用到的是整个大脑。即使在睡觉时，大脑的不同部分也在忙着做不同的事。"
+      }
+    }
+  },
+  {
+    "id": "science-0003",
+    "topic": "science",
+    "ageGroup": "10-12",
+    "statements": [
+      "A rainbow is sunlight split into colors.",
+      "Diamonds are made of carbon.",
+      "All metals stick to magnets."
+    ],
+    "lieIndex": 2,
+    "explanation": "Only some metals, like iron, are magnetic. Aluminum and copper do not stick to magnets.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "彩虹是阳光分散成的各种颜色。",
+          "钻石是由碳构成的。",
+          "所有金属都能被磁铁吸住。"
+        ],
+        "explanation": "只有像铁这样的一些金属有磁性。铝和铜不会被磁铁吸住。"
+      }
+    }
+  },
+  {
+    "id": "science-0004",
+    "topic": "science",
+    "ageGroup": "10-12",
+    "statements": [
+      "Adults have 206 bones.",
+      "Babies have fewer bones than adults.",
+      "Bones are alive and can heal themselves."
+    ],
+    "lieIndex": 1,
+    "explanation": "Babies have around 270 to 300 bones. Some of them join together as they grow.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "成年人有206块骨头。",
+          "婴儿的骨头比成年人少。",
+          "骨头是活的，可以自己愈合。"
+        ],
+        "explanation": "婴儿大约有270到300块骨头，长大过程中有些骨头会长在一起。"
+      }
+    }
+  },
+  {
+    "id": "science-0005",
+    "topic": "science",
+    "ageGroup": "13+",
+    "statements": [
+      "Bananas are slightly radioactive.",
+      "Hot water always freezes faster than cold water.",
+      "Sound cannot travel through a vacuum."
+    ],
+    "lieIndex": 1,
+    "explanation": "Sometimes hot water freezes faster, but not always. It depends on many things, so \"always\" is wrong.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "香蕉有轻微的放射性。",
+          "热水总是比冷水结冰更快。",
+          "声音不能在真空中传播。"
+        ],
+        "explanation": "有时热水确实结冰更快，但并不总是这样。这取决于很多条件，所以“总是”是错的。"
+      }
+    }
+  },
+  {
+    "id": "science-0006",
+    "topic": "science",
+    "ageGroup": "13+",
+    "statements": [
+      "Light behaves like both a wave and a particle.",
+      "Humans have more than five senses.",
+      "Lightning never strikes the same place twice."
+    ],
+    "lieIndex": 2,
+    "explanation": "Lightning often strikes the same place again. The Empire State Building is hit about 20 times a year.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "光既有波的性质，也有粒子的性质。",
+          "人类的感觉不止五种。",
+          "闪电从不会击中同一个地方两次。"
+        ],
+        "explanation": "闪电经常会再次击中同一个地方。帝国大厦每年大约被击中20次。"
+      }
+    }
+  },
+  {
+    "id": "science-0007",
+    "topic": "science",
+    "ageGroup": "13+",
+    "statements": [
+      "Antibiotics kill viruses.",
+      "Vaccines train the immune system.",
+      "DNA carries genetic instructions."
+    ],
+    "lieIndex": 0,
+    "explanation": "Antibiotics work on bacteria, not viruses. That is why they do not help with colds or flu.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "抗生素能杀死病毒。",
+          "疫苗能训练免疫系统。",
+          "DNA携带遗传信息。"
+        ],
+        "explanation": "抗生素对付的是细菌，不是病毒，所以对感冒和流感没有效果。"
+      }
+    }
+  },
+  {
+    "id": "science-0008",
+    "topic": "science",
+    "ageGroup": "13+",
+    "statements": [
+      "Glass slowly flows like a liquid, so old windows are thicker at the bottom.",
+      "Water is made of hydrogen and oxygen.",
+      "Absolute zero is the lowest possible temperature."
+    ],
+    "lieIndex": 0,
+    "explanation": "Glass is a solid. Old window panes were uneven because of how they were made, not because they flowed.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "玻璃像液体一样缓慢流动，所以老窗户的下半部分更厚。",
+          "水由氢和氧组成。",
+          "绝对零度是可能的最低温度。"
+        ],
+        "explanation": "玻璃是固体。老窗玻璃厚薄不均是制作方式造成的，并不是它在流动。"
+      }
+    }
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "space-0001",
+    "topic": "space",
+    "ageGroup": "4-6",
+    "statements": [
+      "The Sun is cold.",
+      "The Sun is a star.",
+      "The Moon goes around the Earth."
+    ],
+    "lieIndex": 0,
+    "explanation": "The Sun is a super hot star. It warms our Earth!",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "太阳是冰冷的。",
+          "太阳是一颗星星。",
+          "月亮绕着地球转。"
+        ],
+        "explanation": "太阳是一颗超级热的星星，它让地球变得暖和！"
+      }
+    }
+  },
+  {
+    "id": "space-0002",
+    "topic": "space",
+    "ageGroup": "4-6",
+    "statements": [
+      "The Moon is made of cheese.",
+      "Earth is a planet.",
+      "We can see stars at night."
+    ],
+    "lieIndex": 0,
+    "explanation": "The Moon is made of rock and dust, not cheese.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "月亮是奶酪做的。",
+          "地球是一颗行星。",
+          "晚上我们能看到星星。"
+        ],
+        "explanation": "月亮是岩石和尘土做的，不是奶酪。"
+      }
+    }
+  },
+  {
+    "id": "space-0003",
+    "topic": "space",
+    "ageGroup": "4-6",
+    "statements": [
+      "Astronauts travel in rockets.",
+      "People live on the Sun.",
+      "Earth is the planet we live on."
+    ],
+    "lieIndex": 1,
+    "explanation": "The Sun is much too hot for anyone to live on. We live on planet Earth.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "宇航员坐火箭旅行。",
+          "人住在太阳上。",
+          "地球是我们居住的星球。"
+        ],
+        "explanation": "太阳太热了，没有人能住在上面。我们住在地球上。"
+      }
+    }
+  },
+  {
+    "id": "space-0004",
+    "topic": "space",
+    "ageGroup": "4-6",
+    "statements": [
+      "A rocket can go up into the sky.",
+      "The Moon is bigger than the Sun.",
+      "Earth goes around the Sun."
+    ],
+    "lieIndex": 1,
+    "explanation": "The Sun is much, much bigger. The Moon looks about the same size because it is so much closer to us.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "火箭可以飞上天空。",
+          "月亮比太阳大。",
+          "地球绕着太阳转。"
+        ],
+        "explanation": "太阳要大得多。月亮看起来差不多大，是因为它离我们近得多。"
+      }
+    }
+  },
+  {
+    "id": "space-0005",
+    "topic": "space",
+    "ageGroup": "7-9",
+    "statements": [
+      "There are eight planets in our solar system.",
+      "Jupiter is the biggest planet.",
+      "Mars is the closest planet to the Sun."
+    ],
+    "lieIndex": 2,
+    "explanation": "Mercury is the closest planet to the Sun. Mars is the fourth planet.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "太阳系里有八颗行星。",
+          "木星是最大的行星。",
+          "火星是离太阳最近的行星。"
+        ],
+        "explanation": "离太阳最近的是水星。火星是第四颗行星。"
+      }
+    }
+  },
+  {
+    "id": "space-0006",
+    "topic": "space",
+    "ageGroup": "7-9",
+    "statements": [
+      "The Sun goes around the Earth.",
+      "Earth takes about one year to go around the Sun.",
+      "The Moon is made of rock."
+    ],
+    "lieIndex": 0,
+    "explanation": "It is the other way around: Earth goes around the Sun. The Sun only looks like it moves across the sky because Earth spins.",
+    "difficulty": 1,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "太阳绕着地球转。",
+          "地球绕太阳一圈大约需要一年。",
+          "月亮是由岩石组成的。"
+        ],
+        "explanation": "其实是地球绕着太阳转。太阳看起来在天空移动，是因为地球在自转。"
+      }
+    }
+  },
+  {
+    "id": "space-0007",
+    "topic": "space",
+    "ageGroup": "7-9",
+    "statements": [
+      "Earth is the only planet that has a moon.",
+      "Jupiter has dozens of moons.",
+      "Saturn has rings."
+    ],
+    "lieIndex": 0,
+    "explanation": "Many planets have moons. Mars has two small ones, and Jupiter and Saturn have lots!",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "地球是唯一有卫星的行星。",
+          "木星有几十颗卫星。",
+          "土星有光环。"
+        ],
+        "explanation": "很多行星都有卫星。火星有两颗小卫星，木星和土星有很多颗！"
+      }
+    }
+  },
+  {
+    "id": "space-0008",
+    "topic": "space",
+    "ageGroup": "7-9",
+    "statements": [
+      "Sunlight takes about 8 minutes to reach Earth.",
+      "The Sun is a star.",
+      "The Moon is farther away than the Sun."
+    ],
+    "lieIndex": 2,
+    "explanation": "The Moon is our nearest neighbor in space. The Sun is about 400 times farther away.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "阳光大约需要8分钟才能到达地球。",
+          "太阳是一颗恒星。",
+          "月亮比太阳离我们更远。"
+        ],
+        "explanation": "月亮是我们在太空中最近的邻居。太阳比月亮远大约400倍。"
+      }
+    }
+  },
+  {
+    "id": "space-0009",
+    "topic": "space",
+    "ageGroup": "10-12",
+    "statements": [
+      "A day on Venus is longer than a year on Venus.",
+      "Mars has the tallest volcano in our solar system.",
+      "The Sun is the largest star in the universe."
+    ],
+    "lieIndex": 2,
+    "explanation": "The Sun is a medium-sized star. Some stars are hundreds of times wider.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "金星上的一天比一年还长。",
+          "火星上有太阳系里最高的火山。",
+          "太阳是宇宙中最大的恒星。"
+        ],
+        "explanation": "太阳只是一颗中等大小的恒星，有些恒星比它宽几百倍。"
+      }
+    }
+  },
+  {
+    "id": "space-0010",
+    "topic": "space",
+    "ageGroup": "10-12",
+    "statements": [
+      "Sunlight takes about 8 minutes to reach Earth.",
+      "Jupiter's Great Red Spot is a giant storm.",
+      "The Moon has no gravity."
+    ],
+    "lieIndex": 2,
+    "explanation": "The Moon does have gravity, but only about one sixth of Earth's. That is why astronauts bounce there.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "阳光大约需要8分钟到达地球。",
+          "木星的大红斑是一场巨大的风暴。",
+          "月球没有引力。"
+        ],
+        "explanation": "月球有引力，只是大约只有地球的六分之一，所以宇航员在上面会蹦蹦跳跳。"
+      }
+    }
+  },
+  {
+    "id": "space-0011",
+    "topic": "space",
+    "ageGroup": "10-12",
+    "statements": [
+      "Saturn is so light for its size that it would float in a giant bathtub of water.",
+      "Mercury is the hottest planet because it is closest to the Sun.",
+      "Pluto is classified as a dwarf planet."
+    ],
+    "lieIndex": 1,
+    "explanation": "Venus is the hottest planet. Its thick air traps heat like a blanket.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "土星相对体积来说很轻，如果有个巨大的浴缸，它会浮在水面上。",
+          "水星离太阳最近，所以它是最热的行星。",
+          "冥王星被归类为矮行星。"
+        ],
+        "explanation": "最热的行星是金星。它厚厚的大气像毯子一样把热量锁住。"
+      }
+    }
+  },
+  {
+    "id": "space-0012",
+    "topic": "space",
+    "ageGroup": "10-12",
+    "statements": [
+      "Space is silent because sound needs air or something else to travel through.",
+      "Footprints on the Moon can last a very long time.",
+      "The Great Wall of China can be seen from the Moon."
+    ],
+    "lieIndex": 2,
+    "explanation": "The Moon is about 384,000 km away. Nothing built by people can be seen from there with the naked eye.",
+    "difficulty": 2,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "太空是寂静的，因为声音需要空气或其他物质才能传播。",
+          "月球上的脚印可以保留很长很长时间。",
+          "在月球上可以看到中国的长城。"
+        ],
+        "explanation": "月球离我们大约38.4万公里，从那里用肉眼看不到任何人造建筑。"
+      }
+    }
+  },
+  {
+    "id": "space-0013",
+    "topic": "space",
+    "ageGroup": "13+",
+    "statements": [
+      "A teaspoon of neutron star material would weigh billions of tons.",
+      "A year on Mercury is shorter than 100 Earth days.",
+      "The Sun shines by burning fuel with oxygen, like a campfire."
+    ],
+    "lieIndex": 2,
+    "explanation": "The Sun shines through nuclear fusion, which turns hydrogen into helium. There is no oxygen fire.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "一茶匙中子星物质的重量可达数十亿吨。",
+          "水星上的一年不到100个地球日。",
+          "太阳像篝火一样，靠氧气燃烧燃料来发光。"
+        ],
+        "explanation": "太阳靠核聚变发光，它把氢变成氦，并不是用氧气燃烧。"
+      }
+    }
+  },
+  {
+    "id": "space-0014",
+    "topic": "space",
+    "ageGroup": "13+",
+    "statements": [
+      "The Milky Way is a galaxy.",
+      "If the Sun became a black hole of the same mass, Earth would be pulled in.",
+      "Light from some stars we see tonight left them thousands of years ago."
+    ],
+    "lieIndex": 1,
+    "explanation": "The black hole would have the same gravity as the Sun, so Earth would keep orbiting. It would just be dark and cold.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "银河系是一个星系。",
+          "如果太阳变成质量相同的黑洞，地球会被吸进去。",
+          "今晚我们看到的一些星光，是几千年前从恒星出发的。"
+        ],
+        "explanation": "黑洞的引力和太阳一样，所以地球会继续绕着它转，只是会变得又暗又冷。"
+      }
+    }
+  },
+  {
+    "id": "space-0015",
+    "topic": "space",
+    "ageGroup": "13+",
+    "statements": [
+      "Venus spins in the opposite direction to most planets.",
+      "Jupiter has more than twice the mass of all other planets combined.",
+      "Saturn is the only planet with rings."
+    ],
+    "lieIndex": 2,
+    "explanation": "Jupiter, Uranus, and Neptune have rings too. Saturn's are just the biggest and brightest.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "金星的自转方向与大多数行星相反。",
+          "木星的质量是其他所有行星总和的两倍多。",
+          "土星是唯一有光环的行星。"
+        ],
+        "explanation": "木星、天王星和海王星也有光环，只是土星的最大最亮。"
+      }
+    }
+  },
+  {
+    "id": "space-0016",
+    "topic": "space",
+    "ageGroup": "13+",
+    "statements": [
+      "Astronauts grow slightly taller in space.",
+      "On the Moon you would weigh about one sixth of your Earth weight.",
+      "There is no gravity on the International Space Station."
+    ],
+    "lieIndex": 2,
+    "explanation": "Gravity there is still about 90% as strong as on Earth. Astronauts float because they are in constant free fall around Earth.",
+    "difficulty": 3,
+    "reviewStatus": "approved",
+    "origin": "original",
+    "translations": {
+      "zh-Hans": {
+        "statements": [
+          "宇航员在太空中会稍微长高一点。",
+          "在月球上，你的体重大约只有地球上的六分之一。",
+          "国际空间站里没有重力。"
+        ],
+        "explanation": "那里的重力仍然有地面的约90%。宇航员会漂浮，是因为他们一直在绕着地球做自由落体运动。"
+      }
+    }
+  }
+]
