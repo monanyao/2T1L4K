@@ -154,6 +154,8 @@ The imported sources are general-audience trivia, so nothing from them is truste
 - [x] Validator: unknown category or flag fails the build; prints category coverage and warns on empty categories.
 - [ ] Grow each food topic toward 10 questions per age group (currently 2), and add flags for more countries as needed.
 - [ ] Human fact-check, age-appropriateness review, and native-speaker review of the new questions.
+- [x] Add Norwegian (Bokmål, `nb`): UI strings, labels, and a translation for every question (`scripts/translations-nb.mjs`); validator requires it.
+- [ ] Native-speaker review of the Norwegian and Chinese translations.
 - [ ] Optional: import candidate food questions from Open Trivia DB or The Trivia API as drafts once licenses are verified.
 
 ## Dependencies and Order
@@ -183,6 +185,6 @@ These come from §9 and affect the plan:
 - Preference persistence default (opt-in vs. automatic): decide before Phase 3.
 - Fact-check sources and reviewer: decide before Phase 6.
 - Whether source links appear in a parent-facing view: decide before Phase 3.
-- Simplified (`zh-Hans`) only, or Traditional Chinese as well? This plan assumes Simplified; decide before Phase 3.
+- Is Bokmål enough for Norwegian, or is Nynorsk also wanted? Simplified (`zh-Hans`) only, or Traditional Chinese as well? This plan assumes Simplified; decide before Phase 3.
 - Should Chinese for ages 4–6 include pinyin? Not planned; decide before Phase 6.
 - Is the app strictly non-commercial? This determines whether The Trivia API's terms allow use: confirm before importing from it.

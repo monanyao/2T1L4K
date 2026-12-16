@@ -4,7 +4,8 @@
     "emoji": "🦁",
     "label": {
       "en": "Animals & Nature",
-      "zh-Hans": "动物与自然"
+      "zh-Hans": "动物与自然",
+      "nb": "Dyr og natur"
     },
     "file": "animals.json"
   },
@@ -13,7 +14,8 @@
     "emoji": "🪐",
     "label": {
       "en": "Space & Planets",
-      "zh-Hans": "太空与行星"
+      "zh-Hans": "太空与行星",
+      "nb": "Rommet og planetene"
     },
     "file": "space.json"
   },
@@ -22,7 +24,8 @@
     "emoji": "🦖",
     "label": {
       "en": "Dinosaurs & Prehistoric Life",
-      "zh-Hans": "恐龙与远古生物"
+      "zh-Hans": "恐龙与远古生物",
+      "nb": "Dinosaurer og forhistorisk liv"
     },
     "file": "dinosaurs.json"
   },
@@ -31,7 +34,8 @@
     "emoji": "🔬",
     "label": {
       "en": "Science & Inventions",
-      "zh-Hans": "科学与发明"
+      "zh-Hans": "科学与发明",
+      "nb": "Vitenskap og oppfinnelser"
     },
     "file": "science.json"
   },
@@ -40,7 +44,8 @@
     "emoji": "🌍",
     "label": {
       "en": "Geography & Countries",
-      "zh-Hans": "地理与国家"
+      "zh-Hans": "地理与国家",
+      "nb": "Geografi og land"
     }
   },
   {
@@ -48,7 +53,8 @@
     "emoji": "🏺",
     "label": {
       "en": "History & Discoveries",
-      "zh-Hans": "历史与发现"
+      "zh-Hans": "历史与发现",
+      "nb": "Historie og oppdagelser"
     }
   },
   {
@@ -56,7 +62,8 @@
     "emoji": "🍎",
     "label": {
       "en": "Food & Human Body",
-      "zh-Hans": "食物与人体"
+      "zh-Hans": "食物与人体",
+      "nb": "Mat og menneskekroppen"
     },
     "file": "food-body.json"
   },
@@ -65,7 +72,8 @@
     "emoji": "⚽",
     "label": {
       "en": "Sports & Games",
-      "zh-Hans": "运动与游戏"
+      "zh-Hans": "运动与游戏",
+      "nb": "Sport og leker"
     }
   },
   {
@@ -73,7 +81,8 @@
     "emoji": "💡",
     "label": {
       "en": "Technology & Everyday Objects",
-      "zh-Hans": "科技与日常物品"
+      "zh-Hans": "科技与日常物品",
+      "nb": "Teknologi og hverdagsting"
     }
   },
   {
@@ -81,7 +90,8 @@
     "emoji": "🍓",
     "label": {
       "en": "Amazing Fruits",
-      "zh-Hans": "神奇水果"
+      "zh-Hans": "神奇水果",
+      "nb": "Fantastiske frukter"
     },
     "file": "amazing-fruits.json"
   },
@@ -90,7 +100,8 @@
     "emoji": "🥦",
     "label": {
       "en": "Wonderful Vegetables",
-      "zh-Hans": "美妙蔬菜"
+      "zh-Hans": "美妙蔬菜",
+      "nb": "Flotte grønnsaker"
     },
     "file": "wonderful-vegetables.json"
   },
@@ -99,7 +110,8 @@
     "emoji": "🌏",
     "label": {
       "en": "Food Around the World",
-      "zh-Hans": "世界美食"
+      "zh-Hans": "世界美食",
+      "nb": "Mat fra hele verden"
     },
     "file": "food-world.json"
   },
@@ -108,7 +120,8 @@
     "emoji": "🍰",
     "label": {
       "en": "Sweet Treats",
-      "zh-Hans": "甜蜜点心"
+      "zh-Hans": "甜蜜点心",
+      "nb": "Søte godsaker"
     },
     "file": "sweet-treats.json"
   },
@@ -117,7 +130,8 @@
     "emoji": "🌾",
     "label": {
       "en": "Where Food Comes From",
-      "zh-Hans": "食物从哪里来"
+      "zh-Hans": "食物从哪里来",
+      "nb": "Hvor kommer maten fra?"
     },
     "file": "food-origins.json"
   }

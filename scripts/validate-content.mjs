@@ -17,7 +17,7 @@ const topicIds = new Set(topics.map((t) => t.id));
 const categories = read('data/categories.json');
 const categoryIds = new Set(categories.map((c) => c.id));
 const categoryCount = Object.fromEntries(categories.map((c) => [c.id, 0]));
-const LANGS = ['zh-Hans'];
+const LANGS = ['zh-Hans', 'nb']; // languages besides English
 const STATUSES = new Set(['draft', 'reviewed', 'approved']);
 const MAX_STATEMENT_CHARS = { '4-6': 60, '7-9': 90, '10-12': 130, '13+': 170 };
 const MAX_EXPLANATION_CHARS = { '4-6': 120, '7-9': 170, '10-12': 220, '13+': 260 };

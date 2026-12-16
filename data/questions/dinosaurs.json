@@ -26,6 +26,14 @@
           "有些恐龙身上长着羽毛。"
         ],
         "explanation": "恐龙大约在6600万年前灭绝，人类是几百万年前才出现的。"
+      },
+      "nb": {
+        "statements": [
+          "Tyrannosaurus rex hadde bitte små armer i forhold til den store kroppen.",
+          "Dinosaurer og mennesker levde samtidig.",
+          "Noen dinosaurer hadde fjær."
+        ],
+        "explanation": "Dinosaurene døde ut for omtrent 66 millioner år siden. Menneskene dukket opp mange millioner år senere."
       }
     }
   },
@@ -56,6 +64,14 @@
           "所有恐龙都生活在海里。"
         ],
         "explanation": "恐龙生活在陆地上。当时在海里游的大型爬行动物并不是恐龙。"
+      },
+      "nb": {
+        "statements": [
+          "Fugler er nålevende slektninger av dinosaurene.",
+          "Triceratops hadde tre horn.",
+          "Alle dinosaurer levde i havet."
+        ],
+        "explanation": "Dinosaurene levde på land. De store svømmende krypdyrene på den tiden var ikke dinosaurer."
       }
     }
   },
@@ -86,6 +102,14 @@
           "化石是远古生物留下的遗骸或痕迹。"
         ],
         "explanation": "恐龙有各种各样的大小。有些很小，只有一部分是巨人。"
+      },
+      "nb": {
+        "statements": [
+          "Alle dinosaurer var like store som bygninger.",
+          "Noen dinosaurer var så små som en høne.",
+          "Fossiler er rester eller spor etter eldgammelt liv."
+        ],
+        "explanation": "Dinosaurene kom i mange størrelser. Noen var bittesmå, og bare noen få var kjemper."
       }
     }
   },
@@ -116,6 +140,14 @@
           "伶盗龙像校车一样大。"
         ],
         "explanation": "伶盗龙大约只有一只火鸡那么大，比电影里的小多了。"
+      },
+      "nb": {
+        "statements": [
+          "Brachiosaurus spiste planter.",
+          "Dinosaurer la egg.",
+          "Velociraptor var like stor som en skolebuss."
+        ],
+        "explanation": "Velociraptor var omtrent på størrelse med en kalkun, mye mindre enn i filmene."
       }
     }
   }

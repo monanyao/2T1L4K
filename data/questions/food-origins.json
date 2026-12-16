@@ -31,6 +31,14 @@
           "奶酪来自树。"
         ],
         "explanation": "奶酪是用牛奶做的。人们把牛奶做成奶酪。"
+      },
+      "nb": {
+        "statements": [
+          "Melk kommer fra kuer.",
+          "Egg kommer fra høner.",
+          "Ost kommer fra trær."
+        ],
+        "explanation": "Ost lages av melk. Bønder og ostemakere gjør melk om til ost."
       }
     }
   },
@@ -67,6 +75,14 @@
           "意大利面长在树上。"
         ],
         "explanation": "意大利面是用面粉做的，面粉来自小麦。它是做出来的，不是摘下来的！"
+      },
+      "nb": {
+        "statements": [
+          "Honning kommer fra bier.",
+          "Appelsinjuice kommer fra appelsiner.",
+          "Spaghetti vokser på trær."
+        ],
+        "explanation": "Spaghetti lages av mel, som kommer fra hvete. Den blir kokt, ikke plukket!"
       }
     }
   },
@@ -102,6 +118,14 @@
           "豆腐是用大米做的。"
         ],
         "explanation": "豆腐是用大豆做的。"
+      },
+      "nb": {
+        "statements": [
+          "Mel lages ved å male korn som hvete.",
+          "Bacon kommer fra griser.",
+          "Tofu er laget av ris."
+        ],
+        "explanation": "Tofu er laget av soyabønner."
       }
     }
   },
@@ -138,6 +162,14 @@
           "奶酪只能用牛奶做。"
         ],
         "explanation": "奶酪也可以用山羊、绵羊和水牛的奶做。"
+      },
+      "nb": {
+        "statements": [
+          "Peanøtter vokser under jorda.",
+          "Olivenolje kommer fra oliven.",
+          "Ost kan bare lages av kumelk."
+        ],
+        "explanation": "Ost kan også lages av melk fra geiter, sauer og bøfler."
       }
     }
   },
@@ -174,6 +206,14 @@
           "酸奶是往牛奶里加糖做成的。"
         ],
         "explanation": "酸奶是往温牛奶里加有益细菌做成的，细菌会让牛奶变得浓稠带酸味。"
+      },
+      "nb": {
+        "statements": [
+          "Sopp er ikke planter.",
+          "Hvete, ris og mais er alle gressarter.",
+          "Yoghurt lages ved å tilsette sukker i melk."
+        ],
+        "explanation": "Yoghurt lages ved å tilsette snille bakterier i lunken melk. Bakteriene gjør melken tykk og syrlig."
       }
     }
   },
@@ -210,6 +250,14 @@
           "黑胡椒像根一样长在地下。"
         ],
         "explanation": "胡椒长在攀缘藤蔓上，是一粒粒小浆果。胡椒粒就是晒干的浆果。"
+      },
+      "nb": {
+        "statements": [
+          "Mange laks blir født i elver, lever i havet og vender så tilbake til elvene.",
+          "Oliven er frukt.",
+          "Svart pepper vokser under jorda som en rot."
+        ],
+        "explanation": "Pepper vokser som små bær på en klatrende liane. Pepperkorn er de tørkede bærene."
       }
     }
   },
@@ -245,6 +293,14 @@
           "肉桂来自一种树的根。"
         ],
         "explanation": "肉桂是用肉桂树的内层树皮做成的。"
+      },
+      "nb": {
+        "statements": [
+          "Det meste av verdens vaniljeproduksjon kommer fra Madagaskar.",
+          "Kakaoblomster blir bestøvd av bittesmå knott.",
+          "Kanel kommer fra røttene til et tre."
+        ],
+        "explanation": "Kanel lages av innerbarken på kaneltrær."
       }
     }
   },
@@ -280,6 +336,14 @@
           "餐馆里大多数芥末酱是纯的山葵根磨成的。"
         ],
         "explanation": "真正的山葵很稀少也很贵。很多餐馆里的“芥末”其实是辣根、芥末和绿色色素做的。"
+      },
+      "nb": {
+        "statements": [
+          "Safran kommer fra de bittesmå arrene i krokusblomster og plukkes for hånd.",
+          "Trøfler er sopp som vokser under jorda nær trerøtter.",
+          "Det meste av wasabipastaen på restauranter er ren malt wasabirot."
+        ],
+        "explanation": "Ekte wasabi er sjelden og dyr. Mye av det som serveres er pepperrot, sennep og grønt fargestoff."
       }
     }
   },
@@ -315,6 +379,14 @@
           "香肠长在灌木丛上。"
         ],
         "explanation": "香肠是人做的，通常用猪肉或牛肉等肉类做成。"
+      },
+      "nb": {
+        "statements": [
+          "Høner legger egg.",
+          "Fisk svømmer i vann.",
+          "Pølser vokser på busker."
+        ],
+        "explanation": "Pølser lages av mennesker, vanligvis av kjøtt som svin eller storfe."
       }
     }
   },
@@ -349,6 +421,14 @@
           "虾是哺乳动物。"
         ],
         "explanation": "虾是甲壳动物，和螃蟹、龙虾是一类。"
+      },
+      "nb": {
+        "statements": [
+          "Hamburgerbiffer er laget av kjøttdeig av storfe, som kommer fra kuer.",
+          "Laks, tunfisk og torsk er fisk.",
+          "Reker er pattedyr."
+        ],
+        "explanation": "Reker er krepsdyr, som krabber og hummer."
       }
     }
   },
@@ -383,6 +463,14 @@
           "棕色鸡蛋比白色鸡蛋健康得多。"
         ],
         "explanation": "棕壳蛋和白壳蛋里面几乎一样，壳的颜色只取决于母鸡的品种。"
+      },
+      "nb": {
+        "statements": [
+          "Fargen på eggeskallet avhenger av hønerasen.",
+          "Østers er dyr.",
+          "Brune egg er mye sunnere enn hvite egg."
+        ],
+        "explanation": "Brune og hvite egg er nesten like på innsiden. Skallfargen avhenger bare av hva slags høne det er."
       }
     }
   }

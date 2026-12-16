@@ -31,6 +31,14 @@
           "土豆长在高高的树上。"
         ],
         "explanation": "土豆和胡萝卜一样，长在地下。"
+      },
+      "nb": {
+        "statements": [
+          "Gulrøtter vokser under jorda.",
+          "Erter vokser inni belger.",
+          "Poteter vokser på høye trær."
+        ],
+        "explanation": "Poteter vokser under jorda, akkurat som gulrøtter."
       }
     }
   },
@@ -66,6 +74,14 @@
           "南瓜长在天上。"
         ],
         "explanation": "南瓜长在靠近地面的藤蔓上。"
+      },
+      "nb": {
+        "statements": [
+          "Mais vokser på høye planter.",
+          "Brokkoli ser ut som bittesmå trær.",
+          "Gresskar vokser på himmelen."
+        ],
+        "explanation": "Gresskar vokser på ranker nær bakken."
       }
     }
   },
@@ -100,6 +116,14 @@
           "生菜是根。"
         ],
         "explanation": "生菜是叶子。胡萝卜是根，西兰花主要是花蕾。"
+      },
+      "nb": {
+        "statements": [
+          "Gulrøtter er røtter.",
+          "Brokkoli er for det meste blomsterknopper.",
+          "Salat er en rot."
+        ],
+        "explanation": "Salat består av blader. Gulrøtter er røtter, og brokkoli er for det meste blomsterknopper."
       }
     }
   },
@@ -135,6 +159,14 @@
           "土豆最早是在意大利种植的。"
         ],
         "explanation": "土豆最早是很久以前在南美洲的安第斯山脉种植的。"
+      },
+      "nb": {
+        "statements": [
+          "Erter er frø som vokser i belger.",
+          "Agurker er for det meste vann.",
+          "Poteter ble først dyrket i Italia."
+        ],
+        "explanation": "Poteter ble først dyrket for lenge siden i Andesfjellene i Sør-Amerika."
       }
     }
   },
@@ -169,6 +201,14 @@
           "多吃胡萝卜能让你在黑暗中看见东西。"
         ],
         "explanation": "胡萝卜含有对眼睛好的维生素A，但不会让你拥有夜视能力。"
+      },
+      "nb": {
+        "statements": [
+          "Gulrøtter var før for det meste lilla eller gule.",
+          "Botanisk sett er tomater frukt.",
+          "Å spise mye gulrøtter gjør at du ser i mørket."
+        ],
+        "explanation": "Gulrøtter har A-vitamin, som er bra for øynene, men de gir deg ikke nattsyn."
       }
     }
   },
@@ -203,6 +243,14 @@
           "南瓜不甜，所以是蔬菜而不是水果。"
         ],
         "explanation": "南瓜里面有种子，所以植物学家把它叫做水果。是不是水果和甜不甜没有关系。"
+      },
+      "nb": {
+        "statements": [
+          "Grønne poteter kan inneholde naturlige giftstoffer og skal ikke spises.",
+          "Når du skjærer løk, frigjøres en gass som irriterer øynene.",
+          "Gresskar er grønnsaker, ikke frukt, fordi de ikke er søte."
+        ],
+        "explanation": "Gresskar inneholder frø, så botanikere kaller dem frukt. Smaken avgjør ikke det."
       }
     }
   },
@@ -238,6 +286,14 @@
           "鸟比哺乳动物更能感觉到辣椒的辣。"
         ],
         "explanation": "鸟感觉不到辣椒素。这对辣椒有好处，因为鸟吃了果实还能帮它传播种子。"
+      },
+      "nb": {
+        "statements": [
+          "Brokkoli, kål, grønnkål og blomkål kommer alle fra én villplante.",
+          "Varmen i chilipepper kommer fra et kjemisk stoff som heter kapsaicin.",
+          "Fugler kjenner svien i chilipepper sterkere enn pattedyr gjør."
+        ],
+        "explanation": "Fugler kjenner ikke kapsaicin. Det hjelper chiliplantene, fordi fuglene spiser frukten og sprer frøene."
       }
     }
   },
@@ -272,6 +328,14 @@
           "冷冻蔬菜的营养总是比新鲜蔬菜差。"
         ],
         "explanation": "蔬菜常常在采摘后很快就冷冻，所以冷冻蔬菜的营养可以和放了好几天的新鲜蔬菜一样。"
+      },
+      "nb": {
+        "statements": [
+          "Rå kassava inneholder naturlige stoffer som må fjernes før man spiser den.",
+          "Rødbeter får den dyprøde fargen fra pigmenter som heter betalainer.",
+          "Frosne grønnsaker er alltid mindre næringsrike enn ferske."
+        ],
+        "explanation": "Grønnsaker fryses ofte like etter høsting, så frosne kan være like næringsrike som ferske som har ligget i flere dager."
       }
     }
   }

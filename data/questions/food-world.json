@@ -30,6 +30,14 @@
           "泰式炒河粉来自泰国。"
         ],
         "explanation": "寿司来自日本！法国以法棍面包和羊角面包闻名。"
+      },
+      "nb": {
+        "statements": [
+          "Pizza kommer fra Italia.",
+          "Sushi kommer fra Frankrike.",
+          "Pad thai kommer fra Thailand."
+        ],
+        "explanation": "Sushi kommer fra Japan! Frankrike er kjent for baguetter og croissanter."
       }
     }
   },
@@ -65,6 +73,14 @@
           "意大利面是瑞典有名的食物。"
         ],
         "explanation": "意大利面是意大利有名的食物。瑞典以肉丸闻名！"
+      },
+      "nb": {
+        "statements": [
+          "Baguetter er et kjent brød fra Frankrike.",
+          "Spisepinner brukes ofte i Kina.",
+          "Pasta er en kjent mat fra Sverige."
+        ],
+        "explanation": "Pasta er en kjent mat fra Italia. Sverige er kjent for kjøttboller!"
       }
     }
   },
@@ -100,6 +116,14 @@
           "德式香肠是秘鲁有名的食物。"
         ],
         "explanation": "德式香肠来自德国。秘鲁以土豆和一道叫“酸橘汁腌鱼”的菜闻名。"
+      },
+      "nb": {
+        "statements": [
+          "Vafler er en kjent godbit i Belgia.",
+          "Fetaost er en kjent ost fra Hellas.",
+          "Bratwurst-pølser er en kjent mat fra Peru."
+        ],
+        "explanation": "Bratwurst kommer fra Tyskland. Peru er kjent for poteter og en fiskerett som heter ceviche."
       }
     }
   },
@@ -135,6 +159,14 @@
           "茶最早来自爱尔兰。"
         ],
         "explanation": "茶最早来自中国，那里的人们已经种茶几千年了。"
+      },
+      "nb": {
+        "statements": [
+          "Ramen er en populær nudelsuppe i Japan.",
+          "Pierogi er fylte dumplings fra Polen.",
+          "Te kom først fra Irland."
+        ],
+        "explanation": "Te kom først fra Kina, der folk har dyrket det i tusenvis av år."
       }
     }
   },
@@ -171,6 +203,14 @@
           "番茄最早生长在意大利。"
         ],
         "explanation": "番茄来自美洲。是船只把它们带过大洋，才到了意大利。"
+      },
+      "nb": {
+        "statements": [
+          "Ketchup begynte som en fisksaus i Kina.",
+          "Sushi begynte som en måte å holde fisk frisk på ved hjelp av fermentert ris.",
+          "Tomater vokste først i Italia."
+        ],
+        "explanation": "Tomater kommer fra Amerika. De kom til Italia etter at skip fraktet dem over havet."
       }
     }
   },
@@ -207,6 +247,14 @@
           "可可树最早生长在瑞士。"
         ],
         "explanation": "可可树最早生长在美洲温暖的雨林里。瑞士是因为会做巧克力而出名。"
+      },
+      "nb": {
+        "statements": [
+          "Poteter vokste først i Andesfjellene i Sør-Amerika.",
+          "Chilipepper kom til India fra Amerika.",
+          "Kakaotreet vokste først i Sveits."
+        ],
+        "explanation": "Kakao vokste først i de varme regnskogene i Amerika. Sveits er kjent for å lage sjokolade."
       }
     }
   },
@@ -243,6 +291,14 @@
           "咖喱粉是古老的香料混合物，印度厨师一直都在用。"
         ],
         "explanation": "印度厨师会用许多不同的香料配方。单一的“咖喱粉”是后来为出口而发明的。"
+      },
+      "nb": {
+        "statements": [
+          "Thailands regjering var med på å gjøre pad thai til en nasjonalrett på 1930- og 1940-tallet.",
+          "Gresk yoghurt er tykk fordi den vandige mysen er silt bort.",
+          "Karripulver er en eldgammel krydderblanding som indiske kokker alltid har brukt."
+        ],
+        "explanation": "Indiske kokker bruker mange ulike krydderblandinger. «Karripulver» som én blanding kom senere og ble laget for eksport."
       }
     }
   },
@@ -278,6 +334,14 @@
           "瑞士奶酪上的洞是奶酪螨虫挖出来的隧道。"
         ],
         "explanation": "这些洞是奶酪成熟时产生的气泡形成的。"
+      },
+      "nb": {
+        "statements": [
+          "Nederland er en av de største matvareeksportørene i verden.",
+          "Peru har tusenvis av ulike typer poteter.",
+          "Hullene i sveitserost er tunneler gravd av ostemidd."
+        ],
+        "explanation": "Hullene kommer fra gassbobler som dannes mens osten modnes."
       }
     }
   }

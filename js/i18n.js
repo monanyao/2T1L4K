@@ -3,6 +3,7 @@ import { loadJson } from './data.js';
 export const LANGS = [
   { id: 'en', label: 'EN', name: 'English' },
   { id: 'zh-Hans', label: '中文', name: '中文' },
+  { id: 'nb', label: 'NO', name: 'Norsk' },
 ];
 
 const dicts = {};
@@ -18,7 +19,10 @@ export async function loadI18n() {
 
 export function detectLang() {
   const nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
-  return nav.toLowerCase().startsWith('zh') ? 'zh-Hans' : 'en';
+  const lang = nav.toLowerCase();
+  if (lang.startsWith('zh')) return 'zh-Hans';
+  if (/^(nb|nn|no)\b/.test(lang)) return 'nb';
+  return 'en';
 }
 
 export function setLang(id) {

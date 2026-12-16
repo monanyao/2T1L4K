@@ -26,6 +26,14 @@
           "小狗会嘎嘎叫。"
         ],
         "explanation": "鸭子才会嘎嘎叫！小狗是汪汪叫。"
+      },
+      "nb": {
+        "statements": [
+          "Katter sier mjau.",
+          "Kuer sier mø.",
+          "Hunder sier kvakk."
+        ],
+        "explanation": "Ender sier kvakk! Hunder sier voff."
       }
     }
   },
@@ -56,6 +64,14 @@
           "大象可以用耳朵飞。"
         ],
         "explanation": "大象的耳朵很大，但是不会飞。大象用耳朵来散热。"
+      },
+      "nb": {
+        "statements": [
+          "Fisk lever i vann.",
+          "Fugler har fjær.",
+          "Elefanter kan fly med ørene."
+        ],
+        "explanation": "Elefanter har store ører, men de kan ikke fly. Ørene hjelper dem å holde seg kjølige."
       }
     }
   },
@@ -86,6 +102,14 @@
           "青蛙小时候是蝌蚪。"
         ],
         "explanation": "蛇一条腿也没有，它们在地上滑行！"
+      },
+      "nb": {
+        "statements": [
+          "Slanger har fire bein.",
+          "Bier lager honning.",
+          "Frosker begynner livet som rumpetroll."
+        ],
+        "explanation": "Slanger har ingen bein i det hele tatt. De glir bortover bakken!"
       }
     }
   },
@@ -116,6 +140,14 @@
           "企鹅是鸟。"
         ],
         "explanation": "狮子住在陆地上的大草原。鲸鱼和鱼才住在海里。"
+      },
+      "nb": {
+        "statements": [
+          "Løver bor i havet.",
+          "En sjiraff har en veldig lang hals.",
+          "Pingviner er fugler."
+        ],
+        "explanation": "Løver bor på land, på gressletter som kalles savanner. Hvaler og fisk bor i havet."
       }
     }
   },
@@ -146,6 +178,14 @@
           "蝴蝶用脚来尝味道。"
         ],
         "explanation": "鲨鱼是鱼类，不是哺乳动物。章鱼真的有三颗心脏！"
+      },
+      "nb": {
+        "statements": [
+          "Blekkspruter har tre hjerter.",
+          "Haier er pattedyr.",
+          "Sommerfugler smaker med føttene."
+        ],
+        "explanation": "Haier er fisk, ikke pattedyr. Blekkspruter har faktisk tre hjerter!"
       }
     }
   },
@@ -176,6 +216,14 @@
           "蜘蛛是昆虫。"
         ],
         "explanation": "蜘蛛属于蛛形动物。昆虫有六条腿，蜘蛛有八条腿。"
+      },
+      "nb": {
+        "statements": [
+          "En gruppe løver kalles en løveflokk.",
+          "Delfiner er pattedyr.",
+          "Edderkopper er insekter."
+        ],
+        "explanation": "Edderkopper er edderkoppdyr. Insekter har seks bein, men edderkopper har åtte."
       }
     }
   },
@@ -206,6 +254,14 @@
           "小袋鼠叫做“幼崽”（joey）。"
         ],
         "explanation": "蝙蝠是哺乳动物，它们有毛，还用奶水喂养宝宝。"
+      },
+      "nb": {
+        "statements": [
+          "Flaggermus er fugler.",
+          "Flaggermus er de eneste pattedyrene som virkelig kan fly.",
+          "En kenguruunge kalles en «joey»."
+        ],
+        "explanation": "Flaggermus er pattedyr. De har pels og gir ungene sine melk."
       }
     }
   },
@@ -236,6 +292,14 @@
           "骆驼可以生活在炎热的沙漠里。"
         ],
         "explanation": "驼峰里储存的是脂肪。找不到食物时，骆驼可以把脂肪当作能量。"
+      },
+      "nb": {
+        "statements": [
+          "Pukkelen til en kamel er full av vann.",
+          "Pukkelen til en kamel lagrer fett.",
+          "Kameler kan leve i varme ørkener."
+        ],
+        "explanation": "Pukkelen lagrer fett, som kamelen kan bruke som energi når det er vanskelig å finne mat."
       }
     }
   },
@@ -266,6 +330,14 @@
           "金鱼只有三秒钟的记忆。"
         ],
         "explanation": "金鱼能记住事情好几个月。科学家甚至训练过它们对信号做出反应。"
+      },
+      "nb": {
+        "statements": [
+          "En blåhval er det største dyret vi vet har levd noen gang.",
+          "Kråker kan kjenne igjen menneskeansikter.",
+          "Gullfisk har bare tre sekunders hukommelse."
+        ],
+        "explanation": "Gullfisk kan huske ting i flere måneder. Forskere har til og med lært dem å reagere på signaler."
       }
     }
   },
@@ -296,6 +368,14 @@
           "鸵鸟害怕时会把头埋进沙子里。"
         ],
         "explanation": "鸵鸟并不会这样做。它们会快速奔跑，或者趴在地上来躲避危险。"
+      },
+      "nb": {
+        "statements": [
+          "Axolotler kan gro ut tapte lemmer på nytt.",
+          "En snegl har tusenvis av bittesmå tenner.",
+          "Strutser stikker hodet i sanden når de er redde."
+        ],
+        "explanation": "Strutser gjør ikke dette. De løper fort, eller legger seg lavt på bakken, for å unngå fare."
       }
     }
   },
@@ -326,6 +406,14 @@
           "蝙蝠是瞎的。"
         ],
         "explanation": "蝙蝠能看见东西。很多蝙蝠还会用回声定位，就像用声音在黑暗中“看”东西。"
+      },
+      "nb": {
+        "statements": [
+          "Koalaer har fingeravtrykk som ligner veldig på menneskers.",
+          "En gruppe flamingoer kalles en «flamboyance».",
+          "Flaggermus er blinde."
+        ],
+        "explanation": "Flaggermus kan se. Mange bruker også ekkolokalisering, som er å bruke lyd til å «se» i mørket."
       }
     }
   },
@@ -356,6 +444,14 @@
           "企鹅可以短距离飞行。"
         ],
         "explanation": "企鹅不会飞。它们的翅膀像鳍一样，用来游泳。"
+      },
+      "nb": {
+        "statements": [
+          "Blekksprutblod er blått.",
+          "Hjertet til en reke ligger i hodeområdet.",
+          "Pingviner kan fly korte strekninger."
+        ],
+        "explanation": "Pingviner kan ikke fly. Vingene fungerer som luffer til å svømme med."
       }
     }
   },
@@ -386,6 +482,14 @@
           "河马是马现存最近的亲戚。"
         ],
         "explanation": "河马现存最近的亲戚是鲸和海豚，它们有共同的祖先。"
+      },
+      "nb": {
+        "statements": [
+          "Bjørnedyr kan overleve i det tomme rommet i verdensrommet.",
+          "Vombater lager terningformet avføring.",
+          "Flodhester er de nærmeste nålevende slektningene til hester."
+        ],
+        "explanation": "De nærmeste nålevende slektningene til flodhester er hvaler og delfiner, som har en felles stamfar med dem."
       }
     }
   },
@@ -416,6 +520,14 @@
           "人类是唯一会使用工具的动物。"
         ],
         "explanation": "乌鸦、海獭、黑猩猩和许多其他动物也会使用工具。"
+      },
+      "nb": {
+        "statements": [
+          "Stripene på en tiger sitter i huden, ikke bare i pelsen.",
+          "Haier er eldre enn trær.",
+          "Mennesker er de eneste dyrene som bruker redskaper."
+        ],
+        "explanation": "Kråker, oter, sjimpanser og mange andre dyr bruker også redskaper."
       }
     }
   },
@@ -446,6 +558,14 @@
           "公牛冲向红色是因为红色让它们生气。"
         ],
         "explanation": "让公牛冲过去的不是红色，而是斗篷的晃动。"
+      },
+      "nb": {
+        "statements": [
+          "Delfiner bruker signaturfløyter som fungerer som navn.",
+          "Den rosa fargen til en flamingo kommer fra maten den spiser.",
+          "Okser angriper fargen rød fordi den gjør dem sinte."
+        ],
+        "explanation": "Det er ikke rødt som gjør okser sinte. De reagerer på bevegelsen til kappen."
       }
     }
   },
@@ -476,6 +596,14 @@
           "所有鲨鱼都必须不停游动，否则会窒息。"
         ],
         "explanation": "有些鲨鱼可以停在海底休息，并让水流过自己的鳃。"
+      },
+      "nb": {
+        "statements": [
+          "En gepard kan ikke brøle.",
+          "Sjiraffer har sju nakkevirvler, akkurat som mennesker.",
+          "Alle haier må svømme hele tiden, ellers kveles de."
+        ],
+        "explanation": "Noen haier kan hvile på havbunnen og pumpe vann over gjellene."
       }
     }
   }

@@ -30,6 +30,14 @@
           "棒棒糖长在树上。"
         ],
         "explanation": "棒棒糖是人用糖做的，不是长在树上的！"
+      },
+      "nb": {
+        "statements": [
+          "Iskrem er kald.",
+          "Honning lages av bier.",
+          "Slikkepinner vokser på trær."
+        ],
+        "explanation": "Slikkepinner lages av mennesker av sukker. De vokser ikke på trær!"
       }
     }
   },
@@ -64,6 +72,14 @@
           "冰淇淋是热的。"
         ],
         "explanation": "冰淇淋是冷的，天气一热它就化了！"
+      },
+      "nb": {
+        "statements": [
+          "Kjeks bakes i en ovn.",
+          "Sukkerspinn er laget av sukker.",
+          "Iskrem er varm."
+        ],
+        "explanation": "Iskrem er kald. Den smelter når det blir varmt!"
       }
     }
   },
@@ -99,6 +115,14 @@
           "所有的糖都来自甘蔗。"
         ],
         "explanation": "糖还可以来自甜菜，甜菜是一种根茎类蔬菜。"
+      },
+      "nb": {
+        "statements": [
+          "Sjokolade er laget av kakaobønner.",
+          "Lønnesirup kommer fra saften i trær.",
+          "Alt sukker kommer fra sukkerrør."
+        ],
+        "explanation": "Sukker kommer også fra sukkerbeter, som er en rotgrønnsak."
       }
     }
   },
@@ -133,6 +157,14 @@
           "软糖豆长在豆类植物上。"
         ],
         "explanation": "软糖豆是工厂用糖和香料做的，并不是真正的豆子。"
+      },
+      "nb": {
+        "statements": [
+          "Honningbier gjør blomsternektar om til honning.",
+          "Marshmallows ble først laget med saft fra planten legestokkrose.",
+          "Gelébønner vokser på bønneplanter."
+        ],
+        "explanation": "Gelébønner lages på fabrikk av sukker og smaker. De er ikke ekte bønner."
       }
     }
   },
@@ -169,6 +201,14 @@
           "密封罐里的蜂蜜一个月内就会变质。"
         ],
         "explanation": "蜂蜜水分很少、糖分很高，细菌很难在里面生长，可以保存很多年。"
+      },
+      "nb": {
+        "statements": [
+          "Sjokolade kommer fra frøene til kakaotreet.",
+          "Vanilje kommer fra belgen til en orkidé.",
+          "Honning i en lukket krukke blir dårlig i løpet av en måned."
+        ],
+        "explanation": "Honning har så lite vann og er så søt at bakterier har vanskelig for å vokse i den. Den kan holde seg i mange år."
       }
     }
   },
@@ -204,6 +244,14 @@
           "硬糖是把糖冷冻做成的。"
         ],
         "explanation": "硬糖是把糖浆煮到很烫，再让它冷却变硬做成的。"
+      },
+      "nb": {
+        "statements": [
+          "Salt blandet i is hjelper iskrem å fryse.",
+          "Karamell lages ved å varme opp sukker til det blir brunt.",
+          "Drops lages ved å fryse sukker."
+        ],
+        "explanation": "Drops lages ved å koke sukkersirup til den er veldig varm, og så la den kjøle seg ned og bli hard."
       }
     }
   },
@@ -239,6 +287,14 @@
           "糖在冷水里比在热水里溶解得更快。"
         ],
         "explanation": "温度越高糖溶解得越快，因为水分子运动得更快。"
+      },
+      "nb": {
+        "statements": [
+          "Sjokolade smelter nær kroppstemperatur, og det gjør at den føles myk i munnen.",
+          "Det går med omtrent 40 liter lønnesaft for å lage 1 liter sirup.",
+          "Sukker løses opp raskere i kaldt vann enn i varmt vann."
+        ],
+        "explanation": "Varme får sukker til å løse seg opp raskere, fordi vannmolekylene beveger seg raskere."
       }
     }
   },
@@ -274,6 +330,14 @@
           "蜂蜜是蜜蜂消化花粉后做成的。"
         ],
         "explanation": "蜜蜂用花蜜酿蜂蜜，不是用花粉。花粉是它们的蛋白质食物。"
+      },
+      "nb": {
+        "statements": [
+          "Kakaobønner blir fermentert før de blir til sjokolade.",
+          "Stevia er et søtningsmiddel laget av bladene på en plante.",
+          "Honning lages når bier fordøyer pollen."
+        ],
+        "explanation": "Bier lager honning av blomsternektar, ikke pollen. Pollen er proteinmaten deres."
       }
     }
   }

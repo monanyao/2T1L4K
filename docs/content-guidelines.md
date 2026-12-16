@@ -3,7 +3,7 @@
 ## Every question
 - Exactly 3 statements: 2 true, 1 false, one unambiguous answer. No trick wording.
 - Short, kind explanation that teaches something. Positive tone.
-- Complete Simplified Chinese translation, same true/false status. Replace questions that depend on English wordplay.
+- Complete Simplified Chinese and Norwegian (Bokmål) translations, same true/false status. Replace questions that depend on English wordplay. Use natural, child-friendly wording at the age group's reading level, not word-for-word.
 
 ## Age groups
 | Group | Language | Subjects |
@@ -29,7 +29,7 @@ Violence, war atrocities, detailed death or disease, sexual content, drugs, alco
 ## Review workflow
 1. Draft with `reviewStatus: "draft"`. Anything adapted from an external source also needs `origin: "adapted"`, `sourceName`, `sourceUrl`, `license`.
 2. Fact-check against an independent reliable source and add it to `sources`.
-3. A second person checks tone and age fit; a native speaker checks the Chinese.
+3. A second person checks tone and age fit; a native speaker checks each translation (Chinese, Norwegian).
 4. Only then set `reviewStatus: "approved"`. The app serves approved questions only.
 5. `node scripts/validate-content.mjs` must pass. Its blocklist and length limits only flag problems; a person decides.
 

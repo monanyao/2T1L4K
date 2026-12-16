@@ -26,6 +26,14 @@
           "月亮绕着地球转。"
         ],
         "explanation": "太阳是一颗超级热的星星，它让地球变得暖和！"
+      },
+      "nb": {
+        "statements": [
+          "Sola er kald.",
+          "Sola er en stjerne.",
+          "Månen går rundt jorda."
+        ],
+        "explanation": "Sola er en kjempevarm stjerne. Den varmer opp jorda vår!"
       }
     }
   },
@@ -56,6 +64,14 @@
           "晚上我们能看到星星。"
         ],
         "explanation": "月亮是岩石和尘土做的，不是奶酪。"
+      },
+      "nb": {
+        "statements": [
+          "Månen er laget av ost.",
+          "Jorda er en planet.",
+          "Vi kan se stjerner om natten."
+        ],
+        "explanation": "Månen er laget av stein og støv, ikke ost."
       }
     }
   },
@@ -86,6 +102,14 @@
           "地球是我们居住的星球。"
         ],
         "explanation": "太阳太热了，没有人能住在上面。我们住在地球上。"
+      },
+      "nb": {
+        "statements": [
+          "Astronauter reiser med raketter.",
+          "Folk bor på sola.",
+          "Jorda er planeten vi bor på."
+        ],
+        "explanation": "Sola er alt for varm til at noen kan bo der. Vi bor på planeten jorda."
       }
     }
   },
@@ -116,6 +140,14 @@
           "地球绕着太阳转。"
         ],
         "explanation": "太阳要大得多。月亮看起来差不多大，是因为它离我们近得多。"
+      },
+      "nb": {
+        "statements": [
+          "En rakett kan fly opp i himmelen.",
+          "Månen er større enn sola.",
+          "Jorda går rundt sola."
+        ],
+        "explanation": "Sola er mye, mye større. Månen ser omtrent like stor ut fordi den er så mye nærmere oss."
       }
     }
   },
@@ -146,6 +178,14 @@
           "火星是离太阳最近的行星。"
         ],
         "explanation": "离太阳最近的是水星。火星是第四颗行星。"
+      },
+      "nb": {
+        "statements": [
+          "Det er åtte planeter i solsystemet vårt.",
+          "Jupiter er den største planeten.",
+          "Mars er planeten som er nærmest sola."
+        ],
+        "explanation": "Merkur er planeten nærmest sola. Mars er den fjerde planeten."
       }
     }
   },
@@ -176,6 +216,14 @@
           "月亮是由岩石组成的。"
         ],
         "explanation": "其实是地球绕着太阳转。太阳看起来在天空移动，是因为地球在自转。"
+      },
+      "nb": {
+        "statements": [
+          "Sola går rundt jorda.",
+          "Det tar jorda omtrent ett år å gå rundt sola.",
+          "Månen er laget av stein."
+        ],
+        "explanation": "Det er omvendt: Jorda går rundt sola. Sola ser bare ut til å bevege seg over himmelen fordi jorda snurrer rundt."
       }
     }
   },
@@ -206,6 +254,14 @@
           "土星有光环。"
         ],
         "explanation": "很多行星都有卫星。火星有两颗小卫星，木星和土星有很多颗！"
+      },
+      "nb": {
+        "statements": [
+          "Jorda er den eneste planeten som har en måne.",
+          "Jupiter har flere dusin måner.",
+          "Saturn har ringer."
+        ],
+        "explanation": "Mange planeter har måner. Mars har to små, og Jupiter og Saturn har veldig mange!"
       }
     }
   },
@@ -236,6 +292,14 @@
           "月亮比太阳离我们更远。"
         ],
         "explanation": "月亮是我们在太空中最近的邻居。太阳比月亮远大约400倍。"
+      },
+      "nb": {
+        "statements": [
+          "Sollys bruker omtrent 8 minutter på å nå jorda.",
+          "Sola er en stjerne.",
+          "Månen er lenger unna enn sola."
+        ],
+        "explanation": "Månen er vår nærmeste nabo i rommet. Sola er omtrent 400 ganger lenger unna."
       }
     }
   },
@@ -266,6 +330,14 @@
           "太阳是宇宙中最大的恒星。"
         ],
         "explanation": "太阳只是一颗中等大小的恒星，有些恒星比它宽几百倍。"
+      },
+      "nb": {
+        "statements": [
+          "En dag på Venus er lengre enn et år på Venus.",
+          "Mars har den høyeste vulkanen i solsystemet vårt.",
+          "Sola er den største stjernen i universet."
+        ],
+        "explanation": "Sola er en middels stor stjerne. Noen stjerner er hundrevis av ganger bredere."
       }
     }
   },
@@ -296,6 +368,14 @@
           "月球没有引力。"
         ],
         "explanation": "月球有引力，只是大约只有地球的六分之一，所以宇航员在上面会蹦蹦跳跳。"
+      },
+      "nb": {
+        "statements": [
+          "Sollys bruker omtrent 8 minutter på å nå jorda.",
+          "Den store røde flekken på Jupiter er en kjempestor storm.",
+          "Månen har ingen tyngdekraft."
+        ],
+        "explanation": "Månen har tyngdekraft, men bare omtrent en sjettedel av jordas. Derfor spretter astronauter rundt der."
       }
     }
   },
@@ -326,6 +406,14 @@
           "冥王星被归类为矮行星。"
         ],
         "explanation": "最热的行星是金星。它厚厚的大气像毯子一样把热量锁住。"
+      },
+      "nb": {
+        "statements": [
+          "Saturn er så lett for størrelsen at den ville flytet i et gigantisk badekar med vann.",
+          "Merkur er den varmeste planeten fordi den er nærmest sola.",
+          "Pluto er klassifisert som en dvergplanet."
+        ],
+        "explanation": "Venus er den varmeste planeten. Den tykke atmosfæren holder på varmen som et teppe."
       }
     }
   },
@@ -356,6 +444,14 @@
           "在月球上可以看到中国的长城。"
         ],
         "explanation": "月球离我们大约38.4万公里，从那里用肉眼看不到任何人造建筑。"
+      },
+      "nb": {
+        "statements": [
+          "Verdensrommet er stille fordi lyd trenger luft eller noe annet å bevege seg gjennom.",
+          "Fotspor på månen kan vare veldig lenge.",
+          "Den kinesiske mur kan sees fra månen."
+        ],
+        "explanation": "Månen er omtrent 384 000 km unna. Ingenting menneskene har bygget kan sees derfra med det blotte øye."
       }
     }
   },
@@ -386,6 +482,14 @@
           "太阳像篝火一样，靠氧气燃烧燃料来发光。"
         ],
         "explanation": "太阳靠核聚变发光，它把氢变成氦，并不是用氧气燃烧。"
+      },
+      "nb": {
+        "statements": [
+          "En teskje med nøytronstjernemateriale ville veid milliarder av tonn.",
+          "Et år på Merkur er kortere enn 100 jorddøgn.",
+          "Sola skinner ved å brenne drivstoff med oksygen, som et bål."
+        ],
+        "explanation": "Sola skinner ved kjernefusjon, som gjør hydrogen om til helium. Det er ikke noe oksygenbål."
       }
     }
   },
@@ -416,6 +520,14 @@
           "今晚我们看到的一些星光，是几千年前从恒星出发的。"
         ],
         "explanation": "黑洞的引力和太阳一样，所以地球会继续绕着它转，只是会变得又暗又冷。"
+      },
+      "nb": {
+        "statements": [
+          "Melkeveien er en galakse.",
+          "Hvis sola ble et svart hull med samme masse, ville jorda blitt trukket inn.",
+          "Lyset fra noen stjerner vi ser i kveld, forlot dem for tusenvis av år siden."
+        ],
+        "explanation": "Det svarte hullet ville hatt samme tyngdekraft som sola, så jorda ville fortsatt gått i bane. Det ville bare blitt mørkt og kaldt."
       }
     }
   },
@@ -446,6 +558,14 @@
           "土星是唯一有光环的行星。"
         ],
         "explanation": "木星、天王星和海王星也有光环，只是土星的最大最亮。"
+      },
+      "nb": {
+        "statements": [
+          "Venus snurrer motsatt vei av de fleste planeter.",
+          "Jupiter har mer enn dobbelt så stor masse som alle de andre planetene til sammen.",
+          "Saturn er den eneste planeten med ringer."
+        ],
+        "explanation": "Jupiter, Uranus og Neptun har også ringer. Saturns er bare de største og lyseste."
       }
     }
   },
@@ -476,6 +596,14 @@
           "国际空间站里没有重力。"
         ],
         "explanation": "那里的重力仍然有地面的约90%。宇航员会漂浮，是因为他们一直在绕着地球做自由落体运动。"
+      },
+      "nb": {
+        "statements": [
+          "Astronauter blir litt høyere i verdensrommet.",
+          "På månen ville du veid omtrent en sjettedel av vekten din på jorda.",
+          "Det er ingen tyngdekraft på den internasjonale romstasjonen."
+        ],
+        "explanation": "Tyngdekraften der er fortsatt omtrent 90 % så sterk som på jorda. Astronautene svever fordi de hele tiden er i fritt fall rundt jorda."
       }
     }
   }

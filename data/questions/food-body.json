@@ -26,6 +26,14 @@
           "你用膝盖闻气味。"
         ],
         "explanation": "你用鼻子闻气味！膝盖是帮你走路和弯腿的。"
+      },
+      "nb": {
+        "statements": [
+          "Du hører med ørene.",
+          "Du ser med øynene.",
+          "Du lukter med knærne."
+        ],
+        "explanation": "Du lukter med nesen! Knærne hjelper deg å gå og bøye bena."
       }
     }
   },
@@ -61,6 +69,14 @@
           "苹果长在树上。"
         ],
         "explanation": "面包是用面粉做的，面粉来自小麦。面包师傅用烤箱烤出面包。"
+      },
+      "nb": {
+        "statements": [
+          "Gulrøtter vokser i jorda.",
+          "Brød vokser på trær.",
+          "Epler vokser på trær."
+        ],
+        "explanation": "Brød lages av mel, som kommer fra en plante som heter hvete. Bakere baker det i ovnen."
       }
     }
   },
@@ -91,6 +107,14 @@
           "你的大脑在脚上。"
         ],
         "explanation": "大脑在你的头里面，帮你思考和学习。"
+      },
+      "nb": {
+        "statements": [
+          "Hjertet ditt pumper blod.",
+          "Tennene hjelper deg å tygge.",
+          "Hjernen din er i foten."
+        ],
+        "explanation": "Hjernen din sitter inni hodet. Den hjelper deg å tenke og lære."
       }
     }
   },
@@ -127,6 +151,14 @@
           "糖果是最适合整天吃的食物。"
         ],
         "explanation": "糖果是好吃的小点心，但身体需要吃各种各样的食物才能长得强壮。"
+      },
+      "nb": {
+        "statements": [
+          "Å drikke vann er bra for kroppen.",
+          "Frukt og grønnsaker hjelper deg å bli sterk.",
+          "Godteri er den beste maten å spise hele dagen."
+        ],
+        "explanation": "Godteri er en morsom godbit, men kroppen trenger mange ulike typer mat for å bli sterk."
       }
     }
   }

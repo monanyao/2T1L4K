@@ -1,6 +1,6 @@
 # 2 Truths, 1 Lie for Kids: Technical Specification
 
-Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, English/Chinese support promoted into the MVP, food-themed topics and categories, and a picture (with flags) for every statement. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
+Derived from [intend.md](intend.md), with later additions: external content sources, stricter age-appropriateness rules, English, Chinese and Norwegian support promoted into the MVP, food-themed topics and categories, and a picture (with flags) for every statement. This document turns the product intent into concrete, buildable requirements for the MVP. Items marked **(Post-MVP)** are explicitly out of the first release.
 
 ## 1. Overview
 A static, mobile-first web app hosting a "2 Truths, 1 Lie" trivia game for children and caregivers. Each round shows three statements on a topic; the player taps the one they think is false, then sees a short educational explanation. No backend, accounts, or personal data.
@@ -66,19 +66,19 @@ Content categories (tags on questions, `data/categories.json`), used to make sur
 - Provide a visible "Reset" action that clears all stored data.
 - Must work fully if storage is unavailable or blocked.
 
-### 3.7 Language (English and Chinese)
+### 3.7 Language (English, Chinese, Norwegian)
 Localization is **in MVP scope** (promoted from post-MVP).
-- Supported languages: English (`en`) and Simplified Chinese (`zh-Hans`).
-- Default is taken from `navigator.language` (Chinese variants → Chinese, otherwise English). The user's choice overrides it and is saved with other preferences.
-- A language switcher (EN / 中文) is reachable from every screen and works mid-session without losing the current round.
-- All UI text comes from per-language string files (`data/i18n/en.json`, `data/i18n/zh-Hans.json`); no hard-coded user-facing text in code.
+- Supported languages: English (`en`), Simplified Chinese (`zh-Hans`), and Norwegian Bokmål (`nb`).
+- Default is taken from `navigator.language` (Chinese variants → Chinese; `nb`, `nn` and `no` → Norwegian; otherwise English). The user's choice overrides it and is saved with other preferences.
+- A language switcher (EN / 中文 / NO) is reachable from every screen and works mid-session without losing the current round.
+- All UI text comes from per-language string files (`data/i18n/en.json`, `zh-Hans.json`, `nb.json`); no hard-coded user-facing text in code.
 - Question statements and explanations are rendered from the question's translation for the active language. `lieIndex` and shuffle mapping are language-independent.
 - `<html lang>` is updated on every switch so assistive technology pronounces text correctly.
-- If a translation is missing, fall back to English (flagged in development). Approved questions must always have a Chinese translation (enforced by validation).
-- Typography uses a system CJK font stack with no web fonts; layouts must not clip or overflow in either language.
+- If a translation is missing, fall back to English (flagged in development). Approved questions must always have a Chinese and a Norwegian translation (enforced by validation). Age-group, topic and category labels are also translated into all languages.
+- Typography uses a system font stack that includes CJK fonts with no web fonts; layouts must not clip or overflow in either language.
 
 ### 3.8 Post-MVP (not in first release)
-Score/streaks (non-punitive), 5/10-round modes, favorites, read-aloud (Web Speech API), PWA/offline, additional languages (including Traditional Chinese and pinyin), animations/sound (respecting preferences), parent mode.
+Score/streaks (non-punitive), 5/10-round modes, favorites, read-aloud (Web Speech API), PWA/offline, additional languages (including Traditional Chinese, pinyin and Nynorsk), animations/sound (respecting preferences), parent mode.
 
 ## 4. Content Specification
 
@@ -174,13 +174,13 @@ Imported trivia is general-audience, so no question is assumed kid-safe.
 - A human reviewer sets `approved` only after the checklist passes, and a parent or teacher spot-checks a random sample per age group before release.
 
 ### 4.2.2 Translation Quality
-- Every approved question has a Simplified Chinese translation of all three statements and the explanation.
+- Every approved question has a Simplified Chinese and a Norwegian (Bokmål) translation of all three statements and the explanation.
 - Translate for meaning at the age group's reading level, and confirm the false statement is still false and the true ones still true.
 - Questions relying on English wordplay or names are replaced, not forced into translation.
-- A native Chinese speaker reviews translations.
+- A native speaker of each language reviews translations. The Norwegian and Chinese texts were drafted by an AI assistant and are not yet reviewed.
 
 ### 4.3 Validation
-A build-time/CI script (e.g. Node) validates all question files: schema, three statements, `lieIndex` range, unique IDs, valid topic/age references, non-empty explanation, reasonable length limits per age group, attribution fields for `adapted` questions, a complete Chinese translation for every `approved` question, and the age-appropriateness screen. CI fails on violations; the app only loads `approved` questions.
+A build-time/CI script (e.g. Node) validates all question files: schema, three statements, `lieIndex` range, unique IDs, valid topic/age references, non-empty explanation, reasonable length limits per age group, attribution fields for `adapted` questions, a complete Chinese and Norwegian translation for every `approved` question, and the age-appropriateness screen. CI fails on violations; the app only loads `approved` questions.
 
 ### 4.4 Starter Content
 Ship a reviewed starter set: at least **3 topics per age group** and **≥ 10 questions per topic/age combination offered**, with all MVP topics covered across the age groups where feasible. Every shipped question is `approved`, has a picture per statement, and is available in English and Chinese.
@@ -269,7 +269,7 @@ Browsers block ES modules and `fetch` on `file://` pages. So the page also works
 - [ ] Meets accessibility requirements in §5.1.
 - [ ] Each statement is shown with a picture; statements naming a country show its flag, on every platform.
 - [ ] Food topics (Amazing Fruits, Wonderful Vegetables, Food Around the World, Sweet Treats, Where Food Comes From) are playable, and every food/plant category has questions.
-- [ ] The game can be played fully in English or Simplified Chinese, switchable at any time, with the choice remembered.
+- [ ] The game can be played fully in English, Simplified Chinese or Norwegian, switchable at any time, with the choice remembered.
 - [ ] Only `approved`, age-appropriate questions with Chinese translations are served; imported content is attributed on a Credits page.
 - [ ] Adding a new question file/entry requires no code change and is checked by validation.
 - [ ] Deploys and runs entirely from GitHub Pages under a project subpath.
@@ -280,5 +280,5 @@ Browsers block ES modules and `fetch` on `file://` pages. So the page also works
 - Illustrations for ages 4–6: emoji only, or custom/licensed images?
 - Should preferences persist by default, or only when the user opts in?
 - Should source links be exposed in a parent-facing view in MVP?
-- Simplified Chinese only, or Traditional as well? Should ages 4–6 get pinyin?
+- Simplified Chinese only, or Traditional as well? Should ages 4–6 get pinyin? Is Bokmål enough for Norway, or is Nynorsk also wanted?
 - Is the app strictly non-commercial (needed for The Trivia API terms)? Confirm the licenses of all three sources before importing.

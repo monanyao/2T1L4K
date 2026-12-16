@@ -10,7 +10,7 @@ Guidance for the dev agent working on **2 Truths, 1 Lie for Kids**, a static, mo
 If these documents conflict, intent > specs > plan. Flag the conflict rather than silently choosing.
 
 ## Languages and Sources
-- English and Simplified Chinese (zh-Hans) are both in the MVP. Every approved question needs a Chinese translation; UI text lives in data/i18n/.
+- English, Simplified Chinese (zh-Hans) and Norwegian Bokmål (nb) are all in the MVP. Every approved question needs a Chinese and a Norwegian translation (Norwegian lives in scripts/translations-nb.mjs, keyed by question id; Chinese is inline in the question rows); UI text lives in data/i18n/. To add a language: add it to LANGS in js/i18n.js and scripts/validate-content.mjs, add data/i18n/<id>.json, add labels to age-groups/topics/categories, translate every question, then rebuild.
 - Bright Sprouts, Open Trivia DB and The Trivia API are authoring-only sources, never called at runtime. See docs/sources.md and docs/content-guidelines.md. Imported items start as draft; only reviewed, age-appropriate items become approved.
 
 ## Pictures and Food Content
@@ -90,6 +90,6 @@ Positive and curious. Wrong answers get encouragement ("Good guess! The sneaky o
 
 ## Working Style
 - Work one plan phase at a time; do not build ahead of the current phase except content authoring, which may run in parallel.
-- Out of scope for MVP (do not add unless asked): scores/streaks, round limits, favorites, read-aloud, PWA/offline, languages beyond English and Simplified Chinese, sound, parent mode, multiplayer, leaderboards, monetization.
+- Out of scope for MVP (do not add unless asked): scores/streaks, round limits, favorites, read-aloud, PWA/offline, languages beyond English, Simplified Chinese and Norwegian, sound, parent mode, multiplayer, leaderboards, monetization.
 - The open questions in specs.md section 9 (illustrations for ages 4-6, preference persistence default, fact-check sources, source links in a parent view) need a user decision. Ask rather than assume.
 - Do not commit or push unless asked.

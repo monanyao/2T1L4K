@@ -5,6 +5,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { nb } from './translations-nb.mjs';
 import { foodRows, legacyImages, legacyCategories } from './content-food.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -184,6 +185,8 @@ const add = (topic, ageGroup, difficulty, statements, lieIndex, explanation, zhS
     origin: 'original',
     translations: { 'zh-Hans': { statements: zhStatements, explanation: zhExplanation } },
   };
+  if (!nb[id]) throw new Error('No Norwegian translation for ' + id);
+  q.translations.nb = { statements: nb[id][0], explanation: nb[id][1] };
   if (!q.images) throw new Error('No pictures for ' + id);
   list.push(q);
 };

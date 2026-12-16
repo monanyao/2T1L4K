@@ -1,20 +1,146 @@
 [
-  { "id": "fruits", "label": { "en": "Fruits", "zh-Hans": "水果" } },
-  { "id": "vegetables", "label": { "en": "Vegetables", "zh-Hans": "蔬菜" } },
-  { "id": "grains-cereals", "label": { "en": "Grains & Cereals", "zh-Hans": "谷物与谷类" } },
-  { "id": "beans-legumes", "label": { "en": "Beans & Legumes", "zh-Hans": "豆类" } },
-  { "id": "nuts-seeds", "label": { "en": "Nuts & Seeds", "zh-Hans": "坚果与种子" } },
-  { "id": "meat", "label": { "en": "Meat", "zh-Hans": "肉类" } },
-  { "id": "fish-seafood", "label": { "en": "Fish & Seafood", "zh-Hans": "鱼类与海鲜" } },
-  { "id": "dairy", "label": { "en": "Dairy Products", "zh-Hans": "乳制品" } },
-  { "id": "eggs", "label": { "en": "Eggs", "zh-Hans": "蛋类" } },
-  { "id": "herbs-spices", "label": { "en": "Herbs & Spices", "zh-Hans": "香草与香料" } },
-  { "id": "mushrooms-fungi", "label": { "en": "Mushrooms & Fungi", "zh-Hans": "蘑菇与真菌" } },
-  { "id": "oils-fats", "label": { "en": "Oils & Fats", "zh-Hans": "油脂" } },
-  { "id": "sweeteners", "label": { "en": "Sweeteners", "zh-Hans": "甜味剂" } },
-  { "id": "seasonings-condiments", "label": { "en": "Seasonings & Condiments", "zh-Hans": "调味料与酱料" } },
-  { "id": "beverages", "label": { "en": "Beverages", "zh-Hans": "饮品" } },
-  { "id": "cuisines", "label": { "en": "Cuisines", "zh-Hans": "各国菜系" } },
-  { "id": "dishes", "label": { "en": "Food Dishes", "zh-Hans": "菜肴" } },
-  { "id": "plants", "label": { "en": "Plants", "zh-Hans": "植物" } }
+  {
+    "id": "fruits",
+    "label": {
+      "en": "Fruits",
+      "zh-Hans": "水果",
+      "nb": "Frukt"
+    }
+  },
+  {
+    "id": "vegetables",
+    "label": {
+      "en": "Vegetables",
+      "zh-Hans": "蔬菜",
+      "nb": "Grønnsaker"
+    }
+  },
+  {
+    "id": "grains-cereals",
+    "label": {
+      "en": "Grains & Cereals",
+      "zh-Hans": "谷物与谷类",
+      "nb": "Korn og kornprodukter"
+    }
+  },
+  {
+    "id": "beans-legumes",
+    "label": {
+      "en": "Beans & Legumes",
+      "zh-Hans": "豆类",
+      "nb": "Bønner og belgvekster"
+    }
+  },
+  {
+    "id": "nuts-seeds",
+    "label": {
+      "en": "Nuts & Seeds",
+      "zh-Hans": "坚果与种子",
+      "nb": "Nøtter og frø"
+    }
+  },
+  {
+    "id": "meat",
+    "label": {
+      "en": "Meat",
+      "zh-Hans": "肉类",
+      "nb": "Kjøtt"
+    }
+  },
+  {
+    "id": "fish-seafood",
+    "label": {
+      "en": "Fish & Seafood",
+      "zh-Hans": "鱼类与海鲜",
+      "nb": "Fisk og sjømat"
+    }
+  },
+  {
+    "id": "dairy",
+    "label": {
+      "en": "Dairy Products",
+      "zh-Hans": "乳制品",
+      "nb": "Meieriprodukter"
+    }
+  },
+  {
+    "id": "eggs",
+    "label": {
+      "en": "Eggs",
+      "zh-Hans": "蛋类",
+      "nb": "Egg"
+    }
+  },
+  {
+    "id": "herbs-spices",
+    "label": {
+      "en": "Herbs & Spices",
+      "zh-Hans": "香草与香料",
+      "nb": "Urter og krydder"
+    }
+  },
+  {
+    "id": "mushrooms-fungi",
+    "label": {
+      "en": "Mushrooms & Fungi",
+      "zh-Hans": "蘑菇与真菌",
+      "nb": "Sopp"
+    }
+  },
+  {
+    "id": "oils-fats",
+    "label": {
+      "en": "Oils & Fats",
+      "zh-Hans": "油脂",
+      "nb": "Oljer og fett"
+    }
+  },
+  {
+    "id": "sweeteners",
+    "label": {
+      "en": "Sweeteners",
+      "zh-Hans": "甜味剂",
+      "nb": "Søtningsmidler"
+    }
+  },
+  {
+    "id": "seasonings-condiments",
+    "label": {
+      "en": "Seasonings & Condiments",
+      "zh-Hans": "调味料与酱料",
+      "nb": "Smakstilsettinger og sauser"
+    }
+  },
+  {
+    "id": "beverages",
+    "label": {
+      "en": "Beverages",
+      "zh-Hans": "饮品",
+      "nb": "Drikke"
+    }
+  },
+  {
+    "id": "cuisines",
+    "label": {
+      "en": "Cuisines",
+      "zh-Hans": "各国菜系",
+      "nb": "Matkulturer"
+    }
+  },
+  {
+    "id": "dishes",
+    "label": {
+      "en": "Food Dishes",
+      "zh-Hans": "菜肴",
+      "nb": "Retter"
+    }
+  },
+  {
+    "id": "plants",
+    "label": {
+      "en": "Plants",
+      "zh-Hans": "植物",
+      "nb": "Planter"
+    }
+  }
 ]

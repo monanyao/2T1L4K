@@ -26,6 +26,14 @@
           "闪电可以比太阳表面还热。"
         ],
         "explanation": "光要快得多。所以你总是先看到闪电，后听到雷声。"
+      },
+      "nb": {
+        "statements": [
+          "Vann utvider seg når det fryser.",
+          "Lyd går raskere enn lys.",
+          "Lynet kan være varmere enn overflaten på sola."
+        ],
+        "explanation": "Lys er mye raskere. Derfor ser du lynet før du hører tordenen."
       }
     }
   },
@@ -56,6 +64,14 @@
           "蜂蜜可以保存很长很长时间不变质。"
         ],
         "explanation": "我们用到的是整个大脑。即使在睡觉时，大脑的不同部分也在忙着做不同的事。"
+      },
+      "nb": {
+        "statements": [
+          "Glass er laget hovedsakelig av sand.",
+          "Folk bruker bare 10 % av hjernen sin.",
+          "Honning kan holde seg god å spise i veldig lang tid."
+        ],
+        "explanation": "Vi bruker hele hjernen. Ulike deler har ulike oppgaver, selv når vi sover."
       }
     }
   },
@@ -86,6 +102,14 @@
           "所有金属都能被磁铁吸住。"
         ],
         "explanation": "只有像铁这样的一些金属有磁性。铝和铜不会被磁铁吸住。"
+      },
+      "nb": {
+        "statements": [
+          "En regnbue er sollys som er delt opp i farger.",
+          "Diamanter er laget av karbon.",
+          "Alle metaller fester seg til magneter."
+        ],
+        "explanation": "Bare noen metaller, som jern, er magnetiske. Aluminium og kobber fester seg ikke til magneter."
       }
     }
   },
@@ -116,6 +140,14 @@
           "骨头是活的，可以自己愈合。"
         ],
         "explanation": "婴儿大约有270到300块骨头，长大过程中有些骨头会长在一起。"
+      },
+      "nb": {
+        "statements": [
+          "Voksne har 206 bein.",
+          "Babyer har færre bein enn voksne.",
+          "Bein lever og kan lege seg selv."
+        ],
+        "explanation": "Babyer har rundt 270 til 300 bein. Noen av dem vokser sammen når de blir større."
       }
     }
   },
@@ -146,6 +178,14 @@
           "声音不能在真空中传播。"
         ],
         "explanation": "有时热水确实结冰更快，但并不总是这样。这取决于很多条件，所以“总是”是错的。"
+      },
+      "nb": {
+        "statements": [
+          "Bananer er litt radioaktive.",
+          "Varmt vann fryser alltid raskere enn kaldt vann.",
+          "Lyd kan ikke bevege seg gjennom vakuum."
+        ],
+        "explanation": "Noen ganger fryser varmt vann raskere, men ikke alltid. Det kommer an på mange ting, så «alltid» er feil."
       }
     }
   },
@@ -176,6 +216,14 @@
           "闪电从不会击中同一个地方两次。"
         ],
         "explanation": "闪电经常会再次击中同一个地方。帝国大厦每年大约被击中20次。"
+      },
+      "nb": {
+        "statements": [
+          "Lys oppfører seg både som en bølge og som en partikkel.",
+          "Mennesker har flere enn fem sanser.",
+          "Lynet slår aldri ned på samme sted to ganger."
+        ],
+        "explanation": "Lynet slår ofte ned på samme sted igjen. Empire State Building blir truffet omtrent 20 ganger i året."
       }
     }
   },
@@ -206,6 +254,14 @@
           "DNA携带遗传信息。"
         ],
         "explanation": "抗生素对付的是细菌，不是病毒，所以对感冒和流感没有效果。"
+      },
+      "nb": {
+        "statements": [
+          "Antibiotika dreper virus.",
+          "Vaksiner trener immunforsvaret.",
+          "DNA bærer på arvelige instruksjoner."
+        ],
+        "explanation": "Antibiotika virker på bakterier, ikke virus. Derfor hjelper det ikke mot forkjølelse eller influensa."
       }
     }
   },
@@ -236,6 +292,14 @@
           "绝对零度是可能的最低温度。"
         ],
         "explanation": "玻璃是固体。老窗玻璃厚薄不均是制作方式造成的，并不是它在流动。"
+      },
+      "nb": {
+        "statements": [
+          "Glass flyter sakte som en væske, så gamle vinduer er tykkere nederst.",
+          "Vann består av hydrogen og oksygen.",
+          "Det absolutte nullpunkt er den lavest mulige temperaturen."
+        ],
+        "explanation": "Glass er et fast stoff. Gamle vinduer var ujevne på grunn av måten de ble laget på, ikke fordi de rant."
       }
     }
   }
