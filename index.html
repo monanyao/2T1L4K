@@ -16,6 +16,21 @@
   </header>
   <main id="app" class="app"><p class="lead">Loading…</p></main>
   <noscript><p class="lead">This game needs JavaScript. 这个游戏需要 JavaScript。</p></noscript>
+  <script>
+    // If the module scripts are blocked (page opened from disk), tell the user how to run it.
+    setTimeout(function () {
+      var app = document.getElementById('app');
+      if (app && app.textContent.trim() === 'Loading…') {
+        app.innerHTML = '';
+        var p = document.createElement('p');
+        p.className = 'lead';
+        p.textContent = location.protocol === 'file:'
+          ? 'This page cannot run when opened directly from a file. Run "node scripts/serve.mjs" and open http://localhost:8080/ . 不能直接从文件打开，请运行 node scripts/serve.mjs 后访问 http://localhost:8080/'
+          : 'Something went wrong while loading. Please refresh. 加载出错，请刷新页面。';
+        app.appendChild(p);
+      }
+    }, 2500);
+  </script>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>

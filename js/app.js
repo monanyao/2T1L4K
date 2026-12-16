@@ -301,8 +301,11 @@ async function load() {
 function showError() {
   app.replaceChildren(
     el('h1', { 'data-focus': true, text: 'Oops! / 哎呀！' }),
-    el('p', { class: 'lead', role: 'alert', text: `${t('loadError')}` }),
-    el('button', { type: 'button', class: 'primary', onclick: start }, t('retry')),
+    el('p', { class: 'lead', role: 'alert', text: t('loadError') === 'loadError' ? 'Oops! We could not load the game. 游戏加载失败了。' : t('loadError') }),
+    location.protocol === 'file:'
+      ? el('p', { class: 'hint', text: 'Tip / 提示: run "node scripts/serve.mjs" and open http://localhost:8080/ (the page cannot be opened directly from a file).' })
+      : null,
+    el('button', { type: 'button', class: 'primary', onclick: start }, t('retry') === 'retry' ? 'Retry / 重试' : t('retry')),
   );
 }
 

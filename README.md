@@ -7,10 +7,12 @@ Live: https://monanyao.github.io/2T1L4K/
 See [intend.md](intend.md), [specs.md](specs.md), [plan.md](plan.md).
 
 ## Run locally
-Serve the folder with any static server (opening via `file://` will not work):
+The game must be served over http (opening index.html directly from disk does not work, because browsers block loading the data files). With Node installed:
 ```
-python -m http.server 8000     # then open http://localhost:8000
+node scripts/serve.mjs         # then open http://localhost:8080/
+node scripts/serve.mjs 3000    # or pick another port
 ```
+Any other static server also works (for example `python -m http.server 8000`).
 
 ## Test and validate
 ```
