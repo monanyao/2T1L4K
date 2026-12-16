@@ -378,8 +378,27 @@ body.pk .logo-btn { border-radius: 50%; }
   background: linear-gradient(#fffbe0, #fff); border: 5px solid #ffcb05; outline: 3px solid #1b2a6b; outline-offset: -8px;
   border-radius: 18px; padding: .9rem .9rem .75rem; text-align: center;
 }
-.pk-frame { width: min(11rem, 30dvh); height: min(11rem, 30dvh); margin: 0 auto; overflow: hidden; border-radius: 14px; border: 2px solid #3b4cca; background: #dfe6ff; display: flex; align-items: center; justify-content: center; }
-.pk-card-img { display: block; width: 100%; height: 100%; object-fit: contain; transform-origin: 50% 50%; }
+.pk-frame {
+  --pk-bg: #dfe6ff; position: relative; isolation: isolate;
+  width: min(11rem, 30dvh); height: min(11rem, 30dvh); margin: 0 auto; overflow: hidden; border-radius: 14px; border: 2px solid #3b4cca;
+  display: flex; align-items: center; justify-content: center;
+  /* radiance: a bright halo in the middle fading into the contrasting background colour */
+  background: radial-gradient(circle at 50% 52%, color-mix(in srgb, var(--pk-bg) 35%, #fff) 0%, color-mix(in srgb, var(--pk-bg) 65%, #fff) 0%, var(--pk-bg) 72%);
+}
+.pk-frame::before {
+  content: ""; position: absolute; inset: -50%; z-index: -1; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg at 50% 52%, rgba(255,255,255,.22) 0deg 8deg, transparent 8deg 24deg);
+  -webkit-mask-image: radial-gradient(circle at 50% 52%, #000 0%, transparent 62%);
+  mask-image: radial-gradient(circle at 50% 52%, #000 0%, transparent 62%);
+  animation: pk-rays 40s linear infinite;
+}
+.pk-frame::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(circle at 50% 52%, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 55%);
+}
+@keyframes pk-rays { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .pk-frame::before { animation: none; } }
+.pk-card-img { display: block; width: 100%; height: 100%; object-fit: contain; transform-origin: 50% 50%; filter: drop-shadow(0 0 .5rem rgba(255,255,255,.55)); }
 .pk-card h3 { margin: .4rem 0 .15rem; font-size: 1.35rem; }
 .pk-num { font-weight: 600; font-size: .9rem; color: #333f80; }
 .pk-types { display: flex; justify-content: center; gap: .4rem; margin: 0 0 .5rem; }

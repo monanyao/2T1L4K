@@ -579,7 +579,7 @@ function cardElement(c, index, total) {
   const keys = ['hp', 'attack', 'defense', 'spAtk', 'spDef', 'speed'];
   return el('article', { class: 'pk-card', 'aria-roledescription': 'card', 'aria-label': name + ', ' + (index + 1) + ' / ' + total },
     // The frame colour contrasts with the sprite's main colour; the sprite is shifted and scaled so its visible part is centred.
-    el('div', { class: 'pk-frame', style: 'background:' + (c.bg || '#dfe6ff') },
+    el('div', { class: 'pk-frame', style: '--pk-bg:' + (c.bg || '#dfe6ff') },
       el('img', {
         class: 'pk-card-img', src: 'img/pokemon/' + c.slug + '.png', alt: name, width: '256', height: '256',
         style: c.frame ? 'transform:translate(' + c.frame[0] + '%,' + c.frame[1] + '%) scale(' + c.frame[2] + ')' : null,
